@@ -14,10 +14,14 @@ def pads(a):
    key=(ref,port.get('pin_number'));assert key not in out
    out[key]=(xy,pn[port['source_port_id']])
  return out
-x,y=pads(a),pads(b);assert x.keys()==y.keys()
+x,y=pads(a),pads(b)
+additions_path=ROOT/'evidence/carrier-additions.json'
+additions=json.loads(additions_path.read_text())['components'] if additions_path.exists() else []
+expected_new={(c['name'],i) for c in additions for i in (1,2)}
+assert not x.keys()-y.keys() and y.keys()-x.keys()==expected_new
 maxdiff=max(math.dist(x[k][0],y[k][0]) for k in x)
 assert maxdiff<1e-6
 assert all(x[k][1]==y[k][1] for k in x)
 boardA=next(r for r in a if r['type']=='pcb_board');boardB=next(r for r in b if r['type']=='pcb_board');assert boardA['outline']==boardB['outline'];assert boardB['num_layers']==4
-report={'scope':'SMT and plated-hole pin identity, center, named nets, outline and layer count','result':'PASS','conductive_pads':len(x),'smt_pads':sum(r['type']=='pcb_smtpad' for r in a),'plated_holes':sum(r['type']=='pcb_plated_hole' for r in a),'maximum_center_difference_mm':maxdiff,'pin_net_differences':0,'layers':4,'native_error_counts':dict(collections.Counter(r['type'] for r in b if r['type'].endswith('_error'))),'native_warning_counts':dict(collections.Counter(r['type'] for r in b if r['type'].endswith('_warning'))),'limitations':['Unrouted connections and preflight autorouting errors remain; not a DRC pass','Native source includes an extra graphics container, not an added electrical component','Added courtyards provisional; new CAD models missing','Shape and passive value checks are in geometry-values-verification.json; physical package numbering, assembly and operation remain unqualified']}
+report={'scope':'SMT and plated-hole pin identity, center, named nets, outline and layer count','result':'PASS','conductive_pads':len(y),'preserved_conductive_pads':len(x),'added_conductive_pads':len(expected_new),'smt_pads':sum(r['type']=='pcb_smtpad' for r in a),'plated_holes':sum(r['type']=='pcb_plated_hole' for r in a),'maximum_center_difference_mm':maxdiff,'pin_net_differences':0,'layers':4,'native_error_counts':dict(collections.Counter(r['type'] for r in b if r['type'].endswith('_error'))),'native_warning_counts':dict(collections.Counter(r['type'] for r in b if r['type'].endswith('_warning'))),'limitations':['Unrouted connections and preflight autorouting errors remain; not a DRC pass','Native source includes an extra graphics container, not an added electrical component','Added courtyards provisional; new CAD models missing','Shape and passive value checks are in geometry-values-verification.json; physical package numbering, assembly and operation remain unqualified']}
 (ROOT/'dist/roundtrip-verification.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))

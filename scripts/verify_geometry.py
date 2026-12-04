@@ -35,7 +35,11 @@ def canonical(rows):
   g['layers']=tuple(sorted(r.get('layers',[r.get('layer','top')])))
   g['mask']=r.get('is_covered_with_solder_mask',False);out[key]=g
  return out
-x,y=canonical(a),canonical(b);assert x.keys()==y.keys(),('geometry identifiers differ',x.keys()-y.keys(),y.keys()-x.keys())
+x,y=canonical(a),canonical(b)
+additions_path=ROOT/'evidence/carrier-additions.json'
+additions=json.loads(additions_path.read_text())['components'] if additions_path.exists() else []
+expected_new={('pcb_smtpad',c['name'],i) for c in additions for i in (1,2)}
+assert not x.keys()-y.keys() and y.keys()-x.keys()==expected_new,('Unexpected geometry identifiers',x.keys()-y.keys(),y.keys()-x.keys())
 diff=[(k,x[k],y[k]) for k in x if x[k]!=y[k]]
 assert not diff,json.dumps(diff[:3])
 bsc={r['name']:r for r in b if r['type']=='source_component'};passives=[];metadata=0

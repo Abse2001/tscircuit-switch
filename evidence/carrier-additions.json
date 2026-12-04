@@ -1,0 +1,486 @@
+{
+  "source": "schematic-406.circuit.json; physical pads from C25792 supplier import",
+  "components": [
+    {
+      "name": "R650",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": -94,
+      "y": -5.5,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_DPAD_UP_N"
+      },
+      "pin_centers": {
+        "1": [
+          -94.432816,
+          -5.5
+        ],
+        "2": [
+          -93.567184,
+          -5.5
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R651",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": -94,
+      "y": -24.5,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_DPAD_DOWN_N"
+      },
+      "pin_centers": {
+        "1": [
+          -94.432816,
+          -24.5
+        ],
+        "2": [
+          -93.567184,
+          -24.5
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R652",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": -109.5,
+      "y": -9,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_DPAD_LEFT_N"
+      },
+      "pin_centers": {
+        "1": [
+          -109.932816,
+          -9
+        ],
+        "2": [
+          -109.067184,
+          -9
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R653",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": -90.5,
+      "y": -21,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_DPAD_RIGHT_N"
+      },
+      "pin_centers": {
+        "1": [
+          -90.932816,
+          -21
+        ],
+        "2": [
+          -90.067184,
+          -21
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R654",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": 109.5,
+      "y": 25,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_A_N"
+      },
+      "pin_centers": {
+        "1": [
+          109.067184,
+          25
+        ],
+        "2": [
+          109.932816,
+          25
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R655",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": 94,
+      "y": 9.5,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_B_N"
+      },
+      "pin_centers": {
+        "1": [
+          93.567184,
+          9.5
+        ],
+        "2": [
+          94.432816,
+          9.5
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R656",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": 94,
+      "y": 28.5,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_X_N"
+      },
+      "pin_centers": {
+        "1": [
+          93.567184,
+          28.5
+        ],
+        "2": [
+          94.432816,
+          28.5
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R657",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": 84.5,
+      "y": 19,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_Y_N"
+      },
+      "pin_centers": {
+        "1": [
+          84.067184,
+          19
+        ],
+        "2": [
+          84.932816,
+          19
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R658",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": -106,
+      "y": 36,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_L_N"
+      },
+      "pin_centers": {
+        "1": [
+          -106.432816,
+          36
+        ],
+        "2": [
+          -105.567184,
+          36
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R659",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": 106,
+      "y": 36,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_R_N"
+      },
+      "pin_centers": {
+        "1": [
+          105.567184,
+          36
+        ],
+        "2": [
+          106.432816,
+          36
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R660",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": -94,
+      "y": 36,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_ZL_N"
+      },
+      "pin_centers": {
+        "1": [
+          -94.432816,
+          36
+        ],
+        "2": [
+          -93.567184,
+          36
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R661",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": 94,
+      "y": 36,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_ZR_N"
+      },
+      "pin_centers": {
+        "1": [
+          93.567184,
+          36
+        ],
+        "2": [
+          94.432816,
+          36
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R662",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": -94,
+      "y": 19,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_LEFT_STICK_CLICK_N"
+      },
+      "pin_centers": {
+        "1": [
+          -94.432816,
+          19
+        ],
+        "2": [
+          -93.567184,
+          19
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R663",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": 94,
+      "y": -15,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_RIGHT_STICK_CLICK_N"
+      },
+      "pin_centers": {
+        "1": [
+          93.567184,
+          -15
+        ],
+        "2": [
+          94.432816,
+          -15
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R664",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": 82,
+      "y": 34,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_PLUS_N"
+      },
+      "pin_centers": {
+        "1": [
+          81.567184,
+          34
+        ],
+        "2": [
+          82.432816,
+          34
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R665",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": -88,
+      "y": 28,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_MINUS_N"
+      },
+      "pin_centers": {
+        "1": [
+          -88.432816,
+          28
+        ],
+        "2": [
+          -87.567184,
+          28
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R666",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": 98,
+      "y": -36,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_HOME_N"
+      },
+      "pin_centers": {
+        "1": [
+          97.567184,
+          -36
+        ],
+        "2": [
+          98.432816,
+          -36
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R667",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": -98,
+      "y": -36,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_CAPTURE_N"
+      },
+      "pin_centers": {
+        "1": [
+          -98.432816,
+          -36
+        ],
+        "2": [
+          -97.567184,
+          -36
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R668",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": 46,
+      "y": 40.5,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_VOLUME_UP_N"
+      },
+      "pin_centers": {
+        "1": [
+          45.567184,
+          40.5
+        ],
+        "2": [
+          46.432816,
+          40.5
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    },
+    {
+      "name": "R669",
+      "resistance": 47000,
+      "mpn": "0402WGF4702TCE",
+      "jlcpcb": "C25792",
+      "x": 58,
+      "y": 40.5,
+      "pin_nets": {
+        "1": "CTRL_3V3",
+        "2": "CTRL_BTN_VOLUME_DOWN_N"
+      },
+      "pin_centers": {
+        "1": [
+          57.567184,
+          40.5
+        ],
+        "2": [
+          58.432816,
+          40.5
+        ]
+      },
+      "pad_width": 0.565658,
+      "pad_height": 0.540004
+    }
+  ],
+  "mechanical_status": "nominal placement; independent overlap checks required"
+}

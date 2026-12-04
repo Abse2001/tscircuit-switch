@@ -1,0 +1,16 @@
+import {Circuit} from '@tscircuit/core';
+import {writeFileSync,mkdirSync} from 'node:fs';
+import {convertCircuitJsonToPcbSvg} from 'circuit-to-svg';
+import Board from '../index';
+mkdirSync('dist/routing-candidate',{recursive:true});
+const c=new Circuit();c.schematicDisabled=true;
+for(const event of ['autorouting:start','autorouting:end','autorouting:error'] as const)c.on(event,(e:any)=>console.log(JSON.stringify({event,phase:e.phaseName,router:e.autorouterName,error:e.error?.message})));
+c.add(<Board/>);
+console.log('Routing carrier with default autorouter and explicit phases');
+await c.renderUntilSettled();
+const j=c.getCircuitJson();
+writeFileSync('dist/routing-candidate/circuit.json',JSON.stringify(j,null,2));
+writeFileSync('dist/routing-candidate/pcb.svg',convertCircuitJsonToPcbSvg(j,{width:1800,height:900}));
+const diagnostics={errors:j.filter((x:any)=>x.type.endsWith('_error')),warnings:j.filter((x:any)=>x.type.endsWith('_warning'))};
+writeFileSync('dist/routing-candidate/diagnostics.json',JSON.stringify(diagnostics,null,2));
+console.log(JSON.stringify({traces:j.filter(x=>x.type==='pcb_trace').length,vias:j.filter(x=>x.type==='pcb_via').length,errors:diagnostics.errors.length,warnings:diagnostics.warnings.length}));

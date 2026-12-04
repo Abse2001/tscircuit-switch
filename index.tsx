@@ -1,4 +1,4 @@
-export const HandheldCarrierReconstructed = () => (<board width="236mm" height="96mm" outline={[{ x: -118, y: -48 }, { x: -118, y: 48 }, { x: 118, y: 48 }, { x: 118, y: -48 }, { x: -34, y: -48 }, { x: -34, y: -46 }, { x: -34.004815, y: -45.901983 }, { x: -34.019215, y: -45.80491 }, { x: -34.04306, y: -45.709715 }, { x: -34.07612, y: -45.617317 }, { x: -34.118079, y: -45.528603 }, { x: -34.16853, y: -45.44443 }, { x: -34.22699, y: -45.365607 }, { x: -34.292893, y: -45.292893 }, { x: -34.365607, y: -45.22699 }, { x: -34.44443, y: -45.16853 }, { x: -34.528603, y: -45.118079 }, { x: -34.617317, y: -45.07612 }, { x: -34.709715, y: -45.04306 }, { x: -34.80491, y: -45.019215 }, { x: -34.901983, y: -45.004815 }, { x: -35, y: -45 }, { x: -45, y: -45 }, { x: -45.098017, y: -45.004815 }, { x: -45.19509, y: -45.019215 }, { x: -45.290285, y: -45.04306 }, { x: -45.382683, y: -45.07612 }, { x: -45.471397, y: -45.118079 }, { x: -45.55557, y: -45.16853 }, { x: -45.634393, y: -45.22699 }, { x: -45.707107, y: -45.292893 }, { x: -45.77301, y: -45.365607 }, { x: -45.83147, y: -45.44443 }, { x: -45.881921, y: -45.528603 }, { x: -45.92388, y: -45.617317 }, { x: -45.95694, y: -45.709715 }, { x: -45.980785, y: -45.80491 }, { x: -45.995185, y: -45.901983 }, { x: -46, y: -46 }, { x: -46, y: -48 }]} thickness="1.6mm" layers={4} material="fr4">
+export const HandheldCarrierReconstructed = () => (<board autorouter="default" allowBlindAndBuriedVias={false} pcbStyle={{viaPadDiameter:0.45,viaHoleDiameter:0.3}} minViaHoleDiameter="0.3mm" minViaPadDiameter="0.45mm" minTraceWidth="0.1mm" minTraceToPadEdgeClearance="0.12mm" minPadEdgeToPadEdgeClearance="0.15mm" minViaHoleEdgeToViaHoleEdgeClearance="0.24mm" minPlatedHoleDrillEdgeToDrillEdgeClearance="0.45mm" minViaEdgeToPadEdgeClearance="0.15mm" width="236mm" height="96mm" outline={[{ x: -118, y: -48 }, { x: -118, y: 48 }, { x: 118, y: 48 }, { x: 118, y: -48 }, { x: -34, y: -48 }, { x: -34, y: -46 }, { x: -34.004815, y: -45.901983 }, { x: -34.019215, y: -45.80491 }, { x: -34.04306, y: -45.709715 }, { x: -34.07612, y: -45.617317 }, { x: -34.118079, y: -45.528603 }, { x: -34.16853, y: -45.44443 }, { x: -34.22699, y: -45.365607 }, { x: -34.292893, y: -45.292893 }, { x: -34.365607, y: -45.22699 }, { x: -34.44443, y: -45.16853 }, { x: -34.528603, y: -45.118079 }, { x: -34.617317, y: -45.07612 }, { x: -34.709715, y: -45.04306 }, { x: -34.80491, y: -45.019215 }, { x: -34.901983, y: -45.004815 }, { x: -35, y: -45 }, { x: -45, y: -45 }, { x: -45.098017, y: -45.004815 }, { x: -45.19509, y: -45.019215 }, { x: -45.290285, y: -45.04306 }, { x: -45.382683, y: -45.07612 }, { x: -45.471397, y: -45.118079 }, { x: -45.55557, y: -45.16853 }, { x: -45.634393, y: -45.22699 }, { x: -45.707107, y: -45.292893 }, { x: -45.77301, y: -45.365607 }, { x: -45.83147, y: -45.44443 }, { x: -45.881921, y: -45.528603 }, { x: -45.92388, y: -45.617317 }, { x: -45.95694, y: -45.709715 }, { x: -45.980785, y: -45.80491 }, { x: -45.995185, y: -45.901983 }, { x: -46, y: -46 }, { x: -46, y: -48 }]} thickness="1.6mm" layers={4} material="fr4">
     <chip name="J80" pcbX={-9.999999999999998} pcbY={39.5249989} pcbRotation="180deg" layer="top" noSchematicRepresentation cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C5151728.obj?uuid=6608a32dbfcf4d81b3e1999a52b55b89&cachebust_origin="} positionOffset={{ x: -1.7763568394002505e-15, y: -0.5249988999999999, z: 0 }} rotationOffset={{ x: 0, y: 0, z: 0 }} modelOriginPosition={{ x: 0.000025400000026820635, y: 2.6874850500000775, z: -3.3550033999999997 }} showAsTranslucentModel={false}/>} pinLabels={{ "pin1": ["TMDS_DATA2_POS", "pin1", "1", "imported_pcb_port_1"], "pin2": ["TMDS_DATA2_Shield", "pin2", "2", "imported_pcb_port_2"], "pin3": ["TMDS_DATA2_NEG", "pin3", "3", "imported_pcb_port_3"], "pin4": ["TMDS_DATA1_POS", "pin4", "4", "imported_pcb_port_4"], "pin5": ["TMDS_DATA1_Shield", "pin5", "5", "imported_pcb_port_5"], "pin6": ["TMDS_DATA1_NEG", "pin6", "6", "imported_pcb_port_6"], "pin7": ["TMDS_DATA0_POS", "pin7", "7", "imported_pcb_port_7"], "pin8": ["TMDS_DATA0_Shield", "pin8", "8", "imported_pcb_port_8"], "pin9": ["TMDS_DATA0_NEG", "pin9", "9", "imported_pcb_port_9"], "pin10": ["TMDS_Clock_POS", "pin10", "10", "imported_pcb_port_10"], "pin11": ["TMDS_Clock_Shield", "pin11", "11", "imported_pcb_port_11"], "pin12": ["TMDS_Clock_NEG", "pin12", "12", "imported_pcb_port_12"], "pin13": ["CEC", "pin13", "13", "imported_pcb_port_13"], "pin14": ["Reserved", "pin14", "14", "imported_pcb_port_14"], "pin15": ["SCL", "pin15", "15", "imported_pcb_port_15"], "pin16": ["SDA", "pin16", "16", "imported_pcb_port_16"], "pin17": ["DDC", "CEC_GND", "pin17", "17", "imported_pcb_port_17"], "pin18": ["V5", "pin18", "18", "imported_pcb_port_18"], "pin19": ["Hot_plug_Detect", "pin19", "19", "imported_pcb_port_19"], "pin20": ["EH1", "pin20", "20", "imported_pcb_port_20"], "pin21": ["EH2", "pin21", "21", "imported_pcb_port_21"], "pin22": ["EH3", "pin22", "22", "imported_pcb_port_22"], "pin23": ["EH4", "pin23", "23", "imported_pcb_port_23"] }} footprint={<footprint>
             <platedhole portHints={["imported_pcb_port_20", "unnamed_platedhole1", "pin20"]} pcbX="-7.249922mm" pcbY="2.47994805mm" coveredWithSolderMask={false} outerHeight="3.1999936mm" outerWidth="1.3999972mm" holeHeight="2.5999948mm" holeWidth="0.7999984mm" shape="pill" pcbRotation="180deg"/>
     <platedhole portHints={["imported_pcb_port_21", "unnamed_platedhole2", "pin21"]} pcbX="-7.249922mm" pcbY="-3.47990795mm" coveredWithSolderMask={false} outerHeight="2.1999956mm" outerWidth="1.3999972mm" holeHeight="1.5999968mm" holeWidth="0.7999984mm" shape="pill" pcbRotation="180deg"/>
@@ -4755,5 +4755,177 @@ export const HandheldCarrierReconstructed = () => (<board width="236mm" height="
     <pcbnoterect pcbX={100} pcbY={0} width={30} height={70} strokeWidth={0.1} isFilled={false} hasStroke={true} isStrokeDashed={true} color="#58a6ff"/>
     <pcbnoterect pcbX={-100} pcbY={0} width={30} height={70} strokeWidth={0.1} isFilled={false} hasStroke={true} isStrokeDashed={true} color="#58a6ff"/>
           </footprint>}/>
-  </board>);
+  
+    {/* RESTORED_BUTTON_PULLUPS_BEGIN */}
+<resistor name="R650" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={-94} pcbY={-5.5} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_DPAD_UP_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R651" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={-94} pcbY={-24.5} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_DPAD_DOWN_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R652" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={-109.5} pcbY={-9} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_DPAD_LEFT_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R653" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={-90.5} pcbY={-21} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_DPAD_RIGHT_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R654" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={109.5} pcbY={25} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_A_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R655" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={94} pcbY={9.5} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_B_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R656" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={94} pcbY={28.5} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_X_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R657" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={84.5} pcbY={19} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_Y_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R658" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={-106} pcbY={36} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_L_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R659" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={106} pcbY={36} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_R_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R660" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={-94} pcbY={36} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_ZL_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R661" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={94} pcbY={36} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_ZR_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R662" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={-94} pcbY={19} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_LEFT_STICK_CLICK_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R663" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={94} pcbY={-15} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_RIGHT_STICK_CLICK_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R664" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={82} pcbY={34} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_PLUS_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R665" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={-88} pcbY={28} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_MINUS_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R666" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={98} pcbY={-36} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_HOME_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R667" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={-98} pcbY={-36} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_CAPTURE_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R668" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={46} pcbY={40.5} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_VOLUME_UP_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+<resistor name="R669" resistance="47kohm" manufacturerPartNumber="0402WGF4702TCE" supplierPartNumbers={{"jlcpcb":["C25792"]}} pcbX={58} pcbY={40.5} connections={{"pin1":"net.CTRL_3V3","pin2":"net.CTRL_BTN_VOLUME_DOWN_N"}} footprint={<footprint>
+        <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
+<silkscreenpath route={[{"x":-0.22621240000012222,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":-0.4986020000000053},{"x":-0.9442450000001372,"y":0.498602000000119},{"x":-0.22621240000012222,"y":0.498602000000119}]} />
+<silkscreenpath route={[{"x":0.22621240000000853,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":-0.4986020000000053},{"x":0.9442449999999099,"y":0.498602000000119},{"x":0.22621240000000853,"y":0.498602000000119}]} />
+<silkscreentext text="{NAME}" pcbX="0mm" pcbY="1.508mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-0.9656450000001087,"y":0.5200019999999768},{"x":0.965644999999995,"y":0.5200019999999768},{"x":0.965644999999995,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":-0.5200019999999768},{"x":-0.9656450000001087,"y":0.5200019999999768}]} />
+      </footprint>} />
+    {/* RESTORED_BUTTON_PULLUPS_END */}
+
+    {/* ROUTING_PHASES_BEGIN */}
+    <autoroutingphase name="hub-straps" phaseIndex={0} connections={[".R110 > .pin1", ".U10 > .pin13", ".R119 > .pin1", ".U10 > .pin15", ".R118 > .pin1", ".U10 > .pin17", ".R117 > .pin1", ".U10 > .pin31", ".R116 > .pin1", ".U10 > .pin33", ".R122 > .pin1", ".U10 > .pin34", ".R123 > .pin1", ".U10 > .pin40", ".R111 > .pin1", ".U10 > .pin41", ".R112 > .pin1", ".U10 > .pin42", ".R124 > .pin1", ".U10 > .pin45", ".R115 > .pin1", ".U10 > .pin47", ".R121 > .pin1", ".U10 > .pin48", ".R114 > .pin1", ".U10 > .pin49", ".R120 > .pin1", ".U10 > .pin50", ".R113 > .pin1", ".U10 > .pin51", ".R100 > .pin1", ".U10 > .pin63", ".R101 > .pin2", ".U10 > .pin43"]} />
+    <autoroutingphase name="local-haptic-control" phaseIndex={1} connections={[".C632 > .pin1", ".U64 > .pin1", ".C634 > .pin1", ".U65 > .pin1", ".U64 > .pin2", ".U67 > .pin7", ".U64 > .pin3", ".U67 > .pin6", ".U65 > .pin2", ".U68 > .pin7", ".U65 > .pin3", ".U68 > .pin6"]} />
+    <autoroutingphase name="headphone-local-feedback" phaseIndex={2} connections={[".C750 > .pin2", ".U72 > .pin7", ".C750 > .pin1", ".U72 > .pin8", ".C720 > .pin2", ".R750 > .pin1", ".R750 > .pin2", ".R752 > .pin2", ".U72 > .pin13", ".R752 > .pin1", ".R754 > .pin1", ".U72 > .pin12", ".C721 > .pin2", ".R751 > .pin1", ".R751 > .pin2", ".R753 > .pin2", ".U72 > .pin2", ".R753 > .pin1", ".R755 > .pin1", ".U72 > .pin3", ".R756 > .pin1", ".U72 > .pin5", ".C751 > .pin1", ".U72 > .pin6", ".R757 > .pin2", ".R758 > .pin1", ".U73 > .pin3"]} />
+    <autoroutingphase name="control-buttons-1" phaseIndex={3} connections={[".R654 > .pin2", ".SW604 > .pin1", ".SW604 > .pin3", ".U60 > .pin6", ".R655 > .pin2", ".SW605 > .pin1", ".SW605 > .pin3", ".U60 > .pin7", ".R667 > .pin2", ".SW617 > .pin1", ".SW617 > .pin3", ".U60 > .pin28", ".R651 > .pin2", ".SW601 > .pin1", ".SW601 > .pin3", ".U60 > .pin3", ".R652 > .pin2", ".SW602 > .pin1", ".SW602 > .pin3", ".U60 > .pin4", ".R653 > .pin2", ".SW603 > .pin1", ".SW603 > .pin3", ".U60 > .pin5"]} />
+    <autoroutingphase name="control-buttons-2" phaseIndex={4} connections={[".R650 > .pin2", ".SW600 > .pin1", ".SW600 > .pin3", ".U60 > .pin2", ".R666 > .pin2", ".SW616 > .pin1", ".SW616 > .pin3", ".U60 > .pin27", ".R658 > .pin2", ".SW608 > .pin1", ".SW608 > .pin3", ".U60 > .pin11", ".R665 > .pin2", ".SW615 > .pin1", ".SW615 > .pin3", ".U60 > .pin18", ".R664 > .pin2", ".SW614 > .pin1", ".SW614 > .pin3", ".U60 > .pin17", ".R659 > .pin2", ".SW609 > .pin1", ".SW609 > .pin3", ".U60 > .pin12"]} />
+    <autoroutingphase name="control-buttons-3" phaseIndex={5} connections={[".R669 > .pin2", ".SW619 > .pin1", ".U60 > .pin30", ".R668 > .pin2", ".SW618 > .pin1", ".U60 > .pin29", ".R656 > .pin2", ".SW606 > .pin1", ".SW606 > .pin3", ".U60 > .pin8", ".R657 > .pin2", ".SW607 > .pin1", ".SW607 > .pin3", ".U60 > .pin9", ".R660 > .pin2", ".SW610 > .pin1", ".SW610 > .pin3", ".U60 > .pin13", ".R661 > .pin2", ".SW611 > .pin1", ".SW611 > .pin3", ".U60 > .pin14"]} />
+    {/* ROUTING_PHASES_END */}
+</board>);
 export default HandheldCarrierReconstructed;

@@ -1,0 +1,35 @@
+{
+  "reference_project": "https://tscircuit.com/abse/gameboy-advance-dual-rp2350",
+  "reference_release": "0.3.19",
+  "reference_file": "base-board.tsx",
+  "reference_sha256": "b2b209f6bad053c869f8db82c380367945090b3bdfe6906093617236bb7f087d",
+  "fabricator_capabilities": "https://jlcpcb.com/capabilities/pcb-capabilities",
+  "checked_date": "2026-12-05",
+  "board": {
+    "layers": 4,
+    "material": "FR4",
+    "thickness_mm": 1.6,
+    "target_outer_copper_oz": 1,
+    "target_inner_copper_oz": 0.5,
+    "target_soldermask": "green",
+    "surface_finish": "Lead-free HASL cost target; fine-pitch assembly suitability remains to be reviewed"
+  },
+  "routing": {
+    "autorouter": "default",
+    "blind_buried_vias": false,
+    "via_pad_diameter_mm": 0.45,
+    "via_hole_diameter_mm": 0.3,
+    "min_trace_width_mm": 0.1,
+    "trace_to_pad_clearance_mm": 0.12,
+    "pad_to_pad_clearance_mm": 0.15,
+    "via_hole_to_via_hole_clearance_mm": 0.24,
+    "pth_drill_to_pth_drill_clearance_mm": 0.45,
+    "via_to_pad_clearance_mm": 0.15
+  },
+  "limitations": [
+    "Cost-oriented design target, not a current fabrication quote",
+    "No via-in-pad, HDI, blind/buried vias, heavy copper or edge plating requested",
+    "High-speed trace widths and plane assignment still require selected stackup and impedance calculation",
+    "Never decrease clearance rules to recover a failed route"
+  ]
+}

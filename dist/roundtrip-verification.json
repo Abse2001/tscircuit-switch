@@ -1,7 +1,9 @@
 {
   "scope": "SMT and plated-hole pin identity, center, named nets, outline and layer count",
   "result": "PASS",
-  "conductive_pads": 1206,
+  "conductive_pads": 1246,
+  "preserved_conductive_pads": 1206,
+  "added_conductive_pads": 40,
   "smt_pads": 1196,
   "plated_holes": 10,
   "maximum_center_difference_mm": 7.105427357601002e-15,
@@ -9,7 +11,7 @@
   "layers": 4,
   "native_error_counts": {
     "pcb_autorouting_error": 1,
-    "pcb_port_not_connected_error": 2048
+    "pcb_port_not_connected_error": 1820
   },
   "native_warning_counts": {
     "source_refdes_convention_warning": 33,

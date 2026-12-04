@@ -1,0 +1,919 @@
+{
+  "ready_for_complete_routing": false,
+  "historical_missing_components": [
+    {
+      "name": "J120",
+      "mpn": null,
+      "type": "simple_connector"
+    },
+    {
+      "name": "C300",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C301",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C302",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "R300",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "U40",
+      "mpn": "FG6223EUUD-W4",
+      "type": "simple_chip"
+    },
+    {
+      "name": "C400",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "SW612",
+      "mpn": "RKJX21224001",
+      "type": "simple_chip"
+    },
+    {
+      "name": "SW613",
+      "mpn": "RKJX21224001",
+      "type": "simple_chip"
+    },
+    {
+      "name": "M64",
+      "mpn": "C10-100",
+      "type": "simple_chip"
+    },
+    {
+      "name": "M65",
+      "mpn": "C10-100",
+      "type": "simple_chip"
+    },
+    {
+      "name": "U111",
+      "mpn": "TPS3808G01DBVR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "R1101",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R1102",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "C1105",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C1102",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "R800",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R801",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R802",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R803",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R804",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R805",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R806",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R807",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "U80",
+      "mpn": "TPD4E02B04DQAR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "U81",
+      "mpn": "TPD4E02B04DQAR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "U82",
+      "mpn": "TPD4E05U06DQAR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "U84",
+      "mpn": "TPS7B8150DGNR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "C810",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C811",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C812",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "R820",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R821",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "U83",
+      "mpn": "TPS22948DCKR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "C800",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C801",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C802",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "R810",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R811",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "U90",
+      "mpn": "STUSB4500QTR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "C900",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C901",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C902",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C903",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "R900",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R901",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R902",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R903",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R904",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R905",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R906",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "U91",
+      "mpn": "TPS7A1601DRBR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "R913",
+      "mpn": "CRCW251210R0FKEGHP",
+      "type": "simple_resistor"
+    },
+    {
+      "name": "D91",
+      "mpn": "PMEG6010CEH,115",
+      "type": "simple_chip"
+    },
+    {
+      "name": "C910",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C911",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C912",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "R914",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R915",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "C914",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "U92",
+      "mpn": "TPS3431SDRBR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "C913",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "R910",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R911",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R912",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "U93",
+      "mpn": "TPS3808G33DBVR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "U94",
+      "mpn": "SN74LVC1G97DCKR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "U95",
+      "mpn": "SN74LVC1G74DCTR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "U96",
+      "mpn": "SN74LVC1G97DCKR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "C920",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C921",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C922",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C923",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "R920",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R921",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R922",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "J97",
+      "mpn": null,
+      "type": "simple_chip"
+    },
+    {
+      "name": "U100",
+      "mpn": "LM61495RPHR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "L100",
+      "mpn": null,
+      "type": "simple_inductor"
+    },
+    {
+      "name": "R1000",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R1001",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R1002",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "C1012",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "R1003",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "C1004",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "R1004",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R1005",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "C1005",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C1006",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C1000",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C1001",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C1002",
+      "mpn": "CGA3E3X7R1H474K080AE",
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C1003",
+      "mpn": "CGA3E3X7R1H474K080AE",
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C1007",
+      "mpn": "GRM32ER71E226KE15L",
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C1008",
+      "mpn": "GRM32ER71E226KE15L",
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C1009",
+      "mpn": "GRM32ER71E226KE15L",
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C1010",
+      "mpn": "GRM32ER71E226KE15L",
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C1011",
+      "mpn": "GRM32ER71E226KE15L",
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "D90",
+      "mpn": "ESDA25P35-1U1M",
+      "type": "simple_chip"
+    },
+    {
+      "name": "D92",
+      "mpn": "ESDA25W",
+      "type": "simple_chip"
+    },
+    {
+      "name": "R907",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "U101",
+      "mpn": "TPS259470LRPWR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "R918",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R919",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R923",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R924",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R925",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "C905",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C906",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C907",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "U102",
+      "mpn": "SN74LVC1G97DCKR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "U103",
+      "mpn": "SN74LVC1G97DCKR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "U104",
+      "mpn": "SN74LVC1G97DCKR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "U106",
+      "mpn": "SN74LVC1G97DCKR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "U105",
+      "mpn": "SN74LVC1G74DCTR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "C950",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C951",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C952",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C953",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C954",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "R926",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R927",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R928",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R929",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "U107",
+      "mpn": "TPS26621DRCR",
+      "type": "simple_chip"
+    },
+    {
+      "name": "R955",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R956",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R957",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "R958",
+      "mpn": null,
+      "type": "simple_resistor"
+    },
+    {
+      "name": "C955",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C956",
+      "mpn": null,
+      "type": "simple_capacitor"
+    },
+    {
+      "name": "C957",
+      "mpn": null,
+      "type": "simple_capacitor"
+    }
+  ],
+  "missing_count": 132,
+  "note": "Historical schematic includes superseded power circuitry: classify and replace it, do not blindly restore it. Selected phases have complete historical pin endpoint coverage, which is not electrical qualification.",
+  "selected_net_count": 52,
+  "selected_phases": [
+    {
+      "name": "hub-straps",
+      "phaseIndex": 0,
+      "nets": [
+        "HUB_STRAP_13",
+        "HUB_STRAP_15",
+        "HUB_STRAP_17",
+        "HUB_STRAP_31",
+        "HUB_STRAP_33",
+        "HUB_STRAP_34",
+        "HUB_STRAP_40",
+        "HUB_STRAP_41",
+        "HUB_STRAP_42",
+        "HUB_STRAP_45",
+        "HUB_STRAP_47",
+        "HUB_STRAP_48",
+        "HUB_STRAP_49",
+        "HUB_STRAP_50",
+        "HUB_STRAP_51",
+        "HUB_RBIAS",
+        "HUB_RESET_N"
+      ],
+      "connections": [
+        ".R110 > .pin1",
+        ".U10 > .pin13",
+        ".R119 > .pin1",
+        ".U10 > .pin15",
+        ".R118 > .pin1",
+        ".U10 > .pin17",
+        ".R117 > .pin1",
+        ".U10 > .pin31",
+        ".R116 > .pin1",
+        ".U10 > .pin33",
+        ".R122 > .pin1",
+        ".U10 > .pin34",
+        ".R123 > .pin1",
+        ".U10 > .pin40",
+        ".R111 > .pin1",
+        ".U10 > .pin41",
+        ".R112 > .pin1",
+        ".U10 > .pin42",
+        ".R124 > .pin1",
+        ".U10 > .pin45",
+        ".R115 > .pin1",
+        ".U10 > .pin47",
+        ".R121 > .pin1",
+        ".U10 > .pin48",
+        ".R114 > .pin1",
+        ".U10 > .pin49",
+        ".R120 > .pin1",
+        ".U10 > .pin50",
+        ".R113 > .pin1",
+        ".U10 > .pin51",
+        ".R100 > .pin1",
+        ".U10 > .pin63",
+        ".R101 > .pin2",
+        ".U10 > .pin43"
+      ]
+    },
+    {
+      "name": "local-haptic-control",
+      "phaseIndex": 1,
+      "nets": [
+        "HAPTIC_LEFT_REG",
+        "HAPTIC_RIGHT_REG",
+        "HAPTIC_LEFT_SCL",
+        "HAPTIC_LEFT_SDA",
+        "HAPTIC_RIGHT_SCL",
+        "HAPTIC_RIGHT_SDA"
+      ],
+      "connections": [
+        ".C632 > .pin1",
+        ".U64 > .pin1",
+        ".C634 > .pin1",
+        ".U65 > .pin1",
+        ".U64 > .pin2",
+        ".U67 > .pin7",
+        ".U64 > .pin3",
+        ".U67 > .pin6",
+        ".U65 > .pin2",
+        ".U68 > .pin7",
+        ".U65 > .pin3",
+        ".U68 > .pin6"
+      ]
+    },
+    {
+      "name": "headphone-local-feedback",
+      "phaseIndex": 2,
+      "nets": [
+        "HP_CN",
+        "HP_CP",
+        "HP_L_AC",
+        "HP_L_NEG",
+        "HP_L_OUT",
+        "HP_R_AC",
+        "HP_R_NEG",
+        "HP_R_OUT",
+        "HP_UNMUTE",
+        "HP_VSS",
+        "HP_LDO_EN"
+      ],
+      "connections": [
+        ".C750 > .pin2",
+        ".U72 > .pin7",
+        ".C750 > .pin1",
+        ".U72 > .pin8",
+        ".C720 > .pin2",
+        ".R750 > .pin1",
+        ".R750 > .pin2",
+        ".R752 > .pin2",
+        ".U72 > .pin13",
+        ".R752 > .pin1",
+        ".R754 > .pin1",
+        ".U72 > .pin12",
+        ".C721 > .pin2",
+        ".R751 > .pin1",
+        ".R751 > .pin2",
+        ".R753 > .pin2",
+        ".U72 > .pin2",
+        ".R753 > .pin1",
+        ".R755 > .pin1",
+        ".U72 > .pin3",
+        ".R756 > .pin1",
+        ".U72 > .pin5",
+        ".C751 > .pin1",
+        ".U72 > .pin6",
+        ".R757 > .pin2",
+        ".R758 > .pin1",
+        ".U73 > .pin3"
+      ]
+    },
+    {
+      "name": "control-buttons-1",
+      "phaseIndex": 3,
+      "nets": [
+        "CTRL_BTN_A_N",
+        "CTRL_BTN_B_N",
+        "CTRL_BTN_CAPTURE_N",
+        "CTRL_BTN_DPAD_DOWN_N",
+        "CTRL_BTN_DPAD_LEFT_N",
+        "CTRL_BTN_DPAD_RIGHT_N"
+      ],
+      "connections": [
+        ".R654 > .pin2",
+        ".SW604 > .pin1",
+        ".SW604 > .pin3",
+        ".U60 > .pin6",
+        ".R655 > .pin2",
+        ".SW605 > .pin1",
+        ".SW605 > .pin3",
+        ".U60 > .pin7",
+        ".R667 > .pin2",
+        ".SW617 > .pin1",
+        ".SW617 > .pin3",
+        ".U60 > .pin28",
+        ".R651 > .pin2",
+        ".SW601 > .pin1",
+        ".SW601 > .pin3",
+        ".U60 > .pin3",
+        ".R652 > .pin2",
+        ".SW602 > .pin1",
+        ".SW602 > .pin3",
+        ".U60 > .pin4",
+        ".R653 > .pin2",
+        ".SW603 > .pin1",
+        ".SW603 > .pin3",
+        ".U60 > .pin5"
+      ]
+    },
+    {
+      "name": "control-buttons-2",
+      "phaseIndex": 4,
+      "nets": [
+        "CTRL_BTN_DPAD_UP_N",
+        "CTRL_BTN_HOME_N",
+        "CTRL_BTN_L_N",
+        "CTRL_BTN_MINUS_N",
+        "CTRL_BTN_PLUS_N",
+        "CTRL_BTN_R_N"
+      ],
+      "connections": [
+        ".R650 > .pin2",
+        ".SW600 > .pin1",
+        ".SW600 > .pin3",
+        ".U60 > .pin2",
+        ".R666 > .pin2",
+        ".SW616 > .pin1",
+        ".SW616 > .pin3",
+        ".U60 > .pin27",
+        ".R658 > .pin2",
+        ".SW608 > .pin1",
+        ".SW608 > .pin3",
+        ".U60 > .pin11",
+        ".R665 > .pin2",
+        ".SW615 > .pin1",
+        ".SW615 > .pin3",
+        ".U60 > .pin18",
+        ".R664 > .pin2",
+        ".SW614 > .pin1",
+        ".SW614 > .pin3",
+        ".U60 > .pin17",
+        ".R659 > .pin2",
+        ".SW609 > .pin1",
+        ".SW609 > .pin3",
+        ".U60 > .pin12"
+      ]
+    },
+    {
+      "name": "control-buttons-3",
+      "phaseIndex": 5,
+      "nets": [
+        "CTRL_BTN_VOLUME_DOWN_N",
+        "CTRL_BTN_VOLUME_UP_N",
+        "CTRL_BTN_X_N",
+        "CTRL_BTN_Y_N",
+        "CTRL_BTN_ZL_N",
+        "CTRL_BTN_ZR_N"
+      ],
+      "connections": [
+        ".R669 > .pin2",
+        ".SW619 > .pin1",
+        ".U60 > .pin30",
+        ".R668 > .pin2",
+        ".SW618 > .pin1",
+        ".U60 > .pin29",
+        ".R656 > .pin2",
+        ".SW606 > .pin1",
+        ".SW606 > .pin3",
+        ".U60 > .pin8",
+        ".R657 > .pin2",
+        ".SW607 > .pin1",
+        ".SW607 > .pin3",
+        ".U60 > .pin9",
+        ".R660 > .pin2",
+        ".SW610 > .pin1",
+        ".SW610 > .pin3",
+        ".U60 > .pin13",
+        ".R661 > .pin2",
+        ".SW611 > .pin1",
+        ".SW611 > .pin3",
+        ".U60 > .pin14"
+      ]
+    }
+  ],
+  "open_work": [
+    "Complete and qualify one-cell power path",
+    "Restore missing current-design circuitry and placements",
+    "Check imported footprints, module mating and high-speed constraints",
+    "Route remaining phases and verify connectivity/clearance on the complete layout"
+  ]
+}
