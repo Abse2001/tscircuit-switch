@@ -63,6 +63,6 @@ The top USB-C, two-pin rechargeable battery connector and bottom cable notch are
 
 ## Publication
 
-Release 1.0.0 was uploaded with prebuilt `dist` files. The registry confirmed `build_source: local` and no cloud build; all 36 uploaded files matched their local SHA-256 hashes. See `PUBLICATION.json`. Source and prebuilt outputs are backed up in the public GitHub repository. The interface-audit increment is pending tscircuit reauthentication.
+Release 1.0.0 was uploaded with prebuilt `dist` files. The registry confirmed `build_source: local` and no cloud build; all 36 uploaded files matched their local SHA-256 hashes. See `PUBLICATION.json`. Source and prebuilt outputs are backed up in the public GitHub repository. The interface-audit increment is prepared as release 1.0.3 with unchanged native board output.
 
 `npm run prepare:registry` creates `dist/index.js` and `dist/index/circuit.json` and verifies them against the editable component and saved native output. See `PUBLISHING.md` for the checkpoint process. No project license has been selected.
