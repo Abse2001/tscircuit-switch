@@ -1,0 +1,298 @@
+{
+  "part": "STM32L072CBT6",
+  "package": "LQFP48",
+  "status": "PCB placement draft; nominal land pattern reviewed; no firmware or hardware acceptance",
+  "source": "STM32L072 DS10689 Rev5, Figure8/Table16/Table18",
+  "pins": [
+    {
+      "pin": 1,
+      "name": "VDD",
+      "net": "AON_3V3"
+    },
+    {
+      "pin": 2,
+      "name": "PC13",
+      "net": null
+    },
+    {
+      "pin": 3,
+      "name": "PC14_OSC32_IN",
+      "net": null
+    },
+    {
+      "pin": 4,
+      "name": "PC15_OSC32_OUT",
+      "net": null
+    },
+    {
+      "pin": 5,
+      "name": "PH0_OSC_IN",
+      "net": null
+    },
+    {
+      "pin": 6,
+      "name": "PH1_OSC_OUT",
+      "net": null
+    },
+    {
+      "pin": 7,
+      "name": "NRST",
+      "net": "AON_FAULT_N"
+    },
+    {
+      "pin": 8,
+      "name": "VSSA",
+      "net": "GND"
+    },
+    {
+      "pin": 9,
+      "name": "VDDA",
+      "net": "AON_3V3"
+    },
+    {
+      "pin": 10,
+      "name": "PA0",
+      "net": "POWER_BUTTON_N"
+    },
+    {
+      "pin": 11,
+      "name": "PA1",
+      "net": "POWER_NTC_ADC"
+    },
+    {
+      "pin": 12,
+      "name": "PA2",
+      "net": "MCU_CHARGE_PERMIT"
+    },
+    {
+      "pin": 13,
+      "name": "PA3",
+      "net": "MCU_CHARGE_ARM"
+    },
+    {
+      "pin": 14,
+      "name": "PA4",
+      "net": "PD_RESET"
+    },
+    {
+      "pin": 15,
+      "name": "PA5",
+      "net": "PD_ALERT_N"
+    },
+    {
+      "pin": 16,
+      "name": "PA6",
+      "net": "PD_ATTACH_N"
+    },
+    {
+      "pin": 17,
+      "name": "PA7",
+      "net": "CHARGE_ARMED"
+    },
+    {
+      "pin": 18,
+      "name": "PB0",
+      "net": null
+    },
+    {
+      "pin": 19,
+      "name": "PB1",
+      "net": null
+    },
+    {
+      "pin": 20,
+      "name": "PB2",
+      "net": "AON_HEARTBEAT"
+    },
+    {
+      "pin": 21,
+      "name": "PB10",
+      "net": "PACK_MCU_SCL"
+    },
+    {
+      "pin": 22,
+      "name": "PB11",
+      "net": "PACK_MCU_SDA"
+    },
+    {
+      "pin": 23,
+      "name": "VSS",
+      "net": "GND"
+    },
+    {
+      "pin": 24,
+      "name": "VDD",
+      "net": "AON_3V3"
+    },
+    {
+      "pin": 25,
+      "name": "PB12",
+      "net": "PACK_BUS_EN"
+    },
+    {
+      "pin": 26,
+      "name": "PB13",
+      "net": "MCU_INPUT_PERMIT"
+    },
+    {
+      "pin": 27,
+      "name": "PB14",
+      "net": "MCU_INPUT_ARM"
+    },
+    {
+      "pin": 28,
+      "name": "PB15",
+      "net": "PD_INPUT_ARMED"
+    },
+    {
+      "pin": 29,
+      "name": "PA8",
+      "net": "AON_FAULT_N"
+    },
+    {
+      "pin": 30,
+      "name": "PA9",
+      "net": "PD_INPUT_FAULT_N"
+    },
+    {
+      "pin": 31,
+      "name": "PA10",
+      "net": "POWER_USB_VBUS_SENSE"
+    },
+    {
+      "pin": 32,
+      "name": "PA11",
+      "net": "USB_PORT7_N"
+    },
+    {
+      "pin": 33,
+      "name": "PA12",
+      "net": "USB_PORT7_P"
+    },
+    {
+      "pin": 34,
+      "name": "PA13",
+      "net": "POWER_SWDIO"
+    },
+    {
+      "pin": 35,
+      "name": "VSS",
+      "net": "GND"
+    },
+    {
+      "pin": 36,
+      "name": "VDD_USB",
+      "net": "AON_3V3"
+    },
+    {
+      "pin": 37,
+      "name": "PA14",
+      "net": "POWER_SWCLK"
+    },
+    {
+      "pin": 38,
+      "name": "PA15",
+      "net": null
+    },
+    {
+      "pin": 39,
+      "name": "PB3",
+      "net": null
+    },
+    {
+      "pin": 40,
+      "name": "PB4",
+      "net": null
+    },
+    {
+      "pin": 41,
+      "name": "PB5",
+      "net": null
+    },
+    {
+      "pin": 42,
+      "name": "PB6",
+      "net": "PD_SCL"
+    },
+    {
+      "pin": 43,
+      "name": "PB7",
+      "net": "PD_SDA"
+    },
+    {
+      "pin": 44,
+      "name": "BOOT0",
+      "net": "POWER_MCU_BOOT0"
+    },
+    {
+      "pin": 45,
+      "name": "PB8",
+      "net": null
+    },
+    {
+      "pin": 46,
+      "name": "PB9",
+      "net": null
+    },
+    {
+      "pin": 47,
+      "name": "VSS",
+      "net": "GND"
+    },
+    {
+      "pin": 48,
+      "name": "VDD",
+      "net": "AON_3V3"
+    }
+  ],
+  "alternate_functions": {
+    "PB6": {
+      "af": 1,
+      "signal": "I2C1_SCL",
+      "net": "PD_SCL"
+    },
+    "PB7": {
+      "af": 1,
+      "signal": "I2C1_SDA",
+      "net": "PD_SDA"
+    },
+    "PB10": {
+      "af": 6,
+      "signal": "I2C2_SCL",
+      "net": "PACK_MCU_SCL"
+    },
+    "PB11": {
+      "af": 6,
+      "signal": "I2C2_SDA",
+      "net": "PACK_MCU_SDA"
+    }
+  },
+  "cpu_clock_proposal_hz": 16000000,
+  "i2c_kernel_clock_proposal_hz": 16000000,
+  "i2c_bus_proposal_hz": 100000,
+  "allocated_total_mcu_and_io_current_a": 0.01,
+  "firmware_implemented": false,
+  "pack_bus_connected": false,
+  "charger_ce_connected": false,
+  "analog_front_end_implemented": false,
+  "debug_header": "Custom logical 6pin: 1 VTref sense,2 SWDIO,3 GND,4 SWCLK,5 shared NRST,6 NC; connector/ESD/footprint unselected; do not power target from probe",
+  "pack_bus_schematic_connected": false,
+  "pack_bus_note": "Old smart-pack U98/U99 interface removed for requested2-pinLiPo. PB10/PB11 andpullupsremainreserved; carrierfuelgauge,firmwareandpacktemperaturepathnotimplemented.",
+  "usb_input_enable_schematic_connected": true,
+  "usb_input_enable_note": "PB13 permit, PB14 fresh-arm output, PB15 readback; no firmware; valid-supply latch only, ramp/timing/contract checks unvalidated.",
+  "main_input_fault_schematic_connected": true,
+  "main_input_fault_note": "PA9 input-only, no internal pulls; diagnostic only, FLT high is not power-good. No firmware, power-off or low-level max guarantee acceptance.",
+  "host_usb_schematic_connected": true,
+  "host_usb_hardware_validated": false,
+  "host_usb": {
+    "hub_port": 7,
+    "DM_pin": 32,
+    "DP_pin": 33,
+    "VBUS_GPIO_pin": 31,
+    "pullup": "embedded DP, enable only after VBUS and USB supply/clock valid",
+    "VBUS_GPIO_mode": "digital input, no pulls; disable touch/I2C alternate functions",
+    "clock": "HSI48 with CRS USB SOF trimming, startup/suspend validation pending"
+  },
+  "pcb_placed": true,
+  "placement": "source/power-mcu-placement.json"
+}

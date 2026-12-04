@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+__pycache__/
+.DS_Store
+# Commit dist: prebuilt circuit outputs and review reports are part of each checkpoint.

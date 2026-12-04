@@ -1,0 +1,23 @@
+from pathlib import Path
+import json,math,collections
+ROOT=Path(__file__).resolve().parents[1]
+a=json.loads((ROOT/'dist/reconstructed.circuit.json').read_text());b=json.loads((ROOT/'dist/native-roundtrip.circuit.json').read_text())
+def pads(a):
+ sc={r['source_component_id']:r for r in a if r['type']=='source_component'};pc={r['pcb_component_id']:r for r in a if r['type']=='pcb_component'};sp={r['source_port_id']:r for r in a if r['type']=='source_port'};pp={r['pcb_port_id']:r for r in a if r['type']=='pcb_port'};nets={r['source_net_id']:r['name'] for r in a if r['type']=='source_net'};pn=collections.defaultdict(set)
+ for r in a:
+  if r['type']=='source_trace':
+   for pid in r.get('connected_source_port_ids',[]):pn[pid].update(nets[n] for n in r.get('connected_source_net_ids',[]))
+ out={}
+ for r in a:
+  if r['type'] in ['pcb_smtpad','pcb_plated_hole']:
+   port=sp[pp[r['pcb_port_id']]['source_port_id']];ref=sc[pc[r['pcb_component_id']]['source_component_id']]['name'];pts=r.get('points');xy=(r.get('x'),r.get('y')) if not pts else ((min(v['x'] for v in pts)+max(v['x'] for v in pts))/2,(min(v['y'] for v in pts)+max(v['y'] for v in pts))/2)
+   key=(ref,port.get('pin_number'));assert key not in out
+   out[key]=(xy,pn[port['source_port_id']])
+ return out
+x,y=pads(a),pads(b);assert x.keys()==y.keys()
+maxdiff=max(math.dist(x[k][0],y[k][0]) for k in x)
+assert maxdiff<1e-6
+assert all(x[k][1]==y[k][1] for k in x)
+boardA=next(r for r in a if r['type']=='pcb_board');boardB=next(r for r in b if r['type']=='pcb_board');assert boardA['outline']==boardB['outline'];assert boardB['num_layers']==4
+report={'scope':'SMT and plated-hole pin identity, center, named nets, outline and layer count','result':'PASS','conductive_pads':len(x),'smt_pads':sum(r['type']=='pcb_smtpad' for r in a),'plated_holes':sum(r['type']=='pcb_plated_hole' for r in a),'maximum_center_difference_mm':maxdiff,'pin_net_differences':0,'layers':4,'native_error_counts':dict(collections.Counter(r['type'] for r in b if r['type'].endswith('_error'))),'native_warning_counts':dict(collections.Counter(r['type'] for r in b if r['type'].endswith('_warning'))),'limitations':['Unrouted connections and preflight autorouting errors remain; not a DRC pass','Native source includes an extra graphics container, not an added electrical component','Added courtyards provisional; new CAD models missing','Shape and passive value checks are in geometry-values-verification.json; physical package numbering, assembly and operation remain unqualified']}
+(ROOT/'dist/roundtrip-verification.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))

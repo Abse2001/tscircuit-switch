@@ -1,0 +1,3196 @@
+{
+  "status": "reconstructed placement draft; original TSX not recovered",
+  "PCB_components": 256,
+  "existing_smt_pads_checked_against_latest_SVG": 933,
+  "added_smt_pads_checked_against_schematic": 263,
+  "max_existing_pad_center_difference_mm": 2.842170943040401e-14,
+  "new_components": [
+    {
+      "ref": "C1100",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 22.6,
+        "y": 0.95
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C1101",
+      "supplier_code": "C15849",
+      "footprint_origin": {
+        "x": 15.4,
+        "y": 0.95
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C1103",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 18.5,
+        "y": -12.05
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C1104",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 7.3,
+        "y": -12.4
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C612",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": -10.0,
+        "y": -6.9
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C613",
+      "supplier_code": "C1548",
+      "footprint_origin": {
+        "x": 3.6,
+        "y": -25.3
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C614",
+      "supplier_code": "C1548",
+      "footprint_origin": {
+        "x": -3.3,
+        "y": -27.5
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C620",
+      "supplier_code": "C15195",
+      "footprint_origin": {
+        "x": 8.9,
+        "y": -11.58
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C621",
+      "supplier_code": "C15195",
+      "footprint_origin": {
+        "x": 8.9,
+        "y": -9.58
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C622",
+      "supplier_code": "C15195",
+      "footprint_origin": {
+        "x": 8.9,
+        "y": -7.58
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C623",
+      "supplier_code": "C15195",
+      "footprint_origin": {
+        "x": 8.9,
+        "y": -5.58
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C624",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 4.5,
+        "y": 29.3
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C625",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 8.0,
+        "y": 31.25
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C630",
+      "supplier_code": "C23630",
+      "footprint_origin": {
+        "x": 38.2,
+        "y": 5.65
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C631",
+      "supplier_code": "C23630",
+      "footprint_origin": {
+        "x": 31.800000000000004,
+        "y": 5.65
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C632",
+      "supplier_code": "C15849",
+      "footprint_origin": {
+        "x": 14.0,
+        "y": 3.1000000000000005
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C633",
+      "supplier_code": "C15849",
+      "footprint_origin": {
+        "x": 14.0,
+        "y": 13.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C634",
+      "supplier_code": "C15849",
+      "footprint_origin": {
+        "x": 24.0,
+        "y": 3.1000000000000005
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C635",
+      "supplier_code": "C15849",
+      "footprint_origin": {
+        "x": 24.0,
+        "y": 13.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C636",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 12.0,
+        "y": 18.8
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C637",
+      "supplier_code": "C15849",
+      "footprint_origin": {
+        "x": 14.0,
+        "y": 16.4
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C638",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 12.0,
+        "y": 23.2
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C639",
+      "supplier_code": "C15849",
+      "footprint_origin": {
+        "x": 14.0,
+        "y": 25.8
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C640",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 24.0,
+        "y": 18.8
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C641",
+      "supplier_code": "C15849",
+      "footprint_origin": {
+        "x": 26.0,
+        "y": 16.4
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C642",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 24.0,
+        "y": 23.2
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C643",
+      "supplier_code": "C15849",
+      "footprint_origin": {
+        "x": 26.0,
+        "y": 25.8
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C644",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 31.9,
+        "y": 12.65
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C645",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 38.1,
+        "y": 12.65
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C646",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 12.0,
+        "y": 10.2
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C647",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": 22.0,
+        "y": 10.2
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C930",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": -14.75,
+        "y": -41.5
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C931",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": -5.6,
+        "y": -32.25
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C932",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": -14.75,
+        "y": -28.5
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C933",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": -18.5,
+        "y": -37.75
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C934",
+      "supplier_code": "C15850",
+      "footprint_origin": {
+        "x": -21.0,
+        "y": -42.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C935",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": -10.75,
+        "y": -41.5
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C936",
+      "supplier_code": "C15849",
+      "footprint_origin": {
+        "x": -7.3,
+        "y": -43.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C937",
+      "supplier_code": "C1525",
+      "footprint_origin": {
+        "x": -12.75,
+        "y": -44.3
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C938",
+      "supplier_code": "C15195",
+      "footprint_origin": {
+        "x": -5.6,
+        "y": -37.75
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "C939",
+      "supplier_code": "C15195",
+      "footprint_origin": {
+        "x": -21.5,
+        "y": -33.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R1100",
+      "supplier_code": "C25744",
+      "footprint_origin": {
+        "x": 18.0,
+        "y": -3.2
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R1103",
+      "supplier_code": "C25792",
+      "footprint_origin": {
+        "x": 18.5,
+        "y": -14.3
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R2520",
+      "supplier_code": "C25779",
+      "footprint_origin": {
+        "x": -10.3,
+        "y": -28.4
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R2521",
+      "supplier_code": "C4142",
+      "footprint_origin": {
+        "x": -8.0,
+        "y": -28.4
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R610",
+      "supplier_code": "C11702",
+      "footprint_origin": {
+        "x": 11.2,
+        "y": -12.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R611",
+      "supplier_code": "C11702",
+      "footprint_origin": {
+        "x": 11.2,
+        "y": -10.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R612",
+      "supplier_code": "C11702",
+      "footprint_origin": {
+        "x": 11.2,
+        "y": -8.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R613",
+      "supplier_code": "C11702",
+      "footprint_origin": {
+        "x": 11.2,
+        "y": -6.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R630",
+      "supplier_code": "C25900",
+      "footprint_origin": {
+        "x": 3.0,
+        "y": 34.8
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R631",
+      "supplier_code": "C25900",
+      "footprint_origin": {
+        "x": 6.0,
+        "y": 34.8
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R632",
+      "supplier_code": "C25900",
+      "footprint_origin": {
+        "x": 32.0,
+        "y": 18.5
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R633",
+      "supplier_code": "C25900",
+      "footprint_origin": {
+        "x": 32.0,
+        "y": 21.5
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R634",
+      "supplier_code": "C25792",
+      "footprint_origin": {
+        "x": 38.0,
+        "y": 2.9
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R635",
+      "supplier_code": "C25792",
+      "footprint_origin": {
+        "x": 38.0,
+        "y": 10.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R930",
+      "supplier_code": "C25744",
+      "footprint_origin": {
+        "x": -18.5,
+        "y": -35.75
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R931",
+      "supplier_code": "C25741",
+      "footprint_origin": {
+        "x": -18.5,
+        "y": -32.8
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R932",
+      "supplier_code": "C11702",
+      "footprint_origin": {
+        "x": -2.5,
+        "y": -37.75
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R933",
+      "supplier_code": "C25900",
+      "footprint_origin": {
+        "x": -3.0,
+        "y": -33.8
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "R934",
+      "supplier_code": "C25900",
+      "footprint_origin": {
+        "x": 1.5,
+        "y": -34.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "U110",
+      "supplier_code": "C24593",
+      "footprint_origin": {
+        "x": 19.0,
+        "y": 0.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "U112",
+      "supplier_code": "C7835",
+      "footprint_origin": {
+        "x": 15.0,
+        "y": -13.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "U113",
+      "supplier_code": "C129313",
+      "footprint_origin": {
+        "x": 10.4,
+        "y": -14.5
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "U61",
+      "supplier_code": "C2922792",
+      "footprint_origin": {
+        "x": -4.0,
+        "y": -5.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "U63",
+      "supplier_code": "C481766",
+      "footprint_origin": {
+        "x": 5.0,
+        "y": 32.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "U64",
+      "supplier_code": "C527464",
+      "footprint_origin": {
+        "x": 15.0,
+        "y": 8.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "U65",
+      "supplier_code": "C527464",
+      "footprint_origin": {
+        "x": 25.0,
+        "y": 8.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "U66",
+      "supplier_code": "C2861750",
+      "footprint_origin": {
+        "x": 35.0,
+        "y": 5.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "U67",
+      "supplier_code": "C2677364",
+      "footprint_origin": {
+        "x": 15.0,
+        "y": 21.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "U68",
+      "supplier_code": "C2677364",
+      "footprint_origin": {
+        "x": 27.0,
+        "y": 21.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "U69",
+      "supplier_code": "C9382",
+      "footprint_origin": {
+        "x": 35.0,
+        "y": 12.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "U97",
+      "supplier_code": "C465977",
+      "footprint_origin": {
+        "x": -12.0,
+        "y": -35.0
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    },
+    {
+      "ref": "Y60",
+      "supplier_code": "C20625731",
+      "footprint_origin": {
+        "x": 0.30000000000000004,
+        "y": -26.2
+      },
+      "geometry_origin": "v31-layout.svg",
+      "courtyard_status": "provisional pad-envelope +0.25mm, requires package review",
+      "cad_status": "not recovered"
+    }
+  ],
+  "pin_correspondence": [
+    {
+      "ref": "C1100",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 23.020116,
+      "y": 0.95
+    },
+    {
+      "ref": "C1100",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "SYS_5V",
+      "x": 22.179884,
+      "y": 0.95
+    },
+    {
+      "ref": "C1101",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 14.699976,
+      "y": 0.95
+    },
+    {
+      "ref": "C1101",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_SYS_5V",
+      "x": 16.100024,
+      "y": 0.95
+    },
+    {
+      "ref": "C1103",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 18.920116,
+      "y": -12.05
+    },
+    {
+      "ref": "C1103",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 18.079884,
+      "y": -12.05
+    },
+    {
+      "ref": "C1104",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 6.879884,
+      "y": -12.4
+    },
+    {
+      "ref": "C1104",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 7.720116,
+      "y": -12.4
+    },
+    {
+      "ref": "C612",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -10.420116,
+      "y": -6.9
+    },
+    {
+      "ref": "C612",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": -9.579884,
+      "y": -6.9
+    },
+    {
+      "ref": "C613",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 4.020116,
+      "y": -25.3
+    },
+    {
+      "ref": "C613",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_XIN",
+      "x": 3.179884,
+      "y": -25.3
+    },
+    {
+      "ref": "C614",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -3.720116,
+      "y": -27.5
+    },
+    {
+      "ref": "C614",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_XTAL_OUT",
+      "x": -2.879884,
+      "y": -27.5
+    },
+    {
+      "ref": "C620",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 8.9,
+      "y": -11.159884
+    },
+    {
+      "ref": "C620",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_ADC_LEFT_X",
+      "x": 8.9,
+      "y": -12.000116
+    },
+    {
+      "ref": "C621",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 8.9,
+      "y": -9.159884
+    },
+    {
+      "ref": "C621",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_ADC_LEFT_Y",
+      "x": 8.9,
+      "y": -10.000116
+    },
+    {
+      "ref": "C622",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 8.9,
+      "y": -7.159884
+    },
+    {
+      "ref": "C622",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_ADC_RIGHT_X",
+      "x": 8.9,
+      "y": -8.000116
+    },
+    {
+      "ref": "C623",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 8.9,
+      "y": -5.159884
+    },
+    {
+      "ref": "C623",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_ADC_RIGHT_Y",
+      "x": 8.9,
+      "y": -6.000116
+    },
+    {
+      "ref": "C624",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 4.5,
+      "y": 28.879884
+    },
+    {
+      "ref": "C624",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 4.5,
+      "y": 29.720116
+    },
+    {
+      "ref": "C625",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 8.420116,
+      "y": 31.25
+    },
+    {
+      "ref": "C625",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 7.579884,
+      "y": 31.25
+    },
+    {
+      "ref": "C630",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 38.900024,
+      "y": 5.65
+    },
+    {
+      "ref": "C630",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_SYS_5V",
+      "x": 37.499976,
+      "y": 5.65
+    },
+    {
+      "ref": "C631",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 31.099976,
+      "y": 5.65
+    },
+    {
+      "ref": "C631",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_3V3",
+      "x": 32.500024,
+      "y": 5.65
+    },
+    {
+      "ref": "C632",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 14.0,
+      "y": 2.399976
+    },
+    {
+      "ref": "C632",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_LEFT_REG",
+      "x": 14.0,
+      "y": 3.800024
+    },
+    {
+      "ref": "C633",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 14.0,
+      "y": 13.700024
+    },
+    {
+      "ref": "C633",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_3V3",
+      "x": 14.0,
+      "y": 12.299976
+    },
+    {
+      "ref": "C634",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 24.0,
+      "y": 2.399976
+    },
+    {
+      "ref": "C634",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_RIGHT_REG",
+      "x": 24.0,
+      "y": 3.800024
+    },
+    {
+      "ref": "C635",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 24.0,
+      "y": 13.700024
+    },
+    {
+      "ref": "C635",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_3V3",
+      "x": 24.0,
+      "y": 12.299976
+    },
+    {
+      "ref": "C636",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 11.579884,
+      "y": 18.8
+    },
+    {
+      "ref": "C636",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 12.420116,
+      "y": 18.8
+    },
+    {
+      "ref": "C637",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 14.0,
+      "y": 15.699976
+    },
+    {
+      "ref": "C637",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 14.0,
+      "y": 17.100024
+    },
+    {
+      "ref": "C638",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 11.579884,
+      "y": 23.2
+    },
+    {
+      "ref": "C638",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_3V3",
+      "x": 12.420116,
+      "y": 23.2
+    },
+    {
+      "ref": "C639",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 14.0,
+      "y": 26.500024
+    },
+    {
+      "ref": "C639",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_3V3",
+      "x": 14.0,
+      "y": 25.099976
+    },
+    {
+      "ref": "C640",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 23.579884,
+      "y": 18.8
+    },
+    {
+      "ref": "C640",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 24.420116,
+      "y": 18.8
+    },
+    {
+      "ref": "C641",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 26.0,
+      "y": 15.699976
+    },
+    {
+      "ref": "C641",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 26.0,
+      "y": 17.100024
+    },
+    {
+      "ref": "C642",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 23.579884,
+      "y": 23.2
+    },
+    {
+      "ref": "C642",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_3V3",
+      "x": 24.420116,
+      "y": 23.2
+    },
+    {
+      "ref": "C643",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 26.0,
+      "y": 26.500024
+    },
+    {
+      "ref": "C643",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_3V3",
+      "x": 26.0,
+      "y": 25.099976
+    },
+    {
+      "ref": "C644",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 31.479884,
+      "y": 12.65
+    },
+    {
+      "ref": "C644",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 32.320116,
+      "y": 12.65
+    },
+    {
+      "ref": "C645",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 38.520116,
+      "y": 12.65
+    },
+    {
+      "ref": "C645",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_3V3",
+      "x": 37.679884,
+      "y": 12.65
+    },
+    {
+      "ref": "C646",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 11.579884,
+      "y": 10.2
+    },
+    {
+      "ref": "C646",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_3V3",
+      "x": 12.420116,
+      "y": 10.2
+    },
+    {
+      "ref": "C647",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 21.579884,
+      "y": 10.2
+    },
+    {
+      "ref": "C647",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_3V3",
+      "x": 22.420116,
+      "y": 10.2
+    },
+    {
+      "ref": "C930",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -14.75,
+      "y": -41.920116
+    },
+    {
+      "ref": "C930",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "AON_3V3",
+      "x": -14.75,
+      "y": -41.079884
+    },
+    {
+      "ref": "C931",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -5.179884,
+      "y": -32.25
+    },
+    {
+      "ref": "C931",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "AON_3V3",
+      "x": -6.020116,
+      "y": -32.25
+    },
+    {
+      "ref": "C932",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -14.75,
+      "y": -28.079884
+    },
+    {
+      "ref": "C932",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "AON_3V3",
+      "x": -14.75,
+      "y": -28.920116
+    },
+    {
+      "ref": "C933",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -18.920116,
+      "y": -37.75
+    },
+    {
+      "ref": "C933",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "AON_3V3",
+      "x": -18.079884,
+      "y": -37.75
+    },
+    {
+      "ref": "C934",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -21.0,
+      "y": -41.000002
+    },
+    {
+      "ref": "C934",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "AON_3V3",
+      "x": -21.0,
+      "y": -42.999998
+    },
+    {
+      "ref": "C935",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -10.75,
+      "y": -41.920116
+    },
+    {
+      "ref": "C935",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "AON_3V3",
+      "x": -10.75,
+      "y": -41.079884
+    },
+    {
+      "ref": "C936",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -6.599976,
+      "y": -43.0
+    },
+    {
+      "ref": "C936",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "AON_3V3",
+      "x": -8.000024,
+      "y": -43.0
+    },
+    {
+      "ref": "C937",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -12.75,
+      "y": -43.879884
+    },
+    {
+      "ref": "C937",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "AON_FAULT_N",
+      "x": -12.75,
+      "y": -44.720116
+    },
+    {
+      "ref": "C938",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -5.179884,
+      "y": -37.75
+    },
+    {
+      "ref": "C938",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "POWER_NTC_ADC",
+      "x": -6.020116,
+      "y": -37.75
+    },
+    {
+      "ref": "C939",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -21.5,
+      "y": -32.579884
+    },
+    {
+      "ref": "C939",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "POWER_BUTTON_N",
+      "x": -21.5,
+      "y": -33.420116
+    },
+    {
+      "ref": "R1100",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "CTRL_SYS_FAULT_N",
+      "x": 18.432816,
+      "y": -3.2
+    },
+    {
+      "ref": "R1100",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 17.567184,
+      "y": -3.2
+    },
+    {
+      "ref": "R1103",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "CTRL_USB_DISABLE",
+      "x": 18.932816,
+      "y": -14.3
+    },
+    {
+      "ref": "R1103",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 18.067184,
+      "y": -14.3
+    },
+    {
+      "ref": "R2520",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "POWER_USB_VBUS_SENSE",
+      "x": -10.3,
+      "y": -27.967184
+    },
+    {
+      "ref": "R2520",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "USB_PORT7_VBUS",
+      "x": -10.3,
+      "y": -28.832816
+    },
+    {
+      "ref": "R2521",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -8.0,
+      "y": -27.967184
+    },
+    {
+      "ref": "R2521",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "POWER_USB_VBUS_SENSE",
+      "x": -8.0,
+      "y": -28.832816
+    },
+    {
+      "ref": "R610",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "CTRL_ADC_LEFT_X",
+      "x": 10.767184,
+      "y": -12.0
+    },
+    {
+      "ref": "R610",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "STICK_LEFT_X_RAW",
+      "x": 11.632816,
+      "y": -12.0
+    },
+    {
+      "ref": "R611",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "CTRL_ADC_LEFT_Y",
+      "x": 10.767184,
+      "y": -10.0
+    },
+    {
+      "ref": "R611",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "STICK_LEFT_Y_RAW",
+      "x": 11.632816,
+      "y": -10.0
+    },
+    {
+      "ref": "R612",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "CTRL_ADC_RIGHT_X",
+      "x": 10.767184,
+      "y": -8.0
+    },
+    {
+      "ref": "R612",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "STICK_RIGHT_X_RAW",
+      "x": 11.632816,
+      "y": -8.0
+    },
+    {
+      "ref": "R613",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "CTRL_ADC_RIGHT_Y",
+      "x": 10.767184,
+      "y": -6.0
+    },
+    {
+      "ref": "R613",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "STICK_RIGHT_Y_RAW",
+      "x": 11.632816,
+      "y": -6.0
+    },
+    {
+      "ref": "R630",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "CTRL_IMU_SDA",
+      "x": 3.432816,
+      "y": 34.8
+    },
+    {
+      "ref": "R630",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 2.567184,
+      "y": 34.8
+    },
+    {
+      "ref": "R631",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "CTRL_IMU_SCL",
+      "x": 6.432816,
+      "y": 34.8
+    },
+    {
+      "ref": "R631",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 5.567184,
+      "y": 34.8
+    },
+    {
+      "ref": "R632",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "CTRL_HAPTIC_RIGHT_SDA",
+      "x": 32.432816,
+      "y": 18.5
+    },
+    {
+      "ref": "R632",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 31.567184,
+      "y": 18.5
+    },
+    {
+      "ref": "R633",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "CTRL_HAPTIC_RIGHT_SCL",
+      "x": 32.432816,
+      "y": 21.5
+    },
+    {
+      "ref": "R633",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_3V3",
+      "x": 31.567184,
+      "y": 21.5
+    },
+    {
+      "ref": "R634",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 38.432816,
+      "y": 2.9
+    },
+    {
+      "ref": "R634",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "CTRL_HAPTIC_ENABLE",
+      "x": 37.567184,
+      "y": 2.9
+    },
+    {
+      "ref": "R635",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": 38.432816,
+      "y": 10.0
+    },
+    {
+      "ref": "R635",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "HAPTIC_DRIVER_ENABLE",
+      "x": 37.567184,
+      "y": 10.0
+    },
+    {
+      "ref": "R930",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "GND",
+      "x": -18.932816,
+      "y": -35.75
+    },
+    {
+      "ref": "R930",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "POWER_MCU_BOOT0",
+      "x": -18.067184,
+      "y": -35.75
+    },
+    {
+      "ref": "R931",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "POWER_BUTTON_N",
+      "x": -18.067184,
+      "y": -32.8
+    },
+    {
+      "ref": "R931",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "AON_3V3",
+      "x": -18.932816,
+      "y": -32.8
+    },
+    {
+      "ref": "R932",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "POWER_NTC_ADC",
+      "x": -2.067184,
+      "y": -37.75
+    },
+    {
+      "ref": "R932",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "PACK_NTC_CONDITIONED",
+      "x": -2.932816,
+      "y": -37.75
+    },
+    {
+      "ref": "R933",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "PACK_MCU_SCL",
+      "x": -3.432816,
+      "y": -33.8
+    },
+    {
+      "ref": "R933",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "AON_3V3",
+      "x": -2.567184,
+      "y": -33.8
+    },
+    {
+      "ref": "R934",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "pin2",
+      "net": "PACK_MCU_SDA",
+      "x": 1.067184,
+      "y": -34.0
+    },
+    {
+      "ref": "R934",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "pin1",
+      "net": "AON_3V3",
+      "x": 1.932816,
+      "y": -34.0
+    },
+    {
+      "ref": "U110",
+      "pin": 5,
+      "svg_label": "IN",
+      "schematic_label": "IN",
+      "net": "SYS_5V",
+      "x": 20.3,
+      "y": 0.95
+    },
+    {
+      "ref": "U110",
+      "pin": 4,
+      "svg_label": "EN",
+      "schematic_label": "EN",
+      "net": "SYS_5V",
+      "x": 20.3,
+      "y": -0.95
+    },
+    {
+      "ref": "U110",
+      "pin": 3,
+      "svg_label": "N_OC",
+      "schematic_label": "OC_N",
+      "net": "CTRL_SYS_FAULT_N",
+      "x": 17.7,
+      "y": -0.95
+    },
+    {
+      "ref": "U110",
+      "pin": 2,
+      "svg_label": "GND",
+      "schematic_label": "GND",
+      "net": "GND",
+      "x": 17.7,
+      "y": -0.0
+    },
+    {
+      "ref": "U110",
+      "pin": 1,
+      "svg_label": "OUT",
+      "schematic_label": "OUT",
+      "net": "CTRL_SYS_5V",
+      "x": 17.7,
+      "y": 0.95
+    },
+    {
+      "ref": "U112",
+      "pin": 5,
+      "svg_label": "VCC",
+      "schematic_label": "VCC",
+      "net": "CTRL_3V3",
+      "x": 16.3,
+      "y": -12.05
+    },
+    {
+      "ref": "U112",
+      "pin": 4,
+      "svg_label": "Y",
+      "schematic_label": "Y_INVERTED",
+      "net": "CTRL_USB_DISABLE",
+      "x": 16.3,
+      "y": -13.95
+    },
+    {
+      "ref": "U112",
+      "pin": 3,
+      "svg_label": "GND",
+      "schematic_label": "GND",
+      "net": "GND",
+      "x": 13.7,
+      "y": -13.95
+    },
+    {
+      "ref": "U112",
+      "pin": 2,
+      "svg_label": "A",
+      "schematic_label": "A",
+      "net": "CTRL_RUN",
+      "x": 13.7,
+      "y": -13.0
+    },
+    {
+      "ref": "U112",
+      "pin": 1,
+      "svg_label": "N_C",
+      "schematic_label": "NC",
+      "net": null,
+      "x": 13.7,
+      "y": -12.05
+    },
+    {
+      "ref": "U113",
+      "pin": 1,
+      "svg_label": "1D_POS",
+      "schematic_label": "HUB_DP",
+      "net": "USB_PORT2_P",
+      "x": 9.65,
+      "y": -15.175
+    },
+    {
+      "ref": "U113",
+      "pin": 2,
+      "svg_label": "1D_NEG",
+      "schematic_label": "HUB_DM",
+      "net": "USB_PORT2_N",
+      "x": 10.15,
+      "y": -15.175
+    },
+    {
+      "ref": "U113",
+      "pin": 3,
+      "svg_label": "2D_POS",
+      "schematic_label": "UNUSED_2DP",
+      "net": null,
+      "x": 10.65,
+      "y": -15.175
+    },
+    {
+      "ref": "U113",
+      "pin": 4,
+      "svg_label": "2D_NEG",
+      "schematic_label": "UNUSED_2DM",
+      "net": null,
+      "x": 11.15,
+      "y": -15.175
+    },
+    {
+      "ref": "U113",
+      "pin": 5,
+      "svg_label": "GND",
+      "schematic_label": "GND",
+      "net": "GND",
+      "x": 11.3,
+      "y": -14.5
+    },
+    {
+      "ref": "U113",
+      "pin": 6,
+      "svg_label": "N_OE",
+      "schematic_label": "OE_N",
+      "net": "CTRL_USB_DISABLE",
+      "x": 11.15,
+      "y": -13.825
+    },
+    {
+      "ref": "U113",
+      "pin": 7,
+      "svg_label": "D_NEG",
+      "schematic_label": "CTRL_DM",
+      "net": "CTRL_SWITCH_USB_N",
+      "x": 10.65,
+      "y": -13.825
+    },
+    {
+      "ref": "U113",
+      "pin": 8,
+      "svg_label": "D_POS",
+      "schematic_label": "CTRL_DP",
+      "net": "CTRL_SWITCH_USB_P",
+      "x": 10.15,
+      "y": -13.825
+    },
+    {
+      "ref": "U113",
+      "pin": 9,
+      "svg_label": "S",
+      "schematic_label": "S",
+      "net": "GND",
+      "x": 9.65,
+      "y": -13.825
+    },
+    {
+      "ref": "U113",
+      "pin": 10,
+      "svg_label": "VCC",
+      "schematic_label": "VCC",
+      "net": "CTRL_3V3",
+      "x": 9.5,
+      "y": -14.5
+    },
+    {
+      "ref": "U61",
+      "pin": 1,
+      "svg_label": "N_CS",
+      "schematic_label": "CE_N",
+      "net": "CTRL_QSPI_CSN",
+      "x": -0.457716,
+      "y": -6.905
+    },
+    {
+      "ref": "U61",
+      "pin": 2,
+      "svg_label": "SO_IO1",
+      "schematic_label": "SO_IO1",
+      "net": "CTRL_QSPI_SD1",
+      "x": -0.457716,
+      "y": -5.635
+    },
+    {
+      "ref": "U61",
+      "pin": 3,
+      "svg_label": "WP__IO2",
+      "schematic_label": "WP_IO2",
+      "net": "CTRL_QSPI_SD2",
+      "x": -0.457716,
+      "y": -4.365
+    },
+    {
+      "ref": "U61",
+      "pin": 4,
+      "svg_label": "VSS",
+      "schematic_label": "GND",
+      "net": "GND",
+      "x": -0.457716,
+      "y": -3.095
+    },
+    {
+      "ref": "U61",
+      "pin": 8,
+      "svg_label": "VCC",
+      "schematic_label": "VCC",
+      "net": "CTRL_3V3",
+      "x": -7.542284,
+      "y": -6.905
+    },
+    {
+      "ref": "U61",
+      "pin": 7,
+      "svg_label": "HOLD__IO3",
+      "schematic_label": "HOLD_IO3",
+      "net": "CTRL_QSPI_SD3",
+      "x": -7.542284,
+      "y": -5.635
+    },
+    {
+      "ref": "U61",
+      "pin": 6,
+      "svg_label": "SCLK",
+      "schematic_label": "SCK",
+      "net": "CTRL_QSPI_SCLK",
+      "x": -7.542284,
+      "y": -4.365
+    },
+    {
+      "ref": "U61",
+      "pin": 5,
+      "svg_label": "SI_IO0",
+      "schematic_label": "SI_IO0",
+      "net": "CTRL_QSPI_SD0",
+      "x": -7.542284,
+      "y": -3.095
+    },
+    {
+      "ref": "U63",
+      "pin": 1,
+      "svg_label": "SDO",
+      "schematic_label": "SDO_SA0",
+      "net": "GND",
+      "x": 3.8375,
+      "y": 32.75
+    },
+    {
+      "ref": "U63",
+      "pin": 2,
+      "svg_label": "SDX",
+      "schematic_label": "SDx",
+      "net": "GND",
+      "x": 3.8375,
+      "y": 32.25
+    },
+    {
+      "ref": "U63",
+      "pin": 3,
+      "svg_label": "SCX",
+      "schematic_label": "SCx",
+      "net": "GND",
+      "x": 3.8375,
+      "y": 31.75
+    },
+    {
+      "ref": "U63",
+      "pin": 4,
+      "svg_label": "INT1",
+      "schematic_label": "INT1",
+      "net": "CTRL_IMU_INTERRUPT",
+      "x": 3.8375,
+      "y": 31.25
+    },
+    {
+      "ref": "U63",
+      "pin": 5,
+      "svg_label": "VDDIO",
+      "schematic_label": "VDDIO",
+      "net": "CTRL_3V3",
+      "x": 4.5,
+      "y": 31.0875
+    },
+    {
+      "ref": "U63",
+      "pin": 6,
+      "svg_label": "GND1",
+      "schematic_label": "GND6",
+      "net": "GND",
+      "x": 5.0,
+      "y": 31.0875
+    },
+    {
+      "ref": "U63",
+      "pin": 7,
+      "svg_label": "GND2",
+      "schematic_label": "GND7",
+      "net": "GND",
+      "x": 5.5,
+      "y": 31.0875
+    },
+    {
+      "ref": "U63",
+      "pin": 8,
+      "svg_label": "VDD",
+      "schematic_label": "VDD",
+      "net": "CTRL_3V3",
+      "x": 6.1625,
+      "y": 31.25
+    },
+    {
+      "ref": "U63",
+      "pin": 9,
+      "svg_label": "INT2",
+      "schematic_label": "INT2",
+      "net": null,
+      "x": 6.1625,
+      "y": 31.75
+    },
+    {
+      "ref": "U63",
+      "pin": 10,
+      "svg_label": "OCS_AUX",
+      "schematic_label": "OCS_Aux",
+      "net": null,
+      "x": 6.1625,
+      "y": 32.25
+    },
+    {
+      "ref": "U63",
+      "pin": 11,
+      "svg_label": "SDO_AUX",
+      "schematic_label": "SDO_Aux",
+      "net": null,
+      "x": 6.1625,
+      "y": 32.75
+    },
+    {
+      "ref": "U63",
+      "pin": 12,
+      "svg_label": "CS",
+      "schematic_label": "CS",
+      "net": "CTRL_3V3",
+      "x": 5.5,
+      "y": 32.9125
+    },
+    {
+      "ref": "U63",
+      "pin": 13,
+      "svg_label": "SCL",
+      "schematic_label": "SCL",
+      "net": "CTRL_IMU_SCL",
+      "x": 5.0,
+      "y": 32.9125
+    },
+    {
+      "ref": "U63",
+      "pin": 14,
+      "svg_label": "SDA",
+      "schematic_label": "SDA",
+      "net": "CTRL_IMU_SDA",
+      "x": 4.5,
+      "y": 32.9125
+    },
+    {
+      "ref": "U64",
+      "pin": 1,
+      "svg_label": "REG",
+      "schematic_label": "REG",
+      "net": "HAPTIC_LEFT_REG",
+      "x": 14.0,
+      "y": 5.8
+    },
+    {
+      "ref": "U64",
+      "pin": 2,
+      "svg_label": "SCL",
+      "schematic_label": "SCL",
+      "net": "HAPTIC_LEFT_SCL",
+      "x": 14.5,
+      "y": 5.8
+    },
+    {
+      "ref": "U64",
+      "pin": 3,
+      "svg_label": "SDA",
+      "schematic_label": "SDA",
+      "net": "HAPTIC_LEFT_SDA",
+      "x": 15.0,
+      "y": 5.8
+    },
+    {
+      "ref": "U64",
+      "pin": 4,
+      "svg_label": "IN",
+      "schematic_label": "IN_TRIG",
+      "net": "GND",
+      "x": 15.5,
+      "y": 5.8
+    },
+    {
+      "ref": "U64",
+      "pin": 5,
+      "svg_label": "EN",
+      "schematic_label": "EN",
+      "net": "HAPTIC_DRIVER_ENABLE",
+      "x": 16.0,
+      "y": 5.8
+    },
+    {
+      "ref": "U64",
+      "pin": 6,
+      "svg_label": "VDD1",
+      "schematic_label": "VDD6",
+      "net": "HAPTIC_3V3",
+      "x": 16.0,
+      "y": 10.2
+    },
+    {
+      "ref": "U64",
+      "pin": 7,
+      "svg_label": "OUT_POS",
+      "schematic_label": "OUT_P",
+      "net": "HAPTIC_LEFT_OUT_P",
+      "x": 15.5,
+      "y": 10.2
+    },
+    {
+      "ref": "U64",
+      "pin": 8,
+      "svg_label": "GND",
+      "schematic_label": "GND",
+      "net": "GND",
+      "x": 15.0,
+      "y": 10.2
+    },
+    {
+      "ref": "U64",
+      "pin": 9,
+      "svg_label": "OUT_NEG",
+      "schematic_label": "OUT_N",
+      "net": "HAPTIC_LEFT_OUT_N",
+      "x": 14.5,
+      "y": 10.2
+    },
+    {
+      "ref": "U64",
+      "pin": 10,
+      "svg_label": "VDD2",
+      "schematic_label": "VDD10",
+      "net": "HAPTIC_3V3",
+      "x": 14.0,
+      "y": 10.2
+    },
+    {
+      "ref": "U65",
+      "pin": 1,
+      "svg_label": "REG",
+      "schematic_label": "REG",
+      "net": "HAPTIC_RIGHT_REG",
+      "x": 24.0,
+      "y": 5.8
+    },
+    {
+      "ref": "U65",
+      "pin": 2,
+      "svg_label": "SCL",
+      "schematic_label": "SCL",
+      "net": "HAPTIC_RIGHT_SCL",
+      "x": 24.5,
+      "y": 5.8
+    },
+    {
+      "ref": "U65",
+      "pin": 3,
+      "svg_label": "SDA",
+      "schematic_label": "SDA",
+      "net": "HAPTIC_RIGHT_SDA",
+      "x": 25.0,
+      "y": 5.8
+    },
+    {
+      "ref": "U65",
+      "pin": 4,
+      "svg_label": "IN",
+      "schematic_label": "IN_TRIG",
+      "net": "GND",
+      "x": 25.5,
+      "y": 5.8
+    },
+    {
+      "ref": "U65",
+      "pin": 5,
+      "svg_label": "EN",
+      "schematic_label": "EN",
+      "net": "HAPTIC_DRIVER_ENABLE",
+      "x": 26.0,
+      "y": 5.8
+    },
+    {
+      "ref": "U65",
+      "pin": 6,
+      "svg_label": "VDD1",
+      "schematic_label": "VDD6",
+      "net": "HAPTIC_3V3",
+      "x": 26.0,
+      "y": 10.2
+    },
+    {
+      "ref": "U65",
+      "pin": 7,
+      "svg_label": "OUT_POS",
+      "schematic_label": "OUT_P",
+      "net": "HAPTIC_RIGHT_OUT_P",
+      "x": 25.5,
+      "y": 10.2
+    },
+    {
+      "ref": "U65",
+      "pin": 8,
+      "svg_label": "GND",
+      "schematic_label": "GND",
+      "net": "GND",
+      "x": 25.0,
+      "y": 10.2
+    },
+    {
+      "ref": "U65",
+      "pin": 9,
+      "svg_label": "OUT_NEG",
+      "schematic_label": "OUT_N",
+      "net": "HAPTIC_RIGHT_OUT_N",
+      "x": 24.5,
+      "y": 10.2
+    },
+    {
+      "ref": "U65",
+      "pin": 10,
+      "svg_label": "VDD2",
+      "schematic_label": "VDD10",
+      "net": "HAPTIC_3V3",
+      "x": 24.0,
+      "y": 10.2
+    },
+    {
+      "ref": "U66",
+      "pin": 1,
+      "svg_label": "OUT",
+      "schematic_label": "OUT",
+      "net": "HAPTIC_3V3",
+      "x": 34.025,
+      "y": 5.65
+    },
+    {
+      "ref": "U66",
+      "pin": 2,
+      "svg_label": "NC1",
+      "schematic_label": "NC2",
+      "net": null,
+      "x": 34.025,
+      "y": 5.0
+    },
+    {
+      "ref": "U66",
+      "pin": 3,
+      "svg_label": "GND",
+      "schematic_label": "GND",
+      "net": "GND",
+      "x": 34.025,
+      "y": 4.35
+    },
+    {
+      "ref": "U66",
+      "pin": 4,
+      "svg_label": "EN",
+      "schematic_label": "EN",
+      "net": "CTRL_HAPTIC_ENABLE",
+      "x": 35.975,
+      "y": 4.35
+    },
+    {
+      "ref": "U66",
+      "pin": 5,
+      "svg_label": "NC2",
+      "schematic_label": "NC5",
+      "net": null,
+      "x": 35.975,
+      "y": 5.0
+    },
+    {
+      "ref": "U66",
+      "pin": 6,
+      "svg_label": "IN",
+      "schematic_label": "IN",
+      "net": "CTRL_SYS_5V",
+      "x": 35.975,
+      "y": 5.65
+    },
+    {
+      "ref": "U66",
+      "pin": 7,
+      "svg_label": "EP",
+      "schematic_label": "EP_GND",
+      "net": "GND",
+      "x": 35.0,
+      "y": 5.0
+    },
+    {
+      "ref": "U67",
+      "pin": 1,
+      "svg_label": "VCCA",
+      "schematic_label": "VCCA",
+      "net": "CTRL_3V3",
+      "x": 14.025,
+      "y": 18.8
+    },
+    {
+      "ref": "U67",
+      "pin": 2,
+      "svg_label": "SCLA",
+      "schematic_label": "SCLA",
+      "net": "CTRL_IMU_SCL",
+      "x": 14.675,
+      "y": 18.8
+    },
+    {
+      "ref": "U67",
+      "pin": 3,
+      "svg_label": "SDAA",
+      "schematic_label": "SDAA",
+      "net": "CTRL_IMU_SDA",
+      "x": 15.325,
+      "y": 18.8
+    },
+    {
+      "ref": "U67",
+      "pin": 4,
+      "svg_label": "GND",
+      "schematic_label": "GND",
+      "net": "GND",
+      "x": 15.975,
+      "y": 18.8
+    },
+    {
+      "ref": "U67",
+      "pin": 8,
+      "svg_label": "VCCB",
+      "schematic_label": "VCCB",
+      "net": "HAPTIC_3V3",
+      "x": 14.025,
+      "y": 23.2
+    },
+    {
+      "ref": "U67",
+      "pin": 7,
+      "svg_label": "SCLB",
+      "schematic_label": "SCLB",
+      "net": "HAPTIC_LEFT_SCL",
+      "x": 14.675,
+      "y": 23.2
+    },
+    {
+      "ref": "U67",
+      "pin": 6,
+      "svg_label": "SDAB",
+      "schematic_label": "SDAB",
+      "net": "HAPTIC_LEFT_SDA",
+      "x": 15.325,
+      "y": 23.2
+    },
+    {
+      "ref": "U67",
+      "pin": 5,
+      "svg_label": "EN",
+      "schematic_label": "EN",
+      "net": "CTRL_3V3",
+      "x": 15.975,
+      "y": 23.2
+    },
+    {
+      "ref": "U68",
+      "pin": 1,
+      "svg_label": "VCCA",
+      "schematic_label": "VCCA",
+      "net": "CTRL_3V3",
+      "x": 26.025,
+      "y": 18.8
+    },
+    {
+      "ref": "U68",
+      "pin": 2,
+      "svg_label": "SCLA",
+      "schematic_label": "SCLA",
+      "net": "CTRL_HAPTIC_RIGHT_SCL",
+      "x": 26.675,
+      "y": 18.8
+    },
+    {
+      "ref": "U68",
+      "pin": 3,
+      "svg_label": "SDAA",
+      "schematic_label": "SDAA",
+      "net": "CTRL_HAPTIC_RIGHT_SDA",
+      "x": 27.325,
+      "y": 18.8
+    },
+    {
+      "ref": "U68",
+      "pin": 4,
+      "svg_label": "GND",
+      "schematic_label": "GND",
+      "net": "GND",
+      "x": 27.975,
+      "y": 18.8
+    },
+    {
+      "ref": "U68",
+      "pin": 8,
+      "svg_label": "VCCB",
+      "schematic_label": "VCCB",
+      "net": "HAPTIC_3V3",
+      "x": 26.025,
+      "y": 23.2
+    },
+    {
+      "ref": "U68",
+      "pin": 7,
+      "svg_label": "SCLB",
+      "schematic_label": "SCLB",
+      "net": "HAPTIC_RIGHT_SCL",
+      "x": 26.675,
+      "y": 23.2
+    },
+    {
+      "ref": "U68",
+      "pin": 6,
+      "svg_label": "SDAB",
+      "schematic_label": "SDAB",
+      "net": "HAPTIC_RIGHT_SDA",
+      "x": 27.325,
+      "y": 23.2
+    },
+    {
+      "ref": "U68",
+      "pin": 5,
+      "svg_label": "EN",
+      "schematic_label": "EN",
+      "net": "CTRL_3V3",
+      "x": 27.975,
+      "y": 23.2
+    },
+    {
+      "ref": "U69",
+      "pin": 1,
+      "svg_label": "VCCA",
+      "schematic_label": "VCCA",
+      "net": "CTRL_3V3",
+      "x": 33.9,
+      "y": 12.65
+    },
+    {
+      "ref": "U69",
+      "pin": 2,
+      "svg_label": "GND",
+      "schematic_label": "GND",
+      "net": "GND",
+      "x": 33.9,
+      "y": 12.0
+    },
+    {
+      "ref": "U69",
+      "pin": 3,
+      "svg_label": "A",
+      "schematic_label": "A",
+      "net": "CTRL_HAPTIC_ENABLE",
+      "x": 33.9,
+      "y": 11.35
+    },
+    {
+      "ref": "U69",
+      "pin": 4,
+      "svg_label": "B",
+      "schematic_label": "B",
+      "net": "HAPTIC_DRIVER_ENABLE",
+      "x": 36.1,
+      "y": 11.35
+    },
+    {
+      "ref": "U69",
+      "pin": 5,
+      "svg_label": "DIR",
+      "schematic_label": "DIR",
+      "net": "CTRL_3V3",
+      "x": 36.1,
+      "y": 12.0
+    },
+    {
+      "ref": "U69",
+      "pin": 6,
+      "svg_label": "VCCB",
+      "schematic_label": "VCCB",
+      "net": "HAPTIC_3V3",
+      "x": 36.1,
+      "y": 12.65
+    },
+    {
+      "ref": "U97",
+      "pin": 1,
+      "svg_label": "VDD",
+      "schematic_label": "VDD",
+      "net": "AON_3V3",
+      "x": -14.75,
+      "y": -39.25
+    },
+    {
+      "ref": "U97",
+      "pin": 2,
+      "svg_label": "PC13",
+      "schematic_label": "PC13",
+      "net": null,
+      "x": -14.25,
+      "y": -39.25
+    },
+    {
+      "ref": "U97",
+      "pin": 3,
+      "svg_label": "PC14_OSC32_IN",
+      "schematic_label": "PC14_OSC32_IN",
+      "net": null,
+      "x": -13.75,
+      "y": -39.25
+    },
+    {
+      "ref": "U97",
+      "pin": 4,
+      "svg_label": "PC15_OSC32_OUT",
+      "schematic_label": "PC15_OSC32_OUT",
+      "net": null,
+      "x": -13.25,
+      "y": -39.25
+    },
+    {
+      "ref": "U97",
+      "pin": 5,
+      "svg_label": "PH0_OSC_IN",
+      "schematic_label": "PH0_OSC_IN",
+      "net": null,
+      "x": -12.75,
+      "y": -39.25
+    },
+    {
+      "ref": "U97",
+      "pin": 6,
+      "svg_label": "PH1_OSC_OUT",
+      "schematic_label": "PH1_OSC_OUT",
+      "net": null,
+      "x": -12.25,
+      "y": -39.25
+    },
+    {
+      "ref": "U97",
+      "pin": 7,
+      "svg_label": "NRST",
+      "schematic_label": "NRST",
+      "net": "AON_FAULT_N",
+      "x": -11.75,
+      "y": -39.25
+    },
+    {
+      "ref": "U97",
+      "pin": 8,
+      "svg_label": "VSSA",
+      "schematic_label": "VSSA",
+      "net": "GND",
+      "x": -11.25,
+      "y": -39.25
+    },
+    {
+      "ref": "U97",
+      "pin": 9,
+      "svg_label": "VDDA",
+      "schematic_label": "VDDA",
+      "net": "AON_3V3",
+      "x": -10.75,
+      "y": -39.25
+    },
+    {
+      "ref": "U97",
+      "pin": 10,
+      "svg_label": "PA0",
+      "schematic_label": "PA0",
+      "net": "POWER_BUTTON_N",
+      "x": -10.25,
+      "y": -39.25
+    },
+    {
+      "ref": "U97",
+      "pin": 11,
+      "svg_label": "PA1",
+      "schematic_label": "PA1",
+      "net": "POWER_NTC_ADC",
+      "x": -9.75,
+      "y": -39.25
+    },
+    {
+      "ref": "U97",
+      "pin": 12,
+      "svg_label": "PA2",
+      "schematic_label": "PA2",
+      "net": "MCU_CHARGE_PERMIT",
+      "x": -9.25,
+      "y": -39.25
+    },
+    {
+      "ref": "U97",
+      "pin": 13,
+      "svg_label": "PA3",
+      "schematic_label": "PA3",
+      "net": "MCU_CHARGE_ARM",
+      "x": -7.75,
+      "y": -37.75
+    },
+    {
+      "ref": "U97",
+      "pin": 14,
+      "svg_label": "PA4",
+      "schematic_label": "PA4",
+      "net": "PD_RESET",
+      "x": -7.75,
+      "y": -37.25
+    },
+    {
+      "ref": "U97",
+      "pin": 15,
+      "svg_label": "PA5",
+      "schematic_label": "PA5",
+      "net": "PD_ALERT_N",
+      "x": -7.75,
+      "y": -36.75
+    },
+    {
+      "ref": "U97",
+      "pin": 16,
+      "svg_label": "PA6",
+      "schematic_label": "PA6",
+      "net": "PD_ATTACH_N",
+      "x": -7.75,
+      "y": -36.25
+    },
+    {
+      "ref": "U97",
+      "pin": 17,
+      "svg_label": "PA7",
+      "schematic_label": "PA7",
+      "net": "CHARGE_ARMED",
+      "x": -7.75,
+      "y": -35.75
+    },
+    {
+      "ref": "U97",
+      "pin": 18,
+      "svg_label": "PB0",
+      "schematic_label": "PB0",
+      "net": null,
+      "x": -7.75,
+      "y": -35.25
+    },
+    {
+      "ref": "U97",
+      "pin": 19,
+      "svg_label": "PB1",
+      "schematic_label": "PB1",
+      "net": null,
+      "x": -7.75,
+      "y": -34.75
+    },
+    {
+      "ref": "U97",
+      "pin": 20,
+      "svg_label": "PB2",
+      "schematic_label": "PB2",
+      "net": "AON_HEARTBEAT",
+      "x": -7.75,
+      "y": -34.25
+    },
+    {
+      "ref": "U97",
+      "pin": 21,
+      "svg_label": "PB10",
+      "schematic_label": "PB10",
+      "net": "PACK_MCU_SCL",
+      "x": -7.75,
+      "y": -33.75
+    },
+    {
+      "ref": "U97",
+      "pin": 22,
+      "svg_label": "PB11",
+      "schematic_label": "PB11",
+      "net": "PACK_MCU_SDA",
+      "x": -7.75,
+      "y": -33.25
+    },
+    {
+      "ref": "U97",
+      "pin": 23,
+      "svg_label": "VSS",
+      "schematic_label": "VSS",
+      "net": "GND",
+      "x": -7.75,
+      "y": -32.75
+    },
+    {
+      "ref": "U97",
+      "pin": 24,
+      "svg_label": "VDD",
+      "schematic_label": "VDD",
+      "net": "AON_3V3",
+      "x": -7.75,
+      "y": -32.25
+    },
+    {
+      "ref": "U97",
+      "pin": 25,
+      "svg_label": "PB12",
+      "schematic_label": "PB12",
+      "net": "PACK_BUS_EN",
+      "x": -9.25,
+      "y": -30.75
+    },
+    {
+      "ref": "U97",
+      "pin": 26,
+      "svg_label": "PB13",
+      "schematic_label": "PB13",
+      "net": "MCU_INPUT_PERMIT",
+      "x": -9.75,
+      "y": -30.75
+    },
+    {
+      "ref": "U97",
+      "pin": 27,
+      "svg_label": "PB14",
+      "schematic_label": "PB14",
+      "net": "MCU_INPUT_ARM",
+      "x": -10.25,
+      "y": -30.75
+    },
+    {
+      "ref": "U97",
+      "pin": 28,
+      "svg_label": "PB15",
+      "schematic_label": "PB15",
+      "net": "PD_INPUT_ARMED",
+      "x": -10.75,
+      "y": -30.75
+    },
+    {
+      "ref": "U97",
+      "pin": 29,
+      "svg_label": "PA8",
+      "schematic_label": "PA8",
+      "net": "AON_FAULT_N",
+      "x": -11.25,
+      "y": -30.75
+    },
+    {
+      "ref": "U97",
+      "pin": 30,
+      "svg_label": "PA9",
+      "schematic_label": "PA9",
+      "net": "PD_INPUT_FAULT_N",
+      "x": -11.75,
+      "y": -30.75
+    },
+    {
+      "ref": "U97",
+      "pin": 31,
+      "svg_label": "PA10",
+      "schematic_label": "PA10",
+      "net": "POWER_USB_VBUS_SENSE",
+      "x": -12.25,
+      "y": -30.75
+    },
+    {
+      "ref": "U97",
+      "pin": 32,
+      "svg_label": "PA11",
+      "schematic_label": "PA11",
+      "net": "USB_PORT7_N",
+      "x": -12.75,
+      "y": -30.75
+    },
+    {
+      "ref": "U97",
+      "pin": 33,
+      "svg_label": "PA12",
+      "schematic_label": "PA12",
+      "net": "USB_PORT7_P",
+      "x": -13.25,
+      "y": -30.75
+    },
+    {
+      "ref": "U97",
+      "pin": 34,
+      "svg_label": "PA13",
+      "schematic_label": "PA13",
+      "net": "POWER_SWDIO",
+      "x": -13.75,
+      "y": -30.75
+    },
+    {
+      "ref": "U97",
+      "pin": 35,
+      "svg_label": "VSS",
+      "schematic_label": "VSS",
+      "net": "GND",
+      "x": -14.25,
+      "y": -30.75
+    },
+    {
+      "ref": "U97",
+      "pin": 36,
+      "svg_label": "VDD_USB",
+      "schematic_label": "VDD_USB",
+      "net": "AON_3V3",
+      "x": -14.75,
+      "y": -30.75
+    },
+    {
+      "ref": "U97",
+      "pin": 37,
+      "svg_label": "PA14",
+      "schematic_label": "PA14",
+      "net": "POWER_SWCLK",
+      "x": -16.25,
+      "y": -32.25
+    },
+    {
+      "ref": "U97",
+      "pin": 38,
+      "svg_label": "PA15",
+      "schematic_label": "PA15",
+      "net": null,
+      "x": -16.25,
+      "y": -32.75
+    },
+    {
+      "ref": "U97",
+      "pin": 39,
+      "svg_label": "PB3",
+      "schematic_label": "PB3",
+      "net": null,
+      "x": -16.25,
+      "y": -33.25
+    },
+    {
+      "ref": "U97",
+      "pin": 40,
+      "svg_label": "PB4",
+      "schematic_label": "PB4",
+      "net": null,
+      "x": -16.25,
+      "y": -33.75
+    },
+    {
+      "ref": "U97",
+      "pin": 41,
+      "svg_label": "PB5",
+      "schematic_label": "PB5",
+      "net": null,
+      "x": -16.25,
+      "y": -34.25
+    },
+    {
+      "ref": "U97",
+      "pin": 42,
+      "svg_label": "PB6",
+      "schematic_label": "PB6",
+      "net": "PD_SCL",
+      "x": -16.25,
+      "y": -34.75
+    },
+    {
+      "ref": "U97",
+      "pin": 43,
+      "svg_label": "PB7",
+      "schematic_label": "PB7",
+      "net": "PD_SDA",
+      "x": -16.25,
+      "y": -35.25
+    },
+    {
+      "ref": "U97",
+      "pin": 44,
+      "svg_label": "BOOT0",
+      "schematic_label": "BOOT0",
+      "net": "POWER_MCU_BOOT0",
+      "x": -16.25,
+      "y": -35.75
+    },
+    {
+      "ref": "U97",
+      "pin": 45,
+      "svg_label": "PB8",
+      "schematic_label": "PB8",
+      "net": null,
+      "x": -16.25,
+      "y": -36.25
+    },
+    {
+      "ref": "U97",
+      "pin": 46,
+      "svg_label": "PB9",
+      "schematic_label": "PB9",
+      "net": null,
+      "x": -16.25,
+      "y": -36.75
+    },
+    {
+      "ref": "U97",
+      "pin": 47,
+      "svg_label": "VSS",
+      "schematic_label": "VSS",
+      "net": "GND",
+      "x": -16.25,
+      "y": -37.25
+    },
+    {
+      "ref": "U97",
+      "pin": 48,
+      "svg_label": "VDD",
+      "schematic_label": "VDD",
+      "net": "AON_3V3",
+      "x": -16.25,
+      "y": -37.75
+    },
+    {
+      "ref": "Y60",
+      "pin": 1,
+      "svg_label": "pin1",
+      "schematic_label": "XTAL1",
+      "net": "CTRL_XIN",
+      "x": 1.45,
+      "y": -25.325
+    },
+    {
+      "ref": "Y60",
+      "pin": 2,
+      "svg_label": "pin2",
+      "schematic_label": "GND2",
+      "net": "GND",
+      "x": -0.85,
+      "y": -25.325
+    },
+    {
+      "ref": "Y60",
+      "pin": 3,
+      "svg_label": "pin3",
+      "schematic_label": "XTAL2",
+      "net": "CTRL_XTAL_OUT",
+      "x": -0.85,
+      "y": -27.075
+    },
+    {
+      "ref": "Y60",
+      "pin": 4,
+      "svg_label": "pin4",
+      "schematic_label": "GND4",
+      "net": "GND",
+      "x": 1.45,
+      "y": -27.075
+    }
+  ],
+  "source_hashes": {
+    "power-mcu-pinmap.json": "239ba30e4a2efea16769ad780844d836a5a71f613ab338de38994156ceb8a43e",
+    "v31-layout.svg": "66d65d9c147b4fd0bd0816213f4f506d02c8679eb6074df9a6e9be3a8f6f6b30",
+    "baseline-183.circuit.json": "284ff65a8784c9626ec4b4a7de6f8be8be4f6a22a8e7334e49935e298262cc56",
+    "schematic-406.circuit.json": "9e9fe4ca3920a790ff7455422dea0f6bf6c9da3f39900f60ca50f6f3d780b711",
+    "power-mcu-placement.json": "94a4349481d036a289525428b5c2ef8a0c0cb9c6c9faf357f3d359bcd1cd07a9"
+  },
+  "limitations": [
+    "No routing or functional acceptance",
+    "New component courtyards provisional, CAD models not recovered",
+    "Old full schematic has406 components; C646/C647 source connections reconstructed separately",
+    "No claim of exact original TSX or all latest label positions",
+    "Stock observations historical; no order",
+    "Full manufacturer pad-number/geometry and native rendering roundtrip validation required"
+  ]
+}

@@ -1,0 +1,189 @@
+[
+  {
+    "ref": "C930",
+    "jlc": "C1525",
+    "x": -14.75,
+    "y": -41.5,
+    "rotation": 270,
+    "schX": -24,
+    "schY": 22,
+    "net1": "AON_3V3",
+    "net2": "GND"
+  },
+  {
+    "ref": "C931",
+    "jlc": "C1525",
+    "x": -5.6,
+    "y": -32.25,
+    "rotation": 0,
+    "schX": -14,
+    "schY": 22,
+    "net1": "AON_3V3",
+    "net2": "GND"
+  },
+  {
+    "ref": "C932",
+    "jlc": "C1525",
+    "x": -14.75,
+    "y": -28.5,
+    "rotation": 90,
+    "schX": -4,
+    "schY": 22,
+    "net1": "AON_3V3",
+    "net2": "GND"
+  },
+  {
+    "ref": "C933",
+    "jlc": "C1525",
+    "x": -18.5,
+    "y": -37.75,
+    "rotation": 180,
+    "schX": 6,
+    "schY": 22,
+    "net1": "AON_3V3",
+    "net2": "GND"
+  },
+  {
+    "ref": "C934",
+    "jlc": "C15850",
+    "x": -21,
+    "y": -42,
+    "rotation": 90,
+    "schX": 20,
+    "schY": 22,
+    "net1": "AON_3V3",
+    "net2": "GND"
+  },
+  {
+    "ref": "C935",
+    "jlc": "C1525",
+    "x": -10.75,
+    "y": -41.5,
+    "rotation": 270,
+    "schX": -24,
+    "schY": 17,
+    "net1": "AON_3V3",
+    "net2": "GND"
+  },
+  {
+    "ref": "C936",
+    "jlc": "C15849",
+    "x": -7.3,
+    "y": -43,
+    "rotation": 0,
+    "schX": -14,
+    "schY": 17,
+    "net1": "AON_3V3",
+    "net2": "GND"
+  },
+  {
+    "ref": "C937",
+    "jlc": "C1525",
+    "x": -12.75,
+    "y": -44.3,
+    "rotation": 90,
+    "schX": -24,
+    "schY": 7,
+    "net1": "AON_FAULT_N",
+    "net2": "GND"
+  },
+  {
+    "ref": "C938",
+    "jlc": "C15195",
+    "x": -5.6,
+    "y": -37.75,
+    "rotation": 0,
+    "schX": 6,
+    "schY": -21,
+    "net1": "POWER_NTC_ADC",
+    "net2": "GND"
+  },
+  {
+    "ref": "C939",
+    "jlc": "C15195",
+    "x": -21.5,
+    "y": -33,
+    "rotation": 90,
+    "schX": -24,
+    "schY": -15,
+    "net1": "POWER_BUTTON_N",
+    "net2": "GND"
+  },
+  {
+    "ref": "R930",
+    "jlc": "C25744",
+    "x": -18.5,
+    "y": -35.75,
+    "rotation": 180,
+    "schX": -24,
+    "schY": 2,
+    "net1": "POWER_MCU_BOOT0",
+    "net2": "GND"
+  },
+  {
+    "ref": "R931",
+    "jlc": "C25741",
+    "x": -18.5,
+    "y": -32.8,
+    "rotation": 0,
+    "schX": -24,
+    "schY": -5,
+    "net1": "AON_3V3",
+    "net2": "POWER_BUTTON_N"
+  },
+  {
+    "ref": "R932",
+    "jlc": "C11702",
+    "x": -2.5,
+    "y": -37.75,
+    "rotation": 0,
+    "schX": -5,
+    "schY": -21,
+    "net1": "PACK_NTC_CONDITIONED",
+    "net2": "POWER_NTC_ADC"
+  },
+  {
+    "ref": "R933",
+    "jlc": "C25900",
+    "x": -3,
+    "y": -33.8,
+    "rotation": 180,
+    "schX": 20,
+    "schY": 10,
+    "net1": "AON_3V3",
+    "net2": "PACK_MCU_SCL"
+  },
+  {
+    "ref": "R934",
+    "jlc": "C25900",
+    "x": 1.5,
+    "y": -34,
+    "rotation": 180,
+    "schX": 20,
+    "schY": 5,
+    "net1": "AON_3V3",
+    "net2": "PACK_MCU_SDA"
+  },
+  {
+    "ref": "R2520",
+    "jlc": "C25779",
+    "x": -10.3,
+    "y": -28.4,
+    "rotation": 90,
+    "schX": 34,
+    "schY": 18,
+    "net1": "USB_PORT7_VBUS",
+    "net2": "POWER_USB_VBUS_SENSE"
+  },
+  {
+    "ref": "R2521",
+    "jlc": "C4142",
+    "x": -8,
+    "y": -28.4,
+    "rotation": 90,
+    "schX": 34,
+    "schY": 13,
+    "net1": "POWER_USB_VBUS_SENSE",
+    "net2": "GND"
+  }
+]

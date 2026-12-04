@@ -1,0 +1,55 @@
+{
+  "project": "tscircuit-switch",
+  "status": "nominal unqualified envelope comparison",
+  "source_date": "2026-12-04",
+  "source_basis": "Vendor indexed listings retrieved 2026-12-04; crawled 2-3 months earlier. Live checkout and exact mechanical drawings unverified.",
+  "board_mm": {
+    "width": 236,
+    "height": 96
+  },
+  "panels": [
+    {
+      "part": "ER-TFT070-6",
+      "width": 164.86,
+      "height": 99.96,
+      "price": 15.53,
+      "interface": "RGB 50-pin",
+      "brightness": 400,
+      "contrast": "500:1",
+      "url": "https://www.buydisplay.com/7-inch-50-pin-lcd-display-1024x600-optl-capacitive-touch-panel-rgb",
+      "centered_vertical_margin_mm": -1.98,
+      "centered_horizontal_margin_mm": 35.57
+    },
+    {
+      "part": "ER-TFT070A2-6",
+      "width": 164.9,
+      "height": 100.0,
+      "price": 18.33,
+      "interface": "RGB 50-pin IPS",
+      "brightness": 600,
+      "contrast": "800:1",
+      "url": "https://www.buydisplay.com/7-inch-1024x600-ips-tft-lcd-display-high-brightness-full-viewing-angle",
+      "centered_vertical_margin_mm": -2.0,
+      "centered_horizontal_margin_mm": 35.55
+    },
+    {
+      "part": "ER-TFT6.95-1",
+      "width": 162.45,
+      "height": 94.9,
+      "price": 19.99,
+      "interface": "MIPI DSI IPS",
+      "brightness": 300,
+      "contrast": "800:1",
+      "url": "https://www.buydisplay.com/6-95-inch-ips-tft-lcd-display-1024x600-pixels-with-mipi-interface",
+      "centered_vertical_margin_mm": 0.55,
+      "centered_horizontal_margin_mm": 36.775
+    }
+  ],
+  "limitations": [
+    "Centered placement is illustrative, not accepted placement.",
+    "Panel can overhang a PCB; taller panel does not by itself require a larger PCB. Enclosure must accommodate it.",
+    "Flex tail, touch glass, mounting, dimensional tolerances, component and control collisions, thickness and cooling are not qualified.",
+    "RGB and MIPI are different interfaces. No shared CM4/RK3566 display implementation has passed validation.",
+    "Prices are bare base listings excluding optional touch, connector, interface circuitry and shipping."
+  ]
+}

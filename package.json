@@ -1,0 +1,41 @@
+{
+  "name": "tscircuit-switch",
+  "version": "1.0.2",
+  "description": "Four-layer CM4/RK3566 Linux handheld carrier \u2014 reconstructed, unrouted engineering draft",
+  "main": "dist/index.js",
+  "scripts": {
+    "reconstruct": "python3 scripts/reconstruct.py",
+    "generate": "node scripts/generate.mjs",
+    "build": "node --import tsx scripts/build.tsx",
+    "check": "tsc --noEmit",
+    "verify": "python3 scripts/verify_roundtrip.py && python3 scripts/verify_geometry.py",
+    "prepare:registry": "node --import tsx scripts/prepare_registry.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@jscad/modeling": "2.13.0",
+    "@tscircuit/copper-pour-solver": "0.0.75",
+    "@tscircuit/core": "0.0.2502",
+    "@tscircuit/infer-cable-insertion-point": "0.0.5",
+    "@tscircuit/miniflex": "0.0.4",
+    "@tscircuit/mm": "0.0.9",
+    "@tscircuit/soup-util": "0.0.41",
+    "@types/react": "19.3.3",
+    "circuit-json": "0.0.566",
+    "circuit-json-to-gltf": "0.0.169",
+    "circuit-json-to-tscircuit": "0.0.100",
+    "circuit-to-svg": "0.0.476",
+    "color": "5.0.3",
+    "jscad-planner": "0.0.21",
+    "minicssgrid": "0.0.9",
+    "react": "19.3.1",
+    "schematic-symbols": "0.0.252",
+    "spicey": "0.0.14",
+    "transformation-matrix": "3.1.0",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  },
+  "private": true
+}

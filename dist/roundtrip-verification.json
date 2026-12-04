@@ -1,0 +1,29 @@
+{
+  "scope": "SMT and plated-hole pin identity, center, named nets, outline and layer count",
+  "result": "PASS",
+  "conductive_pads": 1206,
+  "smt_pads": 1196,
+  "plated_holes": 10,
+  "maximum_center_difference_mm": 7.105427357601002e-15,
+  "pin_net_differences": 0,
+  "layers": 4,
+  "native_error_counts": {
+    "pcb_autorouting_error": 1,
+    "pcb_port_not_connected_error": 2048
+  },
+  "native_warning_counts": {
+    "source_refdes_convention_warning": 33,
+    "source_no_power_pin_defined_warning": 33,
+    "source_no_ground_pin_defined_warning": 33,
+    "source_component_pins_underspecified_warning": 24,
+    "pcb_connector_not_in_accessible_orientation_warning": 3,
+    "source_missing_manufacturer_part_number_warning": 1,
+    "pcb_component_missing_courtyard_warning": 1
+  },
+  "limitations": [
+    "Unrouted connections and preflight autorouting errors remain; not a DRC pass",
+    "Native source includes an extra graphics container, not an added electrical component",
+    "Added courtyards provisional; new CAD models missing",
+    "Shape and passive value checks are in geometry-values-verification.json; physical package numbering, assembly and operation remain unqualified"
+  ]
+}

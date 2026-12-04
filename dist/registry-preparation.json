@@ -1,0 +1,22 @@
+{
+  "project": "tscircuit-switch",
+  "status": "prepared locally; not uploaded",
+  "cli_reference": "https://github.com/tscircuit/cli/blob/main/lib/shared/circuit-json-build-cache.ts",
+  "push_reference": "https://github.com/tscircuit/cli/blob/main/lib/shared/push-snippet.ts",
+  "source_sha256": "7609eea4d9d465e01349e23a90d1f3d9779d3ee3c181b03251cd7ea9a00ac0aa",
+  "compiled_js_sha256": "47bbb33e988bf843bb7682a58e0620bd5dba1137e633e053297576eb8035c724",
+  "circuit_json_sha256": "9b2e2ddb545bf1595edb57d66785a5998c879bfc7a9f74b6e8fc215f86c2b11e",
+  "checks": {
+    "compiled_component_equals_source": true,
+    "canonical_circuit_json_equals_native_roundtrip": true
+  },
+  "remaining_native_errors": 2049,
+  "hardware_accepted": false,
+  "notes": [
+    "dist/index/circuit.json follows the current CLI output path for index.tsx.",
+    "All native diagnostics remain present. This is not an error-free or routed board.",
+    "Native circuit output was generated from the unchanged index.tsx in the prior validated build; only packaging and metadata changed.",
+    "No complete current schematic or new manufacturer CAD is generated here.",
+    "Use tsci push index.tsx --include-dist and verify create_local succeeds; the stock CLI otherwise falls back to a cloud build."
+  ]
+}

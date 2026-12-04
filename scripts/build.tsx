@@ -1,0 +1,15 @@
+import { Circuit } from '@tscircuit/core';
+import { writeFileSync } from 'node:fs';
+import { convertCircuitJsonToPcbSvg } from 'circuit-to-svg';
+import Board from '../index';
+const circuit=new Circuit();
+circuit.schematicDisabled=true;
+circuit.add(<Board/>);
+await circuit.renderUntilSettled();
+const json=circuit.getCircuitJson();
+writeFileSync('dist/native-roundtrip.circuit.json',JSON.stringify(json,null,2));
+const errors=json.filter((e:any)=>e.type.endsWith('_error'));
+const warnings=json.filter((e:any)=>e.type.endsWith('_warning'));
+writeFileSync('dist/native-diagnostics.json',JSON.stringify({errors,warnings},null,2));
+writeFileSync('dist/reconstructed.svg',convertCircuitJsonToPcbSvg(json as any,{width:1800,height:900}));
+console.log(JSON.stringify({pcb:json.filter(e=>e.type==='pcb_component').length,errors:errors.length,warnings:warnings.length}));
