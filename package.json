@@ -1,6 +1,6 @@
 {
   "name": "tscircuit-switch",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Four-layer CM4/RK3566 Linux handheld carrier \u2014 reconstructed, unrouted engineering draft",
   "main": "dist/index.js",
   "scripts": {
@@ -9,7 +9,8 @@
     "build": "node --import tsx scripts/build.tsx",
     "check": "tsc --noEmit",
     "verify": "python3 scripts/verify_roundtrip.py && python3 scripts/verify_geometry.py",
-    "prepare:registry": "node --import tsx scripts/prepare_registry.mjs"
+    "prepare:registry": "node --import tsx scripts/prepare_registry.mjs",
+    "build:power-review": "node --import tsx scripts/build_power_review.tsx"
   },
   "keywords": [],
   "author": "",
@@ -37,5 +38,8 @@
     "tsx": "4.23.15",
     "typescript": "5.9.3"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "easyeda": "0.0.389"
+  }
 }
