@@ -23,6 +23,6 @@ with zipfile.ZipFile(zip_path,'w',zipfile.ZIP_DEFLATED) as z:
 with zipfile.ZipFile(zip_path) as z:
     for name,digest in manifest['files'].items():
         assert hashlib.sha256(z.read('tscircuit-switch/'+name)).hexdigest()==digest,name
-summary={'project':'tscircuit-switch','archive':zip_path.name,'sha256':hashlib.sha256(zip_path.read_bytes()).hexdigest(),'file_count':len(files)+1,'bytes':zip_path.stat().st_size,'verification':'All archived file hashes match inventory','remote_github_created':False,'remote_tscircuit_created':(root/'PUBLICATION.json').exists()}
+summary={'project':'tscircuit-switch','archive':zip_path.name,'sha256':hashlib.sha256(zip_path.read_bytes()).hexdigest(),'file_count':len(files)+1,'bytes':zip_path.stat().st_size,'verification':'All archived file hashes match inventory','remote_github_created':json.loads((root/'PUBLICATION.json').read_text()).get('github_repository','').startswith('https://github.com/'),'remote_tscircuit_created':(root/'PUBLICATION.json').exists()}
 (out/'source-archive-verification.json').write_text(json.dumps(summary,indent=2)+'\n')
 print(json.dumps(summary))

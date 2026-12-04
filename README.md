@@ -2,7 +2,7 @@
 
 Four-layer Linux handheld carrier for the official Raspberry Pi CM4 and the abse RK3566 module. **Reconstructed, unrouted engineering draft; compatibility and manufacturing are not yet qualified.**
 
-[Public tscircuit project](https://tscircuit.com/abse/tscircuit-switch) · [Progress snapshots and source archive](https://abse-handheld-progress.absesoftwaredev.chatgpt.site/#project-checkpoint)
+[GitHub repository](https://github.com/Abse2001/tscircuit-switch) · [Public tscircuit project](https://tscircuit.com/abse/tscircuit-switch) · [Progress snapshots and source archive](https://abse-handheld-progress.absesoftwaredev.chatgpt.site/#project-checkpoint)
 
 ## PCB review
 
@@ -39,6 +39,18 @@ The saved independent checks preserve:
 
 Strict TypeScript checking passed. Native generation completed with **2,048 unrouted-port errors, one autorouting-preflight error and 128 warnings**. Those diagnostics are retained in the published files. Successful generation and reconstruction fidelity do not establish electrical correctness or a routed DRC pass.
 
+## Module connector audit
+
+The [200-pin comparison](dist/module-interface-pinout.csv) and [audit report](dist/module-interface-audit.json) compare the actual public RK module Circuit JSON from releases 0.1.25 and 0.1.26 with this carrier. Module connector assignments are unchanged across these releases. All 97 assigned carrier pins correspond to assigned module pins; pins 76, 104 and 106 remain unconnected. These checks do not establish signal equivalence, voltage compatibility or usable copper connectivity.
+
+The nominal connector center spacing is 33.92 mm on both boards. The module centers translate by (-40, 0) mm to the carrier centers. Male/female footprint solder-pad rows differ; their pad centers must not be forced to coincide. Manufacturer mating drawings, pin orientation, height and CAD remain necessary.
+
+The [review notes](dist/module-interface-review.md) identify power, recovery and PCIe blockers. Extracted evidence and source SHA-256 hashes are preserved in `evidence/module-interface-extract.json`. Reproduce with:
+
+```sh
+python3 scripts/audit_module_interface.py /path/to/module-0.1.25/index.circuit.json /path/to/module-0.1.26/dist/index/circuit.json
+```
+
 ## Hardware work remaining
 
 - Exact CM4/RK3566 connector mating, pin compatibility, power limits and display/PCIe behavior.
@@ -51,6 +63,6 @@ The top USB-C, two-pin rechargeable battery connector and bottom cable notch are
 
 ## Publication
 
-Release 1.0.0 was uploaded with prebuilt `dist` files. The registry confirmed `build_source: local` and no cloud build; all 36 uploaded files matched their local SHA-256 hashes. See `PUBLICATION.json`. GitHub publication is pending authentication.
+Release 1.0.0 was uploaded with prebuilt `dist` files. The registry confirmed `build_source: local` and no cloud build; all 36 uploaded files matched their local SHA-256 hashes. See `PUBLICATION.json`. Source and prebuilt outputs are backed up in the public GitHub repository. The interface-audit increment is pending tscircuit reauthentication.
 
 `npm run prepare:registry` creates `dist/index.js` and `dist/index/circuit.json` and verifies them against the editable component and saved native output. See `PUBLISHING.md` for the checkpoint process. No project license has been selected.

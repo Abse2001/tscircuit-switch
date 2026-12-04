@@ -1,0 +1,46 @@
+{
+  "scope": "Logical net assignment and nominal connector geometry only; not electrical compatibility or fabrication approval",
+  "module_project": "https://tscircuit.com/abse/rk3566-lpddr4-module",
+  "module_inputs": {
+    "0.1.25": {
+      "path": "index.circuit.json",
+      "sha256": "51796966cf6563333ac27664e6c86d8795507088b63486b5c3bac715631c2607"
+    },
+    "0.1.26": {
+      "path": "dist/index/circuit.json",
+      "sha256": "6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0"
+    }
+  },
+  "carrier_input_sha256": "9b2e2ddb545bf1595edb57d66785a5998c879bfc7a9f74b6e8fc215f86c2b11e",
+  "module_revision_assignment_changes": [],
+  "module_revision_max_pad_center_change_mm": 1.7763568394002505e-15,
+  "carrier_assigned_pins": 97,
+  "module_assigned_pins": 147,
+  "carrier_assigned_but_module_unassigned": [],
+  "reserved_pin_numbers_checked": [
+    76,
+    104,
+    106
+  ],
+  "reserved_pins_unconnected": true,
+  "connector_center_translation_mm": {
+    "J1": {
+      "x": -40.0,
+      "y": 0.0
+    },
+    "J2": {
+      "x": -40.0,
+      "y": 0.0
+    }
+  },
+  "status": "UNQUALIFIED",
+  "unresolved": [
+    "Official CM4 full pin table requires fresh manufacturer-source verification; carrier labels alone are not authoritative.",
+    "Pin 78 VCCIO6 voltage and sequencing need verification against CM4 GPIO_VREF.",
+    "Pin 93 recovery path uses a 1 kohm resistor on RK module; verify voltage and grounding behavior.",
+    "Pin 99 EN_3V3 behavior and 5 V power budget need qualification.",
+    "PCIe reference clock coupling, direction and clock architecture need qualification.",
+    "Male/female solder-pad centers are not mating contact centers; obtain manufacturer mating drawings and CAD.",
+    "HDMI, DSI, SD boot behavior and all used pins need functional electrical review."
+  ]
+}
