@@ -1,0 +1,537 @@
+{
+  "status": "CONDITIONAL_PROTECTION_WINDOW_SCREEN_ONLY",
+  "electrical_screen_sha256": "79414a7bba4b02e0a0b097649d766d9286354e75505859b8b2d9cbf16c8145b6",
+  "boost_native_sha256": "5f2df88abafd0412f7d42c06a83d6bf5a406e7264f592e2bdaf247414d10dadf",
+  "retained_boost_nominal_V": 5.052,
+  "retained_normal_peak_under_allocations_V": 5.242712915865529,
+  "maximum_symmetric_OV_threshold_error_fraction_at_retained_nominal_with_zero_fault_rise": 0.0006944899944276867,
+  "TPS25983_screen": {
+    "source": "https://www.ti.com/lit/ds/symlink/tps25983.pdf",
+    "revision": "SLVSHH5C May2026",
+    "OVLO_rising_threshold_min_typ_max_V": [
+      1.1,
+      1.21,
+      1.25
+    ],
+    "maximum_normal_input_peak_for_guaranteed_trip_by5_25V_ideal_divider_V": 4.62,
+    "intrinsic_OVLO_sufficient_for5V_module_window": false,
+    "IN_OUT_Ron_max_ohm": 0.0045,
+    "Ron_table_test_conditions": "VIN12V,IOUT2A,TJ-40..125C; not an established complete path rating at5V/3A",
+    "external_blocking_FET_required_for_OFF_reverse_blocking": true,
+    "continuous_reverse_current_ideal_diode_behavior_claimed": false,
+    "external_FET_Ron_included": false,
+    "PG_is_precision5V_window_monitor": false,
+    "current_limit_table_note": "RILIM300ohm gives4.36..5.66A under stated test conditions; not a3A hard ceiling",
+    "part_installed": false
+  },
+  "TPS3703_screen": {
+    "source": "https://www.ti.com/lit/ds/symlink/tps3703.pdf",
+    "threshold_accuracy_fraction": 0.007,
+    "note": "Accuracy benchmark only; no orderable threshold option, external-divider error, input protection or propagation response accepted",
+    "part_installed": false
+  },
+  "retuning_assumptions": [
+    "Both upper-divider resistors scale continuously; no available resistor BOM selected",
+    "Native reference/resistor/TCR/bias engineering assumptions are inherited, not established guarantees",
+    "Same load3A,25mV ripple,50mV droop,25mV normal overshoot allocations",
+    "Monitor error is symmetric; external divider errors excluded optimistically",
+    "Fault-rise reserve0/10/25mV is hypothetical; actual slope, cutoff latency and energy unknown",
+    "Steady conduction assumes no series voltage drop at light load for highest voltage",
+    "No UV sequence, inrush, reset, shutdown discharge, SOA or loop requalification"
+  ],
+  "retuning_cases": [
+    {
+      "monitor_accuracy_fraction": 0.001,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.005,
+      "allowed_boost_nominal_min_V": 4.976815633764383,
+      "allowed_boost_nominal_max_V": 5.048887558248137,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.028338872256871817,
+      "nominal_OV_trip_max_V": 5.244755244755245
+    },
+    {
+      "monitor_accuracy_fraction": 0.001,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.01,
+      "allowed_boost_nominal_min_V": 4.992255952321878,
+      "allowed_boost_nominal_max_V": 5.048887558248137,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.028338872256871817,
+      "nominal_OV_trip_max_V": 5.244755244755245
+    },
+    {
+      "monitor_accuracy_fraction": 0.001,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.015,
+      "allowed_boost_nominal_min_V": 5.0076962708793715,
+      "allowed_boost_nominal_max_V": 5.048887558248137,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.028338872256871817,
+      "nominal_OV_trip_max_V": 5.244755244755245
+    },
+    {
+      "monitor_accuracy_fraction": 0.001,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.02,
+      "allowed_boost_nominal_min_V": 5.0231365894368665,
+      "allowed_boost_nominal_max_V": 5.048887558248137,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.028338872256871817,
+      "nominal_OV_trip_max_V": 5.244755244755245
+    },
+    {
+      "monitor_accuracy_fraction": 0.001,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.005,
+      "allowed_boost_nominal_min_V": 4.976815633764383,
+      "allowed_boost_nominal_max_V": 5.039187965680972,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.025197877292600996,
+      "nominal_OV_trip_max_V": 5.234765234765235
+    },
+    {
+      "monitor_accuracy_fraction": 0.001,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.01,
+      "allowed_boost_nominal_min_V": 4.992255952321878,
+      "allowed_boost_nominal_max_V": 5.039187965680972,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.025197877292600996,
+      "nominal_OV_trip_max_V": 5.234765234765235
+    },
+    {
+      "monitor_accuracy_fraction": 0.001,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.015,
+      "allowed_boost_nominal_min_V": 5.0076962708793715,
+      "allowed_boost_nominal_max_V": 5.039187965680972,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.025197877292600996,
+      "nominal_OV_trip_max_V": 5.234765234765235
+    },
+    {
+      "monitor_accuracy_fraction": 0.001,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.02,
+      "allowed_boost_nominal_min_V": 5.0231365894368665,
+      "allowed_boost_nominal_max_V": 5.039187965680972,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.025197877292600996,
+      "nominal_OV_trip_max_V": 5.234765234765235
+    },
+    {
+      "monitor_accuracy_fraction": 0.001,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.005,
+      "allowed_boost_nominal_min_V": 4.976815633764383,
+      "allowed_boost_nominal_max_V": 5.024638576830222,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.020486384846194323,
+      "nominal_OV_trip_max_V": 5.21978021978022
+    },
+    {
+      "monitor_accuracy_fraction": 0.001,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.01,
+      "allowed_boost_nominal_min_V": 4.992255952321878,
+      "allowed_boost_nominal_max_V": 5.024638576830222,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.020486384846194323,
+      "nominal_OV_trip_max_V": 5.21978021978022
+    },
+    {
+      "monitor_accuracy_fraction": 0.001,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.015,
+      "allowed_boost_nominal_min_V": 5.0076962708793715,
+      "allowed_boost_nominal_max_V": 5.024638576830222,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.020486384846194323,
+      "nominal_OV_trip_max_V": 5.21978021978022
+    },
+    {
+      "monitor_accuracy_fraction": 0.001,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.02,
+      "allowed_boost_nominal_min_V": 5.0231365894368665,
+      "allowed_boost_nominal_max_V": 5.024638576830222,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.020486384846194323,
+      "nominal_OV_trip_max_V": 5.21978021978022
+    },
+    {
+      "monitor_accuracy_fraction": 0.005,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.005,
+      "allowed_boost_nominal_min_V": 4.976815633764383,
+      "allowed_boost_nominal_max_V": 5.008311371332768,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.01519918645172543,
+      "nominal_OV_trip_max_V": 5.223880597014926
+    },
+    {
+      "monitor_accuracy_fraction": 0.005,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.01,
+      "allowed_boost_nominal_min_V": 4.992255952321878,
+      "allowed_boost_nominal_max_V": 5.008311371332768,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.01519918645172543,
+      "nominal_OV_trip_max_V": 5.223880597014926
+    },
+    {
+      "monitor_accuracy_fraction": 0.005,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.015,
+      "allowed_boost_nominal_min_V": 5.0076962708793715,
+      "allowed_boost_nominal_max_V": 5.008311371332768,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.01519918645172543,
+      "nominal_OV_trip_max_V": 5.223880597014926
+    },
+    {
+      "monitor_accuracy_fraction": 0.005,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.02,
+      "allowed_boost_nominal_min_V": 5.0231365894368665,
+      "allowed_boost_nominal_max_V": 5.008311371332768,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.01519918645172543,
+      "nominal_OV_trip_max_V": 5.223880597014926
+    },
+    {
+      "monitor_accuracy_fraction": 0.005,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.005,
+      "allowed_boost_nominal_min_V": 4.976815633764383,
+      "allowed_boost_nominal_max_V": 4.99868906674068,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.012083219460417164,
+      "nominal_OV_trip_max_V": 5.213930348258708
+    },
+    {
+      "monitor_accuracy_fraction": 0.005,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.01,
+      "allowed_boost_nominal_min_V": 4.992255952321878,
+      "allowed_boost_nominal_max_V": 4.99868906674068,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.012083219460417164,
+      "nominal_OV_trip_max_V": 5.213930348258708
+    },
+    {
+      "monitor_accuracy_fraction": 0.005,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.015,
+      "allowed_boost_nominal_min_V": 5.0076962708793715,
+      "allowed_boost_nominal_max_V": 4.99868906674068,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.012083219460417164,
+      "nominal_OV_trip_max_V": 5.213930348258708
+    },
+    {
+      "monitor_accuracy_fraction": 0.005,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.02,
+      "allowed_boost_nominal_min_V": 5.0231365894368665,
+      "allowed_boost_nominal_max_V": 4.99868906674068,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.012083219460417164,
+      "nominal_OV_trip_max_V": 5.213930348258708
+    },
+    {
+      "monitor_accuracy_fraction": 0.005,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.005,
+      "allowed_boost_nominal_min_V": 4.976815633764383,
+      "allowed_boost_nominal_max_V": 4.984255609852546,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.007409268973453879,
+      "nominal_OV_trip_max_V": 5.199004975124378
+    },
+    {
+      "monitor_accuracy_fraction": 0.005,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.01,
+      "allowed_boost_nominal_min_V": 4.992255952321878,
+      "allowed_boost_nominal_max_V": 4.984255609852546,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.007409268973453879,
+      "nominal_OV_trip_max_V": 5.199004975124378
+    },
+    {
+      "monitor_accuracy_fraction": 0.005,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.015,
+      "allowed_boost_nominal_min_V": 5.0076962708793715,
+      "allowed_boost_nominal_max_V": 4.984255609852546,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.007409268973453879,
+      "nominal_OV_trip_max_V": 5.199004975124378
+    },
+    {
+      "monitor_accuracy_fraction": 0.005,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.02,
+      "allowed_boost_nominal_min_V": 5.0231365894368665,
+      "allowed_boost_nominal_max_V": 4.984255609852546,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.007409268973453879,
+      "nominal_OV_trip_max_V": 5.199004975124378
+    },
+    {
+      "monitor_accuracy_fraction": 0.007,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.005,
+      "allowed_boost_nominal_min_V": 4.976815633764383,
+      "allowed_boost_nominal_max_V": 4.988144160259142,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.008668488591273041,
+      "nominal_OV_trip_max_V": 5.213505461767627
+    },
+    {
+      "monitor_accuracy_fraction": 0.007,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.01,
+      "allowed_boost_nominal_min_V": 4.992255952321878,
+      "allowed_boost_nominal_max_V": 4.988144160259142,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.008668488591273041,
+      "nominal_OV_trip_max_V": 5.213505461767627
+    },
+    {
+      "monitor_accuracy_fraction": 0.007,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.015,
+      "allowed_boost_nominal_min_V": 5.0076962708793715,
+      "allowed_boost_nominal_max_V": 4.988144160259142,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.008668488591273041,
+      "nominal_OV_trip_max_V": 5.213505461767627
+    },
+    {
+      "monitor_accuracy_fraction": 0.007,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.02,
+      "allowed_boost_nominal_min_V": 5.0231365894368665,
+      "allowed_boost_nominal_max_V": 4.988144160259142,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.008668488591273041,
+      "nominal_OV_trip_max_V": 5.213505461767627
+    },
+    {
+      "monitor_accuracy_fraction": 0.007,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.005,
+      "allowed_boost_nominal_min_V": 4.976815633764383,
+      "allowed_boost_nominal_max_V": 4.978560269402432,
+      "continuous_divider_solution_exists": true,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.00556496102446058,
+      "nominal_OV_trip_max_V": 5.203574975173784
+    },
+    {
+      "monitor_accuracy_fraction": 0.007,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.01,
+      "allowed_boost_nominal_min_V": 4.992255952321878,
+      "allowed_boost_nominal_max_V": 4.978560269402432,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.00556496102446058,
+      "nominal_OV_trip_max_V": 5.203574975173784
+    },
+    {
+      "monitor_accuracy_fraction": 0.007,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.015,
+      "allowed_boost_nominal_min_V": 5.0076962708793715,
+      "allowed_boost_nominal_max_V": 4.978560269402432,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.00556496102446058,
+      "nominal_OV_trip_max_V": 5.203574975173784
+    },
+    {
+      "monitor_accuracy_fraction": 0.007,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.02,
+      "allowed_boost_nominal_min_V": 5.0231365894368665,
+      "allowed_boost_nominal_max_V": 4.978560269402432,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.00556496102446058,
+      "nominal_OV_trip_max_V": 5.203574975173784
+    },
+    {
+      "monitor_accuracy_fraction": 0.007,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.005,
+      "allowed_boost_nominal_min_V": 4.976815633764383,
+      "allowed_boost_nominal_max_V": 4.9641844331173655,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.0009096696742414423,
+      "nominal_OV_trip_max_V": 5.188679245283019
+    },
+    {
+      "monitor_accuracy_fraction": 0.007,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.01,
+      "allowed_boost_nominal_min_V": 4.992255952321878,
+      "allowed_boost_nominal_max_V": 4.9641844331173655,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.0009096696742414423,
+      "nominal_OV_trip_max_V": 5.188679245283019
+    },
+    {
+      "monitor_accuracy_fraction": 0.007,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.015,
+      "allowed_boost_nominal_min_V": 5.0076962708793715,
+      "allowed_boost_nominal_max_V": 4.9641844331173655,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.0009096696742414423,
+      "nominal_OV_trip_max_V": 5.188679245283019
+    },
+    {
+      "monitor_accuracy_fraction": 0.007,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.02,
+      "allowed_boost_nominal_min_V": 5.0231365894368665,
+      "allowed_boost_nominal_max_V": 4.9641844331173655,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.0009096696742414423,
+      "nominal_OV_trip_max_V": 5.188679245283019
+    },
+    {
+      "monitor_accuracy_fraction": 0.01,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.005,
+      "allowed_boost_nominal_min_V": 4.976815633764383,
+      "allowed_boost_nominal_max_V": 4.9580431001665755,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": -0.0010790629182636142,
+      "nominal_OV_trip_max_V": 5.198019801980198
+    },
+    {
+      "monitor_accuracy_fraction": 0.01,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.01,
+      "allowed_boost_nominal_min_V": 4.992255952321878,
+      "allowed_boost_nominal_max_V": 4.9580431001665755,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": -0.0010790629182636142,
+      "nominal_OV_trip_max_V": 5.198019801980198
+    },
+    {
+      "monitor_accuracy_fraction": 0.01,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.015,
+      "allowed_boost_nominal_min_V": 5.0076962708793715,
+      "allowed_boost_nominal_max_V": 4.9580431001665755,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": -0.0010790629182636142,
+      "nominal_OV_trip_max_V": 5.198019801980198
+    },
+    {
+      "monitor_accuracy_fraction": 0.01,
+      "assumed_voltage_rise_during_fault_response_V": 0.0,
+      "path_resistance_ohm": 0.02,
+      "allowed_boost_nominal_min_V": 5.0231365894368665,
+      "allowed_boost_nominal_max_V": 4.9580431001665755,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": -0.0010790629182636142,
+      "nominal_OV_trip_max_V": 5.198019801980198
+    },
+    {
+      "monitor_accuracy_fraction": 0.01,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.005,
+      "allowed_boost_nominal_min_V": 4.976815633764383,
+      "allowed_boost_nominal_max_V": 4.9485165446624215,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": -0.004164023720296228,
+      "nominal_OV_trip_max_V": 5.188118811881188
+    },
+    {
+      "monitor_accuracy_fraction": 0.01,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.01,
+      "allowed_boost_nominal_min_V": 4.992255952321878,
+      "allowed_boost_nominal_max_V": 4.9485165446624215,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": -0.004164023720296228,
+      "nominal_OV_trip_max_V": 5.188118811881188
+    },
+    {
+      "monitor_accuracy_fraction": 0.01,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.015,
+      "allowed_boost_nominal_min_V": 5.0076962708793715,
+      "allowed_boost_nominal_max_V": 4.9485165446624215,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": -0.004164023720296228,
+      "nominal_OV_trip_max_V": 5.188118811881188
+    },
+    {
+      "monitor_accuracy_fraction": 0.01,
+      "assumed_voltage_rise_during_fault_response_V": 0.01,
+      "path_resistance_ohm": 0.02,
+      "allowed_boost_nominal_min_V": 5.0231365894368665,
+      "allowed_boost_nominal_max_V": 4.9485165446624215,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": -0.004164023720296228,
+      "nominal_OV_trip_max_V": 5.188118811881188
+    },
+    {
+      "monitor_accuracy_fraction": 0.01,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.005,
+      "allowed_boost_nominal_min_V": 4.976815633764383,
+      "allowed_boost_nominal_max_V": 4.9342267114061915,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": -0.008791464923345297,
+      "nominal_OV_trip_max_V": 5.173267326732673
+    },
+    {
+      "monitor_accuracy_fraction": 0.01,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.01,
+      "allowed_boost_nominal_min_V": 4.992255952321878,
+      "allowed_boost_nominal_max_V": 4.9342267114061915,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": -0.008791464923345297,
+      "nominal_OV_trip_max_V": 5.173267326732673
+    },
+    {
+      "monitor_accuracy_fraction": 0.01,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.015,
+      "allowed_boost_nominal_min_V": 5.0076962708793715,
+      "allowed_boost_nominal_max_V": 4.9342267114061915,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": -0.008791464923345297,
+      "nominal_OV_trip_max_V": 5.173267326732673
+    },
+    {
+      "monitor_accuracy_fraction": 0.01,
+      "assumed_voltage_rise_during_fault_response_V": 0.025,
+      "path_resistance_ohm": 0.02,
+      "allowed_boost_nominal_min_V": 5.0231365894368665,
+      "allowed_boost_nominal_max_V": 4.9342267114061915,
+      "continuous_divider_solution_exists": false,
+      "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": -0.008791464923345297,
+      "nominal_OV_trip_max_V": 5.173267326732673
+    }
+  ],
+  "example_0_7pct_monitor_15mohm_path": {
+    "monitor_accuracy_fraction": 0.007,
+    "assumed_voltage_rise_during_fault_response_V": 0.0,
+    "path_resistance_ohm": 0.015,
+    "allowed_boost_nominal_min_V": 5.0076962708793715,
+    "allowed_boost_nominal_max_V": 4.988144160259142,
+    "continuous_divider_solution_exists": false,
+    "maximum_path_resistance_ohm_under_optimistic_continuous_retuning": 0.008668488591273041,
+    "nominal_OV_trip_max_V": 5.213505461767627
+  },
+  "carrier_modified": false,
+  "protection_parts_installed": false,
+  "hardware_accepted": false
+}

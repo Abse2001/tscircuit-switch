@@ -1,0 +1,40 @@
+{
+  "status": "CHECKED_CONDITIONAL_PROTECTION_CONSTRAINT_NOT_HARDWARE_ACCEPTANCE",
+  "parent_commit": "c8db7748734a4b1a3c65743c105f858eb5ccb731",
+  "checks": "48 retuning cases; independent direct worst-threshold inequalities for every feasible midpoint; visual plot inspection",
+  "native_sources_changed": false,
+  "carrier_modified": false,
+  "hardware_accepted": false,
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 29415,
+      "sha256": "225be1696ddbfd1ccdd2dbf0c30082a8e4a1a7568bf082610fad19ae2c2b5454"
+    },
+    {
+      "path": "dist/boost-5v/protection-window.png",
+      "bytes": 154437,
+      "sha256": "f48eabab68478b1d044a3e9c542267cc3a9bc8dcf3c32ade2b53b32d51cb14ba"
+    },
+    {
+      "path": "evidence/BOOST-PROTECTION-WINDOW.md",
+      "bytes": 4180,
+      "sha256": "0b6c3f0cc480dc3b24bde073cf64251466bccc8849e7392915287ce35535f7c4"
+    },
+    {
+      "path": "evidence/power/boost-5v/protection-sources.json",
+      "bytes": 533,
+      "sha256": "15b62b5c5668c7e1a07691c005e7b3fcc913441a9505aa974da13d8a8708cec9"
+    },
+    {
+      "path": "evidence/power/boost-5v/protection-window.json",
+      "bytes": 24931,
+      "sha256": "4a1e000d8162199a7a9494c32e0b02a3bd0c131179fb33853e7105c21e136635"
+    },
+    {
+      "path": "scripts/analyze_boost_protection_window.py",
+      "bytes": 6095,
+      "sha256": "fd58b0f8272a2b508a7c56941bab38dfdf963c3de96d92d6b325e85b394e1681"
+    }
+  ]
+}

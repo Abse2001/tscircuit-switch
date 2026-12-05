@@ -1,3 +1,13 @@
+# Output protection feasibility checked — goal ACTIVE
+
+Carrier routing and boost source are unchanged from `c8db774`: **359 tracks / 397 vias / 605 unresolved findings**; boost stays isolated/default-off. New executable `scripts/analyze_boost_protection_window.py` proves a conflict under the inherited conditional voltage/dynamic allocations: retained normal peak 5.242713 V leaves <±0.06945% total OV threshold error with zero fault-rise reserve. With a ±0.7% monitor and 15 mΩ path at 3 A, even continuous divider retuning requires nominal ≥5.007696 V and ≤4.988144 V simultaneously; no solution. Optimistic maximum path is 8.668 mΩ before fault-rise reserve and monitor-divider error.
+
+TPS25983 has a useful low-loss path, but intrinsic OVLO alone cannot protect this narrow 5 V window (1.10–1.25 V comparator spread); external blocking FET and precision detection would be required. Not installed. TPS3703 is an accuracy benchmark only; no threshold option, fault supply or cutoff timing accepted. See [evidence/BOOST-PROTECTION-WINDOW.md](evidence/BOOST-PROTECTION-WINDOW.md), hashed source receipts, numerical JSON and plot. New script's direct worst-threshold inequality checks passed; no native rebuild claimed for this unchanged-source analytical checkpoint. No CAD geometry changed.
+
+Next: tighten regulation/divider error or revise validated transient/path allocations before selecting/integrating protection; continue independent routing/mechanics. **Not order-ready**. No publication, order, payment or merge.
+
+---
+
 # Isolated 5 V boost study checked — goal ACTIVE
 
 Carrier source/output stays `studies/haptic-supply.tsx` / `dist/haptic-supply/circuit.json`: **359 tracks / 397 .45/.30 mm vias / 605 unresolved port findings**, SHA256 `3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0`. No carrier copper, devices, pins or enables changed in this checkpoint.
