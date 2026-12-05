@@ -1,0 +1,346 @@
+{
+  "status": "CONTROLLER_SUPPLY_ROUTING_COMPLETE_NOT_ORDER_READY",
+  "circuit_sha256": "9a4724af43489283c022aafa3fea280a342ec087e950a35073fabdd88b1967af",
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 20651,
+      "sha256": "4602923b6df2fe1ea93bf105c112e2b3ffca0f50f7ced9a4e5f3af265c613db1"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/acceptance.json",
+      "bytes": 307,
+      "sha256": "675523040e617f56cf38f92ec2fc8e69d4c3871a6ac57b269d75db4e38fee86c"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/bounded-final-escape-verification.json",
+      "bytes": 804,
+      "sha256": "49ba986d7e86726e3c3998ddd42af39cda8d6c95c592589d0bfc38cf0773f9d1"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/cad-verification.json",
+      "bytes": 678,
+      "sha256": "fe2487738dbbf34f20d6c4ba7705a32c793baec0b65860b398da27c8801253df"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/circuit.json",
+      "bytes": 11851138,
+      "sha256": "9a4724af43489283c022aafa3fea280a342ec087e950a35073fabdd88b1967af"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/controller-power-layers.png",
+      "bytes": 252619,
+      "sha256": "a756554b6c5786fc6384d45c45c799f4c833e64c230cc8e827e3169f344ca1d1"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/core-dc-screen.json",
+      "bytes": 3582,
+      "sha256": "b2ea9973b953035a648a2a5eb9df6f469d8bd2fcfebbbcbdd4c9e2aa501b49bf"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/ctrl-3v3-islands.json",
+      "bytes": 19753,
+      "sha256": "5d4a53837c7176b604932b1c6487bd9f45d83e7205fdcf92dcbd457c2e085e40"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "9c7aef5e4999701de96b99bb095ff1baf30ab4ed8db786394e1e2229521ec5e8"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/ground-islands.json",
+      "bytes": 98607,
+      "sha256": "e90523f0122306d1e8abc3e97f6b28ff9fcdb3ab0cc416e7bc8caba75db7de85"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/independent-checks.json",
+      "bytes": 375646,
+      "sha256": "0ca5b216537e89c429a8ca246c8b75003bd6436b3f5a343113bdc2008140d167"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "94ff4747232d65df4b7420cbaf112108aebeb7af57abb656b768c8d3c018db1e"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/pcb.svg",
+      "bytes": 5786013,
+      "sha256": "d9d9ee14fca3c68e3e7ca2f6cb18b73524caff2017338149aa29b35ed750a08b"
+    },
+    {
+      "path": "dist/ctrl-3v3-final-escape/power-plane-drill-clearance.json",
+      "bytes": 338,
+      "sha256": "c6d0bc55fab24fdc4d1dd5e4fb98634fc3c97fcec954e81c6d4ba0058a2dbc8c"
+    },
+    {
+      "path": "evidence/COMPLETED-CONTROLLER-SUPPLY.md",
+      "bytes": 6222,
+      "sha256": "b7f8ece8cb963059450ccb5e9265e64539f3bbaadebd48bec116020ff51daab6"
+    },
+    {
+      "path": "evidence/cad-recovery/bundled-supplier-geometry.json",
+      "bytes": 11921,
+      "sha256": "18760239aa38ab3d8599ee950fb3fdf856dd7fafe3612140b780f1efd4520f2a"
+    },
+    {
+      "path": "evidence/controller/completed-3v3-routing-plan.json",
+      "bytes": 24871,
+      "sha256": "bfa8972e4c62babe73cd7ce6aa745e9daf1c502ead7ea7dc49904cd80e1c6219"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-final-escape.json",
+      "bytes": 12172,
+      "sha256": "ace3061688e769808678c251cf1e67b3333b1d701ad9ff4ab106ab67c830766e"
+    },
+    {
+      "path": "mechanical/supplier-models/00d848a7e8384bbd9286566957e8bb9c.obj",
+      "bytes": 127398,
+      "sha256": "798aee9a042fe688660254c699b54c21d3035efcff536c0bd4942e746023b7de"
+    },
+    {
+      "path": "mechanical/supplier-models/02485e56ba8d4732a26526d2983fc729.obj",
+      "bytes": 133015,
+      "sha256": "4b75001f08c9e627eb8c88ca2c599b8b278cbe76d399495cfd15b2fc366c45a7"
+    },
+    {
+      "path": "mechanical/supplier-models/026a4a15ab5c4a92ac0e421d6d013717.obj",
+      "bytes": 18730,
+      "sha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    {
+      "path": "mechanical/supplier-models/229b69761e2c45dba6a83d8866dec72d.obj",
+      "bytes": 565628,
+      "sha256": "b4a68fd1399fd2ab9e7baf51fd4bb6dd8b2a8be45c2b632e1f2c84723c5d7e45"
+    },
+    {
+      "path": "mechanical/supplier-models/2be2baea8d8242eebd2ce617314d92a1.obj",
+      "bytes": 74123,
+      "sha256": "70d9279664823d552cece51918e14ba24d98017d6d69673c3287e9db1db1dfa4"
+    },
+    {
+      "path": "mechanical/supplier-models/32fe2cf9314f444ca2785a33c2db7189.obj",
+      "bytes": 55992,
+      "sha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    {
+      "path": "mechanical/supplier-models/35eb3630a43941e1a375b6d459fabe79.obj",
+      "bytes": 189102,
+      "sha256": "d743eec4bdcfc68672da83dbd8f2e976a80dc5f4be97bf56b80979318941a730"
+    },
+    {
+      "path": "mechanical/supplier-models/43726f44426f467281ee1d6fd2637565.obj",
+      "bytes": 412882,
+      "sha256": "51baab429a31288cff2303bf30d44ec338a7f263df96a768d30aa41ad4329800"
+    },
+    {
+      "path": "mechanical/supplier-models/44ed5406dd034a458721bd52114b4c83.obj",
+      "bytes": 114086,
+      "sha256": "3b05cc48db208734192bcdcedf12c02ce81d019df639ac573e7366f0e21ad730"
+    },
+    {
+      "path": "mechanical/supplier-models/460193f9bf2d42e58cf3c2f675b07dc6.obj",
+      "bytes": 475801,
+      "sha256": "d6cac869b152ff708dc4b3dfc70c9710cb1d3c1e492c59d8ce65d3e3a8340e78"
+    },
+    {
+      "path": "mechanical/supplier-models/4bb78557183641219d7160c83a1a41ab.obj",
+      "bytes": 204917,
+      "sha256": "25463503f5a4e15e053346379b86c663f683ac3d86fd910904f325529091d455"
+    },
+    {
+      "path": "mechanical/supplier-models/4d9f6c3430024506b87ce44b53201fc5.obj",
+      "bytes": 2182834,
+      "sha256": "809001ded6ce35058fd8195455a257b6120c9c1102211ae6a376f992503f1733"
+    },
+    {
+      "path": "mechanical/supplier-models/4f2277a9b66e456d842c3e2575b0802b.obj",
+      "bytes": 46615,
+      "sha256": "99d41a2eef74a744fffeda1ee465bc9bf077c30dc883a883fdb41a9e37a5522a"
+    },
+    {
+      "path": "mechanical/supplier-models/5377177da492449fa1a3111d646cac17.obj",
+      "bytes": 1199266,
+      "sha256": "115b99db6d1656651beb8619478e04fc22b7bd93204d2f46adb9f6e1a7e128e5"
+    },
+    {
+      "path": "mechanical/supplier-models/617b05f9bba7410b96c001093d8189e4.obj",
+      "bytes": 677525,
+      "sha256": "9d7e957178f20137fdd5d62ae84281fe3b5bb3a44262f348d8e129b0a4182320"
+    },
+    {
+      "path": "mechanical/supplier-models/6608a32dbfcf4d81b3e1999a52b55b89.obj",
+      "bytes": 229714,
+      "sha256": "43f0d8c14eca770fd1716dcb7fc8e2fbbc7501e11b5e655644d4f3597f8fca1e"
+    },
+    {
+      "path": "mechanical/supplier-models/6bd5cd867e9542ebae21caaf5d2d4c4d.obj",
+      "bytes": 78929,
+      "sha256": "6fc2f81a61e2fefd1edbcd85a273d04530b3c25f0a35ea9abb254bf5b47f6f94"
+    },
+    {
+      "path": "mechanical/supplier-models/745f4a63f92f44b78c4ba3925feaa542.obj",
+      "bytes": 584043,
+      "sha256": "19596dfc408966a1ef362344664739cf9ec9131ce58068232c5c7ae2463302b1"
+    },
+    {
+      "path": "mechanical/supplier-models/76b360a9d4c54384a4e47d7e5af156df.obj",
+      "bytes": 167735,
+      "sha256": "a3a668d5b1ab3b8962838676908b1a52503a1374525738f51d09eef15bbcd39e"
+    },
+    {
+      "path": "mechanical/supplier-models/7a0f6368eaad4f179b3263108385ad41.obj",
+      "bytes": 122865,
+      "sha256": "8bd703a78b1b814208a3cd283b1bc0259f681cb6671ff81f2fd5e5aa4669b4b6"
+    },
+    {
+      "path": "mechanical/supplier-models/7bcf7bc063f24d3f9ffb0fd16c1acbcf.obj",
+      "bytes": 264356,
+      "sha256": "ca6949a428204e1faaef72b2e213bf508dbd3c668ba8902cfe8093579fd2e6b3"
+    },
+    {
+      "path": "mechanical/supplier-models/7facee1f666f40b8a69c3f4540a62a32.obj",
+      "bytes": 120769,
+      "sha256": "e44197deabae33630dafc7f24b5c0cd75bb11a53fdf36a0ef91d94efb24bb880"
+    },
+    {
+      "path": "mechanical/supplier-models/854098f5cce54b6caab82164a7d3deef.obj",
+      "bytes": 698693,
+      "sha256": "ff3daf93e3357c86689560369082cd94ce578e1b3a4ce89eb01f1a41a931917b"
+    },
+    {
+      "path": "mechanical/supplier-models/8e2208379af446bdb2b8a6441e558cfd.obj",
+      "bytes": 7079,
+      "sha256": "3804d9a46c680efa159143169e216095d17012916463c6e605ac3557b19110d6"
+    },
+    {
+      "path": "mechanical/supplier-models/9bcebc23430845fa913d1072ef58ce7f.obj",
+      "bytes": 510552,
+      "sha256": "026a01cdb92f43c9b86de03bff15647f82532b31a7873325b5aaedb8a7c40d4e"
+    },
+    {
+      "path": "mechanical/supplier-models/README.md",
+      "bytes": 1164,
+      "sha256": "da8d3827cc737b0f9e92a60bbd862ea97cce901a944943e4a581898d66c4593c"
+    },
+    {
+      "path": "mechanical/supplier-models/a4b96ad857dc48c08dab3d0efdf20aec.obj",
+      "bytes": 3839532,
+      "sha256": "0aaf09e94ac8622460deff54c72c9eea9f73640ee1ce58b900400257ce7e1f06"
+    },
+    {
+      "path": "mechanical/supplier-models/a7386cbd08f34307a4b0cf66f02f09ca.obj",
+      "bytes": 54292,
+      "sha256": "f6574c98698358ae8a2053f7e5b7b74de7ce54cbbd7c57e9c9d916e75a693310"
+    },
+    {
+      "path": "mechanical/supplier-models/ac9b32e974bc448eab36b1293f859dcb.obj",
+      "bytes": 57506,
+      "sha256": "3af4d2000750b3be8149bdf53d8b14743d96fc20c1c8a963704802ada85759f2"
+    },
+    {
+      "path": "mechanical/supplier-models/b87ab0c5465a48b3a1c9a6dac8d30bc5.obj",
+      "bytes": 57153,
+      "sha256": "a6ecf4d78195d1f061b045e187fdff13726b03dc2475a4f11803b44d86adebc1"
+    },
+    {
+      "path": "mechanical/supplier-models/bd78003bcb1d41e4bbba69dca96032a0.obj",
+      "bytes": 162044,
+      "sha256": "8fa7a72996b3a532203dddd4db60ff87c7ad41c05496cc429be2fc18fa7b277b"
+    },
+    {
+      "path": "mechanical/supplier-models/c6790e9475e1483991d2c64340b24e96.obj",
+      "bytes": 120447,
+      "sha256": "d725fdbb4ab326035448275626e2022faef2bcdf473e3b7654e25f6308d096c0"
+    },
+    {
+      "path": "mechanical/supplier-models/c909123e4a7a4da5a0270979fee6c02c.obj",
+      "bytes": 65395,
+      "sha256": "11669e90fe126856fe54bc9a8a33f7c762d73fb4aa49c260fb3c521f6f001481"
+    },
+    {
+      "path": "mechanical/supplier-models/d1ba1a65d84b4871ac1456490a2ad18b.obj",
+      "bytes": 39502,
+      "sha256": "134892f3fc857f8278a766c62f2c5cc7b9af0f280096ad9748c5a815cd4c4a07"
+    },
+    {
+      "path": "mechanical/supplier-models/f43373e142124ec98babb70d58d97864.obj",
+      "bytes": 38625,
+      "sha256": "8395b2f63fcef305973aac6d74bbd81f355c108a3034abcca52649e3c5510794"
+    },
+    {
+      "path": "mechanical/supplier-models/f4a3249710724deb990f62f343cd4553.obj",
+      "bytes": 98451,
+      "sha256": "9b98ac8ce94b7b8cb64bca363dd638dbc5a3ef9641bd176f62fef17645b69883"
+    },
+    {
+      "path": "mechanical/supplier-models/f69b923474864351bcbfbb345335a481.obj",
+      "bytes": 520032,
+      "sha256": "e49ea7899b4cea897fdbad76872ac3ec8dc69a58abe7f9a685cfb42b321af5ea"
+    },
+    {
+      "path": "mechanical/supplier-models/fc9b9a2dc0bb4458871072ce0a00885d.obj",
+      "bytes": 689978,
+      "sha256": "fd85f1bacb59828fad20b133b72412685e8bb2eef031c113c1de3225eec16b29"
+    },
+    {
+      "path": "scripts/analyze_final_core_dc.py",
+      "bytes": 5443,
+      "sha256": "66f23599fbe44d29f06f99f5ace86f30ddeb8ee2e20d48852478e11746f26787"
+    },
+    {
+      "path": "scripts/audit_final_plane_drills.py",
+      "bytes": 1908,
+      "sha256": "abeee7179632dad705724dacf15b18e0eaa2c7f3ce52feefe3945d93852310cf"
+    },
+    {
+      "path": "scripts/build_ctrl_3v3_final_escape.tsx",
+      "bytes": 811,
+      "sha256": "a0f1ce79a1fac67f709a9ea6372535406a04a7d8131fd504a58dbd59b9435199"
+    },
+    {
+      "path": "scripts/plan_ctrl_3v3_final_escape.py",
+      "bytes": 6089,
+      "sha256": "5f4a4fbe30f667ce4691f4ada9e180b3e36933dedd17b54dbf9bf92bf7b7e229"
+    },
+    {
+      "path": "scripts/plot_final_controller_power.py",
+      "bytes": 4017,
+      "sha256": "13573c50b880bf76a6dd35ed71f9d0fa0f2a2355c5269a533ab8dc7107ca31d0"
+    },
+    {
+      "path": "scripts/saved_local_fanout.ts",
+      "bytes": 1495,
+      "sha256": "be05df5cec70cdb74c74c35681f88f7944b2091be49fd9afca5411c6662cd256"
+    },
+    {
+      "path": "scripts/verify_3v3_repair_cad.mjs",
+      "bytes": 3978,
+      "sha256": "9946de730e08bc784a7ceb44363776b4b3bbf4794eab839c7a5649dbb17faf93"
+    },
+    {
+      "path": "scripts/verify_ctrl_3v3_final_escape.py",
+      "bytes": 4877,
+      "sha256": "0c72ca95a168bf808d336743101a963862f44321d7403d2d0286d2df598a80ae"
+    },
+    {
+      "path": "scripts/verify_final_controller_power.sh",
+      "bytes": 1105,
+      "sha256": "f44638aafeee75812d98287068be74cada627be803feac67344fa76f0016a26f"
+    },
+    {
+      "path": "scripts/verify_final_escape_cad.mjs",
+      "bytes": 3665,
+      "sha256": "ab0085f3bef9f6022b6b47fe7bc03454cafcf90d4629b7faa85e89d869bf8e3a"
+    },
+    {
+      "path": "scripts/verify_oscillator_cluster_cad.mjs",
+      "bytes": 3971,
+      "sha256": "34ccc8cec5ea4dd645197a179a7f2c0b15fd98bbf056fc05a59662c8c724d8a0"
+    },
+    {
+      "path": "studies/ctrl-3v3-final-escape.tsx",
+      "bytes": 1975,
+      "sha256": "5014be1df5205f1558841f342a7673177c6dc548ad107817a178961762c05dbb"
+    }
+  ]
+}

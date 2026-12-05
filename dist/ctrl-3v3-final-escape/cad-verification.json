@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "input_sha256": "9a4724af43489283c022aafa3fea280a342ec087e950a35073fabdd88b1967af",
+  "actual_placed_meshes_loaded": 293,
+  "failed_mesh_loads": 0,
+  "missing_exact_models": [
+    "J30"
+  ],
+  "moved_meshes": [
+    {
+      "name": "C602",
+      "vertices": 845,
+      "transform": "flip_x_z",
+      "max_rigid_transform_error_mm": 2.220446049250313e-16,
+      "z_range_mm": [
+        -1.3000000000000003,
+        -0.7999999999999999
+      ]
+    }
+  ],
+  "other_cad_records_unchanged": true,
+  "bottom_component_cavity_fit_accepted": false,
+  "power_operation_accepted": false,
+  "folded_display_cable_fit_accepted": false,
+  "hardware_accepted": false
+}

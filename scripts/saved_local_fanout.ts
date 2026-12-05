@@ -4,7 +4,7 @@ export function savedLocalFanout(plan:any) {
  return async (input:any)=>{
   const handlers:Record<string,Array<(event:any)=>void>>={complete:[],error:[],progress:[]};
   const traces=plan.paths.map((p:any,i:number)=>{
-   const matches=input.connections.filter((c:any)=>c.pointsToConnect.some((q:any)=>Math.hypot(q.x-p.route[0].x,q.y-p.route[0].y)<1e-6 && (q.layer==='top'||q.layers?.includes('top'))));
+   const matches=input.connections.filter((c:any)=>c.pointsToConnect.some((q:any)=>Math.hypot(q.x-p.route[0].x,q.y-p.route[0].y)<1e-6 && (q.layer===p.route[0].layer||q.layers?.includes(p.route[0].layer))));
    if(!matches.length)throw new Error(`No SRJ connection for ${p.connection}`);
    const allowed=new Set(plan.net_source_trace_ids);
    if(matches.some((c:any)=>!allowed.has(c.source_trace_id)))throw new Error(`Conflicting nets at ${p.connection}`);

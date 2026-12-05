@@ -8,7 +8,7 @@ const rows=read(dir+'/circuit.json'),old=read('dist/ctrl-3v3-local/circuit.json'
 const assets=[...read('evidence/cad-recovery/supplier-load-verification.json').assets,read('evidence/cad-recovery/additional-model.json')],hashes=new Map(assets.map(x=>[x.supplier_url.split('/').at(-1),x.sha256]));
 function resolveStaticAsset(url){let data;
  if(url.endsWith('/SRN3015-bourns.obj')){data=readFileSync('mechanical/SRN3015-bourns.obj');assert.equal(sha(data),read('evidence/cad-recovery/bourns-inductor-model.json').mesh_sha256);}
- else{const u=/[?&]uuid=([a-f0-9]+)/.exec(url)?.[1];assert(u);data=readFileSync('/workspace/task-private/supplier-models/'+u+'.obj');assert.equal(sha(data),hashes.get(u));}
+ else{const u=/[?&]uuid=([a-f0-9]+)/.exec(url)?.[1];assert(u);data=readFileSync('mechanical/supplier-models/'+u+'.obj');assert.equal(sha(data),hashes.get(u));}
  return 'data:text/plain;base64,'+data.toString('base64');
 }
 const identity=j=>new Map(j.filter(x=>x.type==='source_component').map(x=>[x.source_component_id,x.name]));

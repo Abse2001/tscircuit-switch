@@ -1,0 +1,23 @@
+{
+  "status": "PASS_LOCAL_ROUTING_COMPLETION_ONLY",
+  "input_sha256": "9a4724af43489283c022aafa3fea280a342ec087e950a35073fabdd88b1967af",
+  "baseline_sha256": "d896160d22ef0e38329ed1503da8350d251c58efb5864852905da55601c48162",
+  "connected_controller_3v3_ports": 72,
+  "connected_GND_ports": 343,
+  "MCU_and_clock_geometry_unchanged": true,
+  "bottom_capacitor": "C602",
+  "changed_trace_ids": [
+    "saved_phase_null_73_0",
+    "saved_phase_null_73_4",
+    "saved_phase_null_3_12"
+  ],
+  "other_copper_exactly_preserved": true,
+  "source_pin_net_values_unchanged": true,
+  "pcb_traces": 330,
+  "vias": 373,
+  "remaining_port_findings": 655,
+  "actual_CAD_meshes_loaded": 293,
+  "controller_3v3_load_thermal_startup_accepted": false,
+  "bottom_cavity_fit_accepted": false,
+  "hardware_accepted": false
+}

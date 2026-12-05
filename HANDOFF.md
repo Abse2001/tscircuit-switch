@@ -1,3 +1,13 @@
+# Controller supply routing completed — goal ACTIVE
+
+Current development source: `studies/ctrl-3v3-final-escape.tsx`; output: `dist/ctrl-3v3-final-escape/circuit.json`, SHA256 `9a4724af43489283c022aafa3fea280a342ec087e950a35073fabdd88b1967af`. **330 traces / 373 .45/.30 mm full-stack vias / 655 unresolved port findings**. All 72 CTRL_3V3 pads now connect to U62 output; all 343 GND pads stay connected. All 155 selected nets / 827 ports, independent geometry checks and both supplemental drill gates pass.
+
+The MCU and clock geometry are unchanged. C602 moves to the bottom at its existing position/rotation; two short core sections use .15 mm copper, one core via shifts .3/.15 mm, and a local capture-button segment changes layers. Every other conductor, part/pad and all source pin/net relationships remain exact. Width-aware core DC drop is 12.46/17.78 mV at 100 mA, within the allocated 22 mV routing screen. Actual supplier CAD loads stay at 293, with C602's bottom transform verified vertexwise; 37 distinct verified supplier OBJ files are now bundled in the repo for reset-safe CAD loading; exact J30 and folded/full mechanical fit remain open. **Not order-ready.**
+
+See [evidence/COMPLETED-CONTROLLER-SUPPLY.md](evidence/COMPLETED-CONTROLLER-SUPPLY.md) and `scripts/verify_final_controller_power.sh`. Rejected MCU/fanout moves are not in this candidate. Continue with load/thermal/startup and bypass qualification, remaining carrier routing, exact CM4/RK3566 electrical compatibility and display/mechanical checks. Canonical source/build and registry remain verified 1.0.17. No new registry/site publication, order, payment or merge.
+
+---
+
 # Controller supply repair — goal ACTIVE
 
 Current development source: `studies/ctrl-3v3-repair.tsx`; output: `dist/ctrl-3v3-repair/circuit.json`, SHA256 `d896160d22ef0e38329ed1503da8350d251c58efb5864852905da55601c48162`. **328 traces / 371 .45/.30 mm full-stack vias / 661 unresolved port findings**. Six supply pads are repaired; 70/72 physical CTRL_3V3 pads now share U62's output component. **U60 pin22 and C602 pin1 remain disconnected.**
