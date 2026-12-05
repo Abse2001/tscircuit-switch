@@ -1,0 +1,43 @@
+{
+  "status": "ISOLATED_STUDY_NOT_CARRIER_ACCEPTANCE",
+  "native_sha256": "94c80440a1432667de8bd6aba1c38ae7616e41801a79b7c3a128b6d0500ffb5e",
+  "checks_passed": [
+    "native_build_zero_errors",
+    "typecheck",
+    "exact_logical_endpoints_and_default_off",
+    "conditional_current_and_boost_arithmetic",
+    "actual_eight_placed_supplier_mesh_loads_and_triangle_indices",
+    "visual_PCB_and_schematic_review"
+  ],
+  "files": {
+    "dist/panel-backlight/circuit.json": "94c80440a1432667de8bd6aba1c38ae7616e41801a79b7c3a128b6d0500ffb5e",
+    "dist/panel-backlight/pcb.svg": "08856b73f0fb656842c552f0958c90c0e7f174ef6fb71fc60fce24beead7f398",
+    "dist/panel-backlight/schematic.svg": "d2349a923e823c53f35d0c77869fbc0b900160095ef01b162bde10af33ac1159",
+    "evidence/display/backlight-driver/README.md": "1983e8893bb3c8a243498dddb06a138a570149f6be78a57c367ba3673a6f47c8",
+    "evidence/display/backlight-driver/placed-meshes.json": "780f307e181ee042032fca17895d1bd10290df253f4c6e64e557d53a66edbb63",
+    "evidence/display/backlight-driver/review.json": "5091f3c68d360b6f89dee0047cae53355ab8ef9651c2fc7e4cace0a351f0bbc9",
+    "evidence/display/backlight-driver/source.json": "0e4aeb147ca49be5576d2f0b8b1dba9ad301560ef77c36b0a9f352a1eeee0789",
+    "evidence/display/backlight-driver/supplier-geometry.json": "d083bf8c937fe3f020891dbb8eeee6467b0950b50011b60eb7c3cc989bb50e68",
+    "evidence/display/backlight-driver/supplier-imports.json": "3e654b96ddccb6ea9d8c24b66a99f3e4f6120598ac4bfc54828213a1e1fa1c0a",
+    "imports/backlight/C245932.tsx": "3a99ef743464527aa73c73289026317ec1b56377c844ea20d6162dc26badf341",
+    "imports/backlight/C263359.tsx": "9726b79d714d34e06b48e241da21f27a14bca718084107a91ffbe982e5fe4776",
+    "imports/backlight/C344195.tsx": "841f72749e70cf5f571ce776b7cb19c12d0ed182c1103831963c996939538c23",
+    "imports/backlight/C58756.tsx": "f0ebc98a5726b0b6b81dea9c7602bc13c5b7b7907c0d561c209cd6912f7597f2",
+    "imports/backlight/C77096.tsx": "5f21c8d4d14bb0ed096d9f7453436cbe678d2eb14b069f7a95ea0e908c71e19e",
+    "imports/backlight/C83454.tsx": "0a943f1d98a5188ce0052d9c89d7d430840b7648864a482ca1ea64be447fb325",
+    "imports/models/C25741.tsx": "6b8f85748629fe404ba7a5bb0c7457cdc5f15ac7768df43d7f292792ef7343d1",
+    "mechanical/supplier-models/026a4a15ab5c4a92ac0e421d6d013717.obj": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+    "mechanical/supplier-models/229b69761e2c45dba6a83d8866dec72d.obj": "b4a68fd1399fd2ab9e7baf51fd4bb6dd8b2a8be45c2b632e1f2c84723c5d7e45",
+    "mechanical/supplier-models/2d6815f402d44d04bc2f16e0aa372649.obj": "f81f3f4d749187a8666d77f3a5baad1da5cb4aaf7470fab90b973b359b8d7e48",
+    "mechanical/supplier-models/38d40b1b5688411c9194395505ca5302.obj": "665d074d1a67c6b2a5a301ad41023dd82d0f813e79d4c67a50ed7a53a2378836",
+    "mechanical/supplier-models/6bd5cd867e9542ebae21caaf5d2d4c4d.obj": "6fc2f81a61e2fefd1edbcd85a273d04530b3c25f0a35ea9abb254bf5b47f6f94",
+    "mechanical/supplier-models/ac9b32e974bc448eab36b1293f859dcb.obj": "3af4d2000750b3be8149bdf53d8b14743d96fc20c1c8a963704802ada85759f2",
+    "mechanical/supplier-models/c6790e9475e1483991d2c64340b24e96.obj": "d725fdbb4ab326035448275626e2022faef2bcdf473e3b7654e25f6308d096c0",
+    "scripts/build_panel_backlight.tsx": "1003626923413a4d6c7cb1dd790da7e49e00093c8ac46eb716939fb6074a7b58",
+    "scripts/import_backlight_parts.mjs": "6e1fc1ca8e2e399bdf405d858eeca9af99e0f05b44b48fdf6b2025e14b960402",
+    "scripts/recover_auxiliary_supplier_models.py": "4b434bba29b731213cc82a9962a21c1dd0070315c2f3fdb4626464227cc2a7bd",
+    "scripts/verify_panel_backlight.py": "3bfa388b6224aa826f86d593c23787e20a33c2b6f9ab20b51a4e15bf2e6c8f6c",
+    "scripts/verify_panel_backlight_cad.mjs": "bd1cacd073ca305e40ee03f6949427f67f6a33aba7e2407f57eb88575209e5d0",
+    "studies/panel-backlight.tsx": "bcd7f21e60fbb658f8d23a6713a043eceb7b677d3895fd80cdb22fe8f8095378"
+  }
+}

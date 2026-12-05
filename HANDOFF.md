@@ -1,3 +1,15 @@
+# Concrete panel backlight study — goal ACTIVE
+
+Accepted carrier remains 610d0f1, 498tracks/522vias/376findings, native e77e41647b79cbe31c50716bfba84aad48ca7a3ec3538bb9aa1fb19a025fed19. Local e9434e2 connector audit and 602923c power/runtime screen remain held for the next substantial push. Restart completed and clean files verified intact. No carrier or upstream module changes.
+
+New editable `studies/panel-backlight.tsx`, native `dist/panel-backlight/circuit.json`, SHA25694c80440a1432667de8bd6aba1c38ae7616e41801a79b7c3a128b6d0500ffb5e. Eight actual supplier parts, default-off isolated TPS61165DBVR/C58756 review fixture, 0tracks/0vias/0nativeerrors. Protected5V input boundary only, no rawPD/battery/MCU connection. Actual 1.5ohm sense R1960/C245932 gives133.33mAnominal; LED_K returns via resistor, not directGND. 22uH C83454,60V SS16-PEC C263359,4.7uF50V C77096 input/output,220nF C344195 COMP,100k CTRLpulldown. See [backlight-driver/README.md](evidence/display/backlight-driver/README.md) for exact topology, reproduction and gates.
+
+Native build/typecheck/exact endpoint verification passed. PCB/schematic SVGs rendered and visually inspected. 24 conditional sense corners126.84-140.18mA/max28.60mW; feedback-bias maximum/selfheating/thermalderating unqualified.64 conditional boost corners peak<=0.520A versus0.96A specified switchlimit minimum; efficiency/effectiveL assumptions unverified, not stability/startup qualification. 8placedmeshes/7distinctactualsuppliermodels load with finite vertices/validtriangleindices, zero failures. Six existing geometries reused, one actual sense-resistor mesh recovered. First recovery rejected gzip asUTF8; genericnew-responsegzipdecode fixed it and actualplacedload passed. Existing mesh files unchanged; private rawsuppliercache stays outsidegit. Carrier modelcount295 unchanged, exactJ30/U62stillmissing.
+
+TPS61165 primarySLVS790E downloaded/hashreceipted. CTRLlow stops switching but leaves input-L-diode-LED DCpath; no outputisolation. SWopenLEDtrip37-39V protectsdriver, not provenpanel/ribbonfaultsafe. Panel9VminVF at180mA doesnotprove darkshutdown atleakage. Need upstreamfaultisolation/panelvoltagebounds, actualcapacitorbias/inductorbias/diode/resistorderating, loopstability/EMI/currentreturn/PWMsequencing and tightpowerlayout beforeintegration. NoSPICEsimulation;ngspiceunavailable. Not accepted or order-ready. Continue qualification and nextcarrierrouteclusters, nothing neededfromuser. No order/payment/merge/site/registrypublication;holdfornextsubstantialpush.
+
+---
+
 # Whole-carrier power and energy screen — goal ACTIVE
 
 Accepted carrier remains 610d0f1: 498 tracks / 522 vias / 376 findings, native e77e41647b79cbe31c50716bfba84aad48ca7a3ec3538bb9aa1fb19a025fed19. Local connector checkpoint e9434e2 remains held for the next substantial push. Workspace restart completed; files and clean checkpoint were verified intact. No carrier/module/source/enable/CAD changes in this arithmetic review.
