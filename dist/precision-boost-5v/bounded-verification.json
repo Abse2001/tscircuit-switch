@@ -1,0 +1,27 @@
+{
+  "status": "PASS_SOURCE_PLACEMENT_AND_MODEL_SCREEN_ONLY_NOT_PROTECTION_ACCEPTANCE",
+  "input_sha256": "25c3ef07d0bdedfb8a1234ebb35f42bf2eb930edcf60718352a67946de1c9a00",
+  "changed_BOM_only": [
+    "R1940",
+    "R1941",
+    "R1942"
+  ],
+  "old_boost_parts_pads_pin_nets_board_and_copper_preserved_except_divider_BOM": true,
+  "nominal_output_V": 4.9938,
+  "conditional_static_output_V": [
+    4.874806631265271,
+    5.11358739151082
+  ],
+  "assumed3A_total_path_ohm": 0.015,
+  "module_low_with25mV_ripple50mV_droop_V": 4.754806631265271,
+  "assumed5_2V_OV_monitor_fractional_error": 0.007,
+  "normal_peak_including_allocated_ripple_and_overshoot_V": 5.16358739151082,
+  "earliest_OV_trip_V": 5.1636,
+  "latest_OV_trip_V": 5.2364,
+  "earliest_trip_minus_normal_peak_V": 1.2608489179832816e-05,
+  "remaining_fault_rise_after_latest_trip_to5_25V_V": 0.013600000000000279,
+  "decision": "REJECT_AS_ROBUST_PROTECTION_SOLUTION: about13uV nuisance margin is overwhelmed by unbounded drift, aging, bias, response and model uncertainty; improve regulation/divider or validated dynamic/path budget. No monitor/switch installed.",
+  "nominal_threshold_choice_accepted": false,
+  "all_temperature_aging_bias_bounds_accepted": false,
+  "hardware_accepted": false
+}

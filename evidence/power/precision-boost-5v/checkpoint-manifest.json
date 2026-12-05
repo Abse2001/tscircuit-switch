@@ -1,0 +1,152 @@
+{
+  "status": "CHECKED_UNROUTED_ALTERNATIVE_NOT_ACCEPTED_FOR_PROTECTION",
+  "parent_commit": "3c4eb28d6149289088b72b24ebaf99334c8ccdaf",
+  "full_script": "scripts/verify_precision_boost.sh",
+  "complete_script_passed": true,
+  "baseline_electrical_analysis_default_output_unchanged": true,
+  "native_alternative_sha256": "25c3ef07d0bdedfb8a1234ebb35f42bf2eb930edcf60718352a67946de1c9a00",
+  "carrier_native_sha256": "3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0",
+  "actual_alternative_meshes": 21,
+  "missing_exact_alternative_models": [
+    "U194",
+    "R1940"
+  ],
+  "hardware_accepted": false,
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 31372,
+      "sha256": "d846ffe5d5e1a3659d13a1e2b0bdded30dfedbe96657a8dcc8054d32946de38a"
+    },
+    {
+      "path": "dist/precision-boost-5v/bounded-verification.json",
+      "bytes": 1255,
+      "sha256": "b0679b26c0acbc9191083448e018beadb0ed003115e2dae32f14eae4edb812f3"
+    },
+    {
+      "path": "dist/precision-boost-5v/independent-placement.json",
+      "bytes": 151,
+      "sha256": "f6e4f1056b4b6c85fb3aa4b9e643a602808e8bd5589384f8997d6c0636b5d010"
+    },
+    {
+      "path": "dist/precision-boost-5v/pcb.circuit.json",
+      "bytes": 262496,
+      "sha256": "25c3ef07d0bdedfb8a1234ebb35f42bf2eb930edcf60718352a67946de1c9a00"
+    },
+    {
+      "path": "dist/precision-boost-5v/pcb.png",
+      "bytes": 55354,
+      "sha256": "5f34d67473bc9d035b8b9917b63ff756c8a0b0f9e8749e4f6e06eb4ce02e14dc"
+    },
+    {
+      "path": "dist/precision-boost-5v/pcb.svg",
+      "bytes": 126055,
+      "sha256": "5fe89eb1c6d9c71f43b203c8b518176cb2e4d4f36538a50da8b782c117291b96"
+    },
+    {
+      "path": "dist/precision-boost-5v/provenance.json",
+      "bytes": 177,
+      "sha256": "9e0511194427519c0249d80f0148a73a364f3e998f16aa3b62c7935af6de0114"
+    },
+    {
+      "path": "dist/precision-boost-5v/schematic.circuit.json",
+      "bytes": 145279,
+      "sha256": "8fd077bbbcbdf4e3c03bbc676a58bb7758748395accd8718db15369cc8f1a461"
+    },
+    {
+      "path": "dist/precision-boost-5v/schematic.png",
+      "bytes": 120752,
+      "sha256": "b8ff1151a35ce6d0d9793be77d8cc7ad4c0a9a59c988a120a5c1ca089c4e4e7a"
+    },
+    {
+      "path": "dist/precision-boost-5v/schematic.svg",
+      "bytes": 194035,
+      "sha256": "26a53f539a335f4d0cebd05f33224902b1e12d34296adf79e54e2c11f34a39e0"
+    },
+    {
+      "path": "evidence/PRECISION-BOOST-DIVIDER.md",
+      "bytes": 4831,
+      "sha256": "476667f4abf871b2cfd4ed418a470f44f8f26216efbdfedfcd6be534f122eb6a"
+    },
+    {
+      "path": "evidence/power/precision-boost-5v/divider-assumptions.json",
+      "bytes": 77,
+      "sha256": "403f739ebaa16e9c06f4ba2f84e9021a3377de13331e804a4348033a560980de"
+    },
+    {
+      "path": "evidence/power/precision-boost-5v/electrical-screen.json",
+      "bytes": 17078,
+      "sha256": "9a55407522a56101fcccdf55da4808f6657267e28d9758827f9a3ab375e8fced"
+    },
+    {
+      "path": "evidence/power/precision-boost-5v/missing-68k-library.json",
+      "bytes": 536,
+      "sha256": "42354a087a0888c48d49876613471fc6bb57a510dad512175e4d540c131ee44b"
+    },
+    {
+      "path": "evidence/power/precision-boost-5v/placed-meshes.json",
+      "bytes": 6701,
+      "sha256": "cb20b7927dae92cf82835f1ee2491fff3e260a8d77ea6797baaf8804cd2a0079"
+    },
+    {
+      "path": "evidence/power/precision-boost-5v/supplier-geometry.json",
+      "bytes": 5871,
+      "sha256": "46bbb33e49e20e136d779fbe2c343680694581f56080fa0902f7dd8dc46ebb8a"
+    },
+    {
+      "path": "evidence/power/precision-boost-5v/supplier-imports.json",
+      "bytes": 477,
+      "sha256": "53fb7c000593b91c9dedb021f6f57e9fe9bf12c9aa7be51d95bd59e3be2a9839"
+    },
+    {
+      "path": "imports/RT0603BRB0710KL.tsx",
+      "bytes": 2064,
+      "sha256": "46e9b2bda6a3ad029e369651f9a3f7131350ce1a687c598407a0577afa8a0291"
+    },
+    {
+      "path": "imports/RT0603BRD075K23L.tsx",
+      "bytes": 2068,
+      "sha256": "ddcc3e0894cab472f0feeb7861e286fc525dad8361067fb3c0e1fa56ac4abfb0"
+    },
+    {
+      "path": "scripts/analyze_boost_5v.py",
+      "bytes": 8590,
+      "sha256": "542bd77c078fc1af1368abfec6e836fddd7b3778f2e9cc4028c82adf5fdf8e61"
+    },
+    {
+      "path": "scripts/build_precision_boost_5v.tsx",
+      "bytes": 1610,
+      "sha256": "5ce9ed86e5ace6516096259ae26f5fd61f982ddeb938100a0dc0f41aac13028f"
+    },
+    {
+      "path": "scripts/check_precision_boost_placement.mjs",
+      "bytes": 676,
+      "sha256": "4970bdf831adcfd9658668e58e06642f398fde46c0bff9cc2ed1ef0eb8303a72"
+    },
+    {
+      "path": "scripts/import_precision_boost_parts.mjs",
+      "bytes": 1127,
+      "sha256": "9be32e02197eeef85571b56051a9ea0bfe522a9b19a331e0abe530ae19cc69cd"
+    },
+    {
+      "path": "scripts/verify_precision_boost.py",
+      "bytes": 3425,
+      "sha256": "e241fec157cde13b5711dbfbdcdad5c419f355d13ef0154bfb8590f5fad836c5"
+    },
+    {
+      "path": "scripts/verify_precision_boost.sh",
+      "bytes": 773,
+      "sha256": "e4975296b4b53b731069e0e888f678827ded94c313c0043e2ca9241f662042ef"
+    },
+    {
+      "path": "scripts/verify_precision_boost_cad.mjs",
+      "bytes": 2312,
+      "sha256": "f07fdb0a342ccc5906d560806b6f585056346025da8e950eb9fd0be374f3cc4e"
+    },
+    {
+      "path": "studies/precision-boost-5v.tsx",
+      "bytes": 1211,
+      "sha256": "047562130b883c40fd53645db2946e0d4f2c865b4ae8b1016b26d60ffa43745c"
+    }
+  ]
+}

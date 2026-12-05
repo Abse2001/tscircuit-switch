@@ -1,3 +1,15 @@
+# Tighter divider built and rejected as robust protection — goal ACTIVE
+
+Carrier unchanged: **359 tracks / 397 vias / 605 unresolved findings**, native `3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0`. Original boost unchanged at `5f2df88abafd0412f7d42c06a83d6bf5a406e7264f592e2bdaf247414d10dadf`. New `studies/precision-boost-5v.tsx` is isolated/default-off/unrouted: three divider BOM changes only, nominal 4.9938 V. Actual supplier imports for 5.23 kΩ / 10 kΩ; 68 kΩ C860482 has no importable library entry, so same-family footprint reused pending review and its old different-part CAD removed. 21 actual alternative meshes load, missing U194/R1940; carrier CAD and existing bundle unchanged.
+
+Conditional static output 4.874807–5.113587 V; 512 averaged CCM corners pass (minimum 63.89°). **Reject as robust protection solution**: hypothetical 5.2 V±0.7% OV threshold leaves only 12.61 µV nuisance margin under inherited ripple/overshoot; 15 mΩ / 3 A low-end voltage has just 4.807 mV margin. Aging/bias/dynamics/fault timing not qualified. No threshold or switch selected. See [evidence/PRECISION-BOOST-DIVIDER.md](evidence/PRECISION-BOOST-DIVIDER.md), exact-source/native/CAD receipts, and `scripts/verify_precision_boost.sh`. Native sources, pads, pins/nets and fabrication constraints are preserved except the specified BOM.
+
+Next: screen tighter converter/reference regulation or qualified precision/tracking divider plus defensible dynamic/path allocations; TPS61088-Q1 is only a possible separate candidate, not installed or pin-compatible. Controller USB pair routing remains pending a lane/return-path plan. Continue independent routing/CAD/mechanics. **Not order-ready**. No registry/site release, order, payment or merge.
+
+The full alternative verification script passed, including the original boost regression. Native alternative SHA256: `25c3ef07d0bdedfb8a1234ebb35f42bf2eb930edcf60718352a67946de1c9a00`.
+
+---
+
 # Output protection feasibility checked — goal ACTIVE
 
 Carrier routing and boost source are unchanged from `c8db774`: **359 tracks / 397 vias / 605 unresolved findings**; boost stays isolated/default-off. New executable `scripts/analyze_boost_protection_window.py` proves a conflict under the inherited conditional voltage/dynamic allocations: retained normal peak 5.242713 V leaves <±0.06945% total OV threshold error with zero fault-rise reserve. With a ±0.7% monitor and 15 mΩ path at 3 A, even continuous divider retuning requires nominal ≥5.007696 V and ≤4.988144 V simultaneously; no solution. Optimistic maximum path is 8.668 mΩ before fault-rise reserve and monitor-divider error.
