@@ -1,0 +1,42 @@
+{
+  "status": "PLANNED_POSES_REQUIRE_NATIVE_ROUTE_CAD_AND_RETURN_CHECKS",
+  "baseline_sha256": "2e0fb978371ec4b5036c7ad42bed61c22e3eb9df1b1bcb3a8dc2cb2da6dd2374",
+  "parts": [
+    {
+      "name": "R600",
+      "xy": [
+        1.0,
+        -12.8
+      ],
+      "rotation": 90,
+      "score": 1.400473912982672
+    },
+    {
+      "name": "R601",
+      "xy": [
+        -0.9,
+        -12.700000000000001
+      ],
+      "rotation": 90,
+      "score": 2.3853103317273012
+    },
+    {
+      "name": "C607",
+      "xy": [
+        0.9,
+        -10.8
+      ],
+      "rotation": 90,
+      "score": 3.3682124554049415
+    }
+  ],
+  "replaced_trace_candidates": [
+    "saved_phase_null_11_4",
+    "saved_phase_null_12_6",
+    "saved_phase_null_73_2",
+    "placed_ctrl_3v3_0",
+    "saved_phase_null_26_1",
+    "saved_phase_null_4_15"
+  ],
+  "hardware_accepted": false
+}

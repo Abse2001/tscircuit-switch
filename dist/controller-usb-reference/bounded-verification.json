@@ -1,0 +1,23 @@
+{
+  "status": "PASS_BOUNDED_LOCAL_GND_REFERENCE_AND_POWER_CONTACT_REPAIR",
+  "input_sha256": "7d25b1ebf70f165b0aaaa5502bc8563d55743e75a61ec3d91839f93959164a0d",
+  "baseline_sha256": "720d513fff82973ac2642fb017d951e0e445da754b4f558d1b0a04f51b6d0740",
+  "all_original_parts_pads_positions_pinout_CAD_tracks_and_vias_exact": true,
+  "added_ground_stitching_vias": 5,
+  "new_source_layer_ports_only_on_five_GND_vias": 20,
+  "added_CTRL3V3_inner_layer_bridges": 8,
+  "intentional_plane_change": "Four overlapping CTRL3V3 regions around an inner2GND patch; five plated GND stitches",
+  "tracks": 455,
+  "vias": 465,
+  "remaining_findings": 461,
+  "selected_nets": 172,
+  "selected_ports_connected": 931,
+  "GND_ports_connected": 346,
+  "CTRL3V3_ports_connected": 72,
+  "actual_supplier_meshes_loaded": 295,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "USB_SI_PDN_return_inductance_and_hardware_accepted": false
+}

@@ -1,0 +1,172 @@
+{
+  "status": "GEOMETRIC_FEEDS_FOUND_REQUIRE_NATIVE_REPLAY",
+  "input_sha256": "35df561f84ca6946de4294f7f3f184ba44b4861949559dc753ac5722d1ce754e",
+  "trials": [
+    {
+      "pose": {
+        "name": "C607",
+        "xy": [
+          -2.1,
+          -12.700000000000001
+        ],
+        "rotation": 90,
+        "score": 3.066956691044887
+      },
+      "status": "NO_COMPLETE_FEEDS",
+      "reason": "No local feed GND"
+    },
+    {
+      "pose": {
+        "name": "C607",
+        "xy": [
+          -2.2,
+          -12.700000000000001
+        ],
+        "rotation": 90,
+        "score": 3.155346723380016
+      },
+      "status": "NO_COMPLETE_FEEDS",
+      "reason": "No local feed GND"
+    },
+    {
+      "pose": {
+        "name": "C607",
+        "xy": [
+          -2.3000000000000003,
+          -12.700000000000001
+        ],
+        "rotation": 90,
+        "score": 3.244410970383531
+      },
+      "status": "NO_COMPLETE_FEEDS",
+      "reason": "No local feed GND"
+    },
+    {
+      "pose": {
+        "name": "C607",
+        "xy": [
+          -2.4000000000000004,
+          -12.700000000000001
+        ],
+        "rotation": 90,
+        "score": 3.334095401266287
+      },
+      "status": "NO_COMPLETE_FEEDS",
+      "reason": "No local feed GND"
+    },
+    {
+      "pose": {
+        "name": "C607",
+        "xy": [
+          0.9,
+          -10.8
+        ],
+        "rotation": 90,
+        "score": 3.3682124554049415
+      },
+      "status": "BOTH_LOCAL_FEEDS_FOUND"
+    }
+  ],
+  "candidate": {
+    "pose": {
+      "name": "C607",
+      "xy": [
+        0.9,
+        -10.8
+      ],
+      "rotation": 90,
+      "score": 3.3682124554049415
+    },
+    "paths": [
+      {
+        "net": "GND",
+        "pin": 2,
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 0.9000000000000001,
+            "y": -10.379884,
+            "width": 0.2,
+            "layer": "top"
+          },
+          {
+            "route_type": "wire",
+            "x": 1.4,
+            "y": -10.379884,
+            "width": 0.2,
+            "layer": "top"
+          },
+          {
+            "route_type": "via",
+            "x": 1.4,
+            "y": -10.379884,
+            "from_layer": "top",
+            "to_layer": "inner1",
+            "via_diameter": 0.45,
+            "via_hole_diameter": 0.3
+          },
+          {
+            "route_type": "wire",
+            "x": 1.4,
+            "y": -10.379884,
+            "width": 0.2,
+            "layer": "inner1"
+          },
+          {
+            "route_type": "wire",
+            "x": 1.4,
+            "y": -10.379884,
+            "width": 0.2,
+            "layer": "inner1"
+          }
+        ],
+        "width_mm": 0.2
+      },
+      {
+        "net": "CTRL_3V3",
+        "pin": 1,
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 0.9000000000000001,
+            "y": -11.220116,
+            "width": 0.25,
+            "layer": "top"
+          },
+          {
+            "route_type": "wire",
+            "x": 1.4,
+            "y": -11.020116,
+            "width": 0.25,
+            "layer": "top"
+          },
+          {
+            "route_type": "via",
+            "x": 1.4,
+            "y": -11.020116,
+            "from_layer": "top",
+            "to_layer": "inner2",
+            "via_diameter": 0.45,
+            "via_hole_diameter": 0.3
+          },
+          {
+            "route_type": "wire",
+            "x": 1.4,
+            "y": -11.020116,
+            "width": 0.25,
+            "layer": "inner2"
+          },
+          {
+            "route_type": "wire",
+            "x": 1.4,
+            "y": -11.020116,
+            "width": 0.25,
+            "layer": "inner2"
+          }
+        ],
+        "width_mm": 0.25
+      }
+    ]
+  },
+  "hardware_accepted": false
+}

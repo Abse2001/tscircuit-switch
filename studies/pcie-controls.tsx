@@ -7,7 +7,7 @@ export default()=>{
  const base=Board();const children=Children.toArray(base.props.children);
  const additions:Record<string,string[]>={};
  for(const child of children){if(!isValidElement(child))continue;const element=child as React.ReactElement<any>;if(element.type!=='net')continue;const target=rename[element.props.name];if(target)additions[target]=element.props.connectsTo;}
- const mapped=children.flatMap(child=>{
+ const mapped=children.flatMap<React.ReactNode>(child=>{
   if(!isValidElement(child))return [child];
   const element=child as React.ReactElement<any>;
   if(element.type==='net'){

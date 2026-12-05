@@ -1,0 +1,40 @@
+{
+  "status": "PLANNED_LOCAL_REFERENCE_REQUIRES_NATIVE_POWER_GROUND_AND_SI_CHECKS",
+  "baseline_sha256": "720d513fff82973ac2642fb017d951e0e445da754b4f558d1b0a04f51b6d0740",
+  "ground_patch_bounds_mm": [
+    -1.0,
+    -15.75,
+    12.15,
+    -9.65
+  ],
+  "power_gap_mm": 0.2,
+  "old_power_bounds_mm": [
+    -112.4,
+    -40,
+    112.4,
+    43
+  ],
+  "GND_stitch_targets_mm": [
+    [
+      -0.4,
+      -12.7
+    ],
+    [
+      4.7,
+      -11.4
+    ],
+    [
+      6.15,
+      -10.45
+    ],
+    [
+      8.7,
+      -13.35
+    ],
+    [
+      8.7,
+      -14.95
+    ]
+  ],
+  "hardware_accepted": false
+}

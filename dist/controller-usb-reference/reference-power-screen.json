@@ -1,0 +1,272 @@
+{
+  "status": "CONDITIONAL_WIRE_SCREEN_ONLY",
+  "input_sha256": "7d25b1ebf70f165b0aaaa5502bc8563d55743e75a61ec3d91839f93959164a0d",
+  "power_paths": [
+    {
+      "source_existing_via": "pcb_via_319",
+      "source_parent_trace": "local_ctrl_3v3_7",
+      "length_mm": 3.8672988531606665,
+      "width_mm": 0.25,
+      "layer": "inner2",
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_etch_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohm": 0.017545324270655235,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.0017545324270655236
+        },
+        {
+          "name": "thin_hot",
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_etch_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohm": 0.030327410851904935,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.003032741085190494
+        }
+      ]
+    },
+    {
+      "source_existing_via": "pcb_via_320",
+      "source_parent_trace": "local_ctrl_3v3_9",
+      "length_mm": 1.2332560237436498,
+      "width_mm": 0.25,
+      "layer": "inner2",
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_etch_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohm": 0.005595087855089612,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.0005595087855089613
+        },
+        {
+          "name": "thin_hot",
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_etch_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohm": 0.009671210717809622,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.0009671210717809623
+        }
+      ]
+    },
+    {
+      "source_existing_via": "pcb_via_325",
+      "source_parent_trace": "local_ctrl_3v3_15",
+      "length_mm": 5.582815591732633,
+      "width_mm": 0.25,
+      "layer": "inner2",
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_etch_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohm": 0.025328352842492262,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.0025328352842492264
+        },
+        {
+          "name": "thin_hot",
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_etch_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohm": 0.043780516735219654,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.004378051673521966
+        }
+      ]
+    },
+    {
+      "source_existing_via": "pcb_via_332",
+      "source_parent_trace": "local_ctrl_3v3_22",
+      "length_mm": 3.257824275801258,
+      "width_mm": 0.25,
+      "layer": "inner2",
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_etch_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohm": 0.014780234346003602,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.0014780234346003602
+        },
+        {
+          "name": "thin_hot",
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_etch_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohm": 0.025547902824935808,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.002554790282493581
+        }
+      ]
+    },
+    {
+      "source_existing_via": "pcb_via_371",
+      "source_parent_trace": "placed_ctrl_3v3_0",
+      "length_mm": 2.3201160000000005,
+      "width_mm": 0.25,
+      "layer": "inner2",
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_etch_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohm": 0.01052599995789474,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.001052599995789474
+        },
+        {
+          "name": "thin_hot",
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_etch_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohm": 0.018194381615626087,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.0018194381615626088
+        }
+      ]
+    },
+    {
+      "source_existing_via": "pcb_via_372",
+      "source_parent_trace": "placed_ctrl_3v3_1",
+      "length_mm": 5.238128435362504,
+      "width_mm": 0.25,
+      "layer": "inner2",
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_etch_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohm": 0.023764561638328834,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.0023764561638328838
+        },
+        {
+          "name": "thin_hot",
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_etch_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohm": 0.04107747530927237,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.004107747530927237
+        }
+      ]
+    },
+    {
+      "source_existing_via": "pcb_via_373",
+      "source_parent_trace": "placed_ctrl_3v3_2",
+      "length_mm": 8.676208006460183,
+      "width_mm": 0.25,
+      "layer": "inner2",
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_etch_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohm": 0.03936258579772988,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.003936258579772988
+        },
+        {
+          "name": "thin_hot",
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_etch_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohm": 0.06803894264169852,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.006803894264169852
+        }
+      ]
+    },
+    {
+      "source_existing_via": "pcb_via_374",
+      "source_parent_trace": "placed_ctrl_3v3_3",
+      "length_mm": 7.961265459436593,
+      "width_mm": 0.25,
+      "layer": "inner2",
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_etch_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohm": 0.03611900434754917,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.0036119004347549173
+        },
+        {
+          "name": "thin_hot",
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_etch_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohm": 0.062432353344527645,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.006243235334452765
+        }
+      ]
+    }
+  ],
+  "ground_stitches": [
+    {
+      "pcb_via_id": "pcb_via_17",
+      "xy": [
+        0.8,
+        -11.700000000000001
+      ],
+      "connected_to_main_ground_component": true
+    },
+    {
+      "pcb_via_id": "pcb_via_18",
+      "xy": [
+        4.3500000000000005,
+        -9.950000000000001
+      ],
+      "connected_to_main_ground_component": true
+    },
+    {
+      "pcb_via_id": "pcb_via_19",
+      "xy": [
+        6.3500000000000005,
+        -10.0
+      ],
+      "connected_to_main_ground_component": true
+    },
+    {
+      "pcb_via_id": "pcb_via_20",
+      "xy": [
+        8.5,
+        -12.75
+      ],
+      "connected_to_main_ground_component": true
+    },
+    {
+      "pcb_via_id": "pcb_via_21",
+      "xy": [
+        7.45,
+        -14.450000000000001
+      ],
+      "connected_to_main_ground_component": true
+    }
+  ],
+  "all_five_new_stitches_physically_in_main_GND": true,
+  "limits": [
+    "100mA is an arbitrary comparison, not a qualified per-branch or total rail load",
+    "Plane/contact/barrel/source/parallel-path impedance and dynamic decoupling are excluded",
+    "Changed power-plane outline and eight bridges need full PDN, stability and thermal qualification",
+    "Inner2ground under bottom USB and nearby vias alone do not establish90ohm differential impedance or return inductance"
+  ],
+  "hardware_accepted": false
+}

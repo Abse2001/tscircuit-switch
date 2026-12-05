@@ -1,0 +1,118 @@
+{
+  "status": "REJECTED_INCOMPLETE_NO_COPPER_APPLIED",
+  "input_sha256": "340510ac3b075b6f8673f2a52d4dc59dc3e059851898b3ab3b796377a8cb155f",
+  "baseline_sha256": "2e0fb978371ec4b5036c7ad42bed61c22e3eb9df1b1bcb3a8dc2cb2da6dd2374",
+  "trials": [
+    {
+      "order": "N",
+      "paths": [
+        {
+          "net": "CTRL_QSPI_SD3",
+          "replaces_trace": "saved_phase_null_26_1",
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -0.599948,
+              "y": -14.574937,
+              "width": 0.1,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -0.35,
+              "y": -15.525,
+              "width": 0.1,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": -0.35,
+              "y": -15.525,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": -0.35,
+              "y": -15.525,
+              "width": 0.1,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -0.6,
+              "y": -15.4,
+              "width": 0.1,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.2,
+              "y": -11.4,
+              "width": 0.1,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -4.1,
+              "y": -10.2,
+              "width": 0.1,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -4.9,
+              "y": -9.6,
+              "width": 0.1,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -5.0,
+              "y": -9.6,
+              "width": 0.1,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -5.3,
+              "y": -9.65,
+              "width": 0.1,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "via",
+              "x": -5.3,
+              "y": -9.65,
+              "from_layer": "bottom",
+              "to_layer": "top",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": -5.3,
+              "y": -9.65,
+              "width": 0.1,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -4.567184,
+              "y": -8.8,
+              "width": 0.1,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.1,
+          "inward_north_pad_row_escape": true
+        }
+      ],
+      "failure": "No bounded route CTRL_CORE_1V1: 152 nodes, 0.0s"
+    }
+  ],
+  "paths": [],
+  "hardware_accepted": false
+}

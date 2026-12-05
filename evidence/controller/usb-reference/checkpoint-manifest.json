@@ -1,0 +1,458 @@
+{
+  "checkpoint_status": "HASHED_CHECKED_LOCAL_REFERENCE_AND_REJECTED_PLACEMENT_RESEARCH",
+  "parent_commit": "ba9432e11f1465dcacf625f4bbb1169b860c2081",
+  "verification_script": "scripts/verify_controller_usb_reference.sh",
+  "complete_script_passed": true,
+  "planner_reproduces_identical_semantic_paths_and_provenance": true,
+  "status": "PASS_BOUNDED_LOCAL_GND_REFERENCE_AND_POWER_CONTACT_REPAIR",
+  "input_sha256": "7d25b1ebf70f165b0aaaa5502bc8563d55743e75a61ec3d91839f93959164a0d",
+  "baseline_sha256": "720d513fff82973ac2642fb017d951e0e445da754b4f558d1b0a04f51b6d0740",
+  "all_original_parts_pads_positions_pinout_CAD_tracks_and_vias_exact": true,
+  "added_ground_stitching_vias": 5,
+  "new_source_layer_ports_only_on_five_GND_vias": 20,
+  "added_CTRL3V3_inner_layer_bridges": 8,
+  "intentional_plane_change": "Four overlapping CTRL3V3 regions around an inner2GND patch; five plated GND stitches",
+  "tracks": 455,
+  "vias": 465,
+  "remaining_findings": 461,
+  "selected_nets": 172,
+  "selected_ports_connected": 931,
+  "GND_ports_connected": 346,
+  "CTRL3V3_ports_connected": 72,
+  "actual_supplier_meshes_loaded": 295,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "USB_SI_PDN_return_inductance_and_hardware_accepted": false,
+  "experimental_placement_promoted": false,
+  "order_ready": false,
+  "hardware_accepted": false,
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 56030,
+      "sha256": "eebc36df02c1cac803bd609cdbd82e3896bdec34567e8d433cedbb4070a77e05"
+    },
+    {
+      "path": "dist/controller-usb-joint/reference-audit.json",
+      "bytes": 14835,
+      "sha256": "519301329f0da3761b17bbe2653d6509401656544c43785749fd5bf329db0399"
+    },
+    {
+      "path": "dist/controller-usb-placement/cad-verification.json",
+      "bytes": 1195,
+      "sha256": "60d5409543b0321be76b98209e9e51fa931ee8313e1d11aa7ef25d1dd2ee2857"
+    },
+    {
+      "path": "dist/controller-usb-placement/ground-islands.json",
+      "bytes": 101891,
+      "sha256": "8f1b9080fbde0320cea33c3d972575062081598b42eea95abe08a70742d7579e"
+    },
+    {
+      "path": "dist/controller-usb-placement/placement-stage-proof.json",
+      "bytes": 760,
+      "sha256": "86a20e718f03b8e62d119fa9f02ad4dab731b804520460e7b2bf7bd93a134db7"
+    },
+    {
+      "path": "dist/controller-usb-reference/CTRL_ADC_RIGHT_X-islands.json",
+      "bytes": 1437,
+      "sha256": "09ee1ad783fb9ee8b64f90681b807ae73c3bf351555661cc8f257f857864628f"
+    },
+    {
+      "path": "dist/controller-usb-reference/CTRL_CORE_1V1-islands.json",
+      "bytes": 2090,
+      "sha256": "885eb5b2780308f55eb19ee6838ce0ab858ee1bf1c74559b24b0eb9a9e328963"
+    },
+    {
+      "path": "dist/controller-usb-reference/CTRL_HAPTIC_ENABLE-islands.json",
+      "bytes": 1635,
+      "sha256": "8a80d6dae7ec1b69eb16b905caf47e9fbf8f8eeb74a66b9572d63c7e00d846ff"
+    },
+    {
+      "path": "dist/controller-usb-reference/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "7eab0853c3d7f4293e1a6f3eca0e426965e21377839d4f8c5f756d4839dfcad4"
+    },
+    {
+      "path": "dist/controller-usb-reference/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "38e652c4831074e16f6ea9e415a94ae36f1dd0a416b3645d86a4f7048e41ccbb"
+    },
+    {
+      "path": "dist/controller-usb-reference/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "61fd422b07a1d6f6df91cc6ed6d27ec2231e39bec6e42cee1630ec83bd38f187"
+    },
+    {
+      "path": "dist/controller-usb-reference/HUB_3V3-islands.json",
+      "bytes": 7313,
+      "sha256": "0bef0d40171a32e6ad2276b33d0808a062d2165c9745830f8e757d8a85972fce"
+    },
+    {
+      "path": "dist/controller-usb-reference/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "9222e808f608615dcce74182cee58f5ace5e2dc58fb0bdd865e94403e73c53e9"
+    },
+    {
+      "path": "dist/controller-usb-reference/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "3fbc4d9d20d26727244d018f6faad9979a0f586d27d2c5a4125f39e5036de352"
+    },
+    {
+      "path": "dist/controller-usb-reference/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "992ab2e94ab0d62a89ab10866833dea6ec656553421ec84c2166dddd5a38a82b"
+    },
+    {
+      "path": "dist/controller-usb-reference/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "072caa5275aed51e692918bf5ca6f03a4f1c19b1713fb9c90571a066fc5268c1"
+    },
+    {
+      "path": "dist/controller-usb-reference/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "fc0504aa38ba6d92bace10592938c9177f97ba4aa3a1a64b3450955b003c928a"
+    },
+    {
+      "path": "dist/controller-usb-reference/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "23d69f086488ec0cef0249164902b37309debf172867813386c5a71c5d08bc01"
+    },
+    {
+      "path": "dist/controller-usb-reference/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "52d700ec42c559896a5bbb284a49370455b942a955b254f9ec02885fdcef2128"
+    },
+    {
+      "path": "dist/controller-usb-reference/acceptance.json",
+      "bytes": 307,
+      "sha256": "8363d2baa5d5f1695b6e730aafb0f5224cdbb9c4920c38cefbc718b8372ffbef"
+    },
+    {
+      "path": "dist/controller-usb-reference/bounded-verification.json",
+      "bytes": 916,
+      "sha256": "7efb5db4373ce3ee01f734a507f3aa4d8cf12c88c4177cbd73eb6d2b17391851"
+    },
+    {
+      "path": "dist/controller-usb-reference/cad-verification.json",
+      "bytes": 501,
+      "sha256": "ee6f5f29d57e97d9de6cdd9fff81c8067f83b3d1fa4f5f714d776e756df43b32"
+    },
+    {
+      "path": "dist/controller-usb-reference/circuit.json",
+      "bytes": 13534385,
+      "sha256": "7d25b1ebf70f165b0aaaa5502bc8563d55743e75a61ec3d91839f93959164a0d"
+    },
+    {
+      "path": "dist/controller-usb-reference/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "9a4fead48781409a4a1b6b517e8e669718a4116eeec56a33293f58339bbae464"
+    },
+    {
+      "path": "dist/controller-usb-reference/ctrl-3v3-islands.json",
+      "bytes": 19713,
+      "sha256": "a415ee77bd9c7b619f22522bc29320d56b4cdbd039cbd1b3f615fda76cad117a"
+    },
+    {
+      "path": "dist/controller-usb-reference/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "15bfae1278cc246c48896a4ce842c2ce818ef4317114516c4b10f45db1f619cf"
+    },
+    {
+      "path": "dist/controller-usb-reference/ground-islands.json",
+      "bytes": 109556,
+      "sha256": "84bbd806bdeeaee6aadac139b20ea9eb6f988abedd045cc4d2ddb030a9e83874"
+    },
+    {
+      "path": "dist/controller-usb-reference/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "6d780a0269efbe2027c09ae64d4095c07041b92f6fca7b986791f28e7dd9dc01"
+    },
+    {
+      "path": "dist/controller-usb-reference/independent-checks.json",
+      "bytes": 341983,
+      "sha256": "37ed73ba159ea6ba42ccae958f00e44082c029f26fab2aa3ef2dba7e0877b76f"
+    },
+    {
+      "path": "dist/controller-usb-reference/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "0c8c9a6c4ef6ef985cd0de5c5498da803d0192eb9efa2d12e0f70fa8ce8be3bf"
+    },
+    {
+      "path": "dist/controller-usb-reference/pcb.svg",
+      "bytes": 6987689,
+      "sha256": "9051b00a918cab858482acff3774f0a579bd995339543cfb360bbfe48cfb04d8"
+    },
+    {
+      "path": "dist/controller-usb-reference/power-plane-drill-clearance.json",
+      "bytes": 339,
+      "sha256": "7f2f12bff8036d8ccae2ba7cb839048043ef61fb7fbd14645e718c243df571fc"
+    },
+    {
+      "path": "dist/controller-usb-reference/reference-audit.json",
+      "bytes": 14656,
+      "sha256": "e21c19e33f34b2fa427a9659e146bf27d168a3aa5b8e2ae61a2e815ab27d2ca8"
+    },
+    {
+      "path": "dist/controller-usb-reference/reference-power-screen.json",
+      "bytes": 8665,
+      "sha256": "6b559affa18c011ecb11e03aa2c9fd681def47c3f9aad1518383f264a1586b08"
+    },
+    {
+      "path": "dist/controller-usb-reference/usb-reference-layers.png",
+      "bytes": 584568,
+      "sha256": "3aef73cd524470e8603926af00c3d15efde97f2aebbc998d55b29e46d5790619"
+    },
+    {
+      "path": "evidence/CONTROLLER-USB-REFERENCE.md",
+      "bytes": 6744,
+      "sha256": "d181828bda368b26fc0dc2065051bd092772339c5ea2807aeab69140ec1d251b"
+    },
+    {
+      "path": "evidence/controller/usb-placement/STATUS.md",
+      "bytes": 3458,
+      "sha256": "2265b193371058cab1c1d67471c559785028b5d9156e5b7c406762041ea6f7bd"
+    },
+    {
+      "path": "evidence/controller/usb-placement/bypass-return-screen-input.circuit.json.gz",
+      "bytes": 939231,
+      "sha256": "61246dcfcf6b0b2477a689e7eb19196dd67e34986021ebc617d108ac9333741b"
+    },
+    {
+      "path": "evidence/controller/usb-placement/bypass-return-screen.json",
+      "bytes": 3776,
+      "sha256": "c678029eb198dde3cb29fe3777196a5db250887742297fe7e76dc10ece24ea93"
+    },
+    {
+      "path": "evidence/controller/usb-placement/final-stage-cad-verification.json",
+      "bytes": 1195,
+      "sha256": "60d5409543b0321be76b98209e9e51fa931ee8313e1d11aa7ef25d1dd2ee2857"
+    },
+    {
+      "path": "evidence/controller/usb-placement/final-stage-proof.json",
+      "bytes": 760,
+      "sha256": "86a20e718f03b8e62d119fa9f02ad4dab731b804520460e7b2bf7bd93a134db7"
+    },
+    {
+      "path": "evidence/controller/usb-placement/five-escape-stage-proof.json",
+      "bytes": 731,
+      "sha256": "20701db22b86c89d3166ba8d0a6055027ee148e52c1379abc9ca41883e3a58a2"
+    },
+    {
+      "path": "evidence/controller/usb-placement/five-escape-stage.circuit.json.gz",
+      "bytes": 928463,
+      "sha256": "ffe722bbb98747286a7dadeac0b0332d1f147c2714ce4ea0c52ea8f9c1b140f9"
+    },
+    {
+      "path": "evidence/controller/usb-placement/four-escape-cad-verification.json",
+      "bytes": 1195,
+      "sha256": "4d20e3c79327596f42aeb8236069beb14678ca7c7c9703c25cb3622acd40e530"
+    },
+    {
+      "path": "evidence/controller/usb-placement/four-escape-stage-proof.json",
+      "bytes": 702,
+      "sha256": "1691a688728c3e19cd0b732aa10c194080dd5c606ecebf95b0e0f7675eeb40fc"
+    },
+    {
+      "path": "evidence/controller/usb-placement/four-escape-stage.circuit.json.gz",
+      "bytes": 931639,
+      "sha256": "43b420c2e4cbe96ab15373b2e7eb290ed7bb053ebf19bebb5bded291d85acdb1"
+    },
+    {
+      "path": "evidence/controller/usb-placement/paths.json",
+      "bytes": 3100,
+      "sha256": "48df74632f01ea00fb8508fd0412e34c0dcb4205201ba152b29266aaa715810f"
+    },
+    {
+      "path": "evidence/controller/usb-placement/placement-search.json",
+      "bytes": 149813,
+      "sha256": "d2842c03808fabbaf29f8e23f200991af9faae40ed4d480f7619d07b4525cac6"
+    },
+    {
+      "path": "evidence/controller/usb-placement/placement-stage.circuit.json.gz",
+      "bytes": 922566,
+      "sha256": "0d0a4908d6543cb0093da23f91c4f336385717e5fbe1e5c0db100e328e52d634"
+    },
+    {
+      "path": "evidence/controller/usb-placement/placement.json",
+      "bytes": 855,
+      "sha256": "47826b8c76b4b57e97d9ed9acc98228d6a053749a1f81b23b83e2b0a0475c267"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-300014a8fbb3.circuit.json.gz",
+      "bytes": 350722,
+      "sha256": "72417cd1d7d9f73643fe38227990d1a764dca3fd7eb4219044f7c0ac09ed7111"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-300014a8fbb3.json",
+      "bytes": 565,
+      "sha256": "07d68840b300249d8b8cdf0de5bbc5e1864b3071dfe28177f3acdc9a0b440472"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-65219a4dcf4c.circuit.json.gz",
+      "bytes": 999716,
+      "sha256": "9e76dbcca76157ce62f1c341acf25c3f6f00add32990ff8a740c637c27513b04"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-65219a4dcf4c.json",
+      "bytes": 4220,
+      "sha256": "25beabfa3617e0d778c7cc0ed58e5b51dcb2cb2f984225b7c9f324ca70fb6533"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-core-closure-four-via-trial.json",
+      "bytes": 15761,
+      "sha256": "4e187f524d23acc372634965e5a2f7d84a1fbfe9b0efd40592b92c4a2fbe6dde"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-four-escape-paths.json",
+      "bytes": 6342,
+      "sha256": "56306863360c18d0f0b2ca7f2afb389dc6f4d863b555fff197188d9188482927"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-switch-N-first-two-via-trial.json",
+      "bytes": 11464,
+      "sha256": "f33837b80c6fa1a8a8480dd3a14d37dfacb895be6b2e0571f0277db26b860786"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-switch-P-first-trial.json",
+      "bytes": 23338,
+      "sha256": "66fca37e5adf2387d96ea986694f7b0589c9c8c0693f1b8b0df106eb4efdd2aa"
+    },
+    {
+      "path": "evidence/controller/usb-reference/feedback-ctrl-3v3-islands.json",
+      "bytes": 20032,
+      "sha256": "74c7145c800eded73c8e6e7be486c6ebf05c05d5832de4dd351b736f2c1f33f3"
+    },
+    {
+      "path": "evidence/controller/usb-reference/feedback.circuit.json.gz",
+      "bytes": 1033745,
+      "sha256": "383ca2a8f82541d94ec8a014c2f9e93f95d9f35ba35afc5d4a44a6b26e07fe3e"
+    },
+    {
+      "path": "evidence/controller/usb-reference/paths.json",
+      "bytes": 8462,
+      "sha256": "cfd004e8bfe359101620f361d61a8d328f957436f6c9a904e164ed11bce66327"
+    },
+    {
+      "path": "evidence/controller/usb-reference/plan.json",
+      "bytes": 594,
+      "sha256": "0b6730c69e70e8b0119b3be42bf982ea29f14842661dd4e70546c648c8e6a073"
+    },
+    {
+      "path": "evidence/controller/usb-reference/planner-reproduction.txt",
+      "bytes": 1071,
+      "sha256": "4f910ef68d0f666ad83da9c8453162e1232af934f1a4b70d878a495e04dae9b1"
+    },
+    {
+      "path": "evidence/controller/usb-reference/verification.txt",
+      "bytes": 15863,
+      "sha256": "0361d7dd3de88e77cf821d4a99624bebff1376a38375b75a0e3073ffd6ce9160"
+    },
+    {
+      "path": "scripts/analyze_controller_usb_placement.py",
+      "bytes": 3621,
+      "sha256": "e1bb3c26c7936cf13692b1112a5e24c46aaceed9560b924c83e56c1db4033b73"
+    },
+    {
+      "path": "scripts/analyze_controller_usb_reference.py",
+      "bytes": 2672,
+      "sha256": "54983e134c3376b49bcc7a16be99c8469d10f403654e705e1313b9de6cd3f21d"
+    },
+    {
+      "path": "scripts/analyze_controller_usb_references.py",
+      "bytes": 5661,
+      "sha256": "7c0703ebb86ca6c62d37570dda7f976005d086788433a94f411915b3c883b526"
+    },
+    {
+      "path": "scripts/build_controller_usb_placement.tsx",
+      "bytes": 1804,
+      "sha256": "2f7f15d66dc8f6996a33e514b36bec61bb7ed7f8e5de102ff57b6f2ce691b921"
+    },
+    {
+      "path": "scripts/build_controller_usb_reference.tsx",
+      "bytes": 1712,
+      "sha256": "30616c9ba11954dd3ee7aa1216f29542d8b9cec118aa5bcfceac8ab32d431747"
+    },
+    {
+      "path": "scripts/plan_controller_usb_near_paths.py",
+      "bytes": 9078,
+      "sha256": "f50867ccea833b03506438f8ec1037211a7e7471717424e3523ed36f9a813f88"
+    },
+    {
+      "path": "scripts/plan_controller_usb_near_placement.py",
+      "bytes": 5973,
+      "sha256": "8fc20133a873b3060ef4170dc36c58a8bcb3995f6aaf6aaa270de7c49f477a97"
+    },
+    {
+      "path": "scripts/plan_controller_usb_reference.py",
+      "bytes": 7943,
+      "sha256": "ccce8ee5027777f17f2c35e74db6c455b7d52391b0f8ce2a55bb173402ddf568"
+    },
+    {
+      "path": "scripts/plot_controller_usb_placement.py",
+      "bytes": 4463,
+      "sha256": "0b23efafeb43cc8b4ffa99bd13cac53f7b7417d4dc2fef7231397f0b5a5976d4"
+    },
+    {
+      "path": "scripts/plot_controller_usb_reference.py",
+      "bytes": 4518,
+      "sha256": "f2da501cd65ca969b727829f34af4af7dce984cfe45d9d618807f8cf24d1fd30"
+    },
+    {
+      "path": "scripts/screen_controller_usb_bypass_return.py",
+      "bytes": 5813,
+      "sha256": "c5e1522244556412aabda6711029a0eddd11c7184122b2f48035bf3da6d46216"
+    },
+    {
+      "path": "scripts/verify_controller_usb_placement.py",
+      "bytes": 4899,
+      "sha256": "6d870ae833bfaae671d78b176026b3d629a83e5add178027c5a58e9eeb148408"
+    },
+    {
+      "path": "scripts/verify_controller_usb_placement.sh",
+      "bytes": 1791,
+      "sha256": "9004e30e1a143897400fa4eaddf4c2d6df5cd14afe345f9307b1b30757d49073"
+    },
+    {
+      "path": "scripts/verify_controller_usb_placement_cad.mjs",
+      "bytes": 5077,
+      "sha256": "228d16a6d94087cfddbcdb6ffacf175d952c80d9077d7b7c5490f356fc1a6450"
+    },
+    {
+      "path": "scripts/verify_controller_usb_placement_stage.py",
+      "bytes": 2604,
+      "sha256": "331783b4dff02e3cfa6490a3e8441a4073f8c7125ba78287ee0d999386d3b348"
+    },
+    {
+      "path": "scripts/verify_controller_usb_reference.py",
+      "bytes": 4857,
+      "sha256": "dbfb2e1f2cd5610259b7aa521f5a4e66100e124e7247d18c852d17e86719a732"
+    },
+    {
+      "path": "scripts/verify_controller_usb_reference.sh",
+      "bytes": 1764,
+      "sha256": "453a28fab59dd0b845e915a4498cbab018795c524067af94eebeff5b672cfa0b"
+    },
+    {
+      "path": "scripts/verify_controller_usb_reference_cad.mjs",
+      "bytes": 4020,
+      "sha256": "f0ecf1ff2ffca153de4204bb1640062e56206182b7b51fd1710c073b443c9005"
+    },
+    {
+      "path": "studies/controller-usb-placement.tsx",
+      "bytes": 4964,
+      "sha256": "e808ca64c85f2544b68da25ea2393a564faf2f4b12c06febe75482123e2e6a03"
+    },
+    {
+      "path": "studies/controller-usb-reference.tsx",
+      "bytes": 3368,
+      "sha256": "e0a0bbb84fa0ec1161ef346fb80f4c9e9345450ace1126b00013f88afa805cfa"
+    },
+    {
+      "path": "studies/pcie-controls.tsx",
+      "bytes": 1585,
+      "sha256": "39ac57ccc22fa1158f413b8f08e4fc11a02b712fb21faab5fdfd9f3cffef6ec8"
+    }
+  ]
+}

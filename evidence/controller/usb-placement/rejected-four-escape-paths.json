@@ -1,0 +1,251 @@
+{
+  "status": "REJECTED_INCOMPLETE_NO_COPPER_APPLIED",
+  "input_sha256": "728786305bd3a63dd8a7c672eccf5b3e17b804090bdcea800c599dd9a48a4bb7",
+  "baseline_sha256": "2e0fb978371ec4b5036c7ad42bed61c22e3eb9df1b1bcb3a8dc2cb2da6dd2374",
+  "trials": [
+    {
+      "order": "P",
+      "paths": [
+        {
+          "net": "GND",
+          "connection": ".C607 > .pin2",
+          "connections": [
+            ".C607 > .pin2"
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 0.9,
+              "y": -10.379884,
+              "width": 0.2,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -10.379884,
+              "width": 0.2,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": 1.4,
+              "y": -10.379884,
+              "from_layer": "top",
+              "to_layer": "inner1",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -10.379884,
+              "width": 0.2,
+              "layer": "inner1"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -10.379884,
+              "width": 0.2,
+              "layer": "inner1"
+            }
+          ],
+          "width_mm": 0.2
+        },
+        {
+          "net": "CTRL_3V3",
+          "connection": ".C607 > .pin1",
+          "connections": [
+            ".C607 > .pin1"
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 0.9,
+              "y": -11.220116,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -11.020116,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": 1.4,
+              "y": -11.020116,
+              "from_layer": "top",
+              "to_layer": "inner2",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -11.020116,
+              "width": 0.25,
+              "layer": "inner2"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -11.020116,
+              "width": 0.25,
+              "layer": "inner2"
+            }
+          ],
+          "width_mm": 0.25,
+          "replaces_trace": "placed_ctrl_3v3_0"
+        }
+      ],
+      "failure": "No paired-cluster member CTRL_USB_P"
+    },
+    {
+      "order": "N",
+      "paths": [
+        {
+          "net": "GND",
+          "connection": ".C607 > .pin2",
+          "connections": [
+            ".C607 > .pin2"
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 0.9,
+              "y": -10.379884,
+              "width": 0.2,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -10.379884,
+              "width": 0.2,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": 1.4,
+              "y": -10.379884,
+              "from_layer": "top",
+              "to_layer": "inner1",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -10.379884,
+              "width": 0.2,
+              "layer": "inner1"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -10.379884,
+              "width": 0.2,
+              "layer": "inner1"
+            }
+          ],
+          "width_mm": 0.2
+        },
+        {
+          "net": "CTRL_3V3",
+          "connection": ".C607 > .pin1",
+          "connections": [
+            ".C607 > .pin1"
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 0.9,
+              "y": -11.220116,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -11.020116,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": 1.4,
+              "y": -11.020116,
+              "from_layer": "top",
+              "to_layer": "inner2",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -11.020116,
+              "width": 0.25,
+              "layer": "inner2"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -11.020116,
+              "width": 0.25,
+              "layer": "inner2"
+            }
+          ],
+          "width_mm": 0.25,
+          "replaces_trace": "placed_ctrl_3v3_0"
+        },
+        {
+          "net": "CTRL_USB_N",
+          "source": [
+            "U60",
+            46
+          ],
+          "destination": [
+            "R600",
+            1
+          ],
+          "connection": ".U60 > .pin46",
+          "connections": [
+            ".U60 > .pin46",
+            ".R600 > .pin1"
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 1.400048,
+              "y": -14.574937,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.35,
+              "y": -13.95,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1,
+              "y": -13.232816000000001,
+              "width": 0.25,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.25
+        }
+      ],
+      "failure": "No paired-cluster member CTRL_USB_P"
+    }
+  ],
+  "paths": [],
+  "hardware_accepted": false
+}

@@ -1,0 +1,25 @@
+{
+  "status": "PASS_STAGED_GEOMETRY_ONLY_NOT_ROUTED_BOARD",
+  "input_sha256": "741e2d153926a7de6c44383409afe0fad2d0113c53e6524af0ea6af06e79463d",
+  "baseline_sha256": "2e0fb978371ec4b5036c7ad42bed61c22e3eb9df1b1bcb3a8dc2cb2da6dd2374",
+  "exact_declared_removed_trace_ids": [
+    "placed_ctrl_3v3_0",
+    "saved_phase_null_11_4",
+    "saved_phase_null_12_6",
+    "saved_phase_null_26_1",
+    "saved_phase_null_73_2"
+  ],
+  "all_other_copper_exact": true,
+  "logical_design_and_parts_unchanged": true,
+  "moved_parts": [
+    "R600",
+    "R601",
+    "C607"
+  ],
+  "rigid_transformed_pads": 6,
+  "native_hard_errors": 0,
+  "tracks": 438,
+  "vias": 442,
+  "remaining_native_findings_not_acceptance": 489,
+  "hardware_accepted": false
+}

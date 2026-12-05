@@ -1,0 +1,134 @@
+{
+  "status": "REJECTED_NATIVE_CHECKS",
+  "input_sha256": "65219a4dcf4ce65481ceb99c13fed3e715f96e1479da4394422dbc3147a3d6a1",
+  "actual_tracks": 442,
+  "actual_vias": 448,
+  "required_tracks": 439,
+  "hard_errors": [
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_0",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U60.QSPI_SD3 to R607.pin2 overlaps with pcb_smtpad \"R601.pin1\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_26_1",
+      "center": {
+        "x": -0.37000200000000005,
+        "y": -13.478243750455992
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [
+        "pcb_component_40"
+      ],
+      "pcb_port_ids": [
+        "pcb_port_247",
+        "pcb_port_299",
+        "pcb_port_286"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_1",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U60.QSPI_SD3 to R607.pin2 overlaps with pcb_smtpad \"R601.pin2\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_26_1",
+      "center": {
+        "x": 0.11259744761691026,
+        "y": -12.700012999999998
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [
+        "pcb_component_40"
+      ],
+      "pcb_port_ids": [
+        "pcb_port_247",
+        "pcb_port_299",
+        "pcb_port_287"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_2",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U60.DVDD1 to C611.pin1 overlaps with pcb_smtpad \"R601.pin1\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_73_2",
+      "center": {
+        "x": 0.170002,
+        "y": -13.565645
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [
+        "pcb_component_40"
+      ],
+      "pcb_port_ids": [
+        "pcb_port_246",
+        "pcb_port_276",
+        "pcb_port_286"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_3",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U60.DVDD1 to C611.pin1 overlaps with pcb_smtpad \"R600.pin1\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_73_2",
+      "center": {
+        "x": 1.15,
+        "y": -13.565645
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [
+        "pcb_component_39"
+      ],
+      "pcb_port_ids": [
+        "pcb_port_246",
+        "pcb_port_276",
+        "pcb_port_284"
+      ]
+    },
+    {
+      "type": "pcb_pad_trace_clearance_error",
+      "pcb_pad_trace_clearance_error_id": "pcb_pad_trace_clearance_error_0",
+      "error_type": "pcb_pad_trace_clearance_error",
+      "message": "Pad C607.pin1 and trace U60.QSPI_SCLK to U61.SCK are too close (clearance: 0.011mm, minimum: 0.12mm)",
+      "pcb_pad_id": "pcb_smtpad_261",
+      "pcb_trace_id": "saved_phase_null_22_0",
+      "minimum_clearance": 0.12,
+      "actual_clearance": 0.010728098135253723,
+      "center": {
+        "x": -1.5237949554703363,
+        "y": -13.373908455470335
+      }
+    },
+    {
+      "type": "pcb_pad_trace_clearance_error",
+      "pcb_pad_trace_clearance_error_id": "pcb_pad_trace_clearance_error_1",
+      "error_type": "pcb_pad_trace_clearance_error",
+      "message": "Pad C607.pin2 and trace U60.QSPI_SCLK to U61.SCK are too close (clearance: 0.019mm, minimum: 0.12mm)",
+      "pcb_pad_id": "pcb_smtpad_260",
+      "pcb_trace_id": "saved_phase_null_22_0",
+      "minimum_clearance": 0.12,
+      "actual_clearance": 0.018614863902938025,
+      "center": {
+        "x": -1.529309431951469,
+        "y": -12.529883499999999
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_0",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad R601.pin2 are too close (clearance: 0.106mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_217",
+        "pcb_smtpad_278"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.10635499999999887,
+      "center": {
+        "x": 0.153,
+        "y": -12.081177499999999
+      }
+    }
+  ],
+  "hardware_accepted": false
+}
