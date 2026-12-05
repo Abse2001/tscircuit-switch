@@ -1,0 +1,6 @@
+{"net": "HUB_STRAP_40", "nodes": 1121, "seconds": 0.23, "vias": 1, "points": 6}
+{"net": "HUB_STRAP_40", "nodes": 4514, "seconds": 1.03, "vias": 1, "points": 14}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('U10', 39), 'destination': ('R205', 1), 'layers': ['top'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 552 nodes, 0.1s'}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('U10', 39), 'destination': ('R205', 1), 'layers': ['top', 'bottom'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 552 nodes, 0.1s'}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('U10', 39), 'destination': ('R205', 1), 'layers': ['top', 'inner1', 'inner2', 'bottom'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 552 nodes, 0.1s'}
+INCOMPLETE_NO_COPPER_APPLIED

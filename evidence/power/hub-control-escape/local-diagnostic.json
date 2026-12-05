@@ -1,0 +1,190 @@
+{
+  "baseline_sha256": "44cb4d75469c1c6207504dbee2d826167122c82fd40b0c46caa7b6a6c51d5e60",
+  "bounds_halfwidth_mm": 4,
+  "track_width_mm": 0.15,
+  "trials": [
+    {
+      "pin": 36,
+      "net": "USB_PORT7_POWER_EN",
+      "status": "NO_BOUNDED_LOCAL_ESCAPE",
+      "reason": "No bounded route USB_PORT7_POWER_EN: 599 nodes, 0.1s",
+      "outward_ray_blockers": [
+        {
+          "id": "saved_phase_null_0_1:11",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.6175000000000006
+        },
+        {
+          "id": "saved_phase_null_0_1:12",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.6218055993988184
+        },
+        {
+          "id": "saved_phase_null_0_1:10",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.6398374350277155
+        },
+        {
+          "id": "saved_phase_null_0_1:9",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.686391019970914
+        },
+        {
+          "id": "saved_phase_null_15_3:via24",
+          "net": "USB_PORT2_POWER_EN",
+          "kind": "via",
+          "distance_from_start_mm": 1.396212460544425
+        },
+        {
+          "id": "saved_phase_null_13_7:via49",
+          "net": "CTRL_IMU_INTERRUPT",
+          "kind": "via",
+          "distance_from_start_mm": 1.623456521998003
+        },
+        {
+          "id": "saved_phase_null_0_0:14",
+          "net": "HUB_STRAP_45",
+          "kind": "wire",
+          "distance_from_start_mm": 2.297833761774224
+        },
+        {
+          "id": "saved_phase_null_13_7:via43",
+          "net": "CTRL_IMU_INTERRUPT",
+          "kind": "via",
+          "distance_from_start_mm": 2.917473064403157
+        }
+      ]
+    },
+    {
+      "pin": 37,
+      "net": "USB_PORT7_OVERCURRENT_N",
+      "status": "NO_BOUNDED_LOCAL_ESCAPE",
+      "reason": "No bounded route USB_PORT7_OVERCURRENT_N: 604 nodes, 0.1s",
+      "outward_ray_blockers": [
+        {
+          "id": "saved_phase_null_0_1:8",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.5898158360470104
+        },
+        {
+          "id": "saved_phase_null_0_1:7",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.602588202818931
+        },
+        {
+          "id": "saved_phase_null_0_1:9",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.6089660931695673
+        },
+        {
+          "id": "saved_phase_null_13_7:via49",
+          "net": "CTRL_IMU_INTERRUPT",
+          "kind": "via",
+          "distance_from_start_mm": 1.6403807137218285
+        },
+        {
+          "id": "saved_phase_null_0_0:14",
+          "net": "HUB_STRAP_45",
+          "kind": "wire",
+          "distance_from_start_mm": 2.297833761774224
+        }
+      ]
+    },
+    {
+      "pin": 38,
+      "net": "USB_PORT6_OVERCURRENT_N",
+      "status": "NO_BOUNDED_LOCAL_ESCAPE",
+      "reason": "No bounded route USB_PORT6_OVERCURRENT_N: 148 nodes, 0.0s",
+      "outward_ray_blockers": [
+        {
+          "id": "saved_phase_null_0_1:6",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.5903750790779392
+        },
+        {
+          "id": "saved_phase_null_0_1:5",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.5941046137100583
+        },
+        {
+          "id": "saved_phase_null_0_1:7",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.6041635348271714
+        },
+        {
+          "id": "saved_phase_null_0_0:via11",
+          "net": "HUB_STRAP_45",
+          "kind": "via",
+          "distance_from_start_mm": 2.1294566371307644
+        },
+        {
+          "id": "saved_phase_null_0_0:14",
+          "net": "HUB_STRAP_45",
+          "kind": "wire",
+          "distance_from_start_mm": 2.297833761774224
+        },
+        {
+          "id": "saved_phase_null_0_0:13",
+          "net": "HUB_STRAP_45",
+          "kind": "wire",
+          "distance_from_start_mm": 2.3044446882019716
+        }
+      ]
+    },
+    {
+      "pin": 39,
+      "net": "USB_PORT6_POWER_EN",
+      "status": "NO_BOUNDED_LOCAL_ESCAPE",
+      "reason": "No bounded route USB_PORT6_POWER_EN: 143 nodes, 0.0s",
+      "outward_ray_blockers": [
+        {
+          "id": "saved_phase_null_0_1:3",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.5898737391927181
+        },
+        {
+          "id": "saved_phase_null_0_1:4",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.5933572167430702
+        },
+        {
+          "id": "saved_phase_null_0_1:2",
+          "net": "HUB_STRAP_40",
+          "kind": "wire",
+          "distance_from_start_mm": 0.6014948756093277
+        },
+        {
+          "id": "saved_phase_null_0_16:via14",
+          "net": "HUB_RBIAS",
+          "kind": "via",
+          "distance_from_start_mm": 1.4151907993668316
+        },
+        {
+          "id": "saved_phase_null_0_16:16",
+          "net": "HUB_RBIAS",
+          "kind": "wire",
+          "distance_from_start_mm": 1.5901446736146403
+        },
+        {
+          "id": "saved_phase_null_0_0:via11",
+          "net": "HUB_STRAP_45",
+          "kind": "via",
+          "distance_from_start_mm": 2.1390689271823193
+        }
+      ]
+    }
+  ],
+  "not_applied": true
+}

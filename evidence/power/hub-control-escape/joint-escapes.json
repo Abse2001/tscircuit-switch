@@ -1,0 +1,163 @@
+{
+  "baseline_sha256": "44cb4d75469c1c6207504dbee2d826167122c82fd40b0c46caa7b6a6c51d5e60",
+  "removed_parent_track": "saved_phase_null_0_1",
+  "winner": null,
+  "trials": [
+    {
+      "radius_mm": 4,
+      "order": [
+        39,
+        40,
+        38,
+        37,
+        36
+      ],
+      "escaped": [
+        39
+      ],
+      "failed_pin": 40,
+      "reason": "No bounded route HUB_STRAP_40: 369 nodes, 0.1s"
+    },
+    {
+      "radius_mm": 4,
+      "order": [
+        39,
+        38,
+        37,
+        36,
+        40
+      ],
+      "escaped": [
+        39,
+        38
+      ],
+      "failed_pin": 37,
+      "reason": "No bounded route USB_PORT7_OVERCURRENT_N: 609 nodes, 0.1s"
+    },
+    {
+      "radius_mm": 4,
+      "order": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "escaped": [
+        36,
+        37
+      ],
+      "failed_pin": 38,
+      "reason": "No bounded route USB_PORT6_OVERCURRENT_N: 157 nodes, 0.0s"
+    },
+    {
+      "radius_mm": 4,
+      "order": [
+        38,
+        39,
+        40,
+        37,
+        36
+      ],
+      "escaped": [
+        38
+      ],
+      "failed_pin": 39,
+      "reason": "No bounded route USB_PORT6_POWER_EN: 157 nodes, 0.0s"
+    },
+    {
+      "radius_mm": 4,
+      "order": [
+        37,
+        38,
+        39,
+        40,
+        36
+      ],
+      "escaped": [
+        37
+      ],
+      "failed_pin": 38,
+      "reason": "No bounded route USB_PORT6_OVERCURRENT_N: 157 nodes, 0.0s"
+    },
+    {
+      "radius_mm": 6,
+      "order": [
+        39,
+        40,
+        38,
+        37,
+        36
+      ],
+      "escaped": [
+        39
+      ],
+      "failed_pin": 40,
+      "reason": "No bounded route HUB_STRAP_40: 369 nodes, 0.1s"
+    },
+    {
+      "radius_mm": 6,
+      "order": [
+        39,
+        38,
+        37,
+        36,
+        40
+      ],
+      "escaped": [
+        39,
+        38
+      ],
+      "failed_pin": 37,
+      "reason": "No bounded route USB_PORT7_OVERCURRENT_N: 609 nodes, 0.2s"
+    },
+    {
+      "radius_mm": 6,
+      "order": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "escaped": [
+        36,
+        37
+      ],
+      "failed_pin": 38,
+      "reason": "No bounded route USB_PORT6_OVERCURRENT_N: 157 nodes, 0.0s"
+    },
+    {
+      "radius_mm": 6,
+      "order": [
+        38,
+        39,
+        40,
+        37,
+        36
+      ],
+      "escaped": [
+        38
+      ],
+      "failed_pin": 39,
+      "reason": "No bounded route USB_PORT6_POWER_EN: 157 nodes, 0.0s"
+    },
+    {
+      "radius_mm": 6,
+      "order": [
+        37,
+        38,
+        39,
+        40,
+        36
+      ],
+      "escaped": [
+        37
+      ],
+      "failed_pin": 38,
+      "reason": "No bounded route USB_PORT6_OVERCURRENT_N: 157 nodes, 0.0s"
+    }
+  ],
+  "status": "INCOMPLETE_NO_COPPER_APPLIED",
+  "hardware_accepted": false
+}

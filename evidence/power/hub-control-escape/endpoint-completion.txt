@@ -1,0 +1,15 @@
+{"net": "USB_PORT6_OVERCURRENT_N", "nodes": 286, "seconds": 0.08, "vias": 1, "points": 5}
+{"net": "USB_PORT7_OVERCURRENT_N", "nodes": 286, "seconds": 0.08, "vias": 1, "points": 5}
+{"net": "USB_PORT7_POWER_EN", "nodes": 286, "seconds": 0.07, "vias": 1, "points": 5}
+{"net": "USB_PORT6_POWER_EN", "nodes": 325, "seconds": 0.08, "vias": 1, "points": 5}
+{"net": "HUB_STRAP_40", "nodes": 286, "seconds": 0.06, "vias": 1, "points": 5}
+{"net": "HUB_STRAP_45", "nodes": 234, "seconds": 0.06, "vias": 1, "points": 5}
+{'net': 'USB_PORT6_OVERCURRENT_N', 'source': ('U10', 38), 'destination': ('R215', 1), 'layers': ['bottom'], 'reason': 'No bounded route USB_PORT6_OVERCURRENT_N: 62522 nodes, 12.5s'}
+{"net": "USB_PORT6_OVERCURRENT_N", "nodes": 279814, "seconds": 46.91, "vias": 2, "points": 15}
+COMPLETE_PATHS 1 OF10
+{'net': 'USB_PORT7_OVERCURRENT_N', 'source': ('U10', 37), 'destination': ('R216', 1), 'layers': ['bottom'], 'reason': 'No bounded route USB_PORT7_OVERCURRENT_N: 66531 nodes, 13.4s'}
+{"net": "USB_PORT7_OVERCURRENT_N", "nodes": 304455, "seconds": 52.09, "vias": 2, "points": 13}
+COMPLETE_PATHS 2 OF10
+{'net': 'USB_PORT7_POWER_EN', 'source': ('U10', 36), 'destination': ('R206', 1), 'layers': ['bottom'], 'reason': 'No bounded route USB_PORT7_POWER_EN: 13147 nodes, 2.9s'}
+{'net': 'USB_PORT7_POWER_EN', 'source': ('U10', 36), 'destination': ('R206', 1), 'layers': ['top', 'inner1', 'inner2', 'bottom'], 'reason': 'No bounded route USB_PORT7_POWER_EN: 395572 nodes, 70.0s'}
+COMPLETE_PATHS 2 OF10

@@ -1,0 +1,38 @@
+{"net": "USB_PORT6_OVERCURRENT_N", "nodes": 286, "seconds": 0.08, "vias": 1, "points": 5}
+{"net": "USB_PORT7_OVERCURRENT_N", "nodes": 286, "seconds": 0.08, "vias": 1, "points": 5}
+{"net": "USB_PORT7_POWER_EN", "nodes": 286, "seconds": 0.08, "vias": 1, "points": 5}
+{"net": "USB_PORT6_POWER_EN", "nodes": 325, "seconds": 0.09, "vias": 1, "points": 5}
+{"net": "HUB_STRAP_40", "nodes": 286, "seconds": 0.07, "vias": 1, "points": 5}
+{"net": "HUB_STRAP_45", "nodes": 234, "seconds": 0.06, "vias": 1, "points": 5}
+{'net': 'USB_PORT6_OVERCURRENT_N', 'source': ('U10', 38), 'destination': ('R215', 1), 'max_new_vias': 0, 'reason': 'No bounded route USB_PORT6_OVERCURRENT_N: 117624 nodes, 24.0s'}
+{"net": "USB_PORT6_OVERCURRENT_N", "nodes": 348800, "seconds": 48.28, "vias": 2, "points": 12}
+COMPLETE_PATHS 1 OF10
+{'net': 'USB_PORT7_OVERCURRENT_N', 'source': ('U10', 37), 'destination': ('R216', 1), 'max_new_vias': 0, 'reason': 'No bounded route USB_PORT7_OVERCURRENT_N: 111886 nodes, 22.9s'}
+{"net": "USB_PORT7_OVERCURRENT_N", "nodes": 364177, "seconds": 49.88, "vias": 2, "points": 15}
+COMPLETE_PATHS 2 OF10
+{'net': 'USB_PORT7_POWER_EN', 'source': ('U10', 36), 'destination': ('R206', 1), 'max_new_vias': 0, 'reason': 'No bounded route USB_PORT7_POWER_EN: 48946 nodes, 9.1s'}
+{"net": "USB_PORT7_POWER_EN", "nodes": 412621, "seconds": 58.07, "vias": 2, "points": 15}
+COMPLETE_PATHS 3 OF10
+{'net': 'USB_PORT6_POWER_EN', 'source': ('U10', 39), 'destination': ('R205', 1), 'max_new_vias': 0, 'reason': 'No bounded route USB_PORT6_POWER_EN: 87886 nodes, 16.9s'}
+{"net": "USB_PORT6_POWER_EN", "nodes": 268409, "seconds": 34.77, "vias": 2, "points": 12}
+COMPLETE_PATHS 4 OF10
+{'net': 'HUB_STRAP_40', 'source': ('U10', 40), 'destination': ('R123', 1), 'max_new_vias': 0, 'reason': 'No bounded route HUB_STRAP_40: 5477 nodes, 1.0s'}
+{"net": "HUB_STRAP_40", "nodes": 43219, "seconds": 6.7, "vias": 2, "points": 10}
+COMPLETE_PATHS 5 OF10
+{"net": "HUB_STRAP_45", "nodes": 11499, "seconds": 2.43, "vias": 0, "points": 8}
+COMPLETE_PATHS 6 OF10
+{'net': 'USB_PORT6_OVERCURRENT_N', 'source': ('U21', 13), 'destination': ('R215', 1), 'layers': ['top'], 'reason': 'No bounded route USB_PORT6_OVERCURRENT_N: 910 nodes, 0.2s'}
+{"net": "USB_PORT6_OVERCURRENT_N", "nodes": 46561, "seconds": 11.18, "vias": 2, "points": 13}
+COMPLETE_PATHS 7 OF10
+{'net': 'USB_PORT7_OVERCURRENT_N', 'source': ('U21', 12), 'destination': ('R216', 1), 'layers': ['top'], 'reason': 'No bounded route USB_PORT7_OVERCURRENT_N: 33005 nodes, 6.2s'}
+{'net': 'USB_PORT7_OVERCURRENT_N', 'source': ('U21', 12), 'destination': ('R216', 1), 'layers': ['top', 'bottom'], 'reason': 'No bounded route USB_PORT7_OVERCURRENT_N: 318428 nodes, 68.0s'}
+{"net": "USB_PORT7_OVERCURRENT_N", "nodes": 134666, "seconds": 26.4, "vias": 2, "points": 14}
+COMPLETE_PATHS 8 OF10
+{'net': 'USB_PORT7_POWER_EN', 'source': ('U21', 7), 'destination': ('R206', 1), 'layers': ['top'], 'reason': 'No bounded route USB_PORT7_POWER_EN: 9238 nodes, 1.7s'}
+{'net': 'USB_PORT7_POWER_EN', 'source': ('U21', 7), 'destination': ('R206', 1), 'layers': ['top', 'bottom'], 'reason': 'No bounded route USB_PORT7_POWER_EN: 140089 nodes, 29.5s'}
+{"net": "USB_PORT7_POWER_EN", "nodes": 90665, "seconds": 15.64, "vias": 2, "points": 13}
+COMPLETE_PATHS 9 OF10
+{'net': 'USB_PORT6_POWER_EN', 'source': ('U21', 4), 'destination': ('R205', 1), 'layers': ['top'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 3586 nodes, 0.6s'}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('U21', 4), 'destination': ('R205', 1), 'layers': ['top', 'bottom'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 166454 nodes, 36.0s'}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('U21', 4), 'destination': ('R205', 1), 'layers': ['top', 'inner1', 'inner2', 'bottom'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 396730 nodes, 70.0s'}
+COMPLETE_PATHS 9 OF10

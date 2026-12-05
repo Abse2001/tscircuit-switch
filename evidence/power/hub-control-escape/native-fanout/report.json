@@ -1,0 +1,4913 @@
+{
+  "status": "DIAGNOSTIC_ONLY_NOT_ACCEPTED",
+  "input_sha256": "63bac0c399030a6a9046cc9f3cbc7667e4d7617d0c4d4739e257a9557ec9eb03",
+  "tracks": 483,
+  "vias": 488,
+  "errors": [
+    {
+      "type": "pcb_autorouting_error",
+      "pcb_autorouting_error_id": "pcb_autorouting_error_0",
+      "pcb_error_id": "pcb_autorouter_error_subcircuit_subcircuit_source_group_0",
+      "error_type": "pcb_autorouting_error",
+      "message": "Fanout failed for U10: only 0 of 6 connections could escape to the breakout boundary. The breakout boundary is 4mm from the pads at its narrowest point, which all 6 escapes have to share. Give the fanout more room by increasing the breakout's padding, or by extending the breakout to include the parts crowding it (decoupling capacitors, series resistors) so their pads sit inside the boundary instead of against it."
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_0",
+      "message": "Port [J80.TMDS_DATA2_POS] is not connected to net [HDMI_PORT_D2_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_0"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_1",
+      "message": "Port [J80.TMDS_DATA2_NEG] is not connected to net [HDMI_PORT_D2_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_2"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_2",
+      "message": "Port [J80.TMDS_DATA1_POS] is not connected to net [HDMI_PORT_D1_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_3"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_3",
+      "message": "Port [J80.TMDS_DATA1_NEG] is not connected to net [HDMI_PORT_D1_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_5"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_4",
+      "message": "Port [J80.TMDS_DATA0_POS] is not connected to net [HDMI_PORT_D0_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_6"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_5",
+      "message": "Port [J80.TMDS_DATA0_NEG] is not connected to net [HDMI_PORT_D0_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_8"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_6",
+      "message": "Port [J80.TMDS_Clock_POS] is not connected to net [HDMI_PORT_CLK_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_9"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_7",
+      "message": "Port [J80.TMDS_Clock_NEG] is not connected to net [HDMI_PORT_CLK_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_11"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_8",
+      "message": "Port [J80.CEC] is not connected to net [HDMI_PORT_CEC] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_12"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_9",
+      "message": "Port [J80.V5] is not connected to net [HDMI_PORT_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_17"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_10",
+      "message": "Port [J90.EH2] is not connected to net [USB_C_SHIELD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_23"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_1"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_11",
+      "message": "Port [J90.EH1] is not connected to net [USB_C_SHIELD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_24"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_1"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_12",
+      "message": "Port [J90.EH4] is not connected to net [USB_C_SHIELD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_25"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_1"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_13",
+      "message": "Port [J90.EH3] is not connected to net [USB_C_SHIELD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_26"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_1"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_14",
+      "message": "Port [J90.VBUS1] is not connected to net [USB_C_INPUT_VBUS] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_37"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_1"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_15",
+      "message": "Port [J90.VBUS2] is not connected to net [USB_C_INPUT_VBUS] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_38"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_1"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_16",
+      "message": "Port [J30.pin41] is not connected to net [PCIE_HOST_RX_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_79"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_17",
+      "message": "Port [J2.PCIe_RX_N_118] is not connected to net [PCIE_HOST_RX_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_861"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_18",
+      "message": "Port [J30.pin43] is not connected to net [PCIE_HOST_RX_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_81"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_19",
+      "message": "Port [J2.PCIe_RX_P_116] is not connected to net [PCIE_HOST_RX_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_859"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_20",
+      "message": "Port [J30.pin47] is not connected to net [PCIE_HOST_TX_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_85"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_21",
+      "message": "Port [J2.PCIe_TX_N_124] is not connected to net [PCIE_HOST_TX_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_867"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_22",
+      "message": "Port [J30.pin49] is not connected to net [PCIE_HOST_TX_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_87"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_23",
+      "message": "Port [J2.PCIe_TX_P_122] is not connected to net [PCIE_HOST_TX_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_865"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_24",
+      "message": "Port [J30.pin53] is not connected to net [NVME_REFCLK_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_91"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_25",
+      "message": "Port [J30.pin55] is not connected to net [NVME_REFCLK_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_93"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_26",
+      "message": "Port [J30.pin69] is not connected to net [NVME_PEDET] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_99"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_27",
+      "message": "Port [J140.CD1] is not connected to net [MICROSD_CD_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_114"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_3"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_28",
+      "message": "Port [J70.SPEAKER_POS] is not connected to net [SPEAKER_L_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_119"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_4"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_29",
+      "message": "Port [U71.OUTL_P] is not connected to net [SPEAKER_L_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_345"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_30",
+      "message": "Port [J70.SPEAKER_NEG] is not connected to net [SPEAKER_L_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_120"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_4"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_31",
+      "message": "Port [U71.OUTL_N] is not connected to net [SPEAKER_L_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_348"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_32",
+      "message": "Port [J71.SPEAKER_POS] is not connected to net [SPEAKER_R_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_123"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_5"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_33",
+      "message": "Port [U71.OUTR_P] is not connected to net [SPEAKER_R_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_357"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_34",
+      "message": "Port [J71.SPEAKER_NEG] is not connected to net [SPEAKER_R_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_124"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_5"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_35",
+      "message": "Port [U71.OUTR_N] is not connected to net [SPEAKER_R_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_354"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_36",
+      "message": "Port [U60.SWCLK] is not connected to net [CTRL_SWCLK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_220"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_25"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_37",
+      "message": "Port [U60.SWD] is not connected to net [CTRL_SWDIO] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_221"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_25"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_38",
+      "message": "Port [U70.USB_DM] is not connected to net [AUDIO_USB_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_314"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_51"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_39",
+      "message": "Port [R700.pin2] is not connected to net [AUDIO_USB_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_404"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_72"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_40",
+      "message": "Port [U70.USB_DP] is not connected to net [AUDIO_USB_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_315"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_51"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_41",
+      "message": "Port [R701.pin2] is not connected to net [AUDIO_USB_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_406"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_73"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_42",
+      "message": "Port [U70.REC] is not connected to net [AUDIO_RECORD_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_342"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_51"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_43",
+      "message": "Port [U70.PLAY] is not connected to net [AUDIO_PLAY_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_343"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_51"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_44",
+      "message": "Port [U71.PVDD_L] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_346"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_45",
+      "message": "Port [U71.AVDD] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_352"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_46",
+      "message": "Port [U71.PVDD_R] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_356"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_47",
+      "message": "Port [C744.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_385"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_63"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_48",
+      "message": "Port [C745.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_387"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_64"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_49",
+      "message": "Port [C746.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_389"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_65"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_50",
+      "message": "Port [C747.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_391"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_66"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_51",
+      "message": "Port [U15.VIN] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_642"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_52",
+      "message": "Port [C150.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_652"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_149"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_53",
+      "message": "Port [C151.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_654"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_150"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_54",
+      "message": "Port [U20.IN1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_663"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_154"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_55",
+      "message": "Port [U20.IN2] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_667"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_154"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_56",
+      "message": "Port [U21.IN1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_679"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_57",
+      "message": "Port [U21.IN2] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_683"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_58",
+      "message": "Port [C200.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_694"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_156"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_59",
+      "message": "Port [C201.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_696"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_157"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_60",
+      "message": "Port [C202.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_698"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_158"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_61",
+      "message": "Port [C203.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_700"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_159"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_62",
+      "message": "Port [C1100.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_944"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_183"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_63",
+      "message": "Port [U110.IN] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1064"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_243"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_64",
+      "message": "Port [U110.EN] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1065"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_243"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_65",
+      "message": "Port [R700.pin1] is not connected to net [USB_PORT3_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_403"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_72"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_66",
+      "message": "Port [U10.DN3_DM] is not connected to net [USB_PORT3_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_503"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_67",
+      "message": "Port [R701.pin1] is not connected to net [USB_PORT3_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_405"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_73"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_68",
+      "message": "Port [R702.pin2] is not connected to net [USB_PORT3_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_408"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_74"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_69",
+      "message": "Port [U10.DN3_DP] is not connected to net [USB_PORT3_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_504"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_70",
+      "message": "Port [J98.LIPO_PLUS_ISOLATED] is not connected to net [LIPO_1S_POS_ISOLATED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_496"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_111"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_71",
+      "message": "Port [J98.LIPO_MINUS_ISOLATED] is not connected to net [LIPO_1S_NEG_ISOLATED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_497"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_111"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_72",
+      "message": "Port [U10.UP_DM] is not connected to net [HUB_UPSTREAM_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_555"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_73",
+      "message": "Port [U50.HUB_DM] is not connected to net [HUB_UPSTREAM_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_626"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_143"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_74",
+      "message": "Port [U10.UP_DP] is not connected to net [HUB_UPSTREAM_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_556"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_75",
+      "message": "Port [U50.HUB_DP] is not connected to net [HUB_UPSTREAM_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_625"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_143"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_76",
+      "message": "Port [U10.VBUS_DET] is not connected to net [HUB_ATTACH_ENABLE] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_541"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_77",
+      "message": "Port [U10.DN1_DM] is not connected to net [USB_PORT1_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_498"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_78",
+      "message": "Port [U10.DN1_DP] is not connected to net [USB_PORT1_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_499"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_79",
+      "message": "Port [U10.DN2_DM] is not connected to net [USB_PORT2_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_500"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_80",
+      "message": "Port [U113.HUB_DM] is not connected to net [USB_PORT2_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1075"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_245"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_81",
+      "message": "Port [U10.DN2_DP] is not connected to net [USB_PORT2_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_501"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_82",
+      "message": "Port [U113.HUB_DP] is not connected to net [USB_PORT2_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1074"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_245"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_83",
+      "message": "Port [U10.DN4_DM] is not connected to net [USB_PORT4_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_505"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_84",
+      "message": "Port [U10.DN4_DP] is not connected to net [USB_PORT4_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_506"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_85",
+      "message": "Port [U10.DN5_DM] is not connected to net [USB_PORT5_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_508"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_86",
+      "message": "Port [U10.DN5_DP] is not connected to net [USB_PORT5_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_509"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_87",
+      "message": "Port [U10.DN6_DM] is not connected to net [USB_PORT6_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_550"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_88",
+      "message": "Port [U10.DN6_DP] is not connected to net [USB_PORT6_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_551"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_89",
+      "message": "Port [U10.PWR6] is not connected to net [USB_PORT6_POWER_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_536"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_90",
+      "message": "Port [U21.EN2] is not connected to net [USB_PORT6_POWER_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_681"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_91",
+      "message": "Port [R205.pin1] is not connected to net [USB_PORT6_POWER_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_732"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_175"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_92",
+      "message": "Port [U10.OC6_N] is not connected to net [USB_PORT6_OVERCURRENT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_535"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_93",
+      "message": "Port [U21.OC2_N] is not connected to net [USB_PORT6_OVERCURRENT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_690"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_94",
+      "message": "Port [R215.pin1] is not connected to net [USB_PORT6_OVERCURRENT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_734"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_176"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_95",
+      "message": "Port [U10.DN7_DM] is not connected to net [USB_PORT7_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_552"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_96",
+      "message": "Port [U97.PA11] is not connected to net [USB_PORT7_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1186"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_97",
+      "message": "Port [U10.DN7_DP] is not connected to net [USB_PORT7_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_553"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_98",
+      "message": "Port [U97.PA12] is not connected to net [USB_PORT7_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1187"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_99",
+      "message": "Port [U10.PWR7] is not connected to net [USB_PORT7_POWER_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_533"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_100",
+      "message": "Port [U21.EN3] is not connected to net [USB_PORT7_POWER_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_684"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_101",
+      "message": "Port [R206.pin1] is not connected to net [USB_PORT7_POWER_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_738"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_178"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_102",
+      "message": "Port [U10.OC7_N] is not connected to net [USB_PORT7_OVERCURRENT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_534"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_103",
+      "message": "Port [U21.OC3_N] is not connected to net [USB_PORT7_OVERCURRENT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_689"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_104",
+      "message": "Port [R216.pin1] is not connected to net [USB_PORT7_OVERCURRENT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_740"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_179"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_105",
+      "message": "Port [U10.NON_REM1] is not connected to net [HUB_STRAP_40] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_537"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_106",
+      "message": "Port [R123.pin1] is not connected to net [HUB_STRAP_40] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_613"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_138"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_107",
+      "message": "Port [U10.NON_REM0] is not connected to net [HUB_STRAP_45] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_542"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_108",
+      "message": "Port [R124.pin1] is not connected to net [HUB_STRAP_45] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_615"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_139"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_109",
+      "message": "Port [U50.RECOVERY_DP] is not connected to net [RECOVERY_USB_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_627"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_143"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_110",
+      "message": "Port [U50.RECOVERY_DM] is not connected to net [RECOVERY_USB_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_628"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_143"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_111",
+      "message": "Port [U50.MODULE_DM] is not connected to net [USB_HOST_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_631"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_143"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_112",
+      "message": "Port [J2.USB_N_103] is not connected to net [USB_HOST_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_846"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_113",
+      "message": "Port [U50.MODULE_DP] is not connected to net [USB_HOST_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_632"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_143"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_114",
+      "message": "Port [J2.USB_P_105] is not connected to net [USB_HOST_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_848"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_115",
+      "message": "Port [J1.SCL0_80] is not connected to net [DISPLAY_I2C_SCL] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_823"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_181"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_116",
+      "message": "Port [J1.SDA0_82] is not connected to net [DISPLAY_I2C_SDA] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_825"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_181"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_117",
+      "message": "Port [J1.nRPIBOOT_93] is not connected to net [RECOVERY_GROUND_ONLY] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_836"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_181"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_118",
+      "message": "Port [J1.GLOBAL_EN_99] is not connected to net [GLOBAL_EN_OPEN_DRAIN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_842"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_181"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_119",
+      "message": "Port [J2.USB_OTG_ID_101] is not connected to net [USB_HOST_ID] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_844"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_120",
+      "message": "Port [J2.PCIe_CLK_P_110] is not connected to net [PCIE_REFCLK_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_853"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_121",
+      "message": "Port [J2.PCIe_CLK_N_112] is not connected to net [PCIE_REFCLK_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_855"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_122",
+      "message": "Port [J2.HDMI0_CEC_151] is not connected to net [HDMI_CEC] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_894"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_123",
+      "message": "Port [J2.HDMI0_TX2_P_170] is not connected to net [HDMI_D2_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_913"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_124",
+      "message": "Port [J2.HDMI0_TX2_N_172] is not connected to net [HDMI_D2_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_915"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_125",
+      "message": "Port [J2.DSI1_D0_N_175] is not connected to net [DSI1_D0_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_918"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_126",
+      "message": "Port [J2.HDMI0_TX1_P_176] is not connected to net [HDMI_D1_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_919"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_127",
+      "message": "Port [J2.DSI1_D0_P_177] is not connected to net [DSI1_D0_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_920"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_128",
+      "message": "Port [J2.HDMI0_TX1_N_178] is not connected to net [HDMI_D1_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_921"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_129",
+      "message": "Port [J2.DSI1_D1_N_181] is not connected to net [DSI1_D1_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_924"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_130",
+      "message": "Port [J2.HDMI0_TX0_P_182] is not connected to net [HDMI_D0_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_925"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_131",
+      "message": "Port [J2.DSI1_D1_P_183] is not connected to net [DSI1_D1_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_926"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_132",
+      "message": "Port [J2.HDMI0_TX0_N_184] is not connected to net [HDMI_D0_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_927"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_133",
+      "message": "Port [J2.DSI1_C_N_187] is not connected to net [DSI1_CLK_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_930"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_134",
+      "message": "Port [J2.HDMI0_CLK_P_188] is not connected to net [HDMI_CLK_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_931"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_135",
+      "message": "Port [J2.DSI1_C_P_189] is not connected to net [DSI1_CLK_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_932"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_136",
+      "message": "Port [J2.HDMI0_CLK_N_190] is not connected to net [HDMI_CLK_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_933"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_137",
+      "message": "Port [J2.DSI1_D2_N_193] is not connected to net [DSI1_D2_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_936"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_138",
+      "message": "Port [J2.DSI1_D3_N_194] is not connected to net [DSI1_D3_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_937"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_139",
+      "message": "Port [J2.DSI1_D2_P_195] is not connected to net [DSI1_D2_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_938"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_140",
+      "message": "Port [J2.DSI1_D3_P_196] is not connected to net [DSI1_D3_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_939"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_141",
+      "message": "Port [C930.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1006"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_214"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_142",
+      "message": "Port [C931.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1008"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_215"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_143",
+      "message": "Port [C932.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1010"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_216"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_144",
+      "message": "Port [C933.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1012"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_217"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_145",
+      "message": "Port [C934.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1014"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_218"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_146",
+      "message": "Port [C935.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1016"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_219"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_147",
+      "message": "Port [C936.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1018"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_220"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_148",
+      "message": "Port [R931.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1056"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_239"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_149",
+      "message": "Port [R933.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1060"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_241"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_150",
+      "message": "Port [R934.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1062"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_242"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_151",
+      "message": "Port [U97.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1155"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_152",
+      "message": "Port [U97.VDDA] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1163"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_153",
+      "message": "Port [U97.pin24] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1178"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_154",
+      "message": "Port [U97.VDD_USB] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1190"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_155",
+      "message": "Port [U97.pin48] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1202"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_156",
+      "message": "Port [R610.pin1] is not connected to net [STICK_LEFT_X_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1034"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_228"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_157",
+      "message": "Port [R611.pin1] is not connected to net [STICK_LEFT_Y_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1036"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_229"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_158",
+      "message": "Port [R612.pin1] is not connected to net [STICK_RIGHT_X_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1038"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_230"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_159",
+      "message": "Port [R613.pin1] is not connected to net [STICK_RIGHT_Y_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1040"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_231"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_160",
+      "message": "Port [R932.pin1] is not connected to net [PACK_NTC_CONDITIONED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1058"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_240"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_161",
+      "message": "Port [U64.OUT_P] is not connected to net [HAPTIC_LEFT_OUT_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1112"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_248"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_162",
+      "message": "Port [U64.OUT_N] is not connected to net [HAPTIC_LEFT_OUT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1114"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_248"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_163",
+      "message": "Port [U65.OUT_P] is not connected to net [HAPTIC_RIGHT_OUT_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1122"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_249"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_164",
+      "message": "Port [U65.OUT_N] is not connected to net [HAPTIC_RIGHT_OUT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1124"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_249"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_165",
+      "message": "Port [U97.PA2] is not connected to net [MCU_CHARGE_PERMIT] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1166"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_166",
+      "message": "Port [U97.PA3] is not connected to net [MCU_CHARGE_ARM] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1167"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_167",
+      "message": "Port [U97.PA7] is not connected to net [CHARGE_ARMED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1171"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_168",
+      "message": "Port [U97.PB2] is not connected to net [AON_HEARTBEAT] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1174"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_169",
+      "message": "Port [U97.PB12] is not connected to net [PACK_BUS_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1179"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_170",
+      "message": "Port [U97.PB13] is not connected to net [MCU_INPUT_PERMIT] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1180"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_171",
+      "message": "Port [U97.PB14] is not connected to net [MCU_INPUT_ARM] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1181"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_172",
+      "message": "Port [U97.PB15] is not connected to net [PD_INPUT_ARMED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1182"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_173",
+      "message": "Port [U97.PA9] is not connected to net [PD_INPUT_FAULT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1184"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_174",
+      "message": "Port [U97.PA13] is not connected to net [POWER_SWDIO] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1188"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_175",
+      "message": "Port [U97.PA14] is not connected to net [POWER_SWCLK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1191"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_176",
+      "message": "Port [J80.TMDS_DATA2_POS] is not connected to net [HDMI_PORT_D2_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_0"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_177",
+      "message": "Port [J80.TMDS_DATA2_NEG] is not connected to net [HDMI_PORT_D2_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_2"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_178",
+      "message": "Port [J80.TMDS_DATA1_POS] is not connected to net [HDMI_PORT_D1_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_3"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_179",
+      "message": "Port [J80.TMDS_DATA1_NEG] is not connected to net [HDMI_PORT_D1_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_5"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_180",
+      "message": "Port [J80.TMDS_DATA0_POS] is not connected to net [HDMI_PORT_D0_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_6"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_181",
+      "message": "Port [J80.TMDS_DATA0_NEG] is not connected to net [HDMI_PORT_D0_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_8"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_182",
+      "message": "Port [J80.TMDS_Clock_POS] is not connected to net [HDMI_PORT_CLK_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_9"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_183",
+      "message": "Port [J80.TMDS_Clock_NEG] is not connected to net [HDMI_PORT_CLK_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_11"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_184",
+      "message": "Port [J80.CEC] is not connected to net [HDMI_PORT_CEC] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_12"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_185",
+      "message": "Port [J80.V5] is not connected to net [HDMI_PORT_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_17"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_0"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_186",
+      "message": "Port [J90.EH2] is not connected to net [USB_C_SHIELD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_23"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_1"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_187",
+      "message": "Port [J90.EH1] is not connected to net [USB_C_SHIELD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_24"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_1"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_188",
+      "message": "Port [J90.EH4] is not connected to net [USB_C_SHIELD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_25"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_1"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_189",
+      "message": "Port [J90.EH3] is not connected to net [USB_C_SHIELD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_26"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_1"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_190",
+      "message": "Port [J90.VBUS1] is not connected to net [USB_C_INPUT_VBUS] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_37"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_1"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_191",
+      "message": "Port [J90.VBUS2] is not connected to net [USB_C_INPUT_VBUS] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_38"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_1"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_192",
+      "message": "Port [J30.pin41] is not connected to net [PCIE_HOST_RX_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_79"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_193",
+      "message": "Port [J30.pin43] is not connected to net [PCIE_HOST_RX_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_81"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_194",
+      "message": "Port [J30.pin47] is not connected to net [PCIE_HOST_TX_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_85"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_195",
+      "message": "Port [J30.pin49] is not connected to net [PCIE_HOST_TX_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_87"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_196",
+      "message": "Port [J30.pin53] is not connected to net [NVME_REFCLK_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_91"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_197",
+      "message": "Port [J30.pin55] is not connected to net [NVME_REFCLK_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_93"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_198",
+      "message": "Port [J30.pin69] is not connected to net [NVME_PEDET] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_99"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_2"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_199",
+      "message": "Port [J140.CD1] is not connected to net [MICROSD_CD_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_114"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_3"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_200",
+      "message": "Port [J70.SPEAKER_POS] is not connected to net [SPEAKER_L_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_119"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_4"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_201",
+      "message": "Port [J70.SPEAKER_NEG] is not connected to net [SPEAKER_L_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_120"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_4"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_202",
+      "message": "Port [J71.SPEAKER_POS] is not connected to net [SPEAKER_R_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_123"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_5"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_203",
+      "message": "Port [J71.SPEAKER_NEG] is not connected to net [SPEAKER_R_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_124"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_5"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_204",
+      "message": "Port [U60.SWCLK] is not connected to net [CTRL_SWCLK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_220"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_25"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_205",
+      "message": "Port [U60.SWD] is not connected to net [CTRL_SWDIO] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_221"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_25"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_206",
+      "message": "Port [U70.USB_DM] is not connected to net [AUDIO_USB_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_314"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_51"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_207",
+      "message": "Port [U70.USB_DP] is not connected to net [AUDIO_USB_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_315"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_51"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_208",
+      "message": "Port [U70.REC] is not connected to net [AUDIO_RECORD_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_342"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_51"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_209",
+      "message": "Port [U70.PLAY] is not connected to net [AUDIO_PLAY_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_343"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_51"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_210",
+      "message": "Port [U71.OUTL_P] is not connected to net [SPEAKER_L_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_345"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_211",
+      "message": "Port [U71.PVDD_L] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_346"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_212",
+      "message": "Port [U71.OUTL_N] is not connected to net [SPEAKER_L_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_348"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_213",
+      "message": "Port [U71.AVDD] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_352"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_214",
+      "message": "Port [U71.OUTR_N] is not connected to net [SPEAKER_R_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_354"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_215",
+      "message": "Port [U71.PVDD_R] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_356"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_216",
+      "message": "Port [U71.OUTR_P] is not connected to net [SPEAKER_R_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_357"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_52"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_217",
+      "message": "Port [C744.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_385"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_63"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_218",
+      "message": "Port [C745.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_387"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_64"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_219",
+      "message": "Port [C746.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_389"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_65"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_220",
+      "message": "Port [C747.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_391"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_66"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_221",
+      "message": "Port [R700.pin1] is not connected to net [USB_PORT3_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_403"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_72"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_222",
+      "message": "Port [R700.pin2] is not connected to net [AUDIO_USB_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_404"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_72"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_223",
+      "message": "Port [R701.pin1] is not connected to net [USB_PORT3_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_405"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_73"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_224",
+      "message": "Port [R701.pin2] is not connected to net [AUDIO_USB_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_406"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_73"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_225",
+      "message": "Port [R702.pin2] is not connected to net [USB_PORT3_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_408"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_74"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_226",
+      "message": "Port [J98.LIPO_PLUS_ISOLATED] is not connected to net [LIPO_1S_POS_ISOLATED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_496"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_111"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_227",
+      "message": "Port [J98.LIPO_MINUS_ISOLATED] is not connected to net [LIPO_1S_NEG_ISOLATED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_497"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_111"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_228",
+      "message": "Port [U10.UP_DM] is not connected to net [HUB_UPSTREAM_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_555"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_229",
+      "message": "Port [U10.UP_DP] is not connected to net [HUB_UPSTREAM_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_556"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_230",
+      "message": "Port [U10.VBUS_DET] is not connected to net [HUB_ATTACH_ENABLE] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_541"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_231",
+      "message": "Port [U10.DN1_DM] is not connected to net [USB_PORT1_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_498"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_232",
+      "message": "Port [U10.DN1_DP] is not connected to net [USB_PORT1_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_499"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_233",
+      "message": "Port [U10.DN2_DM] is not connected to net [USB_PORT2_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_500"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_234",
+      "message": "Port [U10.DN2_DP] is not connected to net [USB_PORT2_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_501"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_235",
+      "message": "Port [U10.DN3_DM] is not connected to net [USB_PORT3_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_503"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_236",
+      "message": "Port [U10.DN3_DP] is not connected to net [USB_PORT3_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_504"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_237",
+      "message": "Port [U10.DN4_DM] is not connected to net [USB_PORT4_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_505"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_238",
+      "message": "Port [U10.DN4_DP] is not connected to net [USB_PORT4_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_506"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_239",
+      "message": "Port [U10.DN5_DM] is not connected to net [USB_PORT5_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_508"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_240",
+      "message": "Port [U10.DN5_DP] is not connected to net [USB_PORT5_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_509"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_241",
+      "message": "Port [U10.DN6_DM] is not connected to net [USB_PORT6_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_550"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_242",
+      "message": "Port [U10.DN6_DP] is not connected to net [USB_PORT6_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_551"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_243",
+      "message": "Port [U10.PWR6] is not connected to net [USB_PORT6_POWER_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_536"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_244",
+      "message": "Port [U10.OC6_N] is not connected to net [USB_PORT6_OVERCURRENT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_535"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_245",
+      "message": "Port [U10.DN7_DM] is not connected to net [USB_PORT7_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_552"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_246",
+      "message": "Port [U10.DN7_DP] is not connected to net [USB_PORT7_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_553"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_247",
+      "message": "Port [U10.PWR7] is not connected to net [USB_PORT7_POWER_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_533"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_248",
+      "message": "Port [U10.OC7_N] is not connected to net [USB_PORT7_OVERCURRENT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_534"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_249",
+      "message": "Port [U10.NON_REM1] is not connected to net [HUB_STRAP_40] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_537"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_250",
+      "message": "Port [U10.NON_REM0] is not connected to net [HUB_STRAP_45] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_542"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_251",
+      "message": "Port [R123.pin1] is not connected to net [HUB_STRAP_40] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_613"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_138"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_252",
+      "message": "Port [R124.pin1] is not connected to net [HUB_STRAP_45] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_615"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_139"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_253",
+      "message": "Port [U50.HUB_DP] is not connected to net [HUB_UPSTREAM_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_625"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_143"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_254",
+      "message": "Port [U50.HUB_DM] is not connected to net [HUB_UPSTREAM_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_626"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_143"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_255",
+      "message": "Port [U50.RECOVERY_DP] is not connected to net [RECOVERY_USB_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_627"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_143"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_256",
+      "message": "Port [U50.RECOVERY_DM] is not connected to net [RECOVERY_USB_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_628"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_143"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_257",
+      "message": "Port [U50.MODULE_DM] is not connected to net [USB_HOST_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_631"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_143"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_258",
+      "message": "Port [U50.MODULE_DP] is not connected to net [USB_HOST_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_632"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_143"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_259",
+      "message": "Port [U15.VIN] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_642"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_260",
+      "message": "Port [C150.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_652"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_149"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_261",
+      "message": "Port [C151.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_654"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_150"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_262",
+      "message": "Port [U20.IN1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_663"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_154"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_263",
+      "message": "Port [U20.IN2] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_667"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_154"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_264",
+      "message": "Port [U21.IN1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_679"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_265",
+      "message": "Port [U21.IN2] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_683"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_266",
+      "message": "Port [U21.EN2] is not connected to net [USB_PORT6_POWER_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_681"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_267",
+      "message": "Port [U21.OC2_N] is not connected to net [USB_PORT6_OVERCURRENT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_690"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_268",
+      "message": "Port [U21.EN3] is not connected to net [USB_PORT7_POWER_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_684"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_269",
+      "message": "Port [U21.OC3_N] is not connected to net [USB_PORT7_OVERCURRENT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_689"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_270",
+      "message": "Port [C200.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_694"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_156"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_271",
+      "message": "Port [C201.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_696"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_157"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_272",
+      "message": "Port [C202.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_698"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_158"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_273",
+      "message": "Port [C203.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_700"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_159"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_274",
+      "message": "Port [R205.pin1] is not connected to net [USB_PORT6_POWER_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_732"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_175"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_275",
+      "message": "Port [R215.pin1] is not connected to net [USB_PORT6_OVERCURRENT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_734"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_176"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_276",
+      "message": "Port [R206.pin1] is not connected to net [USB_PORT7_POWER_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_738"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_178"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_277",
+      "message": "Port [R216.pin1] is not connected to net [USB_PORT7_OVERCURRENT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_740"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_179"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_278",
+      "message": "Port [J1.SCL0_80] is not connected to net [DISPLAY_I2C_SCL] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_823"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_181"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_279",
+      "message": "Port [J1.SDA0_82] is not connected to net [DISPLAY_I2C_SDA] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_825"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_181"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_280",
+      "message": "Port [J1.nRPIBOOT_93] is not connected to net [RECOVERY_GROUND_ONLY] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_836"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_181"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_281",
+      "message": "Port [J1.GLOBAL_EN_99] is not connected to net [GLOBAL_EN_OPEN_DRAIN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_842"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_181"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_282",
+      "message": "Port [J2.USB_OTG_ID_101] is not connected to net [USB_HOST_ID] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_844"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_283",
+      "message": "Port [J2.USB_N_103] is not connected to net [USB_HOST_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_846"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_284",
+      "message": "Port [J2.USB_P_105] is not connected to net [USB_HOST_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_848"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_285",
+      "message": "Port [J2.PCIe_CLK_P_110] is not connected to net [PCIE_REFCLK_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_853"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_286",
+      "message": "Port [J2.PCIe_CLK_N_112] is not connected to net [PCIE_REFCLK_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_855"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_287",
+      "message": "Port [J2.PCIe_RX_P_116] is not connected to net [PCIE_HOST_RX_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_859"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_288",
+      "message": "Port [J2.PCIe_RX_N_118] is not connected to net [PCIE_HOST_RX_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_861"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_289",
+      "message": "Port [J2.PCIe_TX_P_122] is not connected to net [PCIE_HOST_TX_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_865"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_290",
+      "message": "Port [J2.PCIe_TX_N_124] is not connected to net [PCIE_HOST_TX_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_867"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_291",
+      "message": "Port [J2.HDMI0_CEC_151] is not connected to net [HDMI_CEC] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_894"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_292",
+      "message": "Port [J2.HDMI0_TX2_P_170] is not connected to net [HDMI_D2_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_913"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_293",
+      "message": "Port [J2.HDMI0_TX2_N_172] is not connected to net [HDMI_D2_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_915"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_294",
+      "message": "Port [J2.DSI1_D0_N_175] is not connected to net [DSI1_D0_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_918"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_295",
+      "message": "Port [J2.HDMI0_TX1_P_176] is not connected to net [HDMI_D1_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_919"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_296",
+      "message": "Port [J2.DSI1_D0_P_177] is not connected to net [DSI1_D0_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_920"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_297",
+      "message": "Port [J2.HDMI0_TX1_N_178] is not connected to net [HDMI_D1_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_921"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_298",
+      "message": "Port [J2.DSI1_D1_N_181] is not connected to net [DSI1_D1_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_924"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_299",
+      "message": "Port [J2.HDMI0_TX0_P_182] is not connected to net [HDMI_D0_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_925"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_300",
+      "message": "Port [J2.DSI1_D1_P_183] is not connected to net [DSI1_D1_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_926"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_301",
+      "message": "Port [J2.HDMI0_TX0_N_184] is not connected to net [HDMI_D0_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_927"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_302",
+      "message": "Port [J2.DSI1_C_N_187] is not connected to net [DSI1_CLK_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_930"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_303",
+      "message": "Port [J2.HDMI0_CLK_P_188] is not connected to net [HDMI_CLK_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_931"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_304",
+      "message": "Port [J2.DSI1_C_P_189] is not connected to net [DSI1_CLK_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_932"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_305",
+      "message": "Port [J2.HDMI0_CLK_N_190] is not connected to net [HDMI_CLK_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_933"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_306",
+      "message": "Port [J2.DSI1_D2_N_193] is not connected to net [DSI1_D2_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_936"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_307",
+      "message": "Port [J2.DSI1_D3_N_194] is not connected to net [DSI1_D3_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_937"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_308",
+      "message": "Port [J2.DSI1_D2_P_195] is not connected to net [DSI1_D2_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_938"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_309",
+      "message": "Port [J2.DSI1_D3_P_196] is not connected to net [DSI1_D3_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_939"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_182"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_310",
+      "message": "Port [C1100.pin1] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_944"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_183"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_311",
+      "message": "Port [C930.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1006"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_214"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_312",
+      "message": "Port [C931.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1008"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_215"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_313",
+      "message": "Port [C932.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1010"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_216"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_314",
+      "message": "Port [C933.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1012"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_217"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_315",
+      "message": "Port [C934.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1014"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_218"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_316",
+      "message": "Port [C935.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1016"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_219"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_317",
+      "message": "Port [C936.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1018"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_220"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_318",
+      "message": "Port [R610.pin1] is not connected to net [STICK_LEFT_X_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1034"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_228"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_319",
+      "message": "Port [R611.pin1] is not connected to net [STICK_LEFT_Y_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1036"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_229"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_320",
+      "message": "Port [R612.pin1] is not connected to net [STICK_RIGHT_X_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1038"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_230"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_321",
+      "message": "Port [R613.pin1] is not connected to net [STICK_RIGHT_Y_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1040"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_231"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_322",
+      "message": "Port [R931.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1056"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_239"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_323",
+      "message": "Port [R932.pin1] is not connected to net [PACK_NTC_CONDITIONED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1058"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_240"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_324",
+      "message": "Port [R933.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1060"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_241"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_325",
+      "message": "Port [R934.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1062"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_242"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_326",
+      "message": "Port [U110.IN] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1064"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_243"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_327",
+      "message": "Port [U110.EN] is not connected to net [SYS_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1065"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_243"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_328",
+      "message": "Port [U113.HUB_DP] is not connected to net [USB_PORT2_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1074"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_245"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_329",
+      "message": "Port [U113.HUB_DM] is not connected to net [USB_PORT2_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1075"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_245"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_330",
+      "message": "Port [U64.OUT_P] is not connected to net [HAPTIC_LEFT_OUT_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1112"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_248"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_331",
+      "message": "Port [U64.OUT_N] is not connected to net [HAPTIC_LEFT_OUT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1114"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_248"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_332",
+      "message": "Port [U65.OUT_P] is not connected to net [HAPTIC_RIGHT_OUT_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1122"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_249"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_333",
+      "message": "Port [U65.OUT_N] is not connected to net [HAPTIC_RIGHT_OUT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1124"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_249"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_334",
+      "message": "Port [U97.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1155"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_335",
+      "message": "Port [U97.VDDA] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1163"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_336",
+      "message": "Port [U97.PA2] is not connected to net [MCU_CHARGE_PERMIT] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1166"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_337",
+      "message": "Port [U97.PA3] is not connected to net [MCU_CHARGE_ARM] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1167"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_338",
+      "message": "Port [U97.PA7] is not connected to net [CHARGE_ARMED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1171"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_339",
+      "message": "Port [U97.PB2] is not connected to net [AON_HEARTBEAT] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1174"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_340",
+      "message": "Port [U97.pin24] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1178"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_341",
+      "message": "Port [U97.PB12] is not connected to net [PACK_BUS_EN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1179"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_342",
+      "message": "Port [U97.PB13] is not connected to net [MCU_INPUT_PERMIT] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1180"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_343",
+      "message": "Port [U97.PB14] is not connected to net [MCU_INPUT_ARM] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1181"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_344",
+      "message": "Port [U97.PB15] is not connected to net [PD_INPUT_ARMED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1182"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_345",
+      "message": "Port [U97.PA9] is not connected to net [PD_INPUT_FAULT_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1184"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_346",
+      "message": "Port [U97.PA11] is not connected to net [USB_PORT7_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1186"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_347",
+      "message": "Port [U97.PA12] is not connected to net [USB_PORT7_P] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1187"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_348",
+      "message": "Port [U97.PA13] is not connected to net [POWER_SWDIO] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1188"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_349",
+      "message": "Port [U97.VDD_USB] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1190"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_350",
+      "message": "Port [U97.PA14] is not connected to net [POWER_SWCLK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1191"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_351",
+      "message": "Port [U97.pin48] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1202"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_254"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_352",
+      "message": "Port [J120.LCD_DVDD] is not connected to net [LCD_DVDD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1253"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_353",
+      "message": "Port [J120.LCD_MODE] is not connected to net [LCD_MODE] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1254"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_354",
+      "message": "Port [J120.LCD_DE] is not connected to net [LCD_DE] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1255"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_355",
+      "message": "Port [J120.LCD_VSYNC] is not connected to net [LCD_VSYNC] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1256"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_356",
+      "message": "Port [J120.LCD_HSYNC] is not connected to net [LCD_HSYNC] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1257"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_357",
+      "message": "Port [J120.LCD_DCLK] is not connected to net [LCD_DCLK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1283"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_358",
+      "message": "Port [J120.LCD_LR] is not connected to net [LCD_LR] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1285"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_359",
+      "message": "Port [J120.LCD_UD] is not connected to net [LCD_UD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1286"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_360",
+      "message": "Port [J120.LCD_VGH] is not connected to net [LCD_VGH] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1287"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_361",
+      "message": "Port [J120.LCD_VGL] is not connected to net [LCD_VGL] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1288"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_362",
+      "message": "Port [J120.LCD_AVDD] is not connected to net [LCD_AVDD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1289"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_363",
+      "message": "Port [J120.LCD_RESET_N] is not connected to net [LCD_RESET_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1290"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_364",
+      "message": "Port [J120.LCD_DITHB] is not connected to net [LCD_DITHB] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1293"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_365",
+      "message": "Port [J120.LCD_B7] is not connected to net [LCD_B7] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1258"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_366",
+      "message": "Port [J120.LCD_B6] is not connected to net [LCD_B6] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1259"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_367",
+      "message": "Port [J120.LCD_B5] is not connected to net [LCD_B5] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1260"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_368",
+      "message": "Port [J120.LCD_B4] is not connected to net [LCD_B4] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1261"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_369",
+      "message": "Port [J120.LCD_B3] is not connected to net [LCD_B3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1262"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_370",
+      "message": "Port [J120.LCD_B2] is not connected to net [LCD_B2] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1263"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_371",
+      "message": "Port [J120.LCD_B1] is not connected to net [LCD_B1] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1264"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_372",
+      "message": "Port [J120.LCD_B0] is not connected to net [LCD_B0] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1265"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_373",
+      "message": "Port [J120.LCD_G7] is not connected to net [LCD_G7] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1266"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_374",
+      "message": "Port [J120.LCD_G6] is not connected to net [LCD_G6] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1267"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_375",
+      "message": "Port [J120.LCD_G5] is not connected to net [LCD_G5] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1268"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_376",
+      "message": "Port [J120.LCD_G4] is not connected to net [LCD_G4] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1269"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_377",
+      "message": "Port [J120.LCD_G3] is not connected to net [LCD_G3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1270"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_378",
+      "message": "Port [J120.LCD_G2] is not connected to net [LCD_G2] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1271"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_379",
+      "message": "Port [J120.LCD_G1] is not connected to net [LCD_G1] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1272"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_380",
+      "message": "Port [J120.LCD_G0] is not connected to net [LCD_G0] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1273"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_381",
+      "message": "Port [J120.LCD_R7] is not connected to net [LCD_R7] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1274"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_382",
+      "message": "Port [J120.LCD_R6] is not connected to net [LCD_R6] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1275"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_383",
+      "message": "Port [J120.LCD_R5] is not connected to net [LCD_R5] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1276"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_384",
+      "message": "Port [J120.LCD_R4] is not connected to net [LCD_R4] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1277"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_385",
+      "message": "Port [J120.LCD_R3] is not connected to net [LCD_R3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1278"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_386",
+      "message": "Port [J120.LCD_R2] is not connected to net [LCD_R2] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1279"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_387",
+      "message": "Port [J120.LCD_R1] is not connected to net [LCD_R1] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1280"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_388",
+      "message": "Port [J120.LCD_R0] is not connected to net [LCD_R0] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1281"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_389",
+      "message": "Port [J121.CTP_SDA] is not connected to net [CTP_SDA] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1300"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_278"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_390",
+      "message": "Port [J121.CTP_SCL] is not connected to net [CTP_SCL] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1301"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_278"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_391",
+      "message": "Port [J121.CTP_RESET] is not connected to net [CTP_RESET] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1302"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_278"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_392",
+      "message": "Port [J121.CTP_INT] is not connected to net [CTP_INT] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1303"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_278"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_393",
+      "message": "Port [U90.DISCH] is not connected to net [PD_DISCH_BOUNDARY] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1387"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_298"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_394",
+      "message": "Port [U90.POWER_OK3] is not connected to net [PD_POWER_OK3_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1392"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_298"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_395",
+      "message": "Port [U90.GPIO] is not connected to net [PD_GPIO_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1393"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_298"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_396",
+      "message": "Port [U90.VBUS_EN_SNK] is not connected to net [PD_SINK_GATE_BOUNDARY] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1394"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_298"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_397",
+      "message": "Port [U90.A_B_SIDE] is not connected to net [PD_ORIENTATION_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1395"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_298"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_398",
+      "message": "Port [U90.VBUS_VS_DISCH] is not connected to net [PD_VBUS_SENSE_BOUNDARY] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1396"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_298"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_399",
+      "message": "Port [U90.POWER_OK2] is not connected to net [PD_POWER_OK2_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1398"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_298"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_400",
+      "message": "Port [U90.VSYS] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1400"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_298"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_401",
+      "message": "Port [U90.VDD] is not connected to net [USB_C_INPUT_VBUS] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1402"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_298"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_402",
+      "message": "Port [C1900.pin1] is not connected to net [USB_C_INPUT_VBUS] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1404"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_299"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_403",
+      "message": "Port [C1901.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1406"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_300"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_404",
+      "message": "Port [R1900.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1412"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_303"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_405",
+      "message": "Port [R1901.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1414"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_304"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_406",
+      "message": "Port [R1902.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1416"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_305"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_407",
+      "message": "Port [R1903.pin1] is not connected to net [AON_3V3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1418"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_306"
+      ]
+    }
+  ],
+  "hardware_accepted": false,
+  "manufacturing_ready": false
+}

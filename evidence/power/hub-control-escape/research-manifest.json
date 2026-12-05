@@ -1,0 +1,314 @@
+{
+  "status": "COMPLETE_ROUTING_PLAN_NATIVE_VERIFICATION_PENDING",
+  "accepted_carrier_commit": "2c3e652",
+  "accepted_native_sha256": "44cb4d75469c1c6207504dbee2d826167122c82fd40b0c46caa7b6a6c51d5e60",
+  "plan_paths": 10,
+  "plan_new_vias": 29,
+  "accepted_parent_files_unchanged_except_HANDOFF": true,
+  "local_plot_inspected": true,
+  "endpoint_layer_router_fence_test_passed": true,
+  "native_candidate_accepted": false,
+  "goal_status": "ACTIVE",
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 72809,
+      "sha256": "d381819094443c05528b194c5435d184d4badf7922eb80d7cdb5ff77e0405bd8"
+    },
+    {
+      "path": "dist/hub-control-escape-study/local-escapes.png",
+      "bytes": 143131,
+      "sha256": "11b4d0e263da5a1f46869276e3e17044763f8d7cbf8d7e4b473d996a757b9369"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/STATUS.md",
+      "bytes": 5097,
+      "sha256": "0a7e13e1778a4993c3b393e79fc15c3b78955421d0114a8d1cb2be84c32a9300"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/catalog-joint-escapes.json",
+      "bytes": 84585,
+      "sha256": "2186174dd0ecf947c0f4fcc141d918cfc766fe90529c9158b1294542e885652d"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/catalog-narrow-escapes.json",
+      "bytes": 149002,
+      "sha256": "0e3f6815fc91f5aa54b04ab367c91469c2f6c6a54b3236296186ef81ebdd132d"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/catalog-three-track-escapes.json",
+      "bytes": 120079,
+      "sha256": "208b389545610e5c3f5a459720198df66fb9bf8116adbfbea545847477839ea1"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/catalog.txt",
+      "bytes": 5265,
+      "sha256": "7c689193e76640abe5525698f9dcdfb5fefb8e1618ae8226ea89aa3a7cd174f6"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/complete-inner-paths.json",
+      "bytes": 5791,
+      "sha256": "2a5c9975b371f6be81a7ff48a00613ff81a2cde7dade75a44c1ee06a6dc48a03"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/complete-layer-choice-paths.json",
+      "bytes": 38150,
+      "sha256": "f635a6f34e28dc8299038adb163eae2520793e616da1cac0cd3ae65c94d25494"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/complete-paths.json",
+      "bytes": 41503,
+      "sha256": "20892aa36a23484f9c8a097f49d1d3d1727620d8e3df1012250a5366d9496314"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/complete-tree-paths.json",
+      "bytes": 41503,
+      "sha256": "20892aa36a23484f9c8a097f49d1d3d1727620d8e3df1012250a5366d9496314"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/endpoint-completion.txt",
+      "bytes": 1499,
+      "sha256": "cc7b516bbcd47452d1136d1016efa7ae3a93f661d08cbbcd497f8ca93c4ce1d0"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/first-completion-plan.json",
+      "bytes": 10174,
+      "sha256": "2b7bebb97fe492f1b1c6217efb617738a6fb8dda4f9573b29c9cb657aaa427a4"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/first-completion.txt",
+      "bytes": 737,
+      "sha256": "6a9dae8b3800d24e0e5ef6d1b20d89700092335e0453597d7f78b4596463e827"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/inner-only-completion.txt",
+      "bytes": 1074,
+      "sha256": "8c58ef4df8837ed203ea7dd2270d146e386d7370dc6631adddea06329cd31e71"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/joint-escapes.json",
+      "bytes": 2858,
+      "sha256": "f02594f9f0e5260f33cec6db2ee54f0ddce0edca98a4d2d2c584baf43a1ec651"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/layer-choice-completion.txt",
+      "bytes": 3822,
+      "sha256": "b2e24645b01f8b7e7e1fa2ce309585a6315a55af8060ec6bc8d2717aa4050fd5"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/local-diagnostic.json",
+      "bytes": 5553,
+      "sha256": "807f1c40312e318058abd32cef8c3ac6c00448576c1767779dd74bb3c83f7e12"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/narrow-catalog.txt",
+      "bytes": 8385,
+      "sha256": "ebde082c09c2ee6fbf3eda3e4992b038c4d1cb5a1dc2145f5f4804ca739f5165"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/native-fanout/build.txt",
+      "bytes": 52744,
+      "sha256": "d751d7f93673ef9a02f681da6090d78e8506a4c2f674074f33830a9067ccaa20"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/native-fanout/diagnostic.circuit.json.gz",
+      "bytes": 1111977,
+      "sha256": "005f170721aef184203aa34ff5026ac41dd7f107d06d9d5528a110bca5776d2f"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/native-fanout/report.json",
+      "bytes": 164887,
+      "sha256": "0953007bea43190af73c296fb2d4e92a5361d9270bba83738a6c75d4ea30c5f8"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/one-strap-plan.json",
+      "bytes": 5446,
+      "sha256": "d2cb2258fae8d6cd698fb43a7ba9f8832219f910d84f3f035f8d11a8d8505818"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/one-strap-planner.txt",
+      "bytes": 728,
+      "sha256": "23176be55290072493468c1e4ea9c710fd2cae33e383a38dd4fd4e866b15c121"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/paths.json",
+      "bytes": 5446,
+      "sha256": "d2cb2258fae8d6cd698fb43a7ba9f8832219f910d84f3f035f8d11a8d8505818"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/plotting.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/removal-diagnostic.json",
+      "bytes": 14571,
+      "sha256": "22830621955af87642129208d76300dbf506828cdf7fdc0c509f53190fba7c75"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/routing-plan.json",
+      "bytes": 29308,
+      "sha256": "3ef485f96ab3eef5f9e73b885960c128c4904e031298f33a276976a1e9620af5"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/switch-source-diagnostic.txt",
+      "bytes": 650,
+      "sha256": "70c1fd46a223324ca558b1e1f5d3fbdc48ab8096179a745c943ed3e9cb146940"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/switch-source-escapes.json",
+      "bytes": 3978,
+      "sha256": "f98ba63358220b13590ebc849e959f95431694b3fbeee5398d1af99e4c00bf48"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/three-track-catalog.txt",
+      "bytes": 7331,
+      "sha256": "ecd8a323de2bf3de1c162dac20dce96ea0f346c7e3855dd5a621c6beeb015868"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/tree-completion.txt",
+      "bytes": 512,
+      "sha256": "ffa9e38f4a970f1c47fb49e8ad9e559f11172dfbf074b4a8faade80c633d812b"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/two-strap-greedy.txt",
+      "bytes": 4230,
+      "sha256": "35dfc3fbd362abe4ff08f7cf6a2f33c2578bb5cdc524bb06d2252e107691138c"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/two-strap-joint-escapes.json",
+      "bytes": 3242,
+      "sha256": "8d1056bc7828c1528cbc6427ce5df65109b4b4a71d6c28c76948912d33ee27a6"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/typecheck.txt",
+      "bytes": 258,
+      "sha256": "676f2a99de49d4778956fd9744f02cb100bc3fc8d7722bb2e1db1a24bd05c6a6"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/via-endpoint-test.txt",
+      "bytes": 157,
+      "sha256": "4545d513b447b51f86802184ca8daa375211052f09f0d3a6adb45d7ae857af06"
+    },
+    {
+      "path": "scripts/build_hub_control_escapes.tsx",
+      "bytes": 1710,
+      "sha256": "4bf9b8679e10376d94f44e05c7630de37ebfa6ce1b33776df810dc56256106e4"
+    },
+    {
+      "path": "scripts/complete_hub_control_endpoint_escapes.py",
+      "bytes": 6492,
+      "sha256": "6d4f9debe8934d13a673eaf6ff57c4d9c08b5b9239121777d16e75c8dd658efe"
+    },
+    {
+      "path": "scripts/complete_hub_control_escapes.py",
+      "bytes": 5794,
+      "sha256": "d7956c2060abc9ddf41747392202095a8334a94981cd6fc769b751901d3c18f4"
+    },
+    {
+      "path": "scripts/complete_hub_control_inner_layers.py",
+      "bytes": 6799,
+      "sha256": "7a9fa70f2d579aca863140fd997358541c3bf2198f1cc5fe630283055900b152"
+    },
+    {
+      "path": "scripts/complete_hub_control_tree.py",
+      "bytes": 5736,
+      "sha256": "929cb06070188257c984a5916bf7fc511d19ff9f83e7d3f60bfd3519a2c8a884"
+    },
+    {
+      "path": "scripts/complete_hub_control_via_endpoints.py",
+      "bytes": 6992,
+      "sha256": "f0a38a728b52c04524b226095461cb3af75e783ed9c06e01992a9b2b166785ad"
+    },
+    {
+      "path": "scripts/diagnose_hub_control_escapes.py",
+      "bytes": 3477,
+      "sha256": "9e5abc96cfb89bc9f5f1ec939d62deaa76fd81fcd38c69537e2c4b8b5d0254a2"
+    },
+    {
+      "path": "scripts/diagnose_hub_control_removal.py",
+      "bytes": 3512,
+      "sha256": "170f919c8527226fa8036db7aaedc263dd8905a11f6c686abb9ff27ed6587e48"
+    },
+    {
+      "path": "scripts/diagnose_switch_control_sources.py",
+      "bytes": 4379,
+      "sha256": "b01397cc7c9f0a1fe736df0715fd1ed6bd02ce9589042c85d8d4fa1d81fb4348"
+    },
+    {
+      "path": "scripts/evaluate_hub_native_fanout.tsx",
+      "bytes": 1066,
+      "sha256": "e7c429416597c9840e4f8b976b3925bb0f407ae277b8930b1cfa3033f4b0cec9"
+    },
+    {
+      "path": "scripts/local_copper_router_via_endpoints.py",
+      "bytes": 5769,
+      "sha256": "a2b3b6d792aa56bd2a79804d0900acdfa7ac4bd4889f3fbdd8b0e16865d816f3"
+    },
+    {
+      "path": "scripts/plan_hub_catalog_escapes.py",
+      "bytes": 6239,
+      "sha256": "ad8f3e274e283a79403f971a7cebe1ecfb29543ff61364a9abc4e019378f69a6"
+    },
+    {
+      "path": "scripts/plan_hub_control_escapes.py",
+      "bytes": 6056,
+      "sha256": "eda4d04f9bb02cd81eed18df3a7889199b70f003de409e96ba9fa7b638c6d32a"
+    },
+    {
+      "path": "scripts/plan_hub_joint_escapes.py",
+      "bytes": 4623,
+      "sha256": "62cd46d5724ddd6373ddca17d0c1db22fd00ace92e52675db28061a66f4068bd"
+    },
+    {
+      "path": "scripts/plan_hub_narrow_escapes.py",
+      "bytes": 6236,
+      "sha256": "aded7f5195ef9a3e8ddcc8b1fc20b3c11a5c563f0d4cc98652d67443ccc1c4ac"
+    },
+    {
+      "path": "scripts/plan_hub_three_track_escapes.py",
+      "bytes": 6281,
+      "sha256": "746a6761be0079a0fb59695fa9882c7dde64c5aad7fbd64230f18c6211dab2dc"
+    },
+    {
+      "path": "scripts/plan_hub_two_strap_escapes.py",
+      "bytes": 4740,
+      "sha256": "f7616cc1932491cf16435d4fcd3a0eb8e00a8479cf7e197a470f54837d4c4a73"
+    },
+    {
+      "path": "scripts/plot_hub_control_escapes.py",
+      "bytes": 4858,
+      "sha256": "21ca50a92c3d34718c6d2ed9fb7bf198f84aba764c3cb7c2ee71f8326d959717"
+    },
+    {
+      "path": "scripts/plot_hub_local_escapes.py",
+      "bytes": 2810,
+      "sha256": "496c9cc0765d8d3e61286232be5211752b52bf92dc546bbafef5d125854c7dfe"
+    },
+    {
+      "path": "scripts/verify_hub_control_escapes.py",
+      "bytes": 4939,
+      "sha256": "b012d10a2bb0c136437a39083b334e172bd15250db6796554b69f09522b58179"
+    },
+    {
+      "path": "scripts/verify_hub_control_escapes.sh",
+      "bytes": 1932,
+      "sha256": "9398159f273ab2fc6bdefafea9b1ab397a4698c69cf220d2ce3784ac1c89ed7d"
+    },
+    {
+      "path": "scripts/verify_via_endpoint_router.py",
+      "bytes": 1317,
+      "sha256": "f3d23f690caad0404484fd66f96e179a042af2629014b921dbe88c5d5e39ae94"
+    },
+    {
+      "path": "studies/hub-control-escape.tsx",
+      "bytes": 2019,
+      "sha256": "dbe617ad711a2d82495be6f15951c8cfea0d5325bd3eeac8e0ed4acfb11524ef"
+    },
+    {
+      "path": "studies/hub-native-fanout.tsx",
+      "bytes": 1184,
+      "sha256": "b1036ccd8121534a8f8fcbcecd58e4fd441b20fbfc078f1849d9d3800f4d43bd"
+    }
+  ]
+}

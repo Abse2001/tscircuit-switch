@@ -1,0 +1,9 @@
+{"net": "HUB_STRAP_40", "nodes": 6345, "seconds": 1.15, "vias": 1, "points": 13}
+COMPLETE_PATHS 1 OF10
+{"net": "HUB_STRAP_45", "nodes": 6074, "seconds": 1.35, "vias": 1, "points": 7}
+COMPLETE_PATHS 2 OF10
+{"net": "USB_PORT6_POWER_EN", "nodes": 115094, "seconds": 27.95, "vias": 1, "points": 15}
+COMPLETE_PATHS 3 OF10
+{'net': 'USB_PORT6_OVERCURRENT_N', 'source': ('U10', 38), 'destination': ('R215', 1), 'layers': ['top', 'bottom'], 'reason': 'No bounded route USB_PORT6_OVERCURRENT_N: 17425 nodes, 3.6s'}
+{'net': 'USB_PORT6_OVERCURRENT_N', 'source': ('U10', 38), 'destination': ('R215', 1), 'layers': ['top', 'inner1', 'inner2', 'bottom'], 'reason': 'No bounded route USB_PORT6_OVERCURRENT_N: 500171 nodes, 70.0s'}
+COMPLETE_PATHS 3 OF10
