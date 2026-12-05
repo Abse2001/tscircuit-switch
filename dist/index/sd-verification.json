@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "candidate_sha256": "0314b4239dc5183d804bad2e53571ecf298f0addd4e0317828752eaacc5d270a",
+  "candidate_sha256": "77c02eb63d9499100f34531e7adf5e04c9cd8fa82e49c9d64af8d8a4aec9c25e",
   "module_sha256": "6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0",
   "added_components": 6,
   "new_host_bindings": {
@@ -33,7 +33,8 @@
       "rk_ball": "AR9"
     }
   },
-  "existing_pin_nets_preserved_except_explicit_sd_bindings": true,
+  "existing_pin_nets_preserved_except_explicit_sd_and_pcie_bindings": true,
+  "explicit_pcie_pin_net_changes": 2,
   "reserved_and_sd_override_pins_unconnected": true,
   "switch": {
     "mpn": "TPS2553DBVR",

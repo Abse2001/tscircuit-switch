@@ -1,5 +1,5 @@
 import React,{Children,cloneElement,isValidElement} from 'react';
-import Board from '../index';
+import Board from './baselines/1.0.10/index';
 // Only reset and CLKREQ are joined. Reference clock electrical architecture
 // and high-speed pair routing are deliberately still unfinished.
 const rename:Record<string,string>={NVME_PERST_N:'PCIE_PERST_N',NVME_CLKREQ_N:'PCIE_CLKREQ_N'};

@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "input_sha256": "77c02eb63d9499100f34531e7adf5e04c9cd8fa82e49c9d64af8d8a4aec9c25e",
+  "baseline_sha256": "0314b4239dc5183d804bad2e53571ecf298f0addd4e0317828752eaacc5d270a",
+  "exact_pin_net_changes": [
+    {
+      "component": "J30",
+      "pin": 50,
+      "old_net": "NVME_PERST_N",
+      "new_net": "PCIE_PERST_N"
+    },
+    {
+      "component": "J30",
+      "pin": 52,
+      "old_net": "NVME_CLKREQ_N",
+      "new_net": "PCIE_CLKREQ_N"
+    }
+  ],
+  "unchanged_pad_geometry": 1326,
+  "prior_traces_preserved": 206,
+  "all_other_pin_nets_and_values_unchanged": true,
+  "ground_ports_connected": 334,
+  "hardware_accepted": false,
+  "remaining": [
+    "SSD supply, reference clock, high-speed routing, firmware, mating and complete-board qualification"
+  ]
+}

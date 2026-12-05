@@ -20,9 +20,14 @@ for name,c in ac.items():
  for key in ['ftype','resistance','capacitance','inductance','supplier_part_numbers','manufacturer_part_number']:
   assert c.get(key)==bc[name].get(key),(name,key)
 def clean(p):return {k:v for k,v in p.items() if not k.endswith('_id') and k not in ['subcircuit_connectivity_map_key']}
+pcie={(c['component'],c['pin']):c for c in json.loads((r/'evidence/pcie/control-net-changes.json').read_text())['changes']} if '--pcie-controls' in sys.argv else {}
 changed=[]
 for key,(old,nets) in a.items():
- new,newnets=b[key];assert nets==newnets,(key,'net assignment');name,pin=key
+ new,newnets=b[key]
+ if key in pcie:
+  c=pcie[key];assert nets==set(c['old_nets']) and newnets==set(c['new_nets']),(key,'PCIe net assignment')
+ else:assert nets==newnets,(key,'net assignment')
+ name,pin=key
  if name not in moves:assert clean(old)==clean(new),(key,'unplanned geometry');continue
  m=moves[name];assert old['type']==new['type']=='pcb_smtpad';assert old['shape']==new['shape']=='rect';delta=m['new_rotation']-m['old_rotation'];ox,oy=m['old_center'];nx,ny=m['new_center'];p=rotate(Point(old['x'],old['y']),delta,origin=(ox,oy));expected=(p.x+nx-ox,p.y+ny-oy);assert math.dist(expected,(new['x'],new['y']))<1e-6,(key,'position')
  g=box(-old['width']/2,-old['height']/2,old['width']/2,old['height']/2);g=translate(rotate(g,old.get('ccw_rotation',0),origin=(0,0)),old['x'],old['y']);g=translate(rotate(g,delta,origin=(ox,oy)),nx-ox,ny-oy)
@@ -33,4 +38,4 @@ def routes(j):
  return collections.Counter(json.dumps([{k:v for k,v in p.items() if k not in ['start_pcb_port_id','end_pcb_port_id']} for p in x['route']],sort_keys=True) for x in j if x['type']=='pcb_trace')
 assert not routes(before)-routes(after),'Previously accepted route copper changed'
 checks=json.loads((directory/'independent-checks.json').read_text());ground=json.loads((directory/'ground-islands.json').read_text());accept=json.loads((directory/'acceptance.json').read_text());digest=hashlib.sha256(raw).hexdigest();assert checks['input_sha256']==ground['input_sha256']==digest;assert accept['phase_candidate_passes'];assert ground['ground_ports']==334 and ground['disconnected_ground_ports']==0
-out={'input_sha256':digest,'result':'PASS','explicitly_moved_components':sorted(moves),'moved_pads':4,'other_conductive_pads_unchanged':len(a)-4,'all_pin_nets_unchanged':True,'original_trace_copper_preserved':sum(routes(before).values()),'ground_ports_connected':334,'selected_nets':accept['selected_nets'],'remaining_unconnected_findings':accept['remaining_port_connectivity_findings'],'hardware_accepted':False,'remaining':['Full supply routing and decoupling inductance/return-path qualification','Clock/flash timing and signal integrity','Remaining schematic, sourcing, manufacturing and mechanical blockers']};(directory/'controller-verification.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))
+out={'input_sha256':digest,'result':'PASS','explicitly_moved_components':sorted(moves),'moved_pads':4,'other_conductive_pads_unchanged':len(a)-4,'all_other_pin_nets_unchanged':True,'explicit_pcie_pin_net_changes':len(pcie),'original_trace_copper_preserved':sum(routes(before).values()),'ground_ports_connected':334,'selected_nets':accept['selected_nets'],'remaining_unconnected_findings':accept['remaining_port_connectivity_findings'],'hardware_accepted':False,'remaining':['Full supply routing and decoupling inductance/return-path qualification','Clock/flash timing and signal integrity','Remaining schematic, sourcing, manufacturing and mechanical blockers']};(directory/'controller-verification.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))

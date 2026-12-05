@@ -1,9 +1,9 @@
 {
-  "input_sha256": "0314b4239dc5183d804bad2e53571ecf298f0addd4e0317828752eaacc5d270a",
-  "native_unconnected_findings": 890,
-  "unique_unconnected_pcb_ports": 478,
-  "open_named_nets": 201,
-  "single_terminal_open_nets": 129,
+  "input_sha256": "77c02eb63d9499100f34531e7adf5e04c9cd8fa82e49c9d64af8d8a4aec9c25e",
+  "native_unconnected_findings": 882,
+  "unique_unconnected_pcb_ports": 474,
+  "open_named_nets": 197,
+  "single_terminal_open_nets": 125,
   "multi_terminal_open_nets": 72,
   "hardware_accepted": false,
   "nets": [
@@ -4143,23 +4143,6 @@
       ]
     },
     {
-      "net": "NVME_CLKREQ_N",
-      "terminal_count": 1,
-      "unconnected_terminals": 1,
-      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
-      "terminals": [
-        {
-          "component": "J30",
-          "pin": 52,
-          "name": "pin52",
-          "pcb_port_id": "pcb_port_90",
-          "x": -69.1248734,
-          "y": -21.774948000000002,
-          "unconnected": true
-        }
-      ]
-    },
-    {
       "net": "NVME_PEDET",
       "terminal_count": 1,
       "unconnected_terminals": 1,
@@ -4172,23 +4155,6 @@
           "pcb_port_id": "pcb_port_99",
           "x": -64.8749454,
           "y": -14.225052,
-          "unconnected": true
-        }
-      ]
-    },
-    {
-      "net": "NVME_PERST_N",
-      "terminal_count": 1,
-      "unconnected_terminals": 1,
-      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
-      "terminals": [
-        {
-          "component": "J30",
-          "pin": 50,
-          "name": "pin50",
-          "pcb_port_id": "pcb_port_88",
-          "x": -69.62499940000001,
-          "y": -21.774948000000002,
           "unconnected": true
         }
       ]
@@ -4257,23 +4223,6 @@
           "pcb_port_id": "pcb_port_1057",
           "x": -2.932816,
           "y": -37.75,
-          "unconnected": true
-        }
-      ]
-    },
-    {
-      "net": "PCIE_CLKREQ_N",
-      "terminal_count": 1,
-      "unconnected_terminals": 1,
-      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
-      "terminals": [
-        {
-          "component": "J2",
-          "pin": 2,
-          "name": "PCIe_CLK_nREQ_102",
-          "pcb_port_id": "pcb_port_844",
-          "x": -21.499999999999996,
-          "y": 7.300000000000001,
           "unconnected": true
         }
       ]
@@ -4378,23 +4327,6 @@
           "pcb_port_id": "pcb_port_864",
           "x": -21.499999999999996,
           "y": 3.3,
-          "unconnected": true
-        }
-      ]
-    },
-    {
-      "net": "PCIE_PERST_N",
-      "terminal_count": 1,
-      "unconnected_terminals": 1,
-      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
-      "terminals": [
-        {
-          "component": "J2",
-          "pin": 9,
-          "name": "PCIe_nRST_109",
-          "pcb_port_id": "pcb_port_851",
-          "x": -24.58,
-          "y": 5.699999999999999,
           "unconnected": true
         }
       ]

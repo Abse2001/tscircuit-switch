@@ -1,0 +1,25 @@
+{
+  "scope": "Exactly two PCIe control joins; electrical pin evidence in INTEGRATION-REVIEW.md. No reference clock or power qualification implied.",
+  "changes": [
+    {
+      "component": "J30",
+      "pin": 50,
+      "old_nets": [
+        "NVME_PERST_N"
+      ],
+      "new_nets": [
+        "PCIE_PERST_N"
+      ]
+    },
+    {
+      "component": "J30",
+      "pin": 52,
+      "old_nets": [
+        "NVME_CLKREQ_N"
+      ],
+      "new_nets": [
+        "PCIE_CLKREQ_N"
+      ]
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import {PcieControlRouting} from "./circuits/pcie-control-routing";
 import {LowSpeedControlRouting} from "./circuits/low-speed-control-routing";
 import {ControllerRouting} from "./circuits/controller-routing";
 import {GroundNetwork} from "./circuits/ground-network";
@@ -3430,8 +3431,6 @@ export const HandheldCarrierReconstructed = () => (<board autorouter="default" a
     <net name={"PCIE_HOST_RX_P"} connectsTo={[".J30 > .imported_pcb_port_82", ".J2 > .imported_pcb_port_859"]}/>
     <net name={"PCIE_HOST_TX_N"} connectsTo={[".J30 > .imported_pcb_port_86", ".J2 > .imported_pcb_port_867"]}/>
     <net name={"PCIE_HOST_TX_P"} connectsTo={[".J30 > .imported_pcb_port_88", ".J2 > .imported_pcb_port_865"]}/>
-    <net name={"NVME_PERST_N"} connectsTo={[".J30 > .imported_pcb_port_89"]}/>
-    <net name={"NVME_CLKREQ_N"} connectsTo={[".J30 > .imported_pcb_port_91"]}/>
     <net name={"NVME_REFCLK_N"} connectsTo={[".J30 > .imported_pcb_port_92"]}/>
     <net name={"NVME_REFCLK_P"} connectsTo={[".J30 > .imported_pcb_port_94"]}/>
     <net name={"NVME_PEDET"} connectsTo={[".J30 > .imported_pcb_port_100"]}/>
@@ -3620,8 +3619,8 @@ export const HandheldCarrierReconstructed = () => (<board autorouter="default" a
     <net name={"RECOVERY_GROUND_ONLY"} connectsTo={[".J1 > .imported_pcb_port_836"]}/>
     <net name={"GLOBAL_EN_OPEN_DRAIN"} connectsTo={[".J1 > .imported_pcb_port_842"]}/>
     <net name={"USB_HOST_ID"} connectsTo={[".J2 > .imported_pcb_port_844"]}/>
-    <net name={"PCIE_CLKREQ_N"} connectsTo={[".J2 > .imported_pcb_port_845"]}/>
-    <net name={"PCIE_PERST_N"} connectsTo={[".J2 > .imported_pcb_port_852"]}/>
+    <net name={"PCIE_CLKREQ_N"} connectsTo={[".J2 > .imported_pcb_port_845", ".J30 > .imported_pcb_port_91"]}/>
+    <net name={"PCIE_PERST_N"} connectsTo={[".J2 > .imported_pcb_port_852", ".J30 > .imported_pcb_port_89"]}/>
     <net name={"PCIE_REFCLK_P"} connectsTo={[".J2 > .imported_pcb_port_853"]}/>
     <net name={"PCIE_REFCLK_N"} connectsTo={[".J2 > .imported_pcb_port_855"]}/>
     <net name={"HDMI_CEC"} connectsTo={[".J2 > .imported_pcb_port_894"]}/>
@@ -3736,9 +3735,9 @@ export const HandheldCarrierReconstructed = () => (<board autorouter="default" a
     <trace path={[".J30 > .imported_pcb_port_84", "net.GND"]}/>
     <trace path={[".J30 > .imported_pcb_port_86", "net.PCIE_HOST_TX_N"]}/>
     <trace path={[".J30 > .imported_pcb_port_88", "net.PCIE_HOST_TX_P"]}/>
-    <trace path={[".J30 > .imported_pcb_port_89", "net.NVME_PERST_N"]}/>
+    <trace path={[".J30 > .imported_pcb_port_89", "net.PCIE_PERST_N"]}/>
     <trace path={[".J30 > .imported_pcb_port_90", "net.GND"]}/>
-    <trace path={[".J30 > .imported_pcb_port_91", "net.NVME_CLKREQ_N"]}/>
+    <trace path={[".J30 > .imported_pcb_port_91", "net.PCIE_CLKREQ_N"]}/>
     <trace path={[".J30 > .imported_pcb_port_92", "net.NVME_REFCLK_N"]}/>
     <trace path={[".J30 > .imported_pcb_port_94", "net.NVME_REFCLK_P"]}/>
     <trace path={[".J30 > .imported_pcb_port_96", "net.GND"]}/>
@@ -5043,5 +5042,6 @@ export const HandheldCarrierReconstructed = () => (<board autorouter="default" a
 <GroundNetwork/>
 <ControllerRouting/>
 <LowSpeedControlRouting/>
+<PcieControlRouting/>
 </board>);
 export default HandheldCarrierReconstructed;
