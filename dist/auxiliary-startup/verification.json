@@ -1,0 +1,29 @@
+{
+  "status": "PASS: isolated supplier/pin/domain/footprint checks only",
+  "components": 17,
+  "conductive_pads": 47,
+  "supplier_CAD_references": 17,
+  "checks": {
+    "schematic": {
+      "sha256": "1cdc87a117ecf2b01b5662677d5a6e2218dc09e943e0e673e6763f795a456f61",
+      "native_errors": 0
+    },
+    "pcb": {
+      "sha256": "1694e611f1c56a1f4eabd6344902fd3eacb73ddba1d45fd72c31a823c16211b1",
+      "native_errors": 0
+    }
+  },
+  "autonomous_paths": [
+    "PD switched/protected VBUS -> AP63203 -> D193 -> TPS63031 -> AON3V3",
+    "Protected battery -> D194 -> TPS63031 -> AON3V3"
+  ],
+  "no_charger_or_MCU_start_dependency_in_this_fixture": true,
+  "hardware_accepted": false,
+  "remaining": [
+    "PD input FETs, inrush/transient/discharge and USB pre-contract current budget remain unqualified",
+    "Diode reverse leakage into battery and disabled buck, cold-temperature drop, pack UVLO/ship control require qualification",
+    "DC-bias capacitance, inductor saturation/temperature and converter dynamics need complete review",
+    "Actual CAD retrieval/dimensions, compact switching-loop layout and physical routing remain",
+    "Charging, main loads and firmware remain disabled/unimplemented; this fixture is NOT integrated into the carrier"
+  ]
+}

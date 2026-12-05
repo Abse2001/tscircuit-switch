@@ -1,0 +1,214 @@
+{
+  "status": "DEVELOPMENT ONLY: 17-part isolated circuit; not on carrier",
+  "purpose": "Supply AON from USB or protected battery independently of charger SYS; MCU can configure the charger while its converter and charging remain disabled.",
+  "source_sha256": {
+    "imports/AP63203WU_7.tsx": "c6592b62ba5c70e52be679a0bb328d7c16d3a96e1a159a15a29d69ea12b2783e",
+    "imports/SWPA6045S4R7MT.tsx": "3fc55954d66211057ccbfd834764ce8655d32c6f58d5df48e07c960e3e16e43b",
+    "imports/SS14.tsx": "c43fd4790699228ce9b0f5abaa8839400611ca0e7e8703496ae6393862756137",
+    "imports/CL31A106KBHNNNE.tsx": "5534d870df19f7110e0e44cb1455452889edb0e23b1fbc8d48060216c66423e0",
+    "imports/CL21A226MAQNNNE.tsx": "69c3444a4ec1c8dc7c5561038954e27f21034a41df7f6a3504d2a53e032aab44",
+    "studies/auxiliary-startup.tsx": "3291377362c7f19d159e2262b9471a997f82801310d00190eebb50b308016831"
+  },
+  "primary_sources": {
+    "buck": "https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf",
+    "buck_evm": "https://www.diodes.com/assets/Evaluation-Boards/AP63203WU-EVM-User-Guide.pdf",
+    "aon": "https://www.ti.com/lit/ds/symlink/tps63031.pdf",
+    "pd": "https://www.st.com/resource/en/datasheet/stusb4500.pdf",
+    "charger": "https://www.ti.com/lit/ds/symlink/bq25798.pdf"
+  },
+  "buck": {
+    "mpn": "AP63203WU-7",
+    "JLCPCB": "C780769",
+    "operating_input_V": [
+      3.8,
+      32
+    ],
+    "fixed_output_V": 3.3,
+    "enable": "Tied to switched protected VBUS; independent of MCU",
+    "feedback": "FB1 senses pre-diode 3.3V output, not OR node",
+    "inductor_H": 4.7e-06,
+    "inductor_selection_note": "Manufacturer Table2 suggests3.9uH; text permits2.2\u201310uH and larger values for light-load efficiency. Actual stability/transient behavior still must be checked.",
+    "input_caps": "2x10uF50V +100nF50V; DC-bias effective capacitance unqualified",
+    "output_caps": "2x22uF25V; DC-bias effective capacitance unqualified",
+    "bootstrap": "100nF from BST6 to SW5; never ground"
+  },
+  "power_domains": {
+    "usb_boundary": "AFTER autonomous PD input FET/protection/inrush control, not directly across raw receptacle",
+    "battery_boundary": "AFTER qualified pack protection and ship/UVLO control; no raw cell connection accepted",
+    "OR": "D193/D194 SS14 anodes on separate sources; cathodes common at TPS63031 input",
+    "charging": "Existing charger CE-disabled/ILIM-low remains unchanged; no charging circuit enabled by this fixture"
+  },
+  "illustrative_budget_NOT_guaranteed": {
+    "AON_target_load_A": 0.02,
+    "AON_V": 3.3,
+    "low_VBUS_V": 4.1,
+    "assumed_buck_efficiency": 0.7,
+    "assumed_AON_efficiency": 0.7,
+    "assumed_diode_drop_V": 0.55,
+    "calculated_buck_output_current_A": 0.03428571428571429,
+    "calculated_USB_input_current_A_excluding_PD_and_other_loads": 0.039422598307615735,
+    "actual_current_and_startup_peak_unverified": true
+  },
+  "inductor_screen_NOT_qualification": {
+    "L_initial_min_H": 3.76e-06,
+    "Vin_V": 22,
+    "assumed_frequency_Hz": 1033999.9999999999,
+    "ripple_A": 0.7214803078315981,
+    "peak_A_at2A": 2.360740153915799,
+    "limits": "Oscillator full tolerance, DC bias, thermal saturation and fault overshoot not bounded; catalog5.5AIsat/3.3Aheat ratings require primary data confirmation."
+  },
+  "carrier_AON_endpoints": [
+    {
+      "ref": "C1901",
+      "pin": 1,
+      "mpn": "CL10A105KB8NNNC"
+    },
+    {
+      "ref": "C930",
+      "pin": 1,
+      "mpn": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C931",
+      "pin": 1,
+      "mpn": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C932",
+      "pin": 1,
+      "mpn": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C933",
+      "pin": 1,
+      "mpn": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C934",
+      "pin": 1,
+      "mpn": "CL21A106KAYNNNE"
+    },
+    {
+      "ref": "C935",
+      "pin": 1,
+      "mpn": "CL05B104KO5NNNC"
+    },
+    {
+      "ref": "C936",
+      "pin": 1,
+      "mpn": "CL10A105KB8NNNC"
+    },
+    {
+      "ref": "R1900",
+      "pin": 1,
+      "mpn": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R1901",
+      "pin": 1,
+      "mpn": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R1902",
+      "pin": 1,
+      "mpn": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R1903",
+      "pin": 1,
+      "mpn": "0402WGF1002TCE"
+    },
+    {
+      "ref": "R931",
+      "pin": 1,
+      "mpn": "0402WGF1003TCE"
+    },
+    {
+      "ref": "R933",
+      "pin": 1,
+      "mpn": "0402WGF4701TCE"
+    },
+    {
+      "ref": "R934",
+      "pin": 1,
+      "mpn": "0402WGF4701TCE"
+    },
+    {
+      "ref": "U90",
+      "pin": 22,
+      "mpn": "STUSB4500QTR"
+    },
+    {
+      "ref": "U97",
+      "pin": 1,
+      "mpn": "STM32L072CBT6"
+    },
+    {
+      "ref": "U97",
+      "pin": 9,
+      "mpn": "STM32L072CBT6"
+    },
+    {
+      "ref": "U97",
+      "pin": 24,
+      "mpn": "STM32L072CBT6"
+    },
+    {
+      "ref": "U97",
+      "pin": 36,
+      "mpn": "STM32L072CBT6"
+    },
+    {
+      "ref": "U97",
+      "pin": 48,
+      "mpn": "STM32L072CBT6"
+    }
+  ],
+  "supplier_catalog_observations": {
+    "C780769": {
+      "url": "https://jlcpcb.com/partdetail/AP63203WU-7/C780769",
+      "indexed_stock": 21810,
+      "indexed_qty1_usd": 1.1777,
+      "index_age": "about 2 months",
+      "direct_page_stock_unavailable": true
+    },
+    "C2480": {
+      "url": "https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-SS14/C2480",
+      "indexed_stock": 1444216,
+      "indexed_qty1_usd": 0.0191,
+      "index_age": "about 2 months",
+      "direct_page_stock_unavailable": true
+    },
+    "C78804": {
+      "url": "https://jlcpcb.com/partdetail/C78804",
+      "secondary_snapshot_stock": 32000,
+      "secondary_url": "https://kaspercalc.com/JLCPCBInductors.html",
+      "primary_stock_unverified": true
+    },
+    "C13585": {
+      "url": "https://jlcpcb.com/partdetail/C13585",
+      "basic": true,
+      "rating": "10uF 50V X5R 1206",
+      "stock_unverified": true
+    },
+    "C45783": {
+      "url": "https://jlcpcb.com/partdetail/46786-CL21A226MAQNNNE/C45783",
+      "rating": "22uF 25V X5R 0805",
+      "stock_unverified": true
+    }
+  },
+  "critical_PD_behavior": {
+    "source_section": "STUSB4500 DS12499Rev8 section2.2.8",
+    "POWER_OK_can_remain_asserted_after_detach": true,
+    "requirement": "Never use POWER_OK alone as a live power-valid or charging enable. Gate against live attachment, input-path state and voltage; reset stale contracts on detach/hard-reset/MCU reset."
+  },
+  "reasons_not_to_promote_yet": [
+    "Qualify PD input switch and inrush for new input capacitance; no direct uncontrolled receptacle connection",
+    "Measure/bound total pre-contract current including STUSB4500, auxiliary converters, MCU and startup charging of all capacitors",
+    "Verify supplier diode reverse leakage into protected pack and disabled buck; replace with qualified ideal-diode isolation if needed",
+    "Pack-temperature monitoring, UVLO, ship/wake, charging/input-current firmware and immediate fallback remain absent",
+    "Complete compact switching-loop placement, routing/clearances, thermal/EMI and CAD/enclosure checks",
+    "Confirm current JLC stock/price and full manufacturer part ratings; catalog snapshots are not quotes/reservations"
+  ],
+  "hardware_accepted": false
+}
