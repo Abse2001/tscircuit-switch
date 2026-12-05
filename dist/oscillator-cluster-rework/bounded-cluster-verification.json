@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "input_sha256": "e95ea64e50bc36ae0312b52e47fcd82e722783ea47768640ef4182c883279182",
+  "baseline_sha256": "efb1b8ea3b38a38c443f440730719129308401c8f3bf9c7d097d7675995dc9b2",
+  "rigidly_moved_parts": [
+    "C602",
+    "C608",
+    "R602",
+    "Y60"
+  ],
+  "rigidly_moved_pads": 10,
+  "real_pads_total": 1369,
+  "preserved_pin_nets_part_values": true,
+  "preserved_all_copper_outside_authored_scope": true,
+  "preserved_PLUS_MINUS_long_routes": true,
+  "ground_ports_connected": 343,
+  "remaining_port_findings": 791,
+  "clock_operation_accepted": false,
+  "hardware_accepted": false
+}

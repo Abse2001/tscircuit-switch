@@ -1,0 +1,226 @@
+{
+  "scope": "Checked oscillator development candidate; registry receipt remains at 1.0.17",
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 14977,
+      "sha256": "48d2f0479eedb60ee3869bfab031e6c9cbc10b2c27c9ae02bf48025c24e4dadc"
+    },
+    {
+      "path": "WORK-STATE.md",
+      "bytes": 8653,
+      "sha256": "b5de35e0fe14a61f389ec5d1a56658803b13ba4c55d4f98eccc24174d3dae4e9"
+    },
+    {
+      "path": "dist/index/circuit.json",
+      "bytes": 10091309,
+      "sha256": "586e7001e1964dc192c8e779c8661ad7244f4312d5a2bf537046d4720c34c2c4"
+    },
+    {
+      "path": "dist/manufacturer-cad-repair/circuit.json",
+      "bytes": 10175102,
+      "sha256": "efb1b8ea3b38a38c443f440730719129308401c8f3bf9c7d097d7675995dc9b2"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/acceptance.json",
+      "bytes": 307,
+      "sha256": "0ac282dae291afad1acaff1e6b37e00d7b94c087c46200265f46453f6f9afd37"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/bounded-cluster-verification.json",
+      "bytes": 606,
+      "sha256": "5e122ec7a9151f85c555bfc86d78296fc61c90d1b1e224a9d5c2bde935809bad"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/cad-verification.json",
+      "bytes": 987,
+      "sha256": "1d1a9936b2b56ab78cdb085a4be7ce8a945b05de86abcf8ff47b2847c2799686"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/circuit.json",
+      "bytes": 10191446,
+      "sha256": "e95ea64e50bc36ae0312b52e47fcd82e722783ea47768640ef4182c883279182"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/clock-layout-review.json",
+      "bytes": 1258,
+      "sha256": "218fefa94d28c09feb662a40ff8c6432a4d74712a0e6eff9b86b113fc7758cf2"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/decoupling-placement-review.json",
+      "bytes": 357,
+      "sha256": "8041de89053e1552ae32f8d67f440a0e8bc86abe8bffbd9bdbc3247f7e43f7b0"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "08761e68eb47a370a49f4040bb59b8f2e3676d5400d3dfee781c68b8f3705e3b"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/ground-islands.json",
+      "bytes": 95422,
+      "sha256": "4daf1f35b381ffba1b6dfa5e13701e1775122f1fb846c3877591fb9a65bcecbd"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/independent-checks.json",
+      "bytes": 406671,
+      "sha256": "9403de8fdee4c5acdb191953bc247832a57a26e6b8e39ddacf4df8388ea55580"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "3873ee721b3fe38c493e90b04ff3649d10eb71c3caa5b42b2dde0b7b26f8ae1e"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/local-clock-routing.png",
+      "bytes": 276706,
+      "sha256": "738400b84e8578dfd00e740274d5ea9b0dc619d4a8befda09bbe22d974734105"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/pcb.svg",
+      "bytes": 4700489,
+      "sha256": "e95601efbeda06b7cba30a9c47718df88fb8d8e560dabc65fe066aa9bc654816"
+    },
+    {
+      "path": "evidence/CLOCK-CLUSTER-CANDIDATE.md",
+      "bytes": 5949,
+      "sha256": "f5d37392e92e4dc58de9e1a1d42e1c65f463fa1824441534f04ff467dc508cd4"
+    },
+    {
+      "path": "evidence/controller/clock-cluster-verification.json",
+      "bytes": 824,
+      "sha256": "7b114a0f3db4a64658a2eef090cd48fe2b449ab8dff952c8e10135f079ba62ca"
+    },
+    {
+      "path": "evidence/controller/oscillator-cluster-hand-path-rejected.json",
+      "bytes": 34153,
+      "sha256": "8ffa03b47df6d7c6cde2c95b8200e79b7b2954000f22a7f0664b6de02e1c5e1a"
+    },
+    {
+      "path": "evidence/controller/oscillator-cluster-initial-rejected.circuit.json.gz",
+      "bytes": 715762,
+      "sha256": "27f720ae7da10ab451100ff2fa6706e245a82f3f672ac9a7b5835f96fb224230"
+    },
+    {
+      "path": "evidence/controller/oscillator-cluster-initial-rejected.json",
+      "bytes": 881,
+      "sha256": "3f8dc848b3b183c6dc9f7c77b1266a74bb8d263d11aa0ffc7286f4f123ec91aa"
+    },
+    {
+      "path": "evidence/controller/oscillator-cluster-part-plan.json",
+      "bytes": 863,
+      "sha256": "690d68e69e0d17ef4774de02e66929b21a53fcc08128317ed8afc2ca1e9aaa03"
+    },
+    {
+      "path": "evidence/controller/oscillator-cluster-routes.json",
+      "bytes": 28639,
+      "sha256": "606934571da75aa2bb4544a7fd7597b6ea562df152a7fdc803fc7eeb366aa0f6"
+    },
+    {
+      "path": "evidence/controller/oscillator-cluster-routing-plan.json",
+      "bytes": 24456,
+      "sha256": "2324d4c2a7bc762230e5189dba315ec2e6a44cb85c4cdd90983acc5f624e7499"
+    },
+    {
+      "path": "evidence/controller/oscillator-cluster-smoothing-rejected.circuit.json.gz",
+      "bytes": 714926,
+      "sha256": "4b0e9624761d0c560f474301de9f5fe5b99fa7da4ad9b5ae56a84e70862dbcff"
+    },
+    {
+      "path": "evidence/controller/oscillator-cluster-smoothing-rejected.json",
+      "bytes": 1231,
+      "sha256": "14841d85fd97509335a651ab42dc1015c957ea45a9ee5bd0666722627028a30d"
+    },
+    {
+      "path": "evidence/controller/oscillator-local-placement-plan.json",
+      "bytes": 6385,
+      "sha256": "8e776537512447924d587d6a3ec85c45eda57b58034b77def0455498132cea3f"
+    },
+    {
+      "path": "evidence/controller/oscillator-local-rework-rejected.circuit.json.gz",
+      "bytes": 304417,
+      "sha256": "c4768b435ccd78acf8e1707f75e6c052e5e81eb3acb16b44a4b6fac4fa475bf7"
+    },
+    {
+      "path": "evidence/controller/oscillator-local-rework-rejected.json",
+      "bytes": 1607,
+      "sha256": "efb18a4673105a596e52ef35084509171c17f2b3a9bc567d51922ead12efde1d"
+    },
+    {
+      "path": "index.tsx",
+      "bytes": 1224863,
+      "sha256": "5110ab099dfc286ce3086977b951a8bacb11c44b7d5e72107cf00035f3e0398f"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 96168,
+      "sha256": "a7cce6ddf40a8ae0ae7bf16df5ee23bc7af8b1c732102370c37ffce5bfa0274d"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1788,
+      "sha256": "71ade1d64dba105f4e8bf81408ba9375b3765cff3f52ab6e3c54ef57631c2d22"
+    },
+    {
+      "path": "scripts/build_oscillator_cluster_rework.tsx",
+      "bytes": 819,
+      "sha256": "45d08c4b0e845ff49bd8532e68d10cb1cd3ea47acc2a86d3ddb31a060448dd05"
+    },
+    {
+      "path": "scripts/build_oscillator_local_rework.tsx",
+      "bytes": 815,
+      "sha256": "7ac03f7c971c42847aac16b7a67681f205d7d81103f0b061a371812eb710c143"
+    },
+    {
+      "path": "scripts/plan_oscillator_cluster_rework.py",
+      "bytes": 3206,
+      "sha256": "d3c4744ba5bf1b558234949b72e90e2bdd0799555b3bb4685cf22a3ec1c31e65"
+    },
+    {
+      "path": "scripts/plan_oscillator_local_rework.py",
+      "bytes": 3346,
+      "sha256": "6092bf2d826c417348b33c4f4b03d6edcc2dc8e630201207446d2b857d7c39b1"
+    },
+    {
+      "path": "scripts/plot_oscillator_cluster.py",
+      "bytes": 5438,
+      "sha256": "7ecd9b7e24e5d2826beb61bded0d4f85e61d2a36f2e16093423d497f5e5cb347"
+    },
+    {
+      "path": "scripts/route_oscillator_cluster.py",
+      "bytes": 8297,
+      "sha256": "9faed0529d3744622c3365675d4ea6cd343e729f771658c5d8828f4ead4200b3"
+    },
+    {
+      "path": "scripts/verify_clock_cluster_candidate.sh",
+      "bytes": 971,
+      "sha256": "614b9ca9307230c5a9ef45b9cd63cb41f3e6c808fc40e4b4534923918f32a383"
+    },
+    {
+      "path": "scripts/verify_oscillator_cluster_cad.mjs",
+      "bytes": 3984,
+      "sha256": "8bfb47889d06e1ecdd5458ba7b8a4f5c91c42e794786bcfd42e39f452c879fe9"
+    },
+    {
+      "path": "scripts/verify_oscillator_cluster_scope.py",
+      "bytes": 5956,
+      "sha256": "f1db1fe2bdb902b9168e6c11d4be877bf126da4abeb7476ab48d606189657952"
+    },
+    {
+      "path": "studies/oscillator-cluster-rework.tsx",
+      "bytes": 2294,
+      "sha256": "089b595827ffd1e7f26eca10626724f33600ea2eeafb0b0d45233a4cc406ee3a"
+    },
+    {
+      "path": "studies/oscillator-local-rework.tsx",
+      "bytes": 1790,
+      "sha256": "1efd62a08c48bdbe79d53ca1291e9d030401e78e038260a4a968693da9ba5579"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 438,
+      "sha256": "f082777d1fe3005128b1c44d93853df29b2552f2db8580b5d8cdad0d56864d06"
+    }
+  ],
+  "hardware_accepted": false
+}

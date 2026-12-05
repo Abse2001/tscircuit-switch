@@ -1,0 +1,49 @@
+{
+  "comparison": [
+    {
+      "input_sha256": "efb1b8ea3b38a38c443f440730719129308401c8f3bf9c7d097d7675995dc9b2",
+      "clock_nets": {
+        "CTRL_XIN": {
+          "wire_length_mm": 12.21415091247061,
+          "full_stack_vias": 2
+        },
+        "CTRL_XOUT": {
+          "wire_length_mm": 0.0,
+          "full_stack_vias": 0
+        },
+        "CTRL_XTAL_OUT": {
+          "wire_length_mm": 0.0,
+          "full_stack_vias": 0
+        }
+      }
+    },
+    {
+      "input_sha256": "e95ea64e50bc36ae0312b52e47fcd82e722783ea47768640ef4182c883279182",
+      "clock_nets": {
+        "CTRL_XIN": {
+          "wire_length_mm": 7.6209436368021475,
+          "full_stack_vias": 2
+        },
+        "CTRL_XOUT": {
+          "wire_length_mm": 2.954269165106422,
+          "full_stack_vias": 0
+        },
+        "CTRL_XTAL_OUT": {
+          "wire_length_mm": 5.741917110793517,
+          "full_stack_vias": 2
+        }
+      }
+    }
+  ],
+  "load_capacitors_pf": [
+    15,
+    15
+  ],
+  "ideal_series_load_pf": 7.5,
+  "crystal_nominal_load_pf": 10,
+  "remaining_nominal_parasitic_budget_pf": 2.5,
+  "parasitics_bounded": false,
+  "startup_drive_margin_frequency_temperature_tested": false,
+  "clock_operation_accepted": false,
+  "hardware_accepted": false
+}

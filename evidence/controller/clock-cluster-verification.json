@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "input_sha256": "e95ea64e50bc36ae0312b52e47fcd82e722783ea47768640ef4182c883279182",
+  "baseline_sha256": "efb1b8ea3b38a38c443f440730719129308401c8f3bf9c7d097d7675995dc9b2",
+  "checks": [
+    "TypeScript noEmit",
+    "native build",
+    "independent routing/placement",
+    "153 selected nets / 749 ports",
+    "343 physical GND pads connected",
+    "0 below 0.20mm drill-to-inner-wire gaps",
+    "exact source pin/net and authored-copper scope",
+    "64 display connector pads/pin table",
+    "293 actual CAD mesh loads and four rigid transforms",
+    "local saved routes regenerate byte-for-byte"
+  ],
+  "complete_script": "scripts/verify_clock_cluster_candidate.sh",
+  "constituent_commands_run": true,
+  "goal_status": "ACTIVE",
+  "hardware_accepted": false,
+  "registry_release_changed": false
+}

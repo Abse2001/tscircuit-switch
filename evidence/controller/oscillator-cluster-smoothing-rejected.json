@@ -1,0 +1,33 @@
+{
+  "status": "REJECTED",
+  "input_sha256": "3d45f0811ec38e774cf5adc40c90d9e56476ffc36427d3974c6eda49447be889",
+  "reason": "Visibility smoothing obeyed native annulus clearance but must also enforce the stricter drill-to-inner-wire requirement. The unchanged independent fabrication gate caught this.",
+  "independent_audit": {
+    "input_sha256": "3d45f0811ec38e774cf5adc40c90d9e56476ffc36427d3974c6eda49447be889",
+    "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+    "checked_date": "2026-12-05",
+    "requirement_mm": 0.2,
+    "measurement": "Via drill edge to different-net inner-layer wire copper; excludes same-net conductors; copper pours and PTHs require separate review",
+    "minimum_nearby_clearance_mm": 0.19699150046166827,
+    "below_requirement_pairs": 1,
+    "findings": [
+      {
+        "via_xy": [
+          2.5278362182099197,
+          -22.675849963901577
+        ],
+        "via_nets": [
+          "CTRL_BTN_HOME_N"
+        ],
+        "trace_nets": [
+          "CTRL_BTN_MINUS_N"
+        ],
+        "layer": "inner2",
+        "clearance_mm": 0.19699150046166827
+      }
+    ],
+    "fabrication_accepted": false,
+    "existing_native_rules_changed": false
+  },
+  "hardware_accepted": false
+}

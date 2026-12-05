@@ -1,3 +1,13 @@
+# Checked clock-cluster candidate — goal ACTIVE
+
+Current development source: `studies/oscillator-cluster-rework.tsx`, output: `dist/oscillator-cluster-rework/circuit.json`. **254 traces / 308 .45/.30 mm full-stack vias / 791 unresolved port findings**, 153 selected nets / 749 ports pass, and all 343 GND pads remain connected. Independent DRC and the separate 0.20 mm drill-to-inner-wire gate pass.
+
+Both missing clock output nets are routed; XIN copper falls from 12.21 to 7.62 mm. Ten pads move with four parts; the affected local reset and PLUS/MINUS escapes are explicitly checked, and all other copper remains exact. All 293 available actual CAD meshes load, with the four moved meshes verified by rigid transforms. J30 CAD, oscillator operation and power/mechanical qualification remain open. **The carrier is not order-ready.**
+
+See [evidence/CLOCK-CLUSTER-CANDIDATE.md](evidence/CLOCK-CLUSTER-CANDIDATE.md) for scope, checks, routing image, failed diagnostics and reproduction. Canonical source/build and the registry remain at verified 1.0.17; these are durable development studies in the same repository, with no new publication or ordering.
+
+---
+
 # Development continuation after 1.0.17 — goal ACTIVE
 
 Checked source: `studies/manufacturer-cad-repair.tsx`; final output: `dist/manufacturer-cad-repair/circuit.json`. **251 traces / 304 .45/.30 mm full-stack vias / 801 unresolved port findings**, all 343 GND pads connected, 151 selected nets / 744 ports pass. Three bounded inherited-via adjustments remove five sub-0.20 mm drill-to-inner-wire findings. J120 relocation permits both stick-click escapes while preserving prior copper, pin nets and all real parts except the explicit rigid header translation.

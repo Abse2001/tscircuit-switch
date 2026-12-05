@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "input_sha256": "e95ea64e50bc36ae0312b52e47fcd82e722783ea47768640ef4182c883279182",
+  "actual_placed_meshes_loaded": 293,
+  "failed_mesh_loads": 0,
+  "missing_exact_models": [
+    "J30"
+  ],
+  "moved_meshes": [
+    {
+      "name": "C602",
+      "vertices": 845,
+      "rotation_degrees": -90,
+      "max_rigid_transform_error_mm": 3.552713678800501e-15
+    },
+    {
+      "name": "C608",
+      "vertices": 845,
+      "rotation_degrees": -270,
+      "max_rigid_transform_error_mm": 3.552713678800501e-15
+    },
+    {
+      "name": "R602",
+      "vertices": 289,
+      "rotation_degrees": -90,
+      "max_rigid_transform_error_mm": 3.552713678800501e-15
+    },
+    {
+      "name": "Y60",
+      "vertices": 1942,
+      "rotation_degrees": 0,
+      "max_rigid_transform_error_mm": 3.552713678800501e-15
+    }
+  ],
+  "other_cad_records_unchanged": true,
+  "clock_operation_accepted": false,
+  "folded_display_cable_fit_accepted": false,
+  "hardware_accepted": false
+}

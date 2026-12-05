@@ -1,0 +1,47 @@
+{
+  "status": "COURTYARD_SCREEN_PASS",
+  "baseline_sha256": "efb1b8ea3b38a38c443f440730719129308401c8f3bf9c7d097d7675995dc9b2",
+  "component_changes": {
+    "C602": {
+      "center": [
+        -1.3,
+        -23.0
+      ],
+      "rotation": 180
+    },
+    "C608": {
+      "center": [
+        0.6,
+        -23.0
+      ],
+      "rotation": 0
+    },
+    "R602": {
+      "center": [
+        0,
+        -24.1
+      ],
+      "rotation": 180
+    },
+    "Y60": {
+      "center": [
+        0.3,
+        -26.5
+      ],
+      "rotation": 0
+    }
+  },
+  "ground_via_move": {
+    "old_xy": [
+      0.8,
+      -23.8201
+    ],
+    "new_xy": [
+      1.925,
+      -23.9951
+    ]
+  },
+  "courtyard_conflicts": [],
+  "limits": "Local path search, native checks, ground connectivity, exact scope and actual CAD transform verification remain mandatory",
+  "hardware_accepted": false
+}

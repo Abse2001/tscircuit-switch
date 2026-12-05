@@ -1,0 +1,25 @@
+{
+  "status": "REJECTED",
+  "input_sha256": "c4bcfeb6329ef8ff0f75ff699abc1c47a3dea657c165724e07abce660e0cccc0",
+  "reason": "Moved GND via contacted the other preserved SW60-to-U60 reset branch; all ground connectivity still intact, but independent DRC rejects this short.",
+  "independent_errors": [
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace SW60.pin1 to U60.RUN overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_61_2",
+      "center": {
+        "x": 2.1340260644534736,
+        "y": -23.67741065381379
+      },
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_61_2_pcb_via_15",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_303",
+        "pcb_port_222"
+      ]
+    }
+  ],
+  "hardware_accepted": false
+}

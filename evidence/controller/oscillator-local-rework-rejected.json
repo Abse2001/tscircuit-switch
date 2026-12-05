@@ -1,0 +1,41 @@
+{
+  "status": "REJECTED",
+  "input_sha256": "130b83e57edddf7ea6d185fa20feb32c0fca03ab66c7dbe1dd4e272c1cf8f130",
+  "reason": "Single-resistor move plus reset-prefix trial conflicts with U60/C602/C608 courtyards. Routing was correctly skipped; no DRC bypass allowed.",
+  "native_courtyard_errors": [
+    {
+      "type": "pcb_courtyard_overlap_error",
+      "pcb_courtyard_overlap_error_id": "pcb_courtyard_overlap_error_0",
+      "pcb_error_id": "pcb_courtyard_overlap_pcb_component_25_pcb_component_41",
+      "error_type": "pcb_courtyard_overlap_error",
+      "message": "Courtyard of U60 overlaps with courtyard of R602",
+      "pcb_component_ids": [
+        "pcb_component_25",
+        "pcb_component_41"
+      ]
+    },
+    {
+      "type": "pcb_courtyard_overlap_error",
+      "pcb_courtyard_overlap_error_id": "pcb_courtyard_overlap_error_1",
+      "pcb_error_id": "pcb_courtyard_overlap_pcb_component_28_pcb_component_41",
+      "error_type": "pcb_courtyard_overlap_error",
+      "message": "Courtyard of C602 overlaps with courtyard of R602",
+      "pcb_component_ids": [
+        "pcb_component_28",
+        "pcb_component_41"
+      ]
+    },
+    {
+      "type": "pcb_courtyard_overlap_error",
+      "pcb_courtyard_overlap_error_id": "pcb_courtyard_overlap_error_2",
+      "pcb_error_id": "pcb_courtyard_overlap_pcb_component_34_pcb_component_41",
+      "error_type": "pcb_courtyard_overlap_error",
+      "message": "Courtyard of C608 overlaps with courtyard of R602",
+      "pcb_component_ids": [
+        "pcb_component_34",
+        "pcb_component_41"
+      ]
+    }
+  ],
+  "hardware_accepted": false
+}
