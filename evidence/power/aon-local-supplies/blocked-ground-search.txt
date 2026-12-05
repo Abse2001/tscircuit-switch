@@ -1,0 +1,13 @@
+{"net": "GND", "nodes": 214, "seconds": 0.06, "vias": 1, "points": 5}
+{"net": "GND", "nodes": 410, "seconds": 0.13, "vias": 1, "points": 5}
+{"net": "GND", "nodes": 171, "seconds": 0.04, "vias": 1, "points": 5}
+REJECT {'source': ('U97', 23), 'width_mm': 0.25, 'radius_mm': 3, 'reason': 'No bounded route GND: 378 nodes, 0.1s'}
+REJECT {'source': ('U97', 23), 'width_mm': 0.25, 'radius_mm': 5, 'reason': 'No bounded route GND: 378 nodes, 0.1s'}
+REJECT {'source': ('U97', 23), 'width_mm': 0.2, 'radius_mm': 5, 'reason': 'No bounded route GND: 413 nodes, 0.1s'}
+REJECT {'source': ('U97', 23), 'width_mm': 0.15, 'radius_mm': 5, 'reason': 'No bounded route GND: 605 nodes, 0.2s'}
+REJECT {'source': ('U97', 23), 'width_mm': 0.15, 'radius_mm': 8, 'reason': 'No bounded route GND: 605 nodes, 0.2s'}
+Traceback (most recent call last):
+  File "/workspace/tscircuit-switch/scripts/plan_aon_local_ground.py", line 35, in <module>
+    if route is None:raise RuntimeError('No bounded GND stitch '+str(src))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: No bounded GND stitch ('U97', 23)

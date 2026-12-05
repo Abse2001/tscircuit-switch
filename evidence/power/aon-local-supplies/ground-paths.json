@@ -1,0 +1,207 @@
+{
+  "status": "PLAN_ONLY_REQUIRES_NATIVE_AND_INDEPENDENT_CHECKS",
+  "feedback_input_sha256": "a62c56631739f4f9a750e68af5efdca3bd79a20f4d0f31fe2037e5f9774702ee",
+  "net": "GND",
+  "paths": [
+    {
+      "net": "GND",
+      "connection": ".C932 > .pin2",
+      "source": [
+        "C932",
+        2
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": -14.75,
+          "y": -28.079884,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -14.75,
+          "y": -27.579884,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": -14.75,
+          "y": -27.579884,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": -14.75,
+          "y": -27.579884,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": -14.75,
+          "y": -27.579884,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U90 > .pin10",
+      "source": [
+        "U90",
+        10
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 7.299996,
+          "y": 41.249936,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 8.349996,
+          "y": 41.399936,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 8.349996,
+          "y": 41.399936,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 8.349996,
+          "y": 41.399936,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 8.349996,
+          "y": 41.399936,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U97 > .pin8",
+      "source": [
+        "U97",
+        8
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": -11.25,
+          "y": -39.25,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -11.25,
+          "y": -40.1,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": -11.25,
+          "y": -40.1,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": -11.25,
+          "y": -40.1,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": -11.25,
+          "y": -40.1,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "source": [
+        "U97",
+        23
+      ],
+      "connection": ".U97 > .pin23",
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": -7.75,
+          "y": -32.75,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -5.5,
+          "y": -32.8,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": -5.5,
+          "y": -32.8,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": -5.5,
+          "y": -32.8,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": -5.5,
+          "y": -32.8,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ]
+    }
+  ],
+  "connections": [
+    ".C932 > .pin2",
+    ".U90 > .pin10",
+    ".U97 > .pin8",
+    ".U97 > .pin23"
+  ],
+  "all_accepted_parent_copper_preserved": true,
+  "hardware_accepted": false
+}

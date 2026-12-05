@@ -1,0 +1,58 @@
+{
+  "status": "JOINT_PLAN_REQUIRES_NATIVE_CHECKS",
+  "replanned_new_indices": [
+    6,
+    12
+  ],
+  "ground_widths_mm": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "attempts": [
+    {
+      "removed_new_indices": [
+        12
+      ],
+      "ground_width_mm": 0.25,
+      "reason": "No bounded route GND: 378 nodes, 0.1s"
+    },
+    {
+      "removed_new_indices": [
+        12
+      ],
+      "ground_width_mm": 0.2,
+      "reason": "No bounded route GND: 413 nodes, 0.1s"
+    },
+    {
+      "removed_new_indices": [
+        12
+      ],
+      "ground_width_mm": 0.15,
+      "reason": "No bounded route GND: 605 nodes, 0.1s"
+    },
+    {
+      "removed_new_indices": [
+        6,
+        12
+      ],
+      "replan_index": 6,
+      "layers": [
+        "top"
+      ],
+      "reason": "No bounded route AON_3V3: 17564 nodes, 3.8s"
+    },
+    {
+      "removed_new_indices": [
+        6,
+        12
+      ],
+      "replan_index": 12,
+      "layers": [
+        "top"
+      ],
+      "reason": "No bounded route AON_3V3: 12397 nodes, 2.3s"
+    }
+  ]
+}

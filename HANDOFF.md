@@ -1,3 +1,19 @@
+# AON local supply routing milestone — goal ACTIVE
+
+Verified editable `studies/aon-local-supplies.tsx`, native `dist/aon-local-supplies/circuit.json`, SHA256 **5ac86f0aaf0bb6359606f9d15ecfeac743eb0eac6d4b883ab9d1d13662540aec**: **539 tracks / 546 full-stack 0.45 mm pad, 0.30 mm drill vias / 298 unresolved findings**. Parent4b0770b was516/530/334. Adds19AONlocalpaths and4GNDstitches, preserving everyoldtrack/via, part/pad/value/pose/pin-net/CAD/rule exactly. [Full evidence and reproduction](evidence/power/aon-local-supplies/README.md).
+
+Two physical AON trees cover21pads: MCUregion15 andPDregion6. All19newendpointpairs connect. All184previousselectednets/975ports pass, all346GND and72CTRL3V3connect, andeveryoldphysicalpartitionisexact includingsevenSYS5Vtrees. No AONsource/globaltrunk/enable/firmware change. Sources andstartup/fault/load/PDN behaviorremainunqualified. FiveMCUbypasspaths plusPDcap staytop; sixconnections use2vias each; fourGNDstitches eachonevia. Widths0.20/0.25/0.30mm; finalallGND0.25mm. Wire-onlythin/hotmax0.05033ohm,maxlength12.369mm; excludesvia/source/return/cap/transient/thermal, perampnormalizationnotloadallocation.
+
+ActualSTDS10689Rev5 downloaded/hashreceipted; visuallycheckedLQFP48Fig8/p41:1/24/48VDD,9VDDA,36VDD_USB;8/23/35/47GND. Pin1notVBAT. ExistingnominalcapacitorsmatchN100nF+shared10uF andanalog100nF+1uF population; bias/sequence/placement/effectivenessnotaccepted. Source3V3notprovenUSBvoltagebudget. No oldsourcepinassignmentschanged.
+
+Initial535/542SHAa62c56631739f4f9a750e68af5efdca3bd79a20f4d0f31fe2037e5f9774702ee had898findings and335/346GND; rejected/frozen. Strandedregions7pads(C613.2,C614.2,C932.2,R2521.2,U97.35,Y60.2/Y60.4),2pads(U90.10/U90.25),U97.8,U97.23. First3stitchesplanned; fourthblockedwithsameclearanceevennarrowertrials. Jointplanner reservesgroundescape first and reworks ONLYtwoNEWcandidatepaths C931->C935/R933->C931(indices6/12), leaving4b0770bcopper immutable. Finalfour0.25mmstitches restoreallGND. Initialplan/blockedpartial/jointattempts/frozenfeedbackretained. Partialplanner nowreturnslabelledPARTIAL andneveroverwritesfinalcompletegroundplan; jointscriptrequiredforcompleteplanningreplay.
+
+Native/typecheck/independentrouting+placement/physicalgraphs/exactscope/drill/CAD/displayconnector/dualmodule/reference guards passed in stages.45style/289isolatedpour/1courtyardwarnings,298portfindings andnativeunroutedpreflight remain. Innerdrillwireminimum0.200mm,innerpour0.272953509mm; priorUSBreference doesn'tworsen, audioclockcoverageexact, GNDviaattachmentcountnotdecreased.295actualsuppliermeshesload, exactJ30/U62stillmissing. InspectednativeMCU/PDtop-bottomplots. Reproduce `SWITCH_PYTHON=/workspace/switch-python/bin/python bash scripts/verify_aon_local_supplies.sh`; no redundantfullwrapperrunclaimed. Parent526pathmanifest wasexactbeforethisHANDOFFupdate.
+
+Fetchedorigin/mainverified4b0770b7b115dd5ce87de3d3c869e36cf9db235b beforecheckpoint. Root/build/registry remainverified1.0.17; no site/registrypublication. Notorderready. Continueprotectedpower/fullbudget/dualmoduleelectrical+mechanical+boot/highspeed/ribbons/bridge/fabricationclosure; globalSYS5VandAONsources/trunks stillabsent. Board-onlyorderacceptance andlaterhardwareacceptance remainseparate. Nothingneededfromuser; noorder/payment/merge. KeepgoalACTIVE.
+
+---
+
 # Local supply routing milestone — goal ACTIVE
 
 Verified editable `studies/system-local-supplies.tsx`, native `dist/system-local-supplies/circuit.json`, SHA256 **abf6c2bd5aa15ed5be4c8a65a4a74dd99e7b92160c392a65050d1ca345e36865**: **516 tracks / 530 full-stack 0.45 mm pad, 0.30 mm drill vias / 334 unresolved findings**. Parent610d0f1 was498/522/376. Adds14localSYS5Vpaths and4groundstitches, preserving every old track/via, part/pad/pose/value/pin-net/CAD/rule exactly. No source/enable/BOM changes. [Full evidence and reproduction](evidence/power/system-local-supplies/README.md).

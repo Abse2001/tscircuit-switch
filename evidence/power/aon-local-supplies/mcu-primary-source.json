@@ -1,0 +1,31 @@
+{
+  "url": "https://www.st.com/resource/en/datasheet/stm32l072cb.pdf",
+  "sha256": "13ea53054244ac9d225812ac8494f841e958547c75d295074e515a24ffd85788",
+  "bytes": 2306587,
+  "revision": "DS10689 Rev5 November2019",
+  "full_pdf_redistributed": false,
+  "pinout_page": 41,
+  "pinout_figure": 8,
+  "pinout_visually_inspected": true,
+  "power_scheme_page": 61,
+  "power_scheme_figure": 14,
+  "checked_supply_pins": {
+    "1": "VDD",
+    "9": "VDDA",
+    "24": "VDD",
+    "36": "VDD_USB",
+    "48": "VDD"
+  },
+  "checked_ground_pins": [
+    8,
+    23,
+    35,
+    47
+  ],
+  "nominal_capacitor_population": {
+    "VDD": "3x100nF plus shared10uF",
+    "VDDA": "100nF plus1uF",
+    "VDD_USB": "100nF"
+  },
+  "actual_supply_sequence_and_capacitor_PDN_accepted": false
+}

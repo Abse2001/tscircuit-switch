@@ -1,0 +1,21 @@
+{
+  "status": "PASS_STAGES_RUN_SEPARATELY",
+  "native_input_sha256": "5ac86f0aaf0bb6359606f9d15ecfeac743eb0eac6d4b883ab9d1d13662540aec",
+  "completed": [
+    "initial native diagnostic and frozen feedback",
+    "partial GND search then joint new-path replan",
+    "restored native build",
+    "TypeScript after ground source phase added",
+    "independent routing and placement",
+    "all previous physical partitions including SYS5V and new AON15/6 trees",
+    "inner drill and plane audits",
+    "actual 295 carrier placed meshes",
+    "display connectors and dual module controls",
+    "USB and audio clock references",
+    "exact additive scope",
+    "conditional wire screen",
+    "inspected MCU/PD top-bottom native copper plot"
+  ],
+  "full_wrapper_repeated": false,
+  "order_ready": false
+}

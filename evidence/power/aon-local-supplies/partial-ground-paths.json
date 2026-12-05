@@ -1,0 +1,201 @@
+{
+  "status": "PARTIAL_REQUIRES_JOINT_NEW_AON_REPLAN",
+  "feedback_input_sha256": "a62c56631739f4f9a750e68af5efdca3bd79a20f4d0f31fe2037e5f9774702ee",
+  "paths": [
+    {
+      "net": "GND",
+      "connection": ".C932 > .pin2",
+      "source": [
+        "C932",
+        2
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": -14.75,
+          "y": -28.079884,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -14.75,
+          "y": -27.579884,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": -14.75,
+          "y": -27.579884,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": -14.75,
+          "y": -27.579884,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": -14.75,
+          "y": -27.579884,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U90 > .pin10",
+      "source": [
+        "U90",
+        10
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 7.299996,
+          "y": 41.249936,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 8.349996,
+          "y": 41.399936,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 8.349996,
+          "y": 41.399936,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 8.349996,
+          "y": 41.399936,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 8.349996,
+          "y": 41.399936,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U97 > .pin8",
+      "source": [
+        "U97",
+        8
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": -11.25,
+          "y": -39.25,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -11.25,
+          "y": -40.1,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": -11.25,
+          "y": -40.1,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": -11.25,
+          "y": -40.1,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": -11.25,
+          "y": -40.1,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "source": [
+        "U97",
+        23
+      ],
+      "width_mm": 0.25,
+      "radius_mm": 3,
+      "reason": "No bounded route GND: 378 nodes, 0.1s"
+    },
+    {
+      "source": [
+        "U97",
+        23
+      ],
+      "width_mm": 0.25,
+      "radius_mm": 5,
+      "reason": "No bounded route GND: 378 nodes, 0.1s"
+    },
+    {
+      "source": [
+        "U97",
+        23
+      ],
+      "width_mm": 0.2,
+      "radius_mm": 5,
+      "reason": "No bounded route GND: 413 nodes, 0.1s"
+    },
+    {
+      "source": [
+        "U97",
+        23
+      ],
+      "width_mm": 0.15,
+      "radius_mm": 5,
+      "reason": "No bounded route GND: 605 nodes, 0.1s"
+    },
+    {
+      "source": [
+        "U97",
+        23
+      ],
+      "width_mm": 0.15,
+      "radius_mm": 8,
+      "reason": "No bounded route GND: 605 nodes, 0.2s"
+    }
+  ],
+  "blocked_source": [
+    "U97",
+    23
+  ]
+}
