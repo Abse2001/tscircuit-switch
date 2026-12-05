@@ -1,0 +1,63 @@
+{
+  "current_part": "APCI0146-P001A / C841645",
+  "current_exact_supplier_cad": "missing",
+  "candidates": [
+    {
+      "jlcpcb_part": "C841661",
+      "mpn": "APCI0107-P001A",
+      "supplier_raw_sha256": "7dc4a24e77314d18232fec95338b7940ca49fc4faced977aa770628e1d8a1835",
+      "supplier_obj": true,
+      "supplier_step": true,
+      "bounds_mm": {
+        "min": {
+          "x": -10.924999,
+          "y": -4.075,
+          "z": -0.6
+        },
+        "max": {
+          "x": 10.924999,
+          "y": 4.075,
+          "z": 4
+        }
+      },
+      "physical_signal_pins": 67,
+      "extra_mounting_pad_numbers": [
+        76,
+        77
+      ],
+      "status": "CAD candidate only; not substituted; current stock/price and footprint/height qualification required"
+    },
+    {
+      "jlcpcb_part": "C52766481",
+      "mpn": "MLD-NGFF-M-3.2H",
+      "supplier_raw_sha256": "94050b1aeab271c84f1bec20c34df8e319eff80973e28c1b0357fb35f773e587",
+      "supplier_obj": true,
+      "supplier_step": true,
+      "bounds_mm": {
+        "min": {
+          "x": -10.935,
+          "y": -4.3,
+          "z": -0.65
+        },
+        "max": {
+          "x": 10.924999,
+          "y": 4.125,
+          "z": 3
+        }
+      },
+      "physical_signal_pins": 67,
+      "extra_mounting_pad_numbers": [
+        76,
+        77
+      ],
+      "status": "CAD candidate only; not substituted; current stock/price and footprint/height qualification required"
+    }
+  ],
+  "stock_check": "Public catalogue pages establish part/package. Automated jlcsearch queries returned HTTP403; no live stock or price claim.",
+  "remaining": [
+    "Compare manufacturer land patterns, locating holes and hold-down pads",
+    "Confirm socket height, card seating,2230 screw standoff and module/display clearance",
+    "Import selected real supplier package only after sourcing review",
+    "Revalidate both accepted PCIe control routes and all board copper if socket changes"
+  ]
+}

@@ -1,16 +1,17 @@
 {
-  "status": "PUBLISHING_NOT_YET_VERIFIED",
+  "status": "COMPLETE_SEE_1.0.10.json",
   "recorded_at_utc": "2026-12-05T03:18:02.747606+00:00",
   "engineering_git_commit": "5ec42d172243eff270fa86808fde76773a449f45",
   "publisher_session_id": 29952,
   "publisher_log": "/tmp/switch-publish-110.log",
-  "last_verified_tscircuit_release": "1.0.9",
-  "instructions": "Before retrying, check the running process and publication-receipts/1.0.10.json. Keep source files frozen until hash verification ends. Never treat this pending record as success.",
+  "last_verified_tscircuit_release": "1.0.10",
+  "instructions": "Publication completed. This historical pending record is superseded by publication-receipts/1.0.10.json. Do not republish changed files as1.0.10; use a new version.",
   "restricted_guide_cleanup": {
     "remote_file_id": "b38f7f08-05a9-492f-9250-fb8ee6122271",
     "replacement_bytes": 247,
     "replacement_sha256": "e06f19c8edb52b7399860ba795fce9c9c84f357eaddada6d56c99c3f29425945",
     "status": "Downloaded replacement and verified source-link-only notice; full guide excluded from GitHub and refreshed archive"
   },
-  "next_engineering": "Promote the independently checked PCIe control candidate with explicit two-pin net-change allowances and canonical replay. Finish USB-PD/charger/boost, display bridge and physical mating qualification. No order authorization."
+  "next_engineering": "Promote the independently checked PCIe control candidate with explicit two-pin net-change allowances and canonical replay. Finish USB-PD/charger/boost, display bridge and physical mating qualification. No order authorization.",
+  "confirmed_at_utc": "2026-12-05T03:29:55.368104+00:00"
 }
