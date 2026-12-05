@@ -4,9 +4,9 @@ import hashlib,json,zipfile
 root=Path(__file__).resolve().parents[1]
 out=root.parent/'dist'
 out.mkdir(exist_ok=True)
-allowed=['index.tsx','package.json','package-lock.json','tsconfig.json','README.md','SCREEN-SELECTION.md','DISPLAY-INTEGRATION.md','PUBLISHING.md','PUBLICATION.json','.gitignore']
+allowed=['index.tsx','package.json','package-lock.json','tsconfig.json','README.md','SCREEN-SELECTION.md','DISPLAY-INTEGRATION.md','PUBLISHING.md','PUBLICATION.json','WORK-STATE.md','.gitignore']
 files=[root/p for p in allowed if (root/p).is_file()]
-for folder in ['scripts','evidence','dist','imports','circuits','mechanical']:
+for folder in ['scripts','evidence','dist','imports','circuits','mechanical','studies','publication-receipts']:
     files += [p for p in (root/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts and not p.is_symlink()]
 files=sorted(set(files))
 manifest={'project':'tscircuit-switch','provenance':'reconstructed source, not recovered original TSX','files':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in files}}

@@ -1,8 +1,8 @@
-import json,hashlib
+import json,hashlib,sys
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1];directory=ROOT/'dist/routing-candidate';raw=(directory/'circuit.json').read_bytes();j=json.loads(raw);checks=json.loads((directory/'independent-checks.json').read_text())
+ROOT=Path(__file__).resolve().parents[1];directory=ROOT/(sys.argv[1] if len(sys.argv)>1 else 'dist/routing-candidate');raw=(directory/'circuit.json').read_bytes();j=json.loads(raw);checks=json.loads((directory/'independent-checks.json').read_text())
 assert checks['input_sha256']==hashlib.sha256(raw).hexdigest(),'Stale independent checks'
-plan=json.loads((ROOT/'evidence/routing-plan.json').read_text());selected={n for p in plan['phases'] for n in p['nets']}
+plan=json.loads((ROOT/(sys.argv[2] if len(sys.argv)>2 else 'evidence/routing-plan.json')).read_text());selected={n for p in plan['phases'] for n in p['nets']}
 cs={c['source_component_id']:c for c in j if c['type']=='source_component'};ps={p['source_port_id']:p for p in j if p['type']=='source_port'};ns={n['source_net_id']:n['name'] for n in j if n['type']=='source_net'};pn={}
 for t in j:
  if t['type']=='source_trace':
