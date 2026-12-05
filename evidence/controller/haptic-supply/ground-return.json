@@ -1,0 +1,56 @@
+{
+  "status": "PASS_NATIVE_AND_INDEPENDENT_GEOMETRY",
+  "baseline_sha256": "8167d1ec56234a569d023c72f630a92bcabd3c5469e3205344f97326b3de1317",
+  "net": "GND",
+  "trace_id_prefix": "haptic_ground_return",
+  "paths": [
+    {
+      "connection": ".C642 > .pin2",
+      "source": [
+        "C642",
+        2
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 23.579884,
+          "y": 23.2,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 22.979884,
+          "y": 23.4,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 22.979884,
+          "y": 23.4,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 22.979884,
+          "y": 23.4,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 22.979884,
+          "y": 23.4,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "width_mm": 0.25
+    }
+  ],
+  "hardware_accepted": false
+}

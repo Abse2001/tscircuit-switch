@@ -1,0 +1,95 @@
+{
+  "input_sha256": "3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0",
+  "method": "Shortest-resistance path through noded native wire centerlines and full-stack barrels; parallel-path benefit ignored; each via transition conservatively charged full 1.6mm barrel resistance",
+  "current_budget_A": 0.1,
+  "nominal_rail_V": 1.1,
+  "allocated_routing_drop_budget_V": 0.022,
+  "allocation_is_design_screen_not_datasheet_limit": true,
+  "sources": {
+    "regulator": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
+    "copper": "https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator",
+    "capacitor": "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do"
+  },
+  "scenarios": [
+    {
+      "assumptions": {
+        "name": "nominal_80C",
+        "outer_um": 35,
+        "inner_um": 15.2,
+        "barrel_um": 20,
+        "width_reduction_mm": 0.0,
+        "temperature_C": 80
+      },
+      "sinks": [
+        {
+          "target": "U60.pin23",
+          "path_resistance_ohm": 0.12459771859978884,
+          "drop_at_100mA_V": 0.012459771859978885,
+          "path_wire_length_mm": 25.785249709709063,
+          "full_length_barrels_charged": 3,
+          "routing_I2R_at_100mA_W": 0.0012459771859978886
+        },
+        {
+          "target": "U60.pin50",
+          "path_resistance_ohm": 0.01707028413222658,
+          "drop_at_100mA_V": 0.0017070284132226579,
+          "path_wire_length_mm": 7.01073175763835,
+          "full_length_barrels_charged": 0,
+          "routing_I2R_at_100mA_W": 0.00017070284132226582
+        },
+        {
+          "target": "C611.pin1",
+          "path_resistance_ohm": 0.007862739325907135,
+          "drop_at_100mA_V": 0.0007862739325907135,
+          "path_wire_length_mm": 3.229211410143002,
+          "full_length_barrels_charged": 0,
+          "routing_I2R_at_100mA_W": 7.862739325907136e-05
+        }
+      ]
+    },
+    {
+      "assumptions": {
+        "name": "thin_copper_85C",
+        "outer_um": 25,
+        "inner_um": 12,
+        "barrel_um": 18,
+        "width_reduction_mm": 0.02,
+        "temperature_C": 85
+      },
+      "sinks": [
+        {
+          "target": "U60.pin23",
+          "path_resistance_ohm": 0.17775431361227828,
+          "drop_at_100mA_V": 0.01777543136122783,
+          "path_wire_length_mm": 25.785249709709063,
+          "full_length_barrels_charged": 3,
+          "routing_I2R_at_100mA_W": 0.001777543136122783
+        },
+        {
+          "target": "U60.pin50",
+          "path_resistance_ohm": 0.02638956238462446,
+          "drop_at_100mA_V": 0.002638956238462446,
+          "path_wire_length_mm": 7.01073175763835,
+          "full_length_barrels_charged": 0,
+          "routing_I2R_at_100mA_W": 0.0002638956238462446
+        },
+        {
+          "target": "C611.pin1",
+          "path_resistance_ohm": 0.01215528976247929,
+          "drop_at_100mA_V": 0.001215528976247929,
+          "path_wire_length_mm": 3.229211410143002,
+          "full_length_barrels_charged": 0,
+          "routing_I2R_at_100mA_W": 0.00012155289762479291
+        }
+      ]
+    }
+  ],
+  "passes_allocated_DC_budget": true,
+  "limitations": [
+    "Copper stress dimensions and barrel plating are analysis assumptions, not a verified fabrication guarantee",
+    "Pad spreading, solder/contact resistance, regulator tolerance and transient/AC behavior excluded",
+    "CTRL_3V3 load/thermal/regulation and local return-loop AC qualification remain open",
+    "No thermal/current certification; no hardware power or startup acceptance"
+  ],
+  "hardware_accepted": false
+}

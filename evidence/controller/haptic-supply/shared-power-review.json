@@ -1,0 +1,439 @@
+{
+  "status": "NOT_QUALIFIED_NO_ACTUATOR_OR_INTEGRATED_SYS5V_SOURCE",
+  "input_sha256": "1c0a047ebacd4a736ebd363128d78c7c7c6440aa99b43ef5c529410bc09fc717",
+  "switch": {
+    "ref": "U110",
+    "mpn": "TPS2051BDBVR",
+    "recommended_continuous_A": 0.5,
+    "short_circuit_limit_A_full_temperature_at5V": [
+      0.7,
+      1.3
+    ],
+    "limit_is_not_a_500mA_protection_threshold": true,
+    "DBV_Rds_on_max_ohm_at5V_or3V3_500mA": 0.14,
+    "DBV_RthetaJA_reference_C_per_W": 208.6,
+    "OC_deglitch_ms": [
+      4,
+      15
+    ],
+    "EN_wired_to_SYS5V": true,
+    "startup_note": "No RP2040 dependency at U110 enable; upstream SYS5V source/startup remains absent/unqualified"
+  },
+  "scenario_assumptions": [
+    {
+      "name": "route design allocation",
+      "controller_assumed_A": 0.25,
+      "haptic_assumed_A": 0.15,
+      "total_with_two_LDO_IQ_A": 0.40008000000000005,
+      "headroom_to_500mA_A": 0.09991999999999995,
+      "exceeds_recommended_continuous_current": false,
+      "switch_drop_at_DBV_max_140mohm_V": 0.05601120000000001,
+      "switch_I2R_W": 0.02240896089600001,
+      "reference_DBV_Tj_C_at50C_ambient": 54.6745092429056
+    },
+    {
+      "name": "route stress allocation",
+      "controller_assumed_A": 0.3,
+      "haptic_assumed_A": 0.2,
+      "total_with_two_LDO_IQ_A": 0.50008,
+      "headroom_to_500mA_A": -7.999999999996898e-05,
+      "exceeds_recommended_continuous_current": true,
+      "switch_drop_at_DBV_max_140mohm_V": 0.0700112,
+      "switch_I2R_W": 0.035011200895999996,
+      "reference_DBV_Tj_C_at50C_ambient": 57.3033365069056
+    },
+    {
+      "name": "no headroom at continuous switch rating",
+      "controller_assumed_A": 0.25,
+      "haptic_assumed_A": 0.25,
+      "total_with_two_LDO_IQ_A": 0.50008,
+      "headroom_to_500mA_A": -7.999999999996898e-05,
+      "exceeds_recommended_continuous_current": true,
+      "switch_drop_at_DBV_max_140mohm_V": 0.0700112,
+      "switch_I2R_W": 0.035011200895999996,
+      "reference_DBV_Tj_C_at50C_ambient": 57.3033365069056
+    },
+    {
+      "name": "sum of individual regulator current ratings exceeds shared switch rating",
+      "controller_assumed_A": 0.25,
+      "haptic_assumed_A": 0.5,
+      "total_with_two_LDO_IQ_A": 0.75008,
+      "headroom_to_500mA_A": -0.25007999999999997,
+      "exceeds_recommended_continuous_current": true,
+      "switch_drop_at_DBV_max_140mohm_V": 0.1050112,
+      "switch_I2R_W": 0.07876680089600001,
+      "reference_DBV_Tj_C_at50C_ambient": 66.4307546669056
+    }
+  ],
+  "U66_thermal_reference": {
+    "input_nominal_V": 5.25,
+    "output_low_V": 3.2504999999999997,
+    "ambient_C": 50,
+    "U66_DRV_RthetaJA_reference_C_per_W": 100.2,
+    "scenarios": [
+      {
+        "haptic_A": 0.15,
+        "LDO_loss_W": 0.30013500000000004,
+        "reference_Tj_C": 80.07352700000001
+      },
+      {
+        "haptic_A": 0.2,
+        "LDO_loss_W": 0.4001100000000001,
+        "reference_Tj_C": 90.09102200000001
+      },
+      {
+        "haptic_A": 0.25,
+        "LDO_loss_W": 0.5000850000000001,
+        "reference_Tj_C": 100.108517
+      },
+      {
+        "haptic_A": 0.3,
+        "LDO_loss_W": 0.6000600000000001,
+        "reference_Tj_C": 110.12601200000002
+      },
+      {
+        "haptic_A": 0.5,
+        "LDO_loss_W": 0.9999600000000002,
+        "reference_Tj_C": 150.19599200000002
+      }
+    ]
+  },
+  "rail_capacitors": {
+    "CTRL_SYS_5V": [
+      {
+        "ref": "C615",
+        "nominal_F": 2.2e-06,
+        "mpn": "CL10A225KO8NNNC"
+      },
+      {
+        "ref": "C1101",
+        "nominal_F": 1e-06,
+        "mpn": "CL10A105KB8NNNC"
+      },
+      {
+        "ref": "C630",
+        "nominal_F": 2.2e-06,
+        "mpn": "CL10A225KO8NNNC"
+      }
+    ],
+    "CTRL_3V3": [
+      {
+        "ref": "C600",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C601",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C602",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C603",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C604",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C605",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C606",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C607",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C610",
+        "nominal_F": 1e-06,
+        "mpn": "CL10A105KB8NNNC"
+      },
+      {
+        "ref": "C616",
+        "nominal_F": 2.2e-06,
+        "mpn": "CL10A225KO8NNNC"
+      },
+      {
+        "ref": "C1103",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C1104",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C612",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C624",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C625",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C636",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C637",
+        "nominal_F": 1e-06,
+        "mpn": "CL10A105KB8NNNC"
+      },
+      {
+        "ref": "C640",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C641",
+        "nominal_F": 1e-06,
+        "mpn": "CL10A105KB8NNNC"
+      },
+      {
+        "ref": "C644",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      }
+    ],
+    "HAPTIC_3V3": [
+      {
+        "ref": "C631",
+        "nominal_F": 2.2e-06,
+        "mpn": "CL10A225KO8NNNC"
+      },
+      {
+        "ref": "C633",
+        "nominal_F": 1e-06,
+        "mpn": "CL10A105KB8NNNC"
+      },
+      {
+        "ref": "C635",
+        "nominal_F": 1e-06,
+        "mpn": "CL10A105KB8NNNC"
+      },
+      {
+        "ref": "C638",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C639",
+        "nominal_F": 1e-06,
+        "mpn": "CL10A105KB8NNNC"
+      },
+      {
+        "ref": "C642",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C643",
+        "nominal_F": 1e-06,
+        "mpn": "CL10A105KB8NNNC"
+      },
+      {
+        "ref": "C645",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C646",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      },
+      {
+        "ref": "C647",
+        "nominal_F": 1e-07,
+        "mpn": "CL05B104KO5NNNC"
+      }
+    ]
+  },
+  "nominal_capacitance_totals_F": {
+    "CTRL_SYS_5V": 5.4e-06,
+    "CTRL_3V3": 6.8e-06,
+    "HAPTIC_3V3": 6.7e-06
+  },
+  "startup_notes": [
+    "Nominal capacitance totals are not effective maxima/minima; bias, tolerance, ramp time, inrush and ESR/ESL remain unqualified",
+    "The40uA regulator ground-current allowance comes from no-load data and is not a guaranteed maximum at the allocated loads",
+    "Haptic LDO and drivers have separate 47k ground pull-downs; checked source graph only, not a proven boot waveform",
+    "Firmware must defer haptic activation until input and controller rails settle and enforce a qualified combined actuator envelope; firmware is not implemented or accepted",
+    "TPS2051B has no guaranteed 500mA current clamp; do not use its short-circuit threshold to justify operating above 500mA",
+    "Do not use the STUSB4500 POWER_OK state alone as live input-valid; existing autonomous startup/PD studies remain separate"
+  ],
+  "actuator_outputs": {
+    "HAPTIC_LEFT_OUT_P": [
+      {
+        "component": "U64",
+        "pin": 7,
+        "mpn": "DRV2605LDGSR"
+      }
+    ],
+    "HAPTIC_LEFT_OUT_N": [
+      {
+        "component": "U64",
+        "pin": 9,
+        "mpn": "DRV2605LDGSR"
+      }
+    ],
+    "HAPTIC_RIGHT_OUT_P": [
+      {
+        "component": "U65",
+        "pin": 7,
+        "mpn": "DRV2605LDGSR"
+      }
+    ],
+    "HAPTIC_RIGHT_OUT_N": [
+      {
+        "component": "U65",
+        "pin": 9,
+        "mpn": "DRV2605LDGSR"
+      }
+    ]
+  },
+  "actuator_MPNs_and_connectors_present": false,
+  "SYS5V_endpoints": [
+    {
+      "component": "U71",
+      "pin": 3,
+      "mpn": "TPA2012D2RTJR"
+    },
+    {
+      "component": "U71",
+      "pin": 9,
+      "mpn": "TPA2012D2RTJR"
+    },
+    {
+      "component": "U71",
+      "pin": 13,
+      "mpn": "TPA2012D2RTJR"
+    },
+    {
+      "component": "C744",
+      "pin": 1,
+      "mpn": "CL10A105KB8NNNC"
+    },
+    {
+      "component": "C745",
+      "pin": 1,
+      "mpn": "CL10A105KB8NNNC"
+    },
+    {
+      "component": "C746",
+      "pin": 1,
+      "mpn": "CL05B104KO5NNNC"
+    },
+    {
+      "component": "C747",
+      "pin": 1,
+      "mpn": "CL21A106KAYNNNE"
+    },
+    {
+      "component": "U15",
+      "pin": 2,
+      "mpn": "TPS62162DSGR"
+    },
+    {
+      "component": "C150",
+      "pin": 1,
+      "mpn": "CL21A106KAYNNNE"
+    },
+    {
+      "component": "C151",
+      "pin": 1,
+      "mpn": "CL05B104KO5NNNC"
+    },
+    {
+      "component": "U20",
+      "pin": 2,
+      "mpn": "TPS2054BDR"
+    },
+    {
+      "component": "U20",
+      "pin": 6,
+      "mpn": "TPS2054BDR"
+    },
+    {
+      "component": "U21",
+      "pin": 2,
+      "mpn": "TPS2054BDR"
+    },
+    {
+      "component": "U21",
+      "pin": 6,
+      "mpn": "TPS2054BDR"
+    },
+    {
+      "component": "C200",
+      "pin": 1,
+      "mpn": "CL05B104KO5NNNC"
+    },
+    {
+      "component": "C201",
+      "pin": 1,
+      "mpn": "CL05B104KO5NNNC"
+    },
+    {
+      "component": "C202",
+      "pin": 1,
+      "mpn": "CL05B104KO5NNNC"
+    },
+    {
+      "component": "C203",
+      "pin": 1,
+      "mpn": "CL05B104KO5NNNC"
+    },
+    {
+      "component": "C1100",
+      "pin": 1,
+      "mpn": "CL05B104KO5NNNC"
+    },
+    {
+      "component": "U110",
+      "pin": 5,
+      "mpn": "TPS2051BDBVR"
+    },
+    {
+      "component": "U110",
+      "pin": 4,
+      "mpn": "TPS2051BDBVR"
+    }
+  ],
+  "SYS5V_source_note": "All current SYS5V endpoints are U71 audio supply, U15 converter input, U20/U21 switch inputs, U110 input/enable or capacitors. TPS61288 boost is imported in separate power review, not fitted as a carrier source.",
+  "required_next": [
+    "Integrate and qualify autonomous protected battery/PD input, AON path and SYS5V boost independently of unpowered MCUs",
+    "Choose actual two actuators and connectors; bound resistance/inductance, drive limits, startup/blocked/braking current, simultaneous peaks and duty cycle",
+    "Bound both regulator loads plus margin/inrush under switch recommended continuous rating or redesign independent supply branches",
+    "Verify U66 effective bypass capacitance, ground/thermal spreading and actual junction/enclosure temperatures",
+    "Implement and test boot, enable, fault and detach/hard-reset behavior before enabling unqualified paths"
+  ],
+  "primary_sources": {
+    "switch": "https://www.ti.com/lit/ds/symlink/tps2051b.pdf",
+    "LDO": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+    "haptic_driver": "https://www.ti.com/lit/ds/symlink/drv2605l.pdf"
+  },
+  "hardware_accepted": false
+}

@@ -1,0 +1,147 @@
+{
+  "input_sha256": "3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0",
+  "status": "ROUTING_SCREEN_ONLY",
+  "method": "Endpoint graph of explicit seventeen supply paths; shortest-resistance paths; shared feed carries sum of assumed sink currents; parallel-path benefit ignored; full 1.6mm barrels charged",
+  "scenarios": [
+    {
+      "name": "design_allocation",
+      "outer_copper_um": 35,
+      "barrel_plating_um": 20,
+      "width_reduction_mm": 0,
+      "copper_temperature_C": 80,
+      "assumed_total_current_A": 0.15,
+      "sinks": [
+        {
+          "sink": [
+            "U64",
+            10
+          ],
+          "assumed_current_A": 0.065,
+          "path_resistance_ohm": 0.05225736037003048,
+          "drop_V_including_shared_feed_load": 0.0059122887647418375,
+          "wire_length_mm": 27.959678017545443,
+          "full_length_barrels_charged": 6
+        },
+        {
+          "sink": [
+            "U65",
+            10
+          ],
+          "assumed_current_A": 0.065,
+          "path_resistance_ohm": 0.024229659292758565,
+          "drop_V_including_shared_feed_load": 0.0035859895753282685,
+          "wire_length_mm": 13.998542642056059,
+          "full_length_barrels_charged": 2
+        },
+        {
+          "sink": [
+            "U67",
+            8
+          ],
+          "assumed_current_A": 0.009,
+          "path_resistance_ohm": 0.07397913823085933,
+          "drop_V_including_shared_feed_load": 0.006303280766236756,
+          "wire_length_mm": 42.49165448318928,
+          "full_length_barrels_charged": 8
+        },
+        {
+          "sink": [
+            "U68",
+            8
+          ],
+          "assumed_current_A": 0.009,
+          "path_resistance_ohm": 0.09120532025575626,
+          "drop_V_including_shared_feed_load": 0.006458316404460829,
+          "wire_length_mm": 56.6411719076601,
+          "full_length_barrels_charged": 8
+        },
+        {
+          "sink": [
+            "U69",
+            6
+          ],
+          "assumed_current_A": 0.002,
+          "path_resistance_ohm": 0.013620452766456197,
+          "drop_V_including_shared_feed_load": 2.7240905532912394e-05,
+          "wire_length_mm": 8.402574243750072,
+          "full_length_barrels_charged": 2
+        }
+      ],
+      "route_I2R_W": 0.000732296948451901
+    },
+    {
+      "name": "thin_copper_stress",
+      "outer_copper_um": 25,
+      "barrel_plating_um": 18,
+      "width_reduction_mm": 0.02,
+      "copper_temperature_C": 85,
+      "assumed_total_current_A": 0.19999999999999998,
+      "sinks": [
+        {
+          "sink": [
+            "U64",
+            10
+          ],
+          "assumed_current_A": 0.09,
+          "path_resistance_ohm": 0.07453171834692286,
+          "drop_V_including_shared_feed_load": 0.011201295432210347,
+          "wire_length_mm": 27.959678017545443,
+          "full_length_barrels_charged": 6
+        },
+        {
+          "sink": [
+            "U65",
+            10
+          ],
+          "assumed_current_A": 0.09,
+          "path_resistance_ohm": 0.03502077611936309,
+          "drop_V_including_shared_feed_load": 0.006934113671633893,
+          "wire_length_mm": 13.998542642056059,
+          "full_length_barrels_charged": 2
+        },
+        {
+          "sink": [
+            "U67",
+            8
+          ],
+          "assumed_current_A": 0.009,
+          "path_resistance_ohm": 0.10559082326175737,
+          "drop_V_including_shared_feed_load": 0.011760359320677368,
+          "wire_length_mm": 42.49165448318928,
+          "full_length_barrels_charged": 8
+        },
+        {
+          "sink": [
+            "U68",
+            8
+          ],
+          "assumed_current_A": 0.009,
+          "path_resistance_ohm": 0.1311117866663836,
+          "drop_V_including_shared_feed_load": 0.011990047991319005,
+          "wire_length_mm": 56.6411719076601,
+          "full_length_barrels_charged": 8
+        },
+        {
+          "sink": [
+            "U69",
+            6
+          ],
+          "assumed_current_A": 0.002,
+          "path_resistance_ohm": 0.019006978061392517,
+          "drop_V_including_shared_feed_load": 3.8013956122785034e-05,
+          "wire_length_mm": 8.402574243750072,
+          "full_length_barrels_charged": 2
+        }
+      ],
+      "route_I2R_W": 0.0018460165130661946
+    }
+  ],
+  "limitations": [
+    "Load split is an engineering allocation, not a guaranteed controller or motor current maximum",
+    "150mA/200mA total haptic load splits are hypothetical; actual actuators and firmware remain unspecified; neither is an approved load bound",
+    "Excludes U66 output tolerance/impedance, pad spreading, regulator transient response, capacitor impedance and thermal behavior",
+    "Copper and barrel stress dimensions are assumptions, not an agreed fabrication stack",
+    "LDO/driver bypass and return loops require separate review; main CTRL_SYS5V switch also carries controller and LDO ground currents"
+  ],
+  "hardware_accepted": false
+}

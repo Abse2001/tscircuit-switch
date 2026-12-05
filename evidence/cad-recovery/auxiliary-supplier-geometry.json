@@ -1,0 +1,234 @@
+{
+  "status": "RETRIEVED_PENDING_PLACED_MESH_CHECK",
+  "pcb_input_sha256": "1694e611f1c56a1f4eabd6344902fd3eacb73ddba1d45fd72c31a823c16211b1",
+  "fixture": "Existing 17-part auxiliary startup study; not connected to carrier",
+  "attribution": "JLCEDA/EasyEDA official library; geometry rights remain with respective owners; https://easyeda.com/ https://lceda.cn/",
+  "assets": [
+    {
+      "original_url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C780769.obj?uuid=2b6da6256cae46a8bf22c2998bde16a5&cachebust_origin=",
+      "supplier_url": "https://modules.easyeda.com/3dmodel/2b6da6256cae46a8bf22c2998bde16a5",
+      "instances": [
+        "U193"
+      ],
+      "uuid": "2b6da6256cae46a8bf22c2998bde16a5",
+      "path": "mechanical/supplier-models/2b6da6256cae46a8bf22c2998bde16a5.obj",
+      "sha256": "6bf633f38ffa66eddae4e52f2e0134e27604a77f2e70a2a65f73e02b6c5d5d69",
+      "bytes": 82763,
+      "vertices": 1214,
+      "faces": 2424,
+      "bounds_native_mm": {
+        "min": [
+          -1.45,
+          -1.4,
+          -0.62
+        ],
+        "max": [
+          1.45,
+          1.4,
+          0.27
+        ]
+      },
+      "reused_existing_bundle": false,
+      "status": "GEOMETRY_RETRIEVED_REQUIRES_PLACED_LOAD_CHECK"
+    },
+    {
+      "original_url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C78804.obj?uuid=38d40b1b5688411c9194395505ca5302&cachebust_origin=",
+      "supplier_url": "https://modules.easyeda.com/3dmodel/38d40b1b5688411c9194395505ca5302",
+      "instances": [
+        "L193"
+      ],
+      "uuid": "38d40b1b5688411c9194395505ca5302",
+      "path": "mechanical/supplier-models/38d40b1b5688411c9194395505ca5302.obj",
+      "sha256": "665d074d1a67c6b2a5a301ad41023dd82d0f813e79d4c67a50ed7a53a2378836",
+      "bytes": 306922,
+      "vertices": 4281,
+      "faces": 8542,
+      "bounds_native_mm": {
+        "min": [
+          -3.0,
+          -3.01,
+          -0.01
+        ],
+        "max": [
+          3.0,
+          3.01,
+          4.51
+        ]
+      },
+      "reused_existing_bundle": false,
+      "status": "GEOMETRY_RETRIEVED_REQUIRES_PLACED_LOAD_CHECK"
+    },
+    {
+      "original_url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C13585.obj?uuid=c6790e9475e1483991d2c64340b24e96&cachebust_origin=",
+      "supplier_url": "https://modules.easyeda.com/3dmodel/c6790e9475e1483991d2c64340b24e96",
+      "instances": [
+        "C1930",
+        "C1931"
+      ],
+      "uuid": "c6790e9475e1483991d2c64340b24e96",
+      "path": "mechanical/supplier-models/c6790e9475e1483991d2c64340b24e96.obj",
+      "sha256": "d725fdbb4ab326035448275626e2022faef2bcdf473e3b7654e25f6308d096c0",
+      "bytes": 120447,
+      "vertices": 1768,
+      "faces": 3474,
+      "bounds_native_mm": {
+        "min": [
+          -1.6,
+          -0.8,
+          -0.65
+        ],
+        "max": [
+          1.6,
+          0.8,
+          0.65
+        ]
+      },
+      "reused_existing_bundle": true,
+      "status": "GEOMETRY_RETRIEVED_REQUIRES_PLACED_LOAD_CHECK"
+    },
+    {
+      "original_url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=",
+      "supplier_url": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "instances": [
+        "C1932",
+        "C1935",
+        "C1911"
+      ],
+      "uuid": "32fe2cf9314f444ca2785a33c2db7189",
+      "path": "mechanical/supplier-models/32fe2cf9314f444ca2785a33c2db7189.obj",
+      "sha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "bytes": 55992,
+      "vertices": 845,
+      "faces": 1686,
+      "bounds_native_mm": {
+        "min": [
+          -0.5,
+          -0.25,
+          -0.25
+        ],
+        "max": [
+          0.5,
+          0.25,
+          0.25
+        ]
+      },
+      "reused_existing_bundle": true,
+      "status": "GEOMETRY_RETRIEVED_REQUIRES_PLACED_LOAD_CHECK"
+    },
+    {
+      "original_url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C45783.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin=",
+      "supplier_url": "https://modules.easyeda.com/3dmodel/b87ab0c5465a48b3a1c9a6dac8d30bc5",
+      "instances": [
+        "C1933",
+        "C1934",
+        "C1910",
+        "C1912",
+        "C1913",
+        "C1914"
+      ],
+      "uuid": "b87ab0c5465a48b3a1c9a6dac8d30bc5",
+      "path": "mechanical/supplier-models/b87ab0c5465a48b3a1c9a6dac8d30bc5.obj",
+      "sha256": "a6ecf4d78195d1f061b045e187fdff13726b03dc2475a4f11803b44d86adebc1",
+      "bytes": 57153,
+      "vertices": 863,
+      "faces": 1722,
+      "bounds_native_mm": {
+        "min": [
+          -1.0,
+          -0.65,
+          -0.65
+        ],
+        "max": [
+          1.0,
+          0.65,
+          0.65
+        ]
+      },
+      "reused_existing_bundle": true,
+      "status": "GEOMETRY_RETRIEVED_REQUIRES_PLACED_LOAD_CHECK"
+    },
+    {
+      "original_url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2480.obj?uuid=2ad98c37c5614ad18681cbd22e4725e1&cachebust_origin=",
+      "supplier_url": "https://modules.easyeda.com/3dmodel/2ad98c37c5614ad18681cbd22e4725e1",
+      "instances": [
+        "D193",
+        "D194"
+      ],
+      "uuid": "2ad98c37c5614ad18681cbd22e4725e1",
+      "path": "mechanical/supplier-models/2ad98c37c5614ad18681cbd22e4725e1.obj",
+      "sha256": "cd68754afe910f277286d39a382c36cbaed62a65db52f6cf67208693c8e1ad8b",
+      "bytes": 46857,
+      "vertices": 699,
+      "faces": 1394,
+      "bounds_native_mm": {
+        "min": [
+          -2.5,
+          -1.285,
+          -1.05
+        ],
+        "max": [
+          2.5,
+          1.285,
+          1.0
+        ]
+      },
+      "reused_existing_bundle": false,
+      "status": "GEOMETRY_RETRIEVED_REQUIRES_PLACED_LOAD_CHECK"
+    },
+    {
+      "original_url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15516.obj?uuid=12c631ea46604e478703d8e42e76d1d7&cachebust_origin=",
+      "supplier_url": "https://modules.easyeda.com/3dmodel/12c631ea46604e478703d8e42e76d1d7",
+      "instances": [
+        "U191"
+      ],
+      "uuid": "12c631ea46604e478703d8e42e76d1d7",
+      "path": "mechanical/supplier-models/12c631ea46604e478703d8e42e76d1d7.obj",
+      "sha256": "d2a529438f9e879641c132027628e0bd1c10437513947f367e19dc91268a5633",
+      "bytes": 69520,
+      "vertices": 1088,
+      "faces": 2172,
+      "bounds_native_mm": {
+        "min": [
+          -1.26,
+          -1.25,
+          0.0
+        ],
+        "max": [
+          1.26,
+          1.25,
+          0.81
+        ]
+      },
+      "reused_existing_bundle": false,
+      "status": "GEOMETRY_RETRIEVED_REQUIRES_PLACED_LOAD_CHECK"
+    },
+    {
+      "original_url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C76854.obj?uuid=1ede4f3721854ca7bc9f3b830ebf6363&cachebust_origin=",
+      "supplier_url": "https://modules.easyeda.com/3dmodel/1ede4f3721854ca7bc9f3b830ebf6363",
+      "instances": [
+        "L191"
+      ],
+      "uuid": "1ede4f3721854ca7bc9f3b830ebf6363",
+      "path": "mechanical/supplier-models/1ede4f3721854ca7bc9f3b830ebf6363.obj",
+      "sha256": "6fe94b7f292e4f97b5fb846dd1f18d53a7cae17b34c3eeb6de5d0ae428bfbc91",
+      "bytes": 73947,
+      "vertices": 1120,
+      "faces": 2236,
+      "bounds_native_mm": {
+        "min": [
+          -3.55,
+          -3.25,
+          0.0
+        ],
+        "max": [
+          3.55,
+          3.25,
+          3.2
+        ]
+      },
+      "reused_existing_bundle": false,
+      "status": "GEOMETRY_RETRIEVED_REQUIRES_PLACED_LOAD_CHECK"
+    }
+  ],
+  "hardware_accepted": false
+}

@@ -1,3 +1,15 @@
+# Haptic supply routing and startup CAD recovered — goal ACTIVE
+
+Current development source: `studies/haptic-supply.tsx`; output: `dist/haptic-supply/circuit.json`, SHA256 `3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0`. **359 tracks / 397 .45/.30 mm full-stack vias / 605 unresolved port findings**. All 157 selected nets / 853 ports pass; all 344 GND, 72 CTRL_3V3, seven CTRL_SYS_5V and 18 HAPTIC_3V3 pads connect. Native hard geometry checks and both drill gates pass; six style warnings, 158 isolated pours, one missing courtyard and retained unrouted preflight remain.
+
+Adds only 17 haptic supply tracks, one C642 ground-return track and 13 vias. Every previous track/via, device/pad, source pin/net and CAD record stays exact. Existing REG bypass, MCU/core/clock and enable/control routes stay unchanged. The first supply trial isolated C642 ground and was rejected; an explicit external ground stitch repairs it. Conditional 150/200 mA haptic DC screens give 6.46/11.99 mV worst drop; actuator current and thermal/transient operation remain unqualified.
+
+CAD: **292 actual carrier meshes** load, with exact J30 and U62 DYD still missing after fresh successful library queries. Separately, five additional public supplier OBJ files are bundled and all **17 actual meshes** in the unchanged auxiliary-startup study now load (eight distinct geometries). This resolves its old 403 availability failure but does not integrate or qualify startup. There are now 42 bundled supplier OBJ files plus the separate Bourns model. Panel geometry remains retained; full mechanical/folded-ribbon/STEP fit remains unqualified.
+
+See [evidence/HAPTIC-SUPPLY-AND-STARTUP-CAD.md](evidence/HAPTIC-SUPPLY-AND-STARTUP-CAD.md) and `scripts/verify_haptic_supply.sh`. Next: integrate and qualify protected battery/PD input, autonomous AON and **SYS5V source/boost**, which is still only an imported/separate review, not a carrier source. U110 is 500 mA continuous and does not clamp at 500 mA; actual haptic actuators/connectors are absent, so its combined budget is not qualified. Default enables/pull-downs and unqualified upstream circuits remain unchanged. Continue other routing and exact CM4/RK3566/display/fabrication/mechanical acceptance. **Not order-ready.** Canonical source/build and registry remain verified 1.0.17. No registry/site publication, order, payment or merge.
+
+---
+
 # Thermal regulator and input routing candidate — goal ACTIVE
 
 Current development source: `studies/controller-5v.tsx`; output: `dist/controller-5v/circuit.json`, SHA256 `1c0a047ebacd4a736ebd363128d78c7c7c6440aa99b43ef5c529410bc09fc717`. **341 traces / 384 .45/.30 mm full-stack vias / 641 unresolved port findings**. All 156 selected nets / 835 ports pass; all 72 CTRL_3V3, seven CTRL_SYS_5V and 344 GND pads connect. Independent native geometry and both supplemental drill gates pass; five style warnings, 154 isolated pours, one missing courtyard and the retained unrouted preflight error remain.

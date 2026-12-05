@@ -1,6 +1,15 @@
 {
-  "status": "Unresolved network verification: attempted modelcdn downloads returned HTTP403",
-  "meaning": "Supplier imports retain actual OBJ/STEP URLs and UUIDs, but renderer availability is not proven by this check",
-  "cached_assets": [],
-  "hardware_accepted": false
+  "status": "PASS_ACTUAL_SUPPLIER_GEOMETRY_LOAD_ONLY",
+  "input_sha256": "1694e611f1c56a1f4eabd6344902fd3eacb73ddba1d45fd72c31a823c16211b1",
+  "scope": "Isolated auxiliary startup study; not integrated or routed on carrier",
+  "actual_placed_meshes_loaded": 17,
+  "distinct_supplier_geometry": 8,
+  "failed_mesh_loads": 0,
+  "missing_exact_models": [],
+  "carrier_model_count_changed": false,
+  "folded_panel_or_enclosure_fit_accepted": false,
+  "power_startup_accepted": false,
+  "hardware_accepted": false,
+  "evidence": "evidence/cad-recovery/auxiliary-placed-meshes.json",
+  "recovered_geometry": "evidence/cad-recovery/auxiliary-supplier-geometry.json"
 }

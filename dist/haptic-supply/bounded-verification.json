@@ -1,0 +1,28 @@
+{
+  "status": "PASS_ADDITIVE_LOCAL_GEOMETRY_ONLY",
+  "input_sha256": "3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0",
+  "baseline_sha256": "1c0a047ebacd4a736ebd363128d78c7c7c6440aa99b43ef5c529410bc09fc717",
+  "added_haptic_supply_tracks": 17,
+  "added_GND_return_tracks": 1,
+  "added_fullstack_vias": 13,
+  "all_existing_copper_preserved": true,
+  "all_parts_pads_CAD_and_source_pin_net_behavior_preserved": true,
+  "MCU_clock_controls_and_existing_REG_bypass_unchanged": true,
+  "GND_pads_connected": 344,
+  "CTRL_3V3_pads_connected": 72,
+  "CTRL_SYS_5V_pads_connected": 7,
+  "HAPTIC_3V3_pads_connected": 18,
+  "selected_nets": 157,
+  "selected_ports": 853,
+  "traces": 359,
+  "vias": 397,
+  "remaining_port_findings": 605,
+  "actual_placed_CAD_meshes": 292,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "actuators_and_connectors_qualified": false,
+  "startup_and_combined_load_qualified": false,
+  "hardware_accepted": false
+}
