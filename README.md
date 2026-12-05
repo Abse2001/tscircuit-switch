@@ -4,6 +4,8 @@ Four-layer Linux handheld carrier for the official Raspberry Pi CM4 and the abse
 
 [GitHub repository](https://github.com/Abse2001/tscircuit-switch) · [Public tscircuit project](https://tscircuit.com/abse/tscircuit-switch) · [Progress snapshots and source archive](https://abse-handheld-progress.absesoftwaredev.chatgpt.site/#project-checkpoint)
 
+[View the current PNG snapshot](https://raw.githubusercontent.com/Abse2001/tscircuit-switch/main/dist/pcb-review-1.0.9.png) — no interactive viewer required.
+
 ## PCB review
 
 ![Reconstructed PCB placement](dist/reconstructed.svg)
@@ -79,7 +81,7 @@ The top USB-C, two-pin rechargeable battery connector and bottom cable notch are
 
 ## Publication
 
-Release 1.0.8 was verified on tscircuit with 390 uploaded files matching SHA-256 and `build_source: local`; no cloud build ran. Local release 1.0.9 adds eight controller signal nets and the documented C605/C609 adjustment. See `publication-receipts/1.0.9.json` for confirmation once published. GitHub retains the full source and reference PDFs, including files too large for a bounded registry upload. `scripts/publish_prebuilt.py` checks exact source/build hashes, uploads prebuilt dist and verifies downloaded bytes without a cloud-build fallback.
+Release 1.0.9 was verified on tscircuit with 509 uploaded files matching SHA-256 and `build_source: local`; no cloud build ran. This release adds eight controller signal nets and the documented C605/C609 adjustment. See `publication-receipts/1.0.9.json` for the verified receipt. GitHub retains the full source and reference PDFs, including files too large for a bounded registry upload. `scripts/publish_prebuilt.py` checks exact source/build hashes, uploads prebuilt dist and verifies downloaded bytes without a cloud-build fallback.
 
 `npm run prepare:registry` creates `dist/index.js` and `dist/index/circuit.json` and verifies them against the editable component and saved native output. See `PUBLISHING.md` for the checkpoint process. No project license has been selected.
 

@@ -1,0 +1,44 @@
+{
+  "status": "REJECTED_FOUR_NET_CLOCK_CANDIDATE",
+  "accepted_main_release": "1.0.9",
+  "candidate": "dist/controller-batch2/circuit.json",
+  "independent_findings": {
+    "routing": {
+      "pcb_port_not_connected_error": 1573,
+      "pcb_trace_style_warning": 2,
+      "pcb_copper_pour_isolated_warning": 94
+    },
+    "placement": {
+      "pcb_placement_error": 1,
+      "pcb_component_missing_courtyard_warning": 1
+    }
+  },
+  "via_in_pad": {
+    "via": "pcb_via_216",
+    "pad": "R602.pin1",
+    "via_center": [
+      -2.78,
+      -22.77
+    ],
+    "pad_center": [
+      -2.8,
+      -22.77
+    ]
+  },
+  "ground_islands": [
+    "U10.pin65",
+    "C601.pin2",
+    "Y60.pin2",
+    "U10.pin19",
+    "C602.pin2"
+  ],
+  "partial_stitches": "VG12/VG13 candidates reconnect two islands only; do not accept",
+  "manual_top_layer_escape": "No route found for CTRL_XOUT at .1 mm width/.12 mm pad clearance; 7694 grid nodes visited",
+  "next_work": [
+    "Resolve the R602 escape by a legal multilayer path or explicit local crystal/resistor placement rework",
+    "Preserve full ground continuity; caps C601/C602 and U10.pin19 still need a legal ground connection",
+    "Check all selected clock nets and independent placement/clearance errors before promoting",
+    "Review clock lengths, load capacitance and loop area separately; connectivity is not signal-integrity qualification"
+  ],
+  "hardware_accepted": false
+}
