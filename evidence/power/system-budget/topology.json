@@ -1,0 +1,2318 @@
+{
+  "status": "POWER_TOPOLOGY_AUDITED_COMPLETE_BUDGET_AND_SOURCES_MISSING",
+  "input_sha256": "e77e41647b79cbe31c50716bfba84aad48ca7a3ec3538bb9aa1fb19a025fed19",
+  "rails": [
+    {
+      "rail": "MODULE_5V",
+      "all_logical_members": [
+        {
+          "component": "J1",
+          "pin": 77,
+          "name": "_5V__Input__77",
+          "mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J1",
+          "pin": 79,
+          "name": "_5V__Input__79",
+          "mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J1",
+          "pin": 81,
+          "name": "_5V__Input__81",
+          "mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J1",
+          "pin": 83,
+          "name": "_5V__Input__83",
+          "mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J1",
+          "pin": 85,
+          "name": "_5V__Input__85",
+          "mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J1",
+          "pin": 87,
+          "name": "_5V__Input__87",
+          "mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+          "kind": "simple_chip"
+        }
+      ],
+      "distinct_components": [
+        "J1"
+      ],
+      "source_topology": [],
+      "required_local_source_missing": true,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "SYS_5V",
+      "all_logical_members": [
+        {
+          "component": "U71",
+          "pin": 3,
+          "name": "PVDD_L",
+          "mpn": "TPA2012D2RTJR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U71",
+          "pin": 9,
+          "name": "AVDD",
+          "mpn": "TPA2012D2RTJR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U71",
+          "pin": 13,
+          "name": "PVDD_R",
+          "mpn": "TPA2012D2RTJR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C744",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C745",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C746",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C747",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL21A106KAYNNNE",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "U15",
+          "pin": 2,
+          "name": "VIN",
+          "mpn": "TPS62162DSGR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C150",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL21A106KAYNNNE",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C151",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "U20",
+          "pin": 2,
+          "name": "IN1",
+          "mpn": "TPS2054BDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U20",
+          "pin": 6,
+          "name": "IN2",
+          "mpn": "TPS2054BDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U21",
+          "pin": 2,
+          "name": "IN1",
+          "mpn": "TPS2054BDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U21",
+          "pin": 6,
+          "name": "IN2",
+          "mpn": "TPS2054BDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C200",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C201",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C202",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C203",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C1100",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "U110",
+          "pin": 5,
+          "name": "IN",
+          "mpn": "TPS2051BDBVR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U110",
+          "pin": 4,
+          "name": "EN",
+          "mpn": "TPS2051BDBVR",
+          "kind": "simple_chip"
+        }
+      ],
+      "distinct_components": [
+        "C1100",
+        "C150",
+        "C151",
+        "C200",
+        "C201",
+        "C202",
+        "C203",
+        "C744",
+        "C745",
+        "C746",
+        "C747",
+        "U110",
+        "U15",
+        "U20",
+        "U21",
+        "U71"
+      ],
+      "source_topology": [],
+      "required_local_source_missing": true,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "AON_3V3",
+      "all_logical_members": [
+        {
+          "component": "C930",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C931",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C932",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C933",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C934",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL21A106KAYNNNE",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C935",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C936",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "R931",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF1003TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R933",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4701TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R934",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4701TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "U97",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "STM32L072CBT6",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U97",
+          "pin": 9,
+          "name": "VDDA",
+          "mpn": "STM32L072CBT6",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U97",
+          "pin": 24,
+          "name": "pin24",
+          "mpn": "STM32L072CBT6",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U97",
+          "pin": 36,
+          "name": "VDD_USB",
+          "mpn": "STM32L072CBT6",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U97",
+          "pin": 48,
+          "name": "pin48",
+          "mpn": "STM32L072CBT6",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U90",
+          "pin": 22,
+          "name": "VSYS",
+          "mpn": "STUSB4500QTR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C1901",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "R1900",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R1901",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R1902",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R1903",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        }
+      ],
+      "distinct_components": [
+        "C1901",
+        "C930",
+        "C931",
+        "C932",
+        "C933",
+        "C934",
+        "C935",
+        "C936",
+        "R1900",
+        "R1901",
+        "R1902",
+        "R1903",
+        "R931",
+        "R933",
+        "R934",
+        "U90",
+        "U97"
+      ],
+      "source_topology": [],
+      "required_local_source_missing": true,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "NVME_3V3",
+      "all_logical_members": [
+        {
+          "component": "J30",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "APCI0146-P001A",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J30",
+          "pin": 4,
+          "name": "pin4",
+          "mpn": "APCI0146-P001A",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J30",
+          "pin": 12,
+          "name": "pin12",
+          "mpn": "APCI0146-P001A",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J30",
+          "pin": 14,
+          "name": "pin14",
+          "mpn": "APCI0146-P001A",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J30",
+          "pin": 16,
+          "name": "pin16",
+          "mpn": "APCI0146-P001A",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J30",
+          "pin": 18,
+          "name": "pin18",
+          "mpn": "APCI0146-P001A",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J30",
+          "pin": 70,
+          "name": "pin70",
+          "mpn": "APCI0146-P001A",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J30",
+          "pin": 72,
+          "name": "pin72",
+          "mpn": "APCI0146-P001A",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J30",
+          "pin": 74,
+          "name": "pin74",
+          "mpn": "APCI0146-P001A",
+          "kind": "simple_chip"
+        }
+      ],
+      "distinct_components": [
+        "J30"
+      ],
+      "source_topology": [],
+      "required_local_source_missing": true,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "MODULE_3V3",
+      "all_logical_members": [
+        {
+          "component": "U50",
+          "pin": 10,
+          "name": "VCC",
+          "mpn": "TS3USB221ERSER",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C500",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "R500",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "J1",
+          "pin": 78,
+          "name": "GPIO_VREF_78",
+          "mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J1",
+          "pin": 84,
+          "name": "CM4_3_3V__Output__84",
+          "mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J1",
+          "pin": 86,
+          "name": "CM4_3_3V__Output__86",
+          "mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U140",
+          "pin": 1,
+          "name": "IN",
+          "mpn": "TPS2553DBVR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "R1400",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "0402WGF1202TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "C1400",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        }
+      ],
+      "distinct_components": [
+        "C1400",
+        "C500",
+        "J1",
+        "R1400",
+        "R500",
+        "U140",
+        "U50"
+      ],
+      "source_topology": [
+        "Installed compute module viaJ1.84/86; module5V source missing"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "HUB_3V3",
+      "all_logical_members": [
+        {
+          "component": "U10",
+          "pin": 5,
+          "name": "VDDA33_A",
+          "mpn": "USB2517I-JZX",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U10",
+          "pin": 10,
+          "name": "VDDA33_B",
+          "mpn": "USB2517I-JZX",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U10",
+          "pin": 24,
+          "name": "VDD33CR",
+          "mpn": "USB2517I-JZX",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U10",
+          "pin": 46,
+          "name": "VDD33",
+          "mpn": "USB2517I-JZX",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U10",
+          "pin": 52,
+          "name": "VDDA33_C",
+          "mpn": "USB2517I-JZX",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U10",
+          "pin": 57,
+          "name": "VDDA33_D",
+          "mpn": "USB2517I-JZX",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U10",
+          "pin": 64,
+          "name": "VDD33PLL",
+          "mpn": "USB2517I-JZX",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C100",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C101",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C102",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C103",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C104",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C105",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C106",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C109",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL21A106KAYNNNE",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "R101",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R123",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "0402WGF1003TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R124",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "0402WGF1003TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "U15",
+          "pin": 6,
+          "name": "VOS",
+          "mpn": "TPS62162DSGR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "L15",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "SRN3015-2R2M",
+          "kind": "simple_inductor"
+        },
+        {
+          "component": "C152",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL31A226KAHNNNE",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "R151",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "0402WGF1003TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R210",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R211",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R212",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R213",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R214",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R215",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R216",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "C112",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C113",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        }
+      ],
+      "distinct_components": [
+        "C100",
+        "C101",
+        "C102",
+        "C103",
+        "C104",
+        "C105",
+        "C106",
+        "C109",
+        "C112",
+        "C113",
+        "C152",
+        "L15",
+        "R101",
+        "R123",
+        "R124",
+        "R151",
+        "R210",
+        "R211",
+        "R212",
+        "R213",
+        "R214",
+        "R215",
+        "R216",
+        "U10",
+        "U15"
+      ],
+      "source_topology": [
+        "U15+L15"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "CTRL_SYS_5V",
+      "all_logical_members": [
+        {
+          "component": "U62",
+          "pin": 1,
+          "name": "IN",
+          "mpn": "TLV75533PDYDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U62",
+          "pin": 3,
+          "name": "EN",
+          "mpn": "TLV75533PDYDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C615",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A225KO8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C1101",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C630",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A225KO8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "U110",
+          "pin": 1,
+          "name": "OUT",
+          "mpn": "TPS2051BDBVR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U66",
+          "pin": 6,
+          "name": "IN",
+          "mpn": "TLV75533PDRVR",
+          "kind": "simple_chip"
+        }
+      ],
+      "distinct_components": [
+        "C1101",
+        "C615",
+        "C630",
+        "U110",
+        "U62",
+        "U66"
+      ],
+      "source_topology": [
+        "U110"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "CTRL_3V3",
+      "all_logical_members": [
+        {
+          "component": "U60",
+          "pin": 1,
+          "name": "IOVDD6",
+          "mpn": "RP2040",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U60",
+          "pin": 10,
+          "name": "IOVDD5",
+          "mpn": "RP2040",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U60",
+          "pin": 22,
+          "name": "IOVDD4",
+          "mpn": "RP2040",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U60",
+          "pin": 33,
+          "name": "IOVDD3",
+          "mpn": "RP2040",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U60",
+          "pin": 42,
+          "name": "IOVDD2",
+          "mpn": "RP2040",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U60",
+          "pin": 43,
+          "name": "ADC_AVDD",
+          "mpn": "RP2040",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U60",
+          "pin": 44,
+          "name": "VREG_IN",
+          "mpn": "RP2040",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U60",
+          "pin": 48,
+          "name": "USB_VDD",
+          "mpn": "RP2040",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U60",
+          "pin": 49,
+          "name": "IOVDD1",
+          "mpn": "RP2040",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C600",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C601",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C602",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C603",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C604",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C605",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C606",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C607",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C610",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "U62",
+          "pin": 5,
+          "name": "OUT",
+          "mpn": "TLV75533PDYDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "R603",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R604",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R606",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R607",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "C616",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A225KO8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C1103",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C1104",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C612",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C624",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C625",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C636",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C637",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C640",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C641",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C644",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "R1100",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF1002TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R1103",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R630",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4701TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R631",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4701TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R632",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4701TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R633",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4701TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "U112",
+          "pin": 5,
+          "name": "VCC",
+          "mpn": "SN74LVC1G14DBVR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U113",
+          "pin": 10,
+          "name": "VCC",
+          "mpn": "TS3USB221ERSER",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U61",
+          "pin": 8,
+          "name": "VCC",
+          "mpn": "GD25Q16ESIGR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U63",
+          "pin": 5,
+          "name": "VDDIO",
+          "mpn": "LSM6DSOXTR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U63",
+          "pin": 8,
+          "name": "VDD",
+          "mpn": "LSM6DSOXTR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U63",
+          "pin": 12,
+          "name": "CS",
+          "mpn": "LSM6DSOXTR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U67",
+          "pin": 1,
+          "name": "VCCA",
+          "mpn": "TCA9800DGKR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U67",
+          "pin": 5,
+          "name": "EN",
+          "mpn": "TCA9800DGKR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U68",
+          "pin": 1,
+          "name": "VCCA",
+          "mpn": "TCA9800DGKR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U68",
+          "pin": 5,
+          "name": "EN",
+          "mpn": "TCA9800DGKR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U69",
+          "pin": 1,
+          "name": "VCCA",
+          "mpn": "SN74LVC1T45DCKR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U69",
+          "pin": 5,
+          "name": "DIR",
+          "mpn": "SN74LVC1T45DCKR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "R650",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R651",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R652",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R653",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R654",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R655",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R656",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R657",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R658",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R659",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R660",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R661",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R662",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R663",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R664",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R665",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R666",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R667",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R668",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        },
+        {
+          "component": "R669",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF4702TCE",
+          "kind": "simple_resistor"
+        }
+      ],
+      "distinct_components": [
+        "C1103",
+        "C1104",
+        "C600",
+        "C601",
+        "C602",
+        "C603",
+        "C604",
+        "C605",
+        "C606",
+        "C607",
+        "C610",
+        "C612",
+        "C616",
+        "C624",
+        "C625",
+        "C636",
+        "C637",
+        "C640",
+        "C641",
+        "C644",
+        "R1100",
+        "R1103",
+        "R603",
+        "R604",
+        "R606",
+        "R607",
+        "R630",
+        "R631",
+        "R632",
+        "R633",
+        "R650",
+        "R651",
+        "R652",
+        "R653",
+        "R654",
+        "R655",
+        "R656",
+        "R657",
+        "R658",
+        "R659",
+        "R660",
+        "R661",
+        "R662",
+        "R663",
+        "R664",
+        "R665",
+        "R666",
+        "R667",
+        "R668",
+        "R669",
+        "U112",
+        "U113",
+        "U60",
+        "U61",
+        "U62",
+        "U63",
+        "U67",
+        "U68",
+        "U69"
+      ],
+      "source_topology": [
+        "U62"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "HAPTIC_3V3",
+      "all_logical_members": [
+        {
+          "component": "C631",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A225KO8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C633",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C635",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C638",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C639",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C642",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C643",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C645",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C646",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C647",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "U64",
+          "pin": 6,
+          "name": "VDD6",
+          "mpn": "DRV2605LDGSR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U64",
+          "pin": 10,
+          "name": "VDD10",
+          "mpn": "DRV2605LDGSR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U65",
+          "pin": 6,
+          "name": "VDD6",
+          "mpn": "DRV2605LDGSR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U65",
+          "pin": 10,
+          "name": "VDD10",
+          "mpn": "DRV2605LDGSR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U66",
+          "pin": 1,
+          "name": "OUT",
+          "mpn": "TLV75533PDRVR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U67",
+          "pin": 8,
+          "name": "VCCB",
+          "mpn": "TCA9800DGKR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U68",
+          "pin": 8,
+          "name": "VCCB",
+          "mpn": "TCA9800DGKR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U69",
+          "pin": 6,
+          "name": "VCCB",
+          "mpn": "SN74LVC1T45DCKR",
+          "kind": "simple_chip"
+        }
+      ],
+      "distinct_components": [
+        "C631",
+        "C633",
+        "C635",
+        "C638",
+        "C639",
+        "C642",
+        "C643",
+        "C645",
+        "C646",
+        "C647",
+        "U64",
+        "U65",
+        "U66",
+        "U67",
+        "U68",
+        "U69"
+      ],
+      "source_topology": [
+        "U66"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "HP_3V3",
+      "all_logical_members": [
+        {
+          "component": "U72",
+          "pin": 9,
+          "name": "VDD",
+          "mpn": "TPA6138A2PWR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U73",
+          "pin": 5,
+          "name": "OUT",
+          "mpn": "TLV75533PDBVR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C752",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CC0805KKX5R9BB225",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "C754",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CC0805KKX5R9BB225",
+          "kind": "simple_capacitor"
+        }
+      ],
+      "distinct_components": [
+        "C752",
+        "C754",
+        "U72",
+        "U73"
+      ],
+      "source_topology": [
+        "U73"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "MICROSD_VDD",
+      "all_logical_members": [
+        {
+          "component": "J140",
+          "pin": 4,
+          "name": "VDD",
+          "mpn": "TF-CARD H1.8",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "U140",
+          "pin": 6,
+          "name": "OUT",
+          "mpn": "TPS2553DBVR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C1401",
+          "pin": 2,
+          "name": "pin2",
+          "mpn": "CL21A106KAYNNNE",
+          "kind": "simple_capacitor"
+        }
+      ],
+      "distinct_components": [
+        "C1401",
+        "J140",
+        "U140"
+      ],
+      "source_topology": [
+        "U140"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "USB_PORT1_VBUS",
+      "all_logical_members": [
+        {
+          "component": "U20",
+          "pin": 15,
+          "name": "OUT1",
+          "mpn": "TPS2054BDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C210",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        }
+      ],
+      "distinct_components": [
+        "C210",
+        "U20"
+      ],
+      "source_topology": [
+        "U20"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "USB_PORT2_VBUS",
+      "all_logical_members": [
+        {
+          "component": "U20",
+          "pin": 14,
+          "name": "OUT2",
+          "mpn": "TPS2054BDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C211",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        }
+      ],
+      "distinct_components": [
+        "C211",
+        "U20"
+      ],
+      "source_topology": [
+        "U20"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "USB_PORT3_VBUS",
+      "all_logical_members": [
+        {
+          "component": "U70",
+          "pin": 2,
+          "name": "VBUS",
+          "mpn": "PCM2912APJTR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C705",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL10A105KB8NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "U73",
+          "pin": 1,
+          "name": "IN",
+          "mpn": "TLV75533PDBVR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C753",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CC0805KKX5R9BB225",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "U20",
+          "pin": 11,
+          "name": "OUT3",
+          "mpn": "TPS2054BDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C212",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        }
+      ],
+      "distinct_components": [
+        "C212",
+        "C705",
+        "C753",
+        "U20",
+        "U70",
+        "U73"
+      ],
+      "source_topology": [
+        "U20"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "USB_PORT4_VBUS",
+      "all_logical_members": [
+        {
+          "component": "U20",
+          "pin": 10,
+          "name": "OUT4",
+          "mpn": "TPS2054BDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C213",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        }
+      ],
+      "distinct_components": [
+        "C213",
+        "U20"
+      ],
+      "source_topology": [
+        "U20"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "USB_PORT5_VBUS",
+      "all_logical_members": [
+        {
+          "component": "U21",
+          "pin": 15,
+          "name": "OUT1",
+          "mpn": "TPS2054BDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C214",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        }
+      ],
+      "distinct_components": [
+        "C214",
+        "U21"
+      ],
+      "source_topology": [
+        "U21"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "USB_PORT6_VBUS",
+      "all_logical_members": [
+        {
+          "component": "U21",
+          "pin": 14,
+          "name": "OUT2",
+          "mpn": "TPS2054BDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C215",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        }
+      ],
+      "distinct_components": [
+        "C215",
+        "U21"
+      ],
+      "source_topology": [
+        "U21"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "USB_PORT7_VBUS",
+      "all_logical_members": [
+        {
+          "component": "U21",
+          "pin": 11,
+          "name": "OUT3",
+          "mpn": "TPS2054BDR",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "C216",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "CL05B104KO5NNNC",
+          "kind": "simple_capacitor"
+        },
+        {
+          "component": "R2520",
+          "pin": 1,
+          "name": "pin1",
+          "mpn": "0402WGF3302TCE",
+          "kind": "simple_resistor"
+        }
+      ],
+      "distinct_components": [
+        "C216",
+        "R2520",
+        "U21"
+      ],
+      "source_topology": [
+        "U21"
+      ],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "LCD_DVDD",
+      "all_logical_members": [
+        {
+          "component": "J120",
+          "pin": 7,
+          "name": "LCD_DVDD",
+          "mpn": "HC-FPC-0.5-50P-CSH20",
+          "kind": "simple_chip"
+        }
+      ],
+      "distinct_components": [
+        "J120"
+      ],
+      "source_topology": [],
+      "required_local_source_missing": true,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "LCD_AVDD",
+      "all_logical_members": [
+        {
+          "component": "J120",
+          "pin": 43,
+          "name": "LCD_AVDD",
+          "mpn": "HC-FPC-0.5-50P-CSH20",
+          "kind": "simple_chip"
+        }
+      ],
+      "distinct_components": [
+        "J120"
+      ],
+      "source_topology": [],
+      "required_local_source_missing": true,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "LCD_VGH",
+      "all_logical_members": [
+        {
+          "component": "J120",
+          "pin": 41,
+          "name": "LCD_VGH",
+          "mpn": "HC-FPC-0.5-50P-CSH20",
+          "kind": "simple_chip"
+        }
+      ],
+      "distinct_components": [
+        "J120"
+      ],
+      "source_topology": [],
+      "required_local_source_missing": true,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "LCD_VGL",
+      "all_logical_members": [
+        {
+          "component": "J120",
+          "pin": 42,
+          "name": "LCD_VGL",
+          "mpn": "HC-FPC-0.5-50P-CSH20",
+          "kind": "simple_chip"
+        }
+      ],
+      "distinct_components": [
+        "J120"
+      ],
+      "source_topology": [],
+      "required_local_source_missing": true,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "LCD_LED_A",
+      "all_logical_members": [
+        {
+          "component": "J120",
+          "pin": 1,
+          "name": "LCD_LED_A",
+          "mpn": "HC-FPC-0.5-50P-CSH20",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J120",
+          "pin": 2,
+          "name": "LCD_LED_A",
+          "mpn": "HC-FPC-0.5-50P-CSH20",
+          "kind": "simple_chip"
+        }
+      ],
+      "distinct_components": [
+        "J120"
+      ],
+      "source_topology": [],
+      "required_local_source_missing": true,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    },
+    {
+      "rail": "LCD_LED_K",
+      "all_logical_members": [
+        {
+          "component": "J120",
+          "pin": 3,
+          "name": "LCD_LED_K",
+          "mpn": "HC-FPC-0.5-50P-CSH20",
+          "kind": "simple_chip"
+        },
+        {
+          "component": "J120",
+          "pin": 4,
+          "name": "LCD_LED_K",
+          "mpn": "HC-FPC-0.5-50P-CSH20",
+          "kind": "simple_chip"
+        }
+      ],
+      "distinct_components": [
+        "J120"
+      ],
+      "source_topology": [],
+      "required_local_source_missing": false,
+      "qualified_total_current_A": null,
+      "note": "Multiple pins of one part are not independent loads; source identification does not prove a rated power path"
+    }
+  ],
+  "functional_flows": [
+    {
+      "component": "U110",
+      "mpn": "TPS2051BDBVR",
+      "input_pin": 5,
+      "input_rail": "SYS_5V",
+      "output_pin": 1,
+      "output_rail": "CTRL_SYS_5V",
+      "kind": "load_switch",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    },
+    {
+      "component": "U62",
+      "mpn": "TLV75533PDYDR",
+      "input_pin": 1,
+      "input_rail": "CTRL_SYS_5V",
+      "output_pin": 5,
+      "output_rail": "CTRL_3V3",
+      "kind": "LDO",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    },
+    {
+      "component": "U66",
+      "mpn": "TLV75533PDRVR",
+      "input_pin": 6,
+      "input_rail": "CTRL_SYS_5V",
+      "output_pin": 1,
+      "output_rail": "HAPTIC_3V3",
+      "kind": "LDO",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    },
+    {
+      "component": "U73",
+      "mpn": "TLV75533PDBVR",
+      "input_pin": 1,
+      "input_rail": "USB_PORT3_VBUS",
+      "output_pin": 5,
+      "output_rail": "HP_3V3",
+      "kind": "LDO",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    },
+    {
+      "component": "U140",
+      "mpn": "TPS2553DBVR",
+      "input_pin": 1,
+      "input_rail": "MODULE_3V3",
+      "output_pin": 6,
+      "output_rail": "MICROSD_VDD",
+      "kind": "load_switch",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    },
+    {
+      "component": "U15+L15",
+      "mpn": "TPS62162DSGR+SRN3015-2R2M",
+      "input_rail": "SYS_5V",
+      "output_rail": "HUB_3V3",
+      "kind": "buck_with_actual_switch_inductor_path",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    },
+    {
+      "component": "U20",
+      "mpn": "TPS2054BDR",
+      "input_pin": 2,
+      "input_rail": "SYS_5V",
+      "output_pin": 15,
+      "output_rail": "USB_PORT1_VBUS",
+      "kind": "one_of_seven_USB_switch_outputs",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    },
+    {
+      "component": "U20",
+      "mpn": "TPS2054BDR",
+      "input_pin": 2,
+      "input_rail": "SYS_5V",
+      "output_pin": 14,
+      "output_rail": "USB_PORT2_VBUS",
+      "kind": "one_of_seven_USB_switch_outputs",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    },
+    {
+      "component": "U20",
+      "mpn": "TPS2054BDR",
+      "input_pin": 6,
+      "input_rail": "SYS_5V",
+      "output_pin": 11,
+      "output_rail": "USB_PORT3_VBUS",
+      "kind": "one_of_seven_USB_switch_outputs",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    },
+    {
+      "component": "U20",
+      "mpn": "TPS2054BDR",
+      "input_pin": 6,
+      "input_rail": "SYS_5V",
+      "output_pin": 10,
+      "output_rail": "USB_PORT4_VBUS",
+      "kind": "one_of_seven_USB_switch_outputs",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    },
+    {
+      "component": "U21",
+      "mpn": "TPS2054BDR",
+      "input_pin": 2,
+      "input_rail": "SYS_5V",
+      "output_pin": 15,
+      "output_rail": "USB_PORT5_VBUS",
+      "kind": "one_of_seven_USB_switch_outputs",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    },
+    {
+      "component": "U21",
+      "mpn": "TPS2054BDR",
+      "input_pin": 2,
+      "input_rail": "SYS_5V",
+      "output_pin": 14,
+      "output_rail": "USB_PORT6_VBUS",
+      "kind": "one_of_seven_USB_switch_outputs",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    },
+    {
+      "component": "U21",
+      "mpn": "TPS2054BDR",
+      "input_pin": 6,
+      "input_rail": "SYS_5V",
+      "output_pin": 11,
+      "output_rail": "USB_PORT7_VBUS",
+      "kind": "one_of_seven_USB_switch_outputs",
+      "draw_A": null,
+      "all_state_power_flow_and_load_accepted": false
+    }
+  ],
+  "missing_required_sources": [
+    "MODULE_5V",
+    "SYS_5V",
+    "AON_3V3",
+    "NVME_3V3",
+    "LCD_DVDD",
+    "LCD_AVDD",
+    "LCD_VGH",
+    "LCD_VGL",
+    "LCD_LED_A"
+  ],
+  "U110_enable_follows_SYS5V": true,
+  "scenarios": [
+    {
+      "module5V_input_A": 1.4,
+      "module_value_kind": "manufacturer_typical_excludes_external3V3_1V8_loads",
+      "assumed_extra5V_equivalent_A": 0.25,
+      "total_assumed5V_A": 1.65,
+      "exceeds_old3A_boost_design_hypothesis": false,
+      "input_A_at3V_5p25Voutput_85pct_assumed_efficiency": 3.3970588235294117,
+      "none_of_these_load_or_efficiency_values_are_accepted_limits": true
+    },
+    {
+      "module5V_input_A": 1.4,
+      "module_value_kind": "manufacturer_typical_excludes_external3V3_1V8_loads",
+      "assumed_extra5V_equivalent_A": 0.5,
+      "total_assumed5V_A": 1.9,
+      "exceeds_old3A_boost_design_hypothesis": false,
+      "input_A_at3V_5p25Voutput_85pct_assumed_efficiency": 3.9117647058823533,
+      "none_of_these_load_or_efficiency_values_are_accepted_limits": true
+    },
+    {
+      "module5V_input_A": 1.4,
+      "module_value_kind": "manufacturer_typical_excludes_external3V3_1V8_loads",
+      "assumed_extra5V_equivalent_A": 1.0,
+      "total_assumed5V_A": 2.4,
+      "exceeds_old3A_boost_design_hypothesis": false,
+      "input_A_at3V_5p25Voutput_85pct_assumed_efficiency": 4.9411764705882355,
+      "none_of_these_load_or_efficiency_values_are_accepted_limits": true
+    },
+    {
+      "module5V_input_A": 1.4,
+      "module_value_kind": "manufacturer_typical_excludes_external3V3_1V8_loads",
+      "assumed_extra5V_equivalent_A": 2.0,
+      "total_assumed5V_A": 3.4,
+      "exceeds_old3A_boost_design_hypothesis": true,
+      "input_A_at3V_5p25Voutput_85pct_assumed_efficiency": 7.0,
+      "none_of_these_load_or_efficiency_values_are_accepted_limits": true
+    },
+    {
+      "module5V_input_A": 3.0,
+      "module_value_kind": "engineering_allocation_not_manufacturer_maximum",
+      "assumed_extra5V_equivalent_A": 0.25,
+      "total_assumed5V_A": 3.25,
+      "exceeds_old3A_boost_design_hypothesis": true,
+      "input_A_at3V_5p25Voutput_85pct_assumed_efficiency": 6.6911764705882355,
+      "none_of_these_load_or_efficiency_values_are_accepted_limits": true
+    },
+    {
+      "module5V_input_A": 3.0,
+      "module_value_kind": "engineering_allocation_not_manufacturer_maximum",
+      "assumed_extra5V_equivalent_A": 0.5,
+      "total_assumed5V_A": 3.5,
+      "exceeds_old3A_boost_design_hypothesis": true,
+      "input_A_at3V_5p25Voutput_85pct_assumed_efficiency": 7.205882352941177,
+      "none_of_these_load_or_efficiency_values_are_accepted_limits": true
+    },
+    {
+      "module5V_input_A": 3.0,
+      "module_value_kind": "engineering_allocation_not_manufacturer_maximum",
+      "assumed_extra5V_equivalent_A": 1.0,
+      "total_assumed5V_A": 4.0,
+      "exceeds_old3A_boost_design_hypothesis": true,
+      "input_A_at3V_5p25Voutput_85pct_assumed_efficiency": 8.23529411764706,
+      "none_of_these_load_or_efficiency_values_are_accepted_limits": true
+    },
+    {
+      "module5V_input_A": 3.0,
+      "module_value_kind": "engineering_allocation_not_manufacturer_maximum",
+      "assumed_extra5V_equivalent_A": 2.0,
+      "total_assumed5V_A": 5.0,
+      "exceeds_old3A_boost_design_hypothesis": true,
+      "input_A_at3V_5p25Voutput_85pct_assumed_efficiency": 10.294117647058824,
+      "none_of_these_load_or_efficiency_values_are_accepted_limits": true
+    }
+  ],
+  "load_budget_complete": false,
+  "unknown_loads_treated_as_zero": false,
+  "important_boundaries": [
+    "CM4typical1.4A excludes loads on its3V3/1V8outputs; add external rail power through appropriate efficiency when using that typical figure",
+    "Do not separately add module-derived peripheral loads when a chosen module-input envelope already includes them",
+    "Do not count hub supply pins, USB switch pins or amplifier supply pins as separate full-chip loads",
+    "USB switch and regulator output-current ratings are capacities, not expected consumption or guaranteed protection ceilings",
+    "NVME3V3 connectivity to nine socket contacts is not a voltage source, SSD current allocation or storage usability proof",
+    "LCD bridge/bias/backlight and WiFi/Bluetooth hardware need actual designs and allocations; missing hardware is not a zero load",
+    "The3A boost study is a converter-design hypothesis, not a full-carrier power budget",
+    "Actual pack/PCM/wiring/JSTVH/charger path, efficiency, thermal conditions and source transitions remain unqualified"
+  ],
+  "carrier_changed": false,
+  "manufacturing_ready": false,
+  "hardware_accepted": false
+}

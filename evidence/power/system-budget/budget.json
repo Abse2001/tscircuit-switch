@@ -1,0 +1,400 @@
+{
+  "status": "INCOMPLETE_BUDGET_WITH_CONDITIONAL_SENSITIVITY",
+  "carrier_sha256": "e77e41647b79cbe31c50716bfba84aad48ca7a3ec3538bb9aa1fb19a025fed19",
+  "mode_budgets": [
+    {
+      "module": "CM4",
+      "mode": "boot",
+      "known_partial_W": 0,
+      "unknown_loads": [
+        "AON_MCU_PD_charger_and_regulator_losses",
+        "CM4_boot_base_current",
+        "LED_backlight_driver_and_brightness",
+        "NVMe_actual_device_and_regulator",
+        "RGB_bridge_and_panel_bias",
+        "SYS5V_audio_codec_headphone_and_speakers",
+        "SYS5V_controller_and_haptics",
+        "SYS5V_hub_and_USB_radio_ports",
+        "module_1v8_external_actual_load",
+        "module_3v3_U50_GPIO_pullups_and_SD_actual_load",
+        "module_profile_peaks_boot_and_inrush"
+      ],
+      "complete_total_W": null,
+      "accepted": false
+    },
+    {
+      "module": "CM4",
+      "mode": "idle",
+      "known_partial_W": 0,
+      "unknown_loads": [
+        "AON_MCU_PD_charger_and_regulator_losses",
+        "CM4_idle_base_current",
+        "LED_backlight_driver_and_brightness",
+        "NVMe_actual_device_and_regulator",
+        "RGB_bridge_and_panel_bias",
+        "SYS5V_audio_codec_headphone_and_speakers",
+        "SYS5V_controller_and_haptics",
+        "SYS5V_hub_and_USB_radio_ports",
+        "module_1v8_external_actual_load",
+        "module_3v3_U50_GPIO_pullups_and_SD_actual_load",
+        "module_profile_peaks_boot_and_inrush"
+      ],
+      "complete_total_W": null,
+      "accepted": false
+    },
+    {
+      "module": "CM4",
+      "mode": "gaming",
+      "known_partial_W": 0,
+      "unknown_loads": [
+        "AON_MCU_PD_charger_and_regulator_losses",
+        "CM4_gaming_base_current",
+        "LED_backlight_driver_and_brightness",
+        "NVMe_actual_device_and_regulator",
+        "RGB_bridge_and_panel_bias",
+        "SYS5V_audio_codec_headphone_and_speakers",
+        "SYS5V_controller_and_haptics",
+        "SYS5V_hub_and_USB_radio_ports",
+        "module_1v8_external_actual_load",
+        "module_3v3_U50_GPIO_pullups_and_SD_actual_load",
+        "module_profile_peaks_boot_and_inrush"
+      ],
+      "complete_total_W": null,
+      "accepted": false
+    },
+    {
+      "module": "CM4",
+      "mode": "charging_while_running",
+      "known_partial_W": 0,
+      "unknown_loads": [
+        "AON_MCU_PD_charger_and_regulator_losses",
+        "CM4_charging_while_running_base_current",
+        "LED_backlight_driver_and_brightness",
+        "NVMe_actual_device_and_regulator",
+        "RGB_bridge_and_panel_bias",
+        "SYS5V_audio_codec_headphone_and_speakers",
+        "SYS5V_controller_and_haptics",
+        "SYS5V_hub_and_USB_radio_ports",
+        "module_1v8_external_actual_load",
+        "module_3v3_U50_GPIO_pullups_and_SD_actual_load",
+        "module_profile_peaks_boot_and_inrush"
+      ],
+      "complete_total_W": null,
+      "accepted": false
+    },
+    {
+      "module": "CM4",
+      "mode": "suspend",
+      "known_partial_W": 0,
+      "unknown_loads": [
+        "AON_MCU_PD_charger_and_regulator_losses",
+        "CM4_suspend_base_current",
+        "LED_backlight_driver_and_brightness",
+        "NVMe_actual_device_and_regulator",
+        "RGB_bridge_and_panel_bias",
+        "SYS5V_audio_codec_headphone_and_speakers",
+        "SYS5V_controller_and_haptics",
+        "SYS5V_hub_and_USB_radio_ports",
+        "module_1v8_external_actual_load",
+        "module_3v3_U50_GPIO_pullups_and_SD_actual_load",
+        "module_profile_peaks_boot_and_inrush"
+      ],
+      "complete_total_W": null,
+      "accepted": false
+    },
+    {
+      "module": "RK3566",
+      "mode": "boot",
+      "known_partial_W": 0,
+      "unknown_loads": [
+        "AON_MCU_PD_charger_and_regulator_losses",
+        "LED_backlight_driver_and_brightness",
+        "NVMe_actual_device_and_regulator",
+        "RGB_bridge_and_panel_bias",
+        "RK3566_boot_base_current",
+        "SYS5V_audio_codec_headphone_and_speakers",
+        "SYS5V_controller_and_haptics",
+        "SYS5V_hub_and_USB_radio_ports",
+        "module_1v8_external_actual_load",
+        "module_3v3_U50_GPIO_pullups_and_SD_actual_load",
+        "module_profile_peaks_boot_and_inrush"
+      ],
+      "complete_total_W": null,
+      "accepted": false
+    },
+    {
+      "module": "RK3566",
+      "mode": "idle",
+      "known_partial_W": 0,
+      "unknown_loads": [
+        "AON_MCU_PD_charger_and_regulator_losses",
+        "LED_backlight_driver_and_brightness",
+        "NVMe_actual_device_and_regulator",
+        "RGB_bridge_and_panel_bias",
+        "RK3566_idle_base_current",
+        "SYS5V_audio_codec_headphone_and_speakers",
+        "SYS5V_controller_and_haptics",
+        "SYS5V_hub_and_USB_radio_ports",
+        "module_1v8_external_actual_load",
+        "module_3v3_U50_GPIO_pullups_and_SD_actual_load",
+        "module_profile_peaks_boot_and_inrush"
+      ],
+      "complete_total_W": null,
+      "accepted": false
+    },
+    {
+      "module": "RK3566",
+      "mode": "gaming",
+      "known_partial_W": 0,
+      "unknown_loads": [
+        "AON_MCU_PD_charger_and_regulator_losses",
+        "LED_backlight_driver_and_brightness",
+        "NVMe_actual_device_and_regulator",
+        "RGB_bridge_and_panel_bias",
+        "RK3566_gaming_base_current",
+        "SYS5V_audio_codec_headphone_and_speakers",
+        "SYS5V_controller_and_haptics",
+        "SYS5V_hub_and_USB_radio_ports",
+        "module_1v8_external_actual_load",
+        "module_3v3_U50_GPIO_pullups_and_SD_actual_load",
+        "module_profile_peaks_boot_and_inrush"
+      ],
+      "complete_total_W": null,
+      "accepted": false
+    },
+    {
+      "module": "RK3566",
+      "mode": "charging_while_running",
+      "known_partial_W": 0,
+      "unknown_loads": [
+        "AON_MCU_PD_charger_and_regulator_losses",
+        "LED_backlight_driver_and_brightness",
+        "NVMe_actual_device_and_regulator",
+        "RGB_bridge_and_panel_bias",
+        "RK3566_charging_while_running_base_current",
+        "SYS5V_audio_codec_headphone_and_speakers",
+        "SYS5V_controller_and_haptics",
+        "SYS5V_hub_and_USB_radio_ports",
+        "module_1v8_external_actual_load",
+        "module_3v3_U50_GPIO_pullups_and_SD_actual_load",
+        "module_profile_peaks_boot_and_inrush"
+      ],
+      "complete_total_W": null,
+      "accepted": false
+    },
+    {
+      "module": "RK3566",
+      "mode": "suspend",
+      "known_partial_W": 0,
+      "unknown_loads": [
+        "AON_MCU_PD_charger_and_regulator_losses",
+        "LED_backlight_driver_and_brightness",
+        "NVMe_actual_device_and_regulator",
+        "RGB_bridge_and_panel_bias",
+        "RK3566_suspend_base_current",
+        "SYS5V_audio_codec_headphone_and_speakers",
+        "SYS5V_controller_and_haptics",
+        "SYS5V_hub_and_USB_radio_ports",
+        "module_1v8_external_actual_load",
+        "module_3v3_U50_GPIO_pullups_and_SD_actual_load",
+        "module_profile_peaks_boot_and_inrush"
+      ],
+      "complete_total_W": null,
+      "accepted": false
+    }
+  ],
+  "CM4_partial_module_scenarios": [
+    {
+      "kind": "CM4_typical_operating_plus_hypothetical_SD",
+      "base_5V_A": 1.4,
+      "hypothetical_SD_3v3_A": 0,
+      "SD_value_is_expected_draw": false,
+      "assumed_internal_conversion_efficiency": 0.9,
+      "additional_5V_A": 0.0,
+      "partial_module_5V_A": 1.4,
+      "ideal_six_contact_average_A": 0.2333333333333333,
+      "below_nominal_balanced_1p8A_sum": true,
+      "complete_module_load_or_contact_acceptance": false
+    },
+    {
+      "kind": "CM4_typical_operating_plus_hypothetical_SD",
+      "base_5V_A": 1.4,
+      "hypothetical_SD_3v3_A": 0.4,
+      "SD_value_is_expected_draw": false,
+      "assumed_internal_conversion_efficiency": 0.9,
+      "additional_5V_A": 0.29333333333333333,
+      "partial_module_5V_A": 1.6933333333333334,
+      "ideal_six_contact_average_A": 0.2822222222222222,
+      "below_nominal_balanced_1p8A_sum": true,
+      "complete_module_load_or_contact_acceptance": false
+    },
+    {
+      "kind": "CM4_typical_operating_plus_hypothetical_SD",
+      "base_5V_A": 1.4,
+      "hypothetical_SD_3v3_A": 0.5021714874553656,
+      "SD_value_is_expected_draw": false,
+      "assumed_internal_conversion_efficiency": 0.9,
+      "additional_5V_A": 0.3682590908006014,
+      "partial_module_5V_A": 1.7682590908006013,
+      "ideal_six_contact_average_A": 0.2947098484667669,
+      "below_nominal_balanced_1p8A_sum": true,
+      "complete_module_load_or_contact_acceptance": false
+    }
+  ],
+  "energy_scenarios": [
+    {
+      "module_case": "CM4_datasheet_typical_idle",
+      "module_5V_A": 0.4,
+      "hypothetical_extra_output_load_W": 0,
+      "output_load_W": 2.0,
+      "assumed_pack_voltage_V": 3.7,
+      "assumed_pack_capacity_Ah": 10,
+      "assumed_energy_efficiency": 0.9,
+      "conditional_runtime_h": 16.650000000000002,
+      "conditional_capacity_Ah_for_6h": 3.6036036036036037,
+      "conditional_capacity_Ah_for_8h": 4.804804804804805,
+      "not_measured_runtime_or_capacity_requirement": true
+    },
+    {
+      "module_case": "CM4_datasheet_typical_idle",
+      "module_5V_A": 0.4,
+      "hypothetical_extra_output_load_W": 2,
+      "output_load_W": 4.0,
+      "assumed_pack_voltage_V": 3.7,
+      "assumed_pack_capacity_Ah": 10,
+      "assumed_energy_efficiency": 0.9,
+      "conditional_runtime_h": 8.325000000000001,
+      "conditional_capacity_Ah_for_6h": 7.207207207207207,
+      "conditional_capacity_Ah_for_8h": 9.60960960960961,
+      "not_measured_runtime_or_capacity_requirement": true
+    },
+    {
+      "module_case": "CM4_datasheet_typical_idle",
+      "module_5V_A": 0.4,
+      "hypothetical_extra_output_load_W": 4,
+      "output_load_W": 6.0,
+      "assumed_pack_voltage_V": 3.7,
+      "assumed_pack_capacity_Ah": 10,
+      "assumed_energy_efficiency": 0.9,
+      "conditional_runtime_h": 5.550000000000001,
+      "conditional_capacity_Ah_for_6h": 10.81081081081081,
+      "conditional_capacity_Ah_for_8h": 14.414414414414415,
+      "not_measured_runtime_or_capacity_requirement": true
+    },
+    {
+      "module_case": "CM4_datasheet_typical_idle",
+      "module_5V_A": 0.4,
+      "hypothetical_extra_output_load_W": 6,
+      "output_load_W": 8.0,
+      "assumed_pack_voltage_V": 3.7,
+      "assumed_pack_capacity_Ah": 10,
+      "assumed_energy_efficiency": 0.9,
+      "conditional_runtime_h": 4.1625000000000005,
+      "conditional_capacity_Ah_for_6h": 14.414414414414415,
+      "conditional_capacity_Ah_for_8h": 19.21921921921922,
+      "not_measured_runtime_or_capacity_requirement": true
+    },
+    {
+      "module_case": "CM4_datasheet_typical_operating",
+      "module_5V_A": 1.4,
+      "hypothetical_extra_output_load_W": 0,
+      "output_load_W": 7.0,
+      "assumed_pack_voltage_V": 3.7,
+      "assumed_pack_capacity_Ah": 10,
+      "assumed_energy_efficiency": 0.9,
+      "conditional_runtime_h": 4.757142857142858,
+      "conditional_capacity_Ah_for_6h": 12.612612612612612,
+      "conditional_capacity_Ah_for_8h": 16.816816816816818,
+      "not_measured_runtime_or_capacity_requirement": true
+    },
+    {
+      "module_case": "CM4_datasheet_typical_operating",
+      "module_5V_A": 1.4,
+      "hypothetical_extra_output_load_W": 2,
+      "output_load_W": 9.0,
+      "assumed_pack_voltage_V": 3.7,
+      "assumed_pack_capacity_Ah": 10,
+      "assumed_energy_efficiency": 0.9,
+      "conditional_runtime_h": 3.7000000000000006,
+      "conditional_capacity_Ah_for_6h": 16.216216216216218,
+      "conditional_capacity_Ah_for_8h": 21.62162162162162,
+      "not_measured_runtime_or_capacity_requirement": true
+    },
+    {
+      "module_case": "CM4_datasheet_typical_operating",
+      "module_5V_A": 1.4,
+      "hypothetical_extra_output_load_W": 4,
+      "output_load_W": 11.0,
+      "assumed_pack_voltage_V": 3.7,
+      "assumed_pack_capacity_Ah": 10,
+      "assumed_energy_efficiency": 0.9,
+      "conditional_runtime_h": 3.027272727272728,
+      "conditional_capacity_Ah_for_6h": 19.81981981981982,
+      "conditional_capacity_Ah_for_8h": 26.426426426426424,
+      "not_measured_runtime_or_capacity_requirement": true
+    },
+    {
+      "module_case": "CM4_datasheet_typical_operating",
+      "module_5V_A": 1.4,
+      "hypothetical_extra_output_load_W": 6,
+      "output_load_W": 13.0,
+      "assumed_pack_voltage_V": 3.7,
+      "assumed_pack_capacity_Ah": 10,
+      "assumed_energy_efficiency": 0.9,
+      "conditional_runtime_h": 2.5615384615384618,
+      "conditional_capacity_Ah_for_6h": 23.423423423423422,
+      "conditional_capacity_Ah_for_8h": 31.23123123123123,
+      "not_measured_runtime_or_capacity_requirement": true
+    }
+  ],
+  "selected_panel_source_screen": {
+    "model": "ER-TFT070-6",
+    "datasheet_page": 10,
+    "page_visually_inspected": true,
+    "backlight_topology": "3 LEDs series, 9 groups parallel",
+    "backlight_typical_total_A": 0.135,
+    "backlight_max_total_A": 0.18,
+    "backlight_forward_V_at_180mA": {
+      "min": 9.0,
+      "typ": 9.6,
+      "max": 10.2
+    },
+    "backlight_table_endpoint_W": 1.8359999999999999,
+    "DVDD_normal_typical_A": 0.015,
+    "DVDD_normal_max_A": 0.025,
+    "DVDD_normal_max_V": 3.6,
+    "DVDD_table_endpoint_W": 0.09000000000000001,
+    "AVDD_VGH_VGL_current_bounds_A": null,
+    "touch_and_RGB_bridge_current_bounds_A": null,
+    "complete_display_input_power_W": null,
+    "conditional_endpoint_input_W_with_LED_eff_85pct_DVDD_eff_90pct": 2.26,
+    "efficiencies_and_simultaneous_full_system_corner_qualified": false,
+    "LED_K_must_not_be_silently_grounded_for_current_sink_design": true,
+    "VCOM_min_typ_conflict_unresolved": true
+  },
+  "illustrative_current_sharing": {
+    "assumed_contact_resistances_ohm": [
+      0.03,
+      0.09,
+      0.09,
+      0.09,
+      0.09,
+      0.09
+    ],
+    "currents_A_at_hypothetical_total_1p8A": [
+      0.6750000000000002,
+      0.225,
+      0.225,
+      0.225,
+      0.225,
+      0.225
+    ],
+    "resistance_values_are_guaranteed_distribution": false,
+    "purpose": "Show why multiplying six contact ratings is not a sharing proof"
+  },
+  "capacity_ratings_used_as_expected_load": false,
+  "unknown_loads_treated_as_zero": false,
+  "carrier_changed": false,
+  "pack_selected": false,
+  "order_ready": false
+}
