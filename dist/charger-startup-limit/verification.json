@@ -1,0 +1,30 @@
+{
+  "status": "PASS: isolated reference pin graph, resistor topology, values and supplier model references",
+  "checks": {
+    "schematic": {
+      "sha256": "c77e047118f5a855e696e4f55cf48108998788fded706c5e67a20c3007b56e00",
+      "native_errors": 0
+    },
+    "pcb": {
+      "sha256": "2bd9365be11e87462633a7034d9925ed83ac7408629bfe8413d5183e279b1fe8",
+      "native_errors": 0
+    }
+  },
+  "components": 6,
+  "conductive_pads": 13,
+  "TLV431A_DBZ_pins": {
+    "1": "REF=cathode",
+    "2": "CATHODE=REF",
+    "3": "ANODE=GND"
+  },
+  "top_equivalent_ohms": 1918.3673469387754,
+  "bottom_ohms": 10000,
+  "nominal_ILIM_HIZ_V": 1.0404109589041095,
+  "analysis": "evidence/usb-pd/cold-start-review.json",
+  "hardware_accepted": false,
+  "remaining": [
+    "Low-current reference DC error, charger pin loading/ADC/threshold error and stability remain unqualified",
+    "No connection to charger or carrier yet",
+    "Contract-current ramp, detach/watchdog fallback, CE control and actual cold-start need complete-design qualification"
+  ]
+}

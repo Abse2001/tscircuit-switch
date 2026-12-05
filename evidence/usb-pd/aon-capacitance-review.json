@@ -1,0 +1,50 @@
+{
+  "status": "Design estimate from typical manufacturer data; not a production minimum",
+  "part": "CL21A106KAYNNNE",
+  "jlcpcb": "C15850",
+  "source": "https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do",
+  "private_source_sha256": "cf91da5ef09cc679da177a9f7e547080dae5da4d0f1b7cd39a8f6740dfde1669",
+  "test_conditions": {
+    "temperature_C": 25.0,
+    "frequency_Hz": 1000,
+    "signal_Vrms": 1.0
+  },
+  "points": [
+    {
+      "bias_V": 3.3,
+      "typical_change_pct": -30.453953229396575,
+      "single_10uF_typical_uF": 6.954604677060344,
+      "single_estimate_with_minus10pct_tolerance_and_minus15pct_temperature_uF": 5.320272577951163,
+      "parallel_two_estimate_uF": 10.640545155902325
+    },
+    {
+      "bias_V": 4.2,
+      "typical_change_pct": -41.849344986062626,
+      "single_10uF_typical_uF": 5.815065501393737,
+      "single_estimate_with_minus10pct_tolerance_and_minus15pct_temperature_uF": 4.448525108566209,
+      "parallel_two_estimate_uF": 8.897050217132419
+    },
+    {
+      "bias_V": 4.4,
+      "typical_change_pct": -44.136824155998745,
+      "single_10uF_typical_uF": 5.586317584400126,
+      "single_estimate_with_minus10pct_tolerance_and_minus15pct_temperature_uF": 4.2735329520660965,
+      "parallel_two_estimate_uF": 8.547065904132193
+    },
+    {
+      "bias_V": 5.5,
+      "typical_change_pct": -54.78805231318656,
+      "single_10uF_typical_uF": 4.521194768681344,
+      "single_estimate_with_minus10pct_tolerance_and_minus15pct_temperature_uF": 3.4587139980412283,
+      "parallel_two_estimate_uF": 6.9174279960824565
+    }
+  ],
+  "decision": "Add a second10uF input capacitor in parallel in the isolated AON study. A single part has weak bias/tolerance/temperature margin at4.2\u20135.5V. Retain two10uF output capacitors.",
+  "limitations": [
+    "Manufacturer chart is typical and expressly not guaranteed",
+    "Multiplying standalone temperature/tolerance/bias factors is an illustrative estimate, not combined-bias qualification",
+    "Aging,AC-voltage effects,operating-temperature bias interaction,transient response and startup inrush remain",
+    "TI input recommendation is at least4.7uF; effective capacitance margin requires final application validation"
+  ],
+  "hardware_accepted": false
+}

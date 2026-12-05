@@ -1,0 +1,11 @@
+import {fetchEasyEDAComponent,convertRawEasyEdaToTs} from 'easyeda';
+import {readFileSync,writeFileSync,existsSync,mkdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+const part='C76854',dir='../reference-cache/jlc-library';mkdirSync(dir,{recursive:true});
+const path=`${dir}/${part}.raweasy.json`;
+const raw=existsSync(path)?JSON.parse(readFileSync(path,'utf8')):await fetchEasyEDAComponent(part,{includeModelMetadata:true});
+writeFileSync(path,JSON.stringify(raw,null,2));
+const output=await convertRawEasyEdaToTs({rawEasy:raw});
+writeFileSync('imports/SPM6530T_1R5M100.tsx','// Source: JLCEDA/EasyEDA Official Library. Copyright and related rights belong to JLCEDA/EasyEDA.\n// https://lceda.cn/ | https://easyeda.com | https://jlcpcb.com/partdetail/'+part+'\n// Converted component for this board; full raw supplier payload is not redistributed.\n'+output);
+writeFileSync('evidence/usb-pd/aon-inductor-source.json',JSON.stringify({part,raw_source:'JLCEDA/EasyEDA Official Library',raw_sha256:createHash('sha256').update(readFileSync(path)).digest('hex'),private_cache:path,full_raw_payload_public:false,supplier_url:'https://jlcpcb.com/partdetail/'+part,manufacturer_url:'https://product.tdk.com/en/search/inductor/inductor/smd/info?part_no=SPM6530T-1R5M100',status:'Candidate only; validate placement, switched-current loops and supplier geometry'},null,2)+'\n');
+console.log(JSON.stringify({part,title:raw.title,import:'imports/SPM6530T_1R5M100.tsx'}));

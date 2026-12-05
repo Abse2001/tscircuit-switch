@@ -1,0 +1,11 @@
+"""Read public manufacturer's typical DC-bias curve; never label it a guaranteed minimum."""
+from pathlib import Path
+import json,hashlib,urllib.request,bisect
+r=Path(__file__).resolve().parents[1];url='https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do';cache=r.parent/'reference-cache/CL21A106KAYNNN.html'
+if not cache.exists():cache.parent.mkdir(exist_ok=True);cache.write_bytes(urllib.request.urlopen(url,timeout=45).read())
+raw=cache.read_bytes();s=raw.decode();needle='"graphType" : "DCBias"';start=s.rfind('{',0,s.index(needle));graph,_=json.JSONDecoder().raw_decode(s[start:]);assert graph['graphType']=='DCBias';entry=graph['selectPartsList'][0];assert entry['partsName']=='CL21A106KAYNNN' and entry['degC']==25;curve=entry['chartList'][0];assert curve['asixYOption']=='DeltaC';points=sorted((float(p['x']),float(p['y'])) for p in curve['data'])
+rows=[]
+for voltage in [3.3,4.2,4.4,5.5]:
+ k=bisect.bisect_left([p[0] for p in points],voltage);a,b=points[k-1],points[k];delta=a[1]+(b[1]-a[1])*(voltage-a[0])/(b[0]-a[0]);typical=10*(1+delta/100)
+ rows.append({'bias_V':voltage,'typical_change_pct':delta,'single_10uF_typical_uF':typical,'single_estimate_with_minus10pct_tolerance_and_minus15pct_temperature_uF':typical*.9*.85,'parallel_two_estimate_uF':typical*2*.9*.85})
+out={'status':'Design estimate from typical manufacturer data; not a production minimum','part':'CL21A106KAYNNNE','jlcpcb':'C15850','source':url,'private_source_sha256':hashlib.sha256(raw).hexdigest(),'test_conditions':{'temperature_C':entry['degC'],'frequency_Hz':entry['dsDcFre'],'signal_Vrms':entry['dsDcSign']},'points':rows,'decision':'Add a second10uF input capacitor in parallel in the isolated AON study. A single part has weak bias/tolerance/temperature margin at4.2–5.5V. Retain two10uF output capacitors.','limitations':['Manufacturer chart is typical and expressly not guaranteed','Multiplying standalone temperature/tolerance/bias factors is an illustrative estimate, not combined-bias qualification','Aging,AC-voltage effects,operating-temperature bias interaction,transient response and startup inrush remain','TI input recommendation is at least4.7uF; effective capacitance margin requires final application validation'],'hardware_accepted':False};(r/'evidence/usb-pd/aon-capacitance-review.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(rows,indent=2))

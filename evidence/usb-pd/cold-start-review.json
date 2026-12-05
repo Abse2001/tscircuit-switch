@@ -1,0 +1,55 @@
+{
+  "status": "Startup architecture analysis; candidate circuit NOT accepted",
+  "primary_sources": {
+    "charger": "https://www.ti.com/lit/ds/symlink/bq25798.pdf",
+    "reference": "https://www.ti.com/lit/ds/symlink/tlv431a.pdf",
+    "supplier": "https://jlcpcb.com/partdetail/TexasInstruments-TLV431AIDBZR/C56765"
+  },
+  "revisions": {
+    "charger": "SLUSDV2C, sections7.3.4.1/7.3.4.3 and electrical table",
+    "reference": "SLVS139Z, section5.6"
+  },
+  "actual_development_blocker": "Charger ILIM_HIZ held low prevents converter switching; if AON/MCU is sourced from chargerSYS, MCU cannot raise the limit with an empty battery. Do not promote this deadlock to carrier.",
+  "passive_regn_divider": {
+    "REGN_test_case_envelope_V": [
+      4.6,
+      5.2
+    ],
+    "minimum_ratio_to_exceed_enable": 0.2173913043478261,
+    "maximum_ratio_to_stay_in_100mA_clamp": 0.2076923076923077,
+    "feasible": false,
+    "scope": "No ideal fixed ratio satisfies both inequalities over this envelope; resistor tolerances only worsen it."
+  },
+  "reference_candidate": {
+    "mpn": "TLV431AIDBZR",
+    "jlcpcb": "C56765",
+    "connection": "REF tied to cathode; anodeGND;10k bias from REGN; cathode through((1k+1k)||47k) to ILIM_HIZ,10k from ILIM_HIZ toGND",
+    "nominal_ILIM_V": 1.0404109589041095,
+    "resistor_tolerance": 0.01,
+    "reference_full_temp_at10mA_V": [
+      1.215,
+      1.265
+    ],
+    "unqualified_current_dependence_allowance_V": 0.004,
+    "unqualified_input_leakage_allowance_A": 1e-06,
+    "calculated_ILIM_envelope_V": [
+      1.0111598126203862,
+      1.0697733480378406
+    ],
+    "calculated_min_cathode_A": 0.00022225216699752165,
+    "datasheet_min_cathode_max_A": 8e-05,
+    "external_limit_nominal_A": 0.1,
+    "stock_note": "JLCindexed2months-oldsnapshot41532units/$0.1248qty1;notcurrentquote/reservation"
+  },
+  "hardware_accepted": false,
+  "remaining": [
+    "Verify low-current DC reference tolerance and ILIM input loading/threshold/ADC error from primary data or qualified measurements",
+    "Check reference capacitive stability and startup ramps; do not add arbitrary shunt capacitors",
+    "RegulatorEN/UVLO/ship/wake and battery-only power sequencing",
+    "Complete rawVBUS-rated PD FET/protection path and gate network",
+    "Keep charging disabled and heavy loads off during initial100mA budget; include PD/current-reference/AON consumption",
+    "Define hardware/firmware contract-current ramp and immediate fallback for detach/hard-reset/MCU-reset/watchdog; default3A charger register must never override an unavailable source",
+    "Actual battery protection,cell limits,pack-temperature sensor and precharge settings",
+    "Create independently verified supplier imports and isolated startup circuit before carrier integration"
+  ]
+}

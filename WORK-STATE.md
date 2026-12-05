@@ -10,9 +10,15 @@ Checks passed: npm check/build/verify/additions/display/prepare:registry, indepe
 
 ## Publication and recovery
 
-Public https://github.com/Abse2001/tscircuit-switch and https://tscircuit.com/abse/tscircuit-switch . Last verified registry release1.0.11:899downloaded file hashes,local build,no cloud build; receipt publication-receipts/1.0.11.json. Git backup93eee3b24488c2f667fbeaa0abaa59130ea1222f contains that receipt and PD studies.1.0.12 is pending until its receipt confirms publication. Do not overwrite a verified release with changed bytes; bump version for next main revision.
+Public https://github.com/Abse2001/tscircuit-switch and https://tscircuit.com/abse/tscircuit-switch . Verified registry release1.0.12:1,095downloaded file hashes,local build,no cloud build; receipt publication-receipts/1.0.12.json. Buildade90a8f-f2d4-4cc4-82c6-c09e395cdbb2/released3323698-ab5f-43bb-abc7-0f0ccd271c98. Engineering Git backup6315fed28405cde4b705551ce295afd282041dab.1.0.12 is immutable; its frozen manifest hash48f1e5f3dfffaeac9cff16f2c50b32f5478d80166fe5969b7568d221dfe30582. Later recovery metadata/studies are for the next release. Do not overwrite a verified release with changed bytes; bump version for next main revision.
 
 Private tscircuit publisher session is outside repository, never print/commit credentials. Git CLI can fetch but not push; connected GitHub create_blob/tree/commit/update_ref tools work. Use expected_sha,never force. Exact historical routing evidence is archived in evidence ZIPs, manifests and immutable baseline gzip files. Older handoff is evidence/recovery/work-state-before-1.0.12.md; old paragraphs are historical, not current truth.
+
+## Validated next candidate and power studies
+
+Read evidence/usb-pd/next-work.json first. The five PD MCU control nets plus ground viaVG12(7.1,42.8499) pass:136nets/702ports,224traces/254vias,883unconnected findings,all343GNDpads connected. Exact1.0.12 geometry/nets and214traces/228vias preserved. CandidateSHA6791c73509e5cff53b8488b5fb1960f1d0c637bd47dc9d7a7b0256236564dbfb. The unstiched candidate is rejected for isolatingU90.12/.13. Freeze current1.0.12 source/helpers before promoting the repaired candidate in1.0.13; study currently imports main. Exactoutputs archived in mcu-and-aon-studies.zip.
+
+Isolated AON study now7components/23pads (TPS63031,C76854inductor,two10uF input,two10uF output,100nFVINA). Samsung manufacturer typical DCbias data prompted a secondinputcap. Six-component/13pad TLV431A startup reference study also passes pin/BOM/model-reference checks. Both remain unconnected to carrier. Finaloutputs in power-support-studies.zip; unzip this AFTER mcu-and-aon-studies.zip to obtain latestAONfixture. Typecheck passes. Coldstartanalysis identifies chargerILIM_HIZpulldown/SYS-fedMCUdeadlock; proposed reference's lowcurrenterror/stability/ADCloading,currentramp/fallback andCE sequencing remain unqualified. No functionalchargingclaim. NewC76854/C56765rawsupplierpayloads keptprivate;attributedconvertedexports and sourcehashes public. Direct modelcdn asset verification returnedHTTP403,so referencedactualOBJ/STEPavailability remains unresolved.
 
 ## Next engineering
 

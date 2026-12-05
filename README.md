@@ -51,6 +51,8 @@ The STUSB4500QTR C2678061 is now placed beside the top-edge USB-C connector, wit
 
 This does not enable charging yet. Input FETs/protection, discharge, source-current control, AON supply, MCU control routes and NVM configuration remain unfinished. The additional open connections are retained in diagnostics; the higher finding count reflects added unfinished circuitry. The previous board and controller fixture are losslessly preserved in `evidence/usb-pd`, and the source baseline is frozen at `studies/baselines/1.0.11`.
 
+The next PD control-routing study also passes after adding one economy ground-stitch via: 224 traces, 254 vias, all 343 ground pads connected, with the previous copper preserved. It is saved separately for the next board version. The seven-component AON supply and six-component startup-limit reference are isolated electrical studies; they are not yet installed. [Recovery and next steps](evidence/usb-pd/next-work.json) links the exact outputs and remaining qualification work.
+
 ## Economy fabrication settings
 
 The routing rules follow the actual `gameboy-advance-dual-rp2350@0.3.19` reference: 0.30 mm through-via drills, 0.45 mm via pads, 0.10 mm minimum trace width, 0.12 mm trace-to-pad clearance, 0.15 mm pad-to-pad/via-to-pad clearance, 0.24 mm via-hole spacing and 0.45 mm plated-hole drill spacing. All 228 vias were checked against these dimensions and span all four layers. The router remains `default`, with explicit phases.

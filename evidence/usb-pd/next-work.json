@@ -1,0 +1,55 @@
+{
+  "status": "Post1.0.12 development; goal ACTIVE, noorders/merges",
+  "canonical_git_commit": "6315fed28405cde4b705551ce295afd282041dab",
+  "canonical_sha256": "4b0beee7dec0543614c58596d03207d42ef6cf9fa13de485958b4f419b5c02f7",
+  "PD_MCU_candidate": {
+    "source": "studies/usb-pd-mcu-ground.tsx",
+    "output": "dist/usb-pd-mcu-ground",
+    "sha256": "6791c73509e5cff53b8488b5fb1960f1d0c637bd47dc9d7a7b0256236564dbfb",
+    "selected_nets": 136,
+    "selected_ports": 702,
+    "traces": 224,
+    "vias": 254,
+    "unconnected_findings": 883,
+    "ground_ports_connected": 343,
+    "preserved_old_pads": 1369,
+    "preserved_old_traces": 214,
+    "preserved_old_vias": 228,
+    "repair": "VG12(7.1,42.8499) economy throughvia joinsU90.12/.13",
+    "verification": "scripts/verify_usb_pd_mcu.py",
+    "ready_for_controlled_canonical_promotion": true,
+    "not_functional_PD_power_acceptance": true,
+    "freeze_before_promotion": "Study currently imports main1.0.12; freeze source/helpers before promoting in1.0.13"
+  },
+  "AON_study": {
+    "source": "studies/aon-supply.tsx",
+    "components": 7,
+    "pads": 23,
+    "pin_checks": "dist/aon-supply/verification.json",
+    "supply": "TPS63031C15516,1Sinput3.3Voutput,realC76854inductor,2x10uFinput/2x10uFoutput/100nFVINA",
+    "capacitance_reason": "Samsung typicalDCbias data shows10uF falls to6.95uF at3.3V and5.82uF at4.2V; secondinputcap addsmargin",
+    "not_installed_on_carrier": true
+  },
+  "startup_limit_study": {
+    "source": "studies/charger-startup-limit.tsx",
+    "components": 6,
+    "pads": 13,
+    "reference": "TLV431AIDBZRC56765;DBZ1REF/2K/3A verified",
+    "network": "(1k+1k)||47k top,10k bottom,10kREGNbias",
+    "analysis": "evidence/usb-pd/cold-start-review.json",
+    "not_installed_on_carrier": true,
+    "limits": "Illustrative100mA clamp/startup proposal; low-current referenceDCerror,ILIMloading/stability,PDcurrentfallback/CE/firmware remainunqualified"
+  },
+  "CAD_network_check": "ActualsupplierOBJ/STEPURLs imported; independentassetdownload returnedHTTP403,availabilityunresolved",
+  "restore": [
+    "Unzip mcu-and-aon-studies.zip atrepo root for rejected/repairedPDcandidate andinitial6partAON",
+    "Then unzip power-support-studies.zip for latest7partAON and6partreference fixtures",
+    "All editable scripts/studies/imports stored separately inGitHub"
+  ],
+  "next_steps": [
+    "Complete canonicalPD-MCU promotion with frozenbaseline andstrictfullboardchecks innewversion",
+    "FinishrawVBUSFET/protection/discharge/currentlimit andAON/chargersequencing",
+    "Sourceandqualifyremainingdisplaybridge/power,WiFiBT,SSDpower,batterypack/mechanics",
+    "Keepalloriginalfabrication/pair/clearance/timing/owncopper gates;hardwareNOTorderready"
+  ]
+}

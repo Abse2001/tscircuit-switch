@@ -1,0 +1,42 @@
+{
+  "status": "PASS: isolated pin graph, values, supplier IDs and model references",
+  "source": "https://www.ti.com/lit/ds/symlink/tps63031.pdf",
+  "manufacturer_revision": "SLVS696D",
+  "checks": {
+    "schematic": {
+      "sha256": "3f38e978e6733ea93b6756e5dc40860dab09fd453a662fb325db09060b1994d3",
+      "native_errors": 0
+    },
+    "pcb": {
+      "sha256": "cc4b8168d1321b3d6288419a50e5b49b7ea1af845b7f32220c4f5a82ef75a03b",
+      "native_errors": 0
+    }
+  },
+  "components": 7,
+  "conductive_pads": 23,
+  "actual_supplier_model_references": 7,
+  "input_domain": "Protected1S chargerSYS only;1.8\u20135.5V regulator range, never rawUSB VBUS",
+  "output_V": 3.3,
+  "autonomous_enable": "EN tied to input; upstream pack UVLO/shipping isolation still required",
+  "illustrative_current_calculation": {
+    "not_a_verified_load_budget": true,
+    "Vin_V": 2.4,
+    "Vout_V": 3.3,
+    "Iout_A": 0.15,
+    "assumed_efficiency": 0.8,
+    "L_min_H": 1.2000000000000002e-06,
+    "assumed_frequency_Hz": 2500000.0,
+    "calculated_peak_A": 0.366903409090909,
+    "with_20pct_margin_A": 0.4402840909090908
+  },
+  "hardware_accepted": false,
+  "remaining": [
+    "Resolve complete PD/charger/AON cold-start chain including input current limit",
+    "Protected pack UVLO/shipping/wake behavior and max input transients",
+    "Verified AON load/current budget over temperatures and modes",
+    "MLCC effective capacitance and regulator dynamics at bias/temperature",
+    "Compact switching-loop placement, power routing, thermal/core loss and EMI",
+    "Actual supplier CAD dimensions and connector/enclosure interference checks",
+    "Live JLC stock/price confirmation; indexed catalog data is not reservation"
+  ]
+}
