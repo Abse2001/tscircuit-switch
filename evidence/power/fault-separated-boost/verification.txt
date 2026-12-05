@@ -1,0 +1,33 @@
+{
+  "status": "PASS_ISOLATED_RETUNE_SCOPE_CAD_AND_CONDITIONAL_SCREEN_ONLY",
+  "input_sha256": "bdf3a34aa02b0578b32471b931da23cc4ee894fe7773cbf21507829c11488625",
+  "parent_precision_fixture_sha256": "25c3ef07d0bdedfb8a1234ebb35f42bf2eb930edcf60718352a67946de1c9a00",
+  "carrier_native_unchanged_sha256": "ce519b6fb57a7d844fc315e541d5659c3950225c8a68b8992f36a57876ab766e",
+  "changed_BOM_only": [
+    "R1941"
+  ],
+  "other_parts_ports_pad_geometry_pin_nets_board_and_zero_copper_exact": true,
+  "components": 23,
+  "tracks": 0,
+  "vias": 0,
+  "actual_meshes_loaded": 21,
+  "missing_exact_models": [
+    "U194",
+    "R1940"
+  ],
+  "nominal_output_V": 5.025600000000001,
+  "conditional_static_output_V": [
+    4.90578893428503,
+    5.146212784121842
+  ],
+  "conditional3A15mOhm_normal_output_window_V": [
+    4.78578893428503,
+    5.196212784121843
+  ],
+  "loop_model_corners_passed": 512,
+  "capacitor_bias_drift_aging_dynamic_and_all_corner_bounds_accepted": false,
+  "protection_installed_or_accepted": false,
+  "whole_carrier_load_budget_accepted": false,
+  "manufacturing_ready": false,
+  "hardware_accepted": false
+}

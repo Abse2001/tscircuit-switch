@@ -1,0 +1,375 @@
+{
+  "status": "PASS_ACTUAL_SUPPLIER_GEOMETRY_LOAD_ONLY",
+  "input_sha256": "bdf3a34aa02b0578b32471b931da23cc4ee894fe7773cbf21507829c11488625",
+  "scope": "Isolated23-part boost study; not integrated or routed on carrier",
+  "actual_placed_meshes_loaded": 21,
+  "distinct_supplier_geometry": 6,
+  "failed_mesh_loads": 0,
+  "missing_exact_models": [
+    "U194",
+    "R1940"
+  ],
+  "models": [
+    {
+      "name": "L194",
+      "vertices": 947,
+      "triangles": 1882,
+      "placed_bounds_mm": {
+        "min": [
+          -5.75,
+          4,
+          0.8
+        ],
+        "max": [
+          5.75,
+          14,
+          4.6000000000000005
+        ]
+      }
+    },
+    {
+      "name": "C1940",
+      "vertices": 863,
+      "triangles": 1722,
+      "placed_bounds_mm": {
+        "min": [
+          -8,
+          1.3500127000000703,
+          0.8
+        ],
+        "max": [
+          -6,
+          2.65001270000007,
+          2.1
+        ]
+      }
+    },
+    {
+      "name": "C1941",
+      "vertices": 845,
+      "triangles": 1686,
+      "placed_bounds_mm": {
+        "min": [
+          -4.5,
+          1.7500127000000703,
+          0.8
+        ],
+        "max": [
+          -3.5,
+          2.2500127000000703,
+          1.3
+        ]
+      }
+    },
+    {
+      "name": "C1942",
+      "vertices": 878,
+      "triangles": 1720,
+      "placed_bounds_mm": {
+        "min": [
+          -4.8,
+          -2.4,
+          0.8
+        ],
+        "max": [
+          -3.2,
+          -1.6,
+          1.6
+        ]
+      }
+    },
+    {
+      "name": "C1943",
+      "vertices": 845,
+      "triangles": 1686,
+      "placed_bounds_mm": {
+        "min": [
+          2.8,
+          1.7500127000000703,
+          0.8
+        ],
+        "max": [
+          3.8,
+          2.2500127000000703,
+          1.3
+        ]
+      }
+    },
+    {
+      "name": "C1944",
+      "vertices": 863,
+      "triangles": 1722,
+      "placed_bounds_mm": {
+        "min": [
+          4.2,
+          -1.6499872999999297,
+          0.8
+        ],
+        "max": [
+          6.2,
+          -0.3499872999999297,
+          2.1
+        ]
+      }
+    },
+    {
+      "name": "C1945",
+      "vertices": 863,
+      "triangles": 1722,
+      "placed_bounds_mm": {
+        "min": [
+          8.8,
+          -1.6499872999999297,
+          0.8
+        ],
+        "max": [
+          10.8,
+          -0.3499872999999297,
+          2.1
+        ]
+      }
+    },
+    {
+      "name": "C1946",
+      "vertices": 863,
+      "triangles": 1722,
+      "placed_bounds_mm": {
+        "min": [
+          4.2,
+          -4.64998729999993,
+          0.8
+        ],
+        "max": [
+          6.2,
+          -3.34998729999993,
+          2.1
+        ]
+      }
+    },
+    {
+      "name": "C1947",
+      "vertices": 863,
+      "triangles": 1722,
+      "placed_bounds_mm": {
+        "min": [
+          8.8,
+          -4.64998729999993,
+          0.8
+        ],
+        "max": [
+          10.8,
+          -3.34998729999993,
+          2.1
+        ]
+      }
+    },
+    {
+      "name": "C1948",
+      "vertices": 863,
+      "triangles": 1722,
+      "placed_bounds_mm": {
+        "min": [
+          4.2,
+          -7.64998729999993,
+          0.8
+        ],
+        "max": [
+          6.2,
+          -6.349987299999929,
+          2.1
+        ]
+      }
+    },
+    {
+      "name": "C1949",
+      "vertices": 863,
+      "triangles": 1722,
+      "placed_bounds_mm": {
+        "min": [
+          8.8,
+          -7.64998729999993,
+          0.8
+        ],
+        "max": [
+          10.8,
+          -6.349987299999929,
+          2.1
+        ]
+      }
+    },
+    {
+      "name": "C1950",
+      "vertices": 863,
+      "triangles": 1722,
+      "placed_bounds_mm": {
+        "min": [
+          4.2,
+          -10.64998729999993,
+          0.8
+        ],
+        "max": [
+          6.2,
+          -9.34998729999993,
+          2.1
+        ]
+      }
+    },
+    {
+      "name": "C1951",
+      "vertices": 863,
+      "triangles": 1722,
+      "placed_bounds_mm": {
+        "min": [
+          8.8,
+          -10.64998729999993,
+          0.8
+        ],
+        "max": [
+          10.8,
+          -9.34998729999993,
+          2.1
+        ]
+      }
+    },
+    {
+      "name": "C1952",
+      "vertices": 863,
+      "triangles": 1722,
+      "placed_bounds_mm": {
+        "min": [
+          4.2,
+          -13.64998729999993,
+          0.8
+        ],
+        "max": [
+          6.2,
+          -12.34998729999993,
+          2.1
+        ]
+      }
+    },
+    {
+      "name": "C1953",
+      "vertices": 863,
+      "triangles": 1722,
+      "placed_bounds_mm": {
+        "min": [
+          8.8,
+          -13.64998729999993,
+          0.8
+        ],
+        "max": [
+          10.8,
+          -12.34998729999993,
+          2.1
+        ]
+      }
+    },
+    {
+      "name": "R1941",
+      "vertices": 1206,
+      "triangles": 2380,
+      "placed_bounds_mm": {
+        "min": [
+          -6.3100000000000005,
+          -7.905,
+          0.8
+        ],
+        "max": [
+          -4.6899999999999995,
+          -7.095,
+          1.25
+        ]
+      }
+    },
+    {
+      "name": "R1942",
+      "vertices": 1206,
+      "triangles": 2380,
+      "placed_bounds_mm": {
+        "min": [
+          -6.3100000000000005,
+          -10.405,
+          0.8
+        ],
+        "max": [
+          -4.6899999999999995,
+          -9.595,
+          1.25
+        ]
+      }
+    },
+    {
+      "name": "R1943",
+      "vertices": 1206,
+      "triangles": 2380,
+      "placed_bounds_mm": {
+        "min": [
+          -10.81,
+          -3.4050000000000002,
+          0.8
+        ],
+        "max": [
+          -9.19,
+          -2.5949999999999998,
+          1.25
+        ]
+      }
+    },
+    {
+      "name": "C1960",
+      "vertices": 845,
+      "triangles": 1686,
+      "placed_bounds_mm": {
+        "min": [
+          -10.5,
+          -5.74998729999993,
+          0.8
+        ],
+        "max": [
+          -9.5,
+          -5.24998729999993,
+          1.3
+        ]
+      }
+    },
+    {
+      "name": "C1961",
+      "vertices": 845,
+      "triangles": 1686,
+      "placed_bounds_mm": {
+        "min": [
+          -13,
+          -5.74998729999993,
+          0.8
+        ],
+        "max": [
+          -12,
+          -5.24998729999993,
+          1.3
+        ]
+      }
+    },
+    {
+      "name": "R1944",
+      "vertices": 289,
+      "triangles": 590,
+      "placed_bounds_mm": {
+        "min": [
+          -2,
+          -8.24998729999993,
+          0.8
+        ],
+        "max": [
+          -1,
+          -7.74998729999993,
+          1.1600000000000001
+        ]
+      }
+    }
+  ],
+  "carrier_model_count_changed": false,
+  "folded_panel_or_enclosure_fit_accepted": false,
+  "power_startup_accepted": false,
+  "hardware_accepted": false
+}
