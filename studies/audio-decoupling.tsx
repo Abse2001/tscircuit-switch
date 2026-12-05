@@ -1,5 +1,5 @@
 import {cloneElement} from "react";
-import Board from "../index";
+import Board from "./baselines/1.0.13/index";
 // Isolated five-net regulator/decoupling study; no USB/audio functional acceptance.
 export default()=>{const base=Board();return cloneElement(base,{},base.props.children,
 <autoroutingphase name="audio-vcca" phaseIndex={53} connections={[".C701 > .pin1", ".U70 > .pin15"]} minTraceWidth="0.2mm"/>,

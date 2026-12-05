@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "baseline_sha256": "7807b9d4101cf95278bfb1d18cddd64a1369d17b71711f732b505c83e50a4f49",
+  "candidate_sha256": "987774e0af4d30655024db065cf71d7ab5f957847c8574e50bd2619ce0b29b5b",
+  "unchanged_pad_shapes_and_pin_nets": 1369,
+  "prior_traces_preserved": 220,
+  "intentionally_replaced_DAC_R_branches": 4,
+  "prior_vias_required_unchanged": 250,
+  "exclusive_DAC_R_vias_allowed_to_change": 4,
+  "local_bypass_routes": [
+    {
+      "capacitor": "C700",
+      "chip_pin": 5,
+      "length_mm": 1.9311760015999944,
+      "width_mm": 0.2,
+      "layer": "top",
+      "vias": 0
+    },
+    {
+      "capacitor": "C701",
+      "chip_pin": 15,
+      "length_mm": 2.4194760159997437,
+      "width_mm": 0.2,
+      "layer": "top",
+      "vias": 0
+    },
+    {
+      "capacitor": "C702",
+      "chip_pin": 19,
+      "length_mm": 2.096862419061789,
+      "width_mm": 0.2,
+      "layer": "top",
+      "vias": 0
+    },
+    {
+      "capacitor": "C703",
+      "chip_pin": 21,
+      "length_mm": 2.2625471812693263,
+      "width_mm": 0.2,
+      "layer": "top",
+      "vias": 0
+    },
+    {
+      "capacitor": "C704",
+      "chip_pin": 26,
+      "length_mm": 2.4184760159997443,
+      "width_mm": 0.2,
+      "layer": "top",
+      "vias": 0
+    }
+  ],
+  "selected_nets": 141,
+  "selected_ports": 716,
+  "remaining_unconnected_findings": 855,
+  "hardware_accepted": false,
+  "remaining": [
+    "Ground return inductance, effective capacitance and analog noise qualification",
+    "USB data, clock, port power, suspend and real audio operation",
+    "All other complete-board qualification blockers"
+  ]
+}

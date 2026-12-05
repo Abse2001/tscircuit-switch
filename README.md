@@ -4,7 +4,7 @@ Four-layer Linux handheld carrier for the official Raspberry Pi CM4 and the abse
 
 [GitHub repository](https://github.com/Abse2001/tscircuit-switch) · [Public tscircuit project](https://tscircuit.com/abse/tscircuit-switch) · [Older progress site (historical snapshot)](https://abse-handheld-progress.absesoftwaredev.chatgpt.site/#project-checkpoint)
 
-[View the current PNG snapshot](https://raw.githubusercontent.com/Abse2001/tscircuit-switch/main/dist/pcb-review-1.0.13.png) — no interactive viewer required.
+[View the current PNG snapshot](https://raw.githubusercontent.com/Abse2001/tscircuit-switch/main/dist/pcb-review-1.0.14.png) — no interactive viewer required.
 
 ## PCB review
 
@@ -41,7 +41,7 @@ The saved independent checks preserve:
 - All 200 passive types and values: 115 capacitors, 84 resistors and one inductor.
 - All 321 recorded manufacturer/supplier metadata fields.
 
-Forty-nine default autorouter phases connect 135 selected signal/local-power nets. Three ground pours and twelve stitching vias additionally join all 343 ground pads. Together the checked subset covers 136 nets and 702 PCB ports, with 224 traces and 254 vias. Independent checks on the candidate found no selected-port connectivity errors and no other routing or placement errors. It still reports **883 unconnected-port findings**, and the native output retains the remaining-connectivity preflight error. Two trace-angle warnings, 97 isolated-copper warnings and source/connector metadata warnings remain. Inner1 still carries signals: the ground pour is not an unbroken reference plane. This is a partial routing checkpoint, not a complete-board DRC pass. The canonical replay reports under `dist/index` are the source of truth for acceptance.
+Fifty-five default autorouter phases connect 140 selected signal/local-power nets. Three ground pours and thirteen stitching vias additionally join all 343 ground pads. Together the checked subset covers 141 nets and 716 PCB ports, with 233 traces and 259 vias. Independent checks on the candidate found no selected-port connectivity errors and no other routing or placement errors. It still reports **855 unconnected-port findings**, and the native output retains the remaining-connectivity preflight error. Two trace-angle warnings, 100 isolated-copper warnings and source/connector metadata warnings remain. Inner1 still carries signals: the ground pour is not an unbroken reference plane. This is a partial routing checkpoint, not a complete-board DRC pass. The canonical replay reports under `dist/index` are the source of truth for acceptance.
 
 The original 1,206 conductive pads and their land shapes are preserved; C605 and C609 were deliberately translated/rotated to restore ground access while staying near MCU supply pads. Every other original pad center is unchanged. 40 supplier-imported pads were added for the 20 pull-ups, 64 for the display/touch connectors, 16 for the SD power circuit, and 43 for USB-C PD support. Seven previously empty J1 pins are explicitly connected to the verified SD interface. J30 pins 50 and 52 now join the host PCIe reset and clock-request nets; all other original pin/net assignments are preserved. PCIe reference clock, differential data, SSD supply and firmware still need qualification. See `dist/carrier-additions-verification.json` and `dist/index/acceptance.json`.
 
@@ -55,7 +55,7 @@ The next PD control-routing study also passes after adding one economy ground-st
 
 ## Economy fabrication settings
 
-The routing rules follow the actual `gameboy-advance-dual-rp2350@0.3.19` reference: 0.30 mm through-via drills, 0.45 mm via pads, 0.10 mm minimum trace width, 0.12 mm trace-to-pad clearance, 0.15 mm pad-to-pad/via-to-pad clearance, 0.24 mm via-hole spacing and 0.45 mm plated-hole drill spacing. All 254 vias were checked against these dimensions and span all four layers. The router remains `default`, with explicit phases.
+The routing rules follow the actual `gameboy-advance-dual-rp2350@0.3.19` reference: 0.30 mm through-via drills, 0.45 mm via pads, 0.10 mm minimum trace width, 0.12 mm trace-to-pad clearance, 0.15 mm pad-to-pad/via-to-pad clearance, 0.24 mm via-hole spacing and 0.45 mm plated-hole drill spacing. All 259 vias were checked against these dimensions and span all four layers. The router remains `default`, with explicit phases.
 
 Target fabrication is four-layer 1.6 mm FR-4, 1 oz outer / 0.5 oz inner copper and green solder mask. No blind/buried vias, HDI or via-in-pad processing is requested. Lead-free HASL is a cost target pending fine-pitch assembly review; high-speed impedance and stackup are not yet qualified. These are cost-oriented settings, not a price quote or free-board guarantee. [JLCPCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities) and `evidence/fabrication-profile.json` document the basis.
 
@@ -118,8 +118,16 @@ Eight controller nets (boot button, QSPI chip select/clock/data and XIN) have sa
 
 [Exact module PCIe review](evidence/pcie/INTEGRATION-REVIEW.md) confirms the RK control-bank supply, CLKREQ pull-up, on-module transmit coupling and host-to-SSD data pin mapping. Clock electrical compatibility, reset/CLKREQ links, SSD power and physical routing remain unfinished. Run `python3 scripts/audit_pcie_interface.py` to reproduce the graph check.
 
-## USB-C control checkpoint 1.0.13
+## USB-C control checkpoint 1.0.13 (historical)
 
 Five additional default-router phases connect the PD controller reset, interrupt, attach and I²C lines to the AON MCU. A new 0.30/0.45 mm through-via keeps U90 ground pads connected. Full-board checks preserve every existing pad/net/value and all 214 prior traces and 228 prior vias. The accepted subset is 136 nets/702 ports; 883 unconnected-port findings remain. This does not establish functioning PD power or charging. The prior source and helpers are frozen under `studies/baselines/1.0.12`.
 
 The seven-component AON regulator and six-component charger startup-reference studies are backed up in GitHub. Both are isolated from the carrier; their power, current-limit, stability and startup qualifications are still open. See `evidence/usb-pd/next-work.json`.
+
+## Audio bypass integration 1.0.14
+
+Five PCM2912A supply/bypass nets now have saved routes. Each local bypass connection is 1.93–2.42 mm long, 0.20 mm wide and entirely on the top layer. Two manual shortcuts required rerouting the four branches of AUDIO_DAC_R; a local detour avoids an existing ground via. VG13 joins the affected ground island. The other 220 prior traces, all 1,369 pads and every existing pin/net/value are unchanged. The exact four old DAC-only vias may change; all 250 other prior vias remain.
+
+The full-board checks pass their stated scopes: selected connectivity, independent clearance/placement, all 343 ground pads, preserved geometry/nets/values, display connectors, SD/PCIe assignments and the bounded audio edit. The build still has 855 unconnected-port findings and a preflight routing error. This is **not an order-ready board**; power, display, high-speed, RF, firmware, mechanics and manufacturing qualification remain open.
+
+For current copper-preservation checks, pass `--audio-rework` to the PD, controller and PCIe checkers in addition to their existing flags. Run `python3 scripts/verify_audio_candidate.py dist/index --dac-rework`. Historical defaults remain strict. The exception payload is hash-pinned in `scripts/audio_rework_allowances.py`.

@@ -1,10 +1,10 @@
 {
-  "input_sha256": "7807b9d4101cf95278bfb1d18cddd64a1369d17b71711f732b505c83e50a4f49",
-  "native_unconnected_findings": 883,
-  "unique_unconnected_pcb_ports": 482,
-  "open_named_nets": 197,
+  "input_sha256": "987774e0af4d30655024db065cf71d7ab5f957847c8574e50bd2619ce0b29b5b",
+  "native_unconnected_findings": 855,
+  "unique_unconnected_pcb_ports": 468,
+  "open_named_nets": 192,
   "single_terminal_open_nets": 125,
-  "multi_terminal_open_nets": 72,
+  "multi_terminal_open_nets": 67,
   "hardware_accepted": false,
   "nets": [
     {
@@ -152,7 +152,7 @@
           "component": "U90",
           "pin": 22,
           "name": "VSYS",
-          "pcb_port_id": "pcb_port_1395",
+          "pcb_port_id": "pcb_port_1399",
           "x": 3.3000039999999995,
           "y": 40.750064,
           "unconnected": true
@@ -161,7 +161,7 @@
           "component": "C1901",
           "pin": 1,
           "name": "pin1",
-          "pcb_port_id": "pcb_port_1401",
+          "pcb_port_id": "pcb_port_1405",
           "x": 1.500024,
           "y": 41.5,
           "unconnected": true
@@ -170,7 +170,7 @@
           "component": "R1900",
           "pin": 1,
           "name": "pin1",
-          "pcb_port_id": "pcb_port_1407",
+          "pcb_port_id": "pcb_port_1411",
           "x": 10.432816,
           "y": 39,
           "unconnected": true
@@ -179,7 +179,7 @@
           "component": "R1901",
           "pin": 1,
           "name": "pin1",
-          "pcb_port_id": "pcb_port_1409",
+          "pcb_port_id": "pcb_port_1413",
           "x": 10.432816,
           "y": 41,
           "unconnected": true
@@ -188,7 +188,7 @@
           "component": "R1902",
           "pin": 1,
           "name": "pin1",
-          "pcb_port_id": "pcb_port_1411",
+          "pcb_port_id": "pcb_port_1415",
           "x": 10.432816,
           "y": 43,
           "unconnected": true
@@ -197,7 +197,7 @@
           "component": "R1903",
           "pin": 1,
           "name": "pin1",
-          "pcb_port_id": "pcb_port_1413",
+          "pcb_port_id": "pcb_port_1417",
           "x": 10.432816,
           "y": 45,
           "unconnected": true
@@ -338,172 +338,6 @@
           "pcb_port_id": "pcb_port_405",
           "x": 28.232816,
           "y": -6,
-          "unconnected": true
-        }
-      ]
-    },
-    {
-      "net": "AUDIO_VCCA",
-      "terminal_count": 2,
-      "unconnected_terminals": 2,
-      "review_kind": "Multiple endpoints: electrical/power/timing review plus routing required",
-      "terminals": [
-        {
-          "component": "U70",
-          "pin": 15,
-          "name": "VCCA",
-          "pcb_port_id": "pcb_port_325",
-          "x": 36.999996,
-          "y": -14.381499999999999,
-          "unconnected": true
-        },
-        {
-          "component": "C701",
-          "pin": 1,
-          "name": "pin1",
-          "pcb_port_id": "pcb_port_366",
-          "x": 37,
-          "y": -16.799976,
-          "unconnected": true
-        }
-      ]
-    },
-    {
-      "net": "AUDIO_VCCL",
-      "terminal_count": 2,
-      "unconnected_terminals": 2,
-      "review_kind": "Multiple endpoints: electrical/power/timing review plus routing required",
-      "terminals": [
-        {
-          "component": "U70",
-          "pin": 19,
-          "name": "VCCL",
-          "pcb_port_id": "pcb_port_329",
-          "x": 39.3688,
-          "y": -11.1999976,
-          "unconnected": true
-        },
-        {
-          "component": "C702",
-          "pin": 1,
-          "name": "pin1",
-          "pcb_port_id": "pcb_port_368",
-          "x": 41.299976,
-          "y": -11.6,
-          "unconnected": true
-        }
-      ]
-    },
-    {
-      "net": "AUDIO_VCCP",
-      "terminal_count": 5,
-      "unconnected_terminals": 5,
-      "review_kind": "Multiple endpoints: electrical/power/timing review plus routing required",
-      "terminals": [
-        {
-          "component": "U70",
-          "pin": 23,
-          "name": "MAMP",
-          "pcb_port_id": "pcb_port_333",
-          "x": 39.3688,
-          "y": -8.000004,
-          "unconnected": true
-        },
-        {
-          "component": "U70",
-          "pin": 24,
-          "name": "POWER",
-          "pcb_port_id": "pcb_port_334",
-          "x": 39.3688,
-          "y": -7.2000056,
-          "unconnected": true
-        },
-        {
-          "component": "U70",
-          "pin": 26,
-          "name": "VCCP",
-          "pcb_port_id": "pcb_port_336",
-          "x": 36.999996,
-          "y": -5.6185,
-          "unconnected": true
-        },
-        {
-          "component": "U70",
-          "pin": 27,
-          "name": "TEST1",
-          "pcb_port_id": "pcb_port_337",
-          "x": 36.1999976,
-          "y": -5.6185,
-          "unconnected": true
-        },
-        {
-          "component": "C704",
-          "pin": 1,
-          "name": "pin1",
-          "pcb_port_id": "pcb_port_372",
-          "x": 37,
-          "y": -3.200024,
-          "unconnected": true
-        }
-      ]
-    },
-    {
-      "net": "AUDIO_VCCR",
-      "terminal_count": 2,
-      "unconnected_terminals": 2,
-      "review_kind": "Multiple endpoints: electrical/power/timing review plus routing required",
-      "terminals": [
-        {
-          "component": "U70",
-          "pin": 21,
-          "name": "VCCR",
-          "pcb_port_id": "pcb_port_331",
-          "x": 39.3688,
-          "y": -9.6000008,
-          "unconnected": true
-        },
-        {
-          "component": "C703",
-          "pin": 1,
-          "name": "pin1",
-          "pcb_port_id": "pcb_port_370",
-          "x": 41.299976,
-          "y": -8.8,
-          "unconnected": true
-        }
-      ]
-    },
-    {
-      "net": "AUDIO_VDD",
-      "terminal_count": 3,
-      "unconnected_terminals": 3,
-      "review_kind": "Multiple endpoints: electrical/power/timing review plus routing required",
-      "terminals": [
-        {
-          "component": "U70",
-          "pin": 5,
-          "name": "VDD",
-          "pcb_port_id": "pcb_port_315",
-          "x": 30.6312,
-          "y": -10.3999992,
-          "unconnected": true
-        },
-        {
-          "component": "C700",
-          "pin": 1,
-          "name": "pin1",
-          "pcb_port_id": "pcb_port_364",
-          "x": 28.700024,
-          "y": -10.4,
-          "unconnected": true
-        },
-        {
-          "component": "R702",
-          "pin": 1,
-          "name": "pin1",
-          "pcb_port_id": "pcb_port_406",
-          "x": 23.567184,
-          "y": -0.5,
           "unconnected": true
         }
       ]
@@ -4429,7 +4263,7 @@
           "component": "U90",
           "pin": 9,
           "name": "DISCH",
-          "pcb_port_id": "pcb_port_1382",
+          "pcb_port_id": "pcb_port_1386",
           "x": 7.299996,
           "y": 40.750064,
           "unconnected": true
@@ -4446,7 +4280,7 @@
           "component": "U90",
           "pin": 15,
           "name": "GPIO",
-          "pcb_port_id": "pcb_port_1388",
+          "pcb_port_id": "pcb_port_1392",
           "x": 5.549936,
           "y": 42.999996,
           "unconnected": true
@@ -4497,7 +4331,7 @@
           "component": "U90",
           "pin": 17,
           "name": "A_B_SIDE",
-          "pcb_port_id": "pcb_port_1390",
+          "pcb_port_id": "pcb_port_1394",
           "x": 4.549938,
           "y": 42.999996,
           "unconnected": true
@@ -4514,7 +4348,7 @@
           "component": "U90",
           "pin": 20,
           "name": "POWER_OK2",
-          "pcb_port_id": "pcb_port_1393",
+          "pcb_port_id": "pcb_port_1397",
           "x": 3.3000039999999995,
           "y": 41.750062,
           "unconnected": true
@@ -4531,7 +4365,7 @@
           "component": "U90",
           "pin": 14,
           "name": "POWER_OK3",
-          "pcb_port_id": "pcb_port_1387",
+          "pcb_port_id": "pcb_port_1391",
           "x": 6.050062,
           "y": 42.999996,
           "unconnected": true
@@ -4548,7 +4382,7 @@
           "component": "U90",
           "pin": 16,
           "name": "VBUS_EN_SNK",
-          "pcb_port_id": "pcb_port_1389",
+          "pcb_port_id": "pcb_port_1393",
           "x": 5.050064,
           "y": 42.999996,
           "unconnected": true
@@ -4565,7 +4399,7 @@
           "component": "U90",
           "pin": 18,
           "name": "VBUS_VS_DISCH",
-          "pcb_port_id": "pcb_port_1391",
+          "pcb_port_id": "pcb_port_1395",
           "x": 4.050065999999999,
           "y": 42.999996,
           "unconnected": true
@@ -5054,7 +4888,7 @@
           "component": "U90",
           "pin": 24,
           "name": "VDD",
-          "pcb_port_id": "pcb_port_1397",
+          "pcb_port_id": "pcb_port_1401",
           "x": 3.3000039999999995,
           "y": 39.750066,
           "unconnected": true
@@ -5063,7 +4897,7 @@
           "component": "C1900",
           "pin": 1,
           "name": "pin1",
-          "pcb_port_id": "pcb_port_1399",
+          "pcb_port_id": "pcb_port_1403",
           "x": 1.500024,
           "y": 38.5,
           "unconnected": true

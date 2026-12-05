@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "canonical_sha256": "987774e0af4d30655024db065cf71d7ab5f957847c8574e50bd2619ce0b29b5b",
+  "isolated_candidate_sha256": "f1423ea9dacaa755ee6bb7c235f04ebfa8f3af0c0e6641620e836b54b14bd153",
+  "all_trace_copper_exactly_matches_candidate": true,
+  "all_via_geometry_exactly_matches_candidate": true,
+  "whole_board_preservation_report": "audio-preservation-verification.json",
+  "exception_gate_checks": [
+    "Default strict comparison rejects the intentional rework",
+    "Explicit bounded exception accepts the reviewed four branches",
+    "Removing an unrelated prior trace still fails"
+  ],
+  "hardware_accepted": false
+}

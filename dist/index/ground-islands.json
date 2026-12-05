@@ -1,9 +1,9 @@
 {
-  "input_sha256": "7807b9d4101cf95278bfb1d18cddd64a1369d17b71711f732b505c83e50a4f49",
+  "input_sha256": "987774e0af4d30655024db065cf71d7ab5f957847c8574e50bd2619ce0b29b5b",
   "scope": "Independent diagnostic of ground pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
   "ground_traces": 0,
-  "ground_vias": 12,
-  "contacts": 387,
+  "ground_vias": 13,
+  "contacts": 390,
   "ground_ports": 343,
   "ground_port_components": 1,
   "main_component_ports": 343,
@@ -3364,7 +3364,7 @@
           "y": 28.5
         },
         {
-          "id": "pcb_port_1383",
+          "id": "pcb_port_1387",
           "kind": "port",
           "label": "U90.pin10",
           "layers": [
@@ -3374,7 +3374,7 @@
           "y": 41.249936
         },
         {
-          "id": "pcb_port_1385",
+          "id": "pcb_port_1389",
           "kind": "port",
           "label": "U90.pin12",
           "layers": [
@@ -3384,7 +3384,7 @@
           "y": 42.249934
         },
         {
-          "id": "pcb_port_1386",
+          "id": "pcb_port_1390",
           "kind": "port",
           "label": "U90.pin13",
           "layers": [
@@ -3394,7 +3394,7 @@
           "y": 42.999996
         },
         {
-          "id": "pcb_port_1398",
+          "id": "pcb_port_1402",
           "kind": "port",
           "label": "U90.pin25",
           "layers": [
@@ -3404,7 +3404,7 @@
           "y": 41
         },
         {
-          "id": "pcb_port_1400",
+          "id": "pcb_port_1404",
           "kind": "port",
           "label": "C1900.pin2",
           "layers": [
@@ -3414,7 +3414,7 @@
           "y": 38.5
         },
         {
-          "id": "pcb_port_1402",
+          "id": "pcb_port_1406",
           "kind": "port",
           "label": "C1901.pin2",
           "layers": [
@@ -3424,7 +3424,7 @@
           "y": 41.5
         },
         {
-          "id": "pcb_port_1404",
+          "id": "pcb_port_1408",
           "kind": "port",
           "label": "C1902.pin2",
           "layers": [
@@ -3434,7 +3434,7 @@
           "y": 43
         },
         {
-          "id": "pcb_port_1406",
+          "id": "pcb_port_1410",
           "kind": "port",
           "label": "C1903.pin2",
           "layers": [
@@ -3444,7 +3444,7 @@
           "y": 40
         },
         {
-          "id": "pcb_port_1416",
+          "id": "pcb_port_1420",
           "kind": "port",
           "label": "R1904.pin2",
           "layers": [
@@ -3457,133 +3457,25 @@
       "port_count": 343,
       "pour_ids": [
         "pcb_copper_pour_0",
-        "pcb_copper_pour_4",
-        "pcb_copper_pour_14",
-        "pcb_copper_pour_32",
-        "pcb_copper_pour_37",
-        "pcb_copper_pour_38",
-        "pcb_copper_pour_43",
-        "pcb_copper_pour_64",
-        "pcb_copper_pour_65",
-        "pcb_copper_pour_70",
-        "pcb_copper_pour_75",
-        "pcb_copper_pour_84",
-        "pcb_copper_pour_95",
-        "pcb_copper_pour_99",
-        "pcb_copper_pour_107",
-        "pcb_copper_pour_108",
-        "pcb_copper_pour_111"
+        "pcb_copper_pour_3",
+        "pcb_copper_pour_11",
+        "pcb_copper_pour_35",
+        "pcb_copper_pour_40",
+        "pcb_copper_pour_41",
+        "pcb_copper_pour_46",
+        "pcb_copper_pour_67",
+        "pcb_copper_pour_68",
+        "pcb_copper_pour_73",
+        "pcb_copper_pour_78",
+        "pcb_copper_pour_87",
+        "pcb_copper_pour_98",
+        "pcb_copper_pour_102",
+        "pcb_copper_pour_110",
+        "pcb_copper_pour_111",
+        "pcb_copper_pour_114"
       ],
       "pour_count": 17,
-      "total_pour_area_mm2": 63441.591221773044
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_9"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 11.473624827987635
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_79"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 11.262697019906591
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_94"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 11.168022210888617
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_82"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 10.115218731337812
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_106"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 5.901049666110756
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_110"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 4.387867715171451
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_98"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 2.856338571598552
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_28"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 2.5816529531417465
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_93"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 2.3080734307454644
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_87"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 2.2766146682189445
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_29"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 2.0505864021756377
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_86"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 2.015872503357697
+      "total_pour_area_mm2": 63411.56935680424
     },
     {
       "ports": [],
@@ -3592,322 +3484,16 @@
         "pcb_copper_pour_10"
       ],
       "pour_count": 1,
-      "total_pour_area_mm2": 2.0072759581069897
+      "total_pour_area_mm2": 11.473624827987635
     },
     {
       "ports": [],
       "port_count": 0,
       "pour_ids": [
-        "pcb_copper_pour_73"
+        "pcb_copper_pour_82"
       ],
       "pour_count": 1,
-      "total_pour_area_mm2": 1.732154370189287
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_20"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 1.5928372987543353
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_8"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 1.326051678385861
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_74"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 1.2561799090077028
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_72"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 1.2550198730362314
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_113"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.9979181799655177
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_91"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.862618433650252
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_63"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.8589999486203562
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_27"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.7413882758636899
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_104"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.6676488594786331
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_77"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.6293319917443966
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_2"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.6047549878715458
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_25"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.5885658903282955
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_31"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.5862454593524387
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_109"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.5691099544195226
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_80"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.5045066185309651
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_40"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.45884800694234096
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_23"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.4427011201554713
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_35"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.42560159056070146
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_85"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.4250502487906108
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_50"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.3545907809645785
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_96"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.31491846627163034
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_76"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.28838718023964505
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_26"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.28685240824708663
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_1"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.2721263234131289
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_90"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.2630055790802666
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_88"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.2581923764337234
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_69"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.2573797247688291
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_5"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.25556952600853183
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_59"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.24840491196306774
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_57"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.24486888257385067
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_45"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.24224392191671604
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_30"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.2131105374867051
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_12"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.20642766089321507
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_22"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.18741029893560143
+      "total_pour_area_mm2": 11.262697019906591
     },
     {
       "ports": [],
@@ -3916,403 +3502,34 @@
         "pcb_copper_pour_97"
       ],
       "pour_count": 1,
-      "total_pour_area_mm2": 0.16554047820514842
+      "total_pour_area_mm2": 11.168022210888617
     },
     {
       "ports": [],
       "port_count": 0,
       "pour_ids": [
-        "pcb_copper_pour_3"
+        "pcb_copper_pour_20"
       ],
       "pour_count": 1,
-      "total_pour_area_mm2": 0.13760831560444983
+      "total_pour_area_mm2": 10.189751767499716
     },
     {
       "ports": [],
       "port_count": 0,
       "pour_ids": [
-        "pcb_copper_pour_92"
+        "pcb_copper_pour_85"
       ],
       "pour_count": 1,
-      "total_pour_area_mm2": 0.11774762072228129
+      "total_pour_area_mm2": 10.115218731337812
     },
     {
       "ports": [],
       "port_count": 0,
       "pour_ids": [
-        "pcb_copper_pour_47"
+        "pcb_copper_pour_109"
       ],
       "pour_count": 1,
-      "total_pour_area_mm2": 0.08382790738449904
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_78"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.07477260009918164
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_24"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.07197532677858332
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_81"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.06346195050953209
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_55"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.04776817345526157
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_56"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.034679000608711215
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_33"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.033909492520006794
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_6"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.030421718461542725
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_49"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.015276867641876843
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_58"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.013886963171711736
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_44"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.013711031582486537
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_71"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.013127664635357103
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_103"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.012500617881559744
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_19"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.012272814730966818
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_21"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.012181294683154955
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_18"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.011263066700849278
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_60"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.010472655554595598
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_100"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.009204078568119459
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_62"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.008284417916013405
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_101"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0038756684545121103
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_112"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0038756684545121103
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_46"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0034598566302721325
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_42"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.003356658648352924
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_66"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0030101802463607425
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_83"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.002669238970723579
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_11"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0024225972307138927
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_39"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0020613314877856747
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_102"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0017772573479443946
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_105"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0009767074484903237
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_34"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0007758523206001948
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_61"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0007332846471814994
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_89"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0006444336287038319
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_51"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0006286546370008683
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_7"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0006105575330741191
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_13"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0005466713011656625
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_48"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.00024149512334331044
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_54"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.00022400550618598697
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_52"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.00019977838279105958
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_68"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.00019841283235753608
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_17"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.00017110595682028436
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_15"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.0001629209196314956
-    },
-    {
-      "ports": [],
-      "port_count": 0,
-      "pour_ids": [
-        "pcb_copper_pour_53"
-      ],
-      "pour_count": 1,
-      "total_pour_area_mm2": 0.00015906724376452014
+      "total_pour_area_mm2": 5.901049666110756
     },
     {
       "ports": [],
@@ -4321,7 +3538,484 @@
         "pcb_copper_pour_16"
       ],
       "pour_count": 1,
-      "total_pour_area_mm2": 0.0001471526371909468
+      "total_pour_area_mm2": 4.421507111796249
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_113"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 4.387867715171451
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_101"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 2.856338571598552
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_31"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 2.5816529531417465
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_96"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 2.3080734307454644
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_90"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 2.2766146682189445
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_32"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 2.0505864021756377
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_89"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 2.015872503357697
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_76"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 1.732154370189287
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_23"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 1.5928372987543353
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_7"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 1.326051678385861
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_77"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 1.2561799090077028
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_75"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 1.2550198730362314
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_116"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.9979181799655177
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_94"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.862618433650252
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_66"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.8589999486203562
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_30"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.7413882758636899
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_107"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.6676488594786331
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_80"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.6293319917443966
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_1"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.6047549878715458
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_28"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.5885658903282955
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_34"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.5862454593524387
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_112"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.5691099544195226
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_83"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.5045066185309651
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_43"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.45884800694234096
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_26"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.4427011201554713
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_38"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.42560159056070146
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_88"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.4250502487906108
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_53"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.3545907809645785
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_99"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.31491846627163034
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_79"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.28838718023964505
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_29"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.28685240824708663
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_8"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.2721263234131289
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_93"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.2630055790802666
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_91"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.2581923764337234
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_72"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.2573797247688291
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_62"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.24840491196306774
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_4"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.2458313671602817
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_60"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.24486888257385067
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_48"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.24224392191671604
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_33"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.2131105374867051
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_14"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.20642766089321507
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_9"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.19836492042591194
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_25"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.18741029893560143
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_100"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.16554047820514842
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_2"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.1379259689149151
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_95"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.11774762072228129
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_13"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.11515528065155878
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_50"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.08382790738449904
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_81"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.07477260009918164
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_27"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.07197532677858332
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_84"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.06346195050953209
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_58"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.04776817345526157
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_59"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.034679000608711215
     },
     {
       "ports": [],
@@ -4330,13 +4024,346 @@
         "pcb_copper_pour_36"
       ],
       "pour_count": 1,
+      "total_pour_area_mm2": 0.033909492520006794
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_5"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.030421718461542725
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_52"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.015276867641876843
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_61"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.013886963171711736
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_47"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.013711031582486537
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_74"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.013127664635357103
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_106"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.012500617881559744
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_22"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.012272814730966818
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_24"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.012181294683154955
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_21"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.011263066700849278
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_63"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.010472655554595598
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_103"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.009204078568119459
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_65"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.008284417916013405
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_104"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0038756684545121103
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_115"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0038756684545121103
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_49"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0034598566302721325
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_45"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.003356658648352924
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_69"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0030101802463607425
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_86"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.002669238970723579
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_12"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0024225972307138927
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_42"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0020613314877856747
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_105"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0017772573479443946
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_108"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0009767074484903237
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_37"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0007758523206001948
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_64"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0007332846471814994
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_92"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0006444336287038319
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_54"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0006286546370008683
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_6"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0006105575330741191
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_15"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0005466713011656625
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_51"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.00024149512334331044
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_57"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.00022400550618598697
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_55"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.00019977838279105958
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_71"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.00019841283235753608
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_19"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.00017110595682028436
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_17"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0001629209196314956
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_56"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.00015906724376452014
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_18"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0001471526371909468
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_39"
+      ],
+      "pour_count": 1,
       "total_pour_area_mm2": 2.169929157376797e-05
     },
     {
       "ports": [],
       "port_count": 0,
       "pour_ids": [
-        "pcb_copper_pour_41"
+        "pcb_copper_pour_44"
       ],
       "pour_count": 1,
       "total_pour_area_mm2": 2.058812815174508e-05
@@ -4345,7 +4372,7 @@
       "ports": [],
       "port_count": 0,
       "pour_ids": [
-        "pcb_copper_pour_67"
+        "pcb_copper_pour_70"
       ],
       "pour_count": 1,
       "total_pour_area_mm2": 2.0418444570250927e-07

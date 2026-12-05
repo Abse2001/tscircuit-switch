@@ -1,12 +1,13 @@
 {
   "status": "PASS",
   "baseline_sha256": "4b0beee7dec0543614c58596d03207d42ef6cf9fa13de485958b4f419b5c02f7",
-  "candidate_sha256": "7807b9d4101cf95278bfb1d18cddd64a1369d17b71711f732b505c83e50a4f49",
+  "candidate_sha256": "987774e0af4d30655024db065cf71d7ab5f957847c8574e50bd2619ce0b29b5b",
   "unchanged_pad_shapes_and_pin_nets": 1369,
-  "prior_traces_preserved": 214,
-  "prior_vias_preserved": 228,
-  "added_traces": 10,
-  "added_vias": 26,
+  "prior_traces_preserved": 210,
+  "prior_vias_preserved": 224,
+  "exclusive_audio_vias_allowed_to_change": 4,
+  "added_traces": 23,
+  "added_vias": 31,
   "ground_repair": {
     "name": "VG12",
     "x": 7.1,
@@ -14,6 +15,7 @@
     "drill_mm": 0.3,
     "pad_mm": 0.45
   },
+  "intentionally_reworked_audio_branches": 4,
   "hardware_accepted": false,
   "remaining": [
     "Canonical promotion in a newversion, never change immutable1.0.12",
