@@ -1,0 +1,618 @@
+{
+  "status": "UNQUALIFIED MECHANICAL SCREEN",
+  "units": "mm",
+  "inputs": {
+    "dist/usb-audio-supply-clock/circuit.json": "ce519b6fb57a7d844fc315e541d5659c3950225c8a68b8992f36a57876ab766e",
+    "evidence/display/ER-TFT070-6_Datasheet.pdf": "21ce7d782821a9a4c8ce7afb1136ed0cb56bf5e8ff7268b86b4a1a3bf797f9be",
+    "evidence/display/ER-TPC070-6_Drawing.pdf": "31e0d76aafe3202352b0a33d377157911d8f06fe5c76da9470c3b3528765c1cf",
+    "evidence/display/supplier-cad/ER-TFT070-6.x_t": "1d38242562e7e3856fbd7e5cff8ad913b2f72346bce821dcb4896e642ab4745e",
+    "mechanical/ER-TFT070-6-supplier.obj": "b17b03859d2e5fba035bffed45c096eb635d0d5cba03cf52faf36fe7cdbe93dc"
+  },
+  "supplier_basis": "Display datasheet page 8 Nov-30-2024 capacitive drawing; separate touch drawing has older 800x480 coordinate annotation and 71.5 tail vs 71.3 assembly, neither resolves exact ordered revision",
+  "board": {
+    "width": 236,
+    "height": 96,
+    "thickness": 1.6
+  },
+  "target_outer": {
+    "width": 242,
+    "height": 102
+  },
+  "panel": {
+    "nominal_width": 164.86,
+    "nominal_height": 99.96,
+    "width_tolerance": 0.3,
+    "height_tolerance": 0.3,
+    "capacitive_thickness": 5.1,
+    "thickness_tolerance": 0.2,
+    "maximum_height": 100.25999999999999,
+    "remaining_per_side_inside_102": 0.8700000000000031
+  },
+  "illustrative_enclosure_screen": [
+    {
+      "wall_each": 1,
+      "assembly_clearance_each": 0.25,
+      "minimum_outer_height": 102.75999999999999
+    },
+    {
+      "wall_each": 1.2,
+      "assembly_clearance_each": 0.25,
+      "minimum_outer_height": 103.16
+    },
+    {
+      "wall_each": 1.5,
+      "assembly_clearance_each": 0.25,
+      "minimum_outer_height": 103.75999999999999
+    }
+  ],
+  "regions": {
+    "LCD active": {
+      "left": 3.72,
+      "top": 4.75,
+      "w": 154.2144,
+      "h": 85.92,
+      "wt": 0,
+      "ht": 0,
+      "nominal_bounds": [
+        -78.71000000000001,
+        -40.690000000000005,
+        75.5044,
+        45.23
+      ],
+      "independent_dimension_envelope": [
+        -79.16000000000001,
+        -41.14000000000001,
+        75.9544,
+        45.68
+      ]
+    },
+    "Touch visible/active": {
+      "left": 3.51,
+      "top": 4.4,
+      "w": 154.88,
+      "h": 86.72,
+      "wt": 0.2,
+      "ht": 0.2,
+      "nominal_bounds": [
+        -78.92,
+        -41.14,
+        75.96,
+        45.58
+      ],
+      "independent_dimension_envelope": [
+        -79.37,
+        -41.790000000000006,
+        76.61,
+        46.03
+      ]
+    }
+  },
+  "old_opening": {
+    "bounds": [
+      -79.2028,
+      -41.23,
+      75.99719999999999,
+      45.77
+    ],
+    "margins_to_dimension_envelope_left_bottom_right_top": [
+      -0.16720000000000823,
+      -0.5600000000000094,
+      -0.6128000000000071,
+      -0.259999999999998
+    ],
+    "passes": false
+  },
+  "new_opening_study": {
+    "bounds": [
+      -79.72,
+      -42.14000000000001,
+      76.96,
+      46.38
+    ],
+    "width": 156.68,
+    "height": 88.52000000000001,
+    "centre": [
+      -1.3800000000000026,
+      2.1199999999999974
+    ],
+    "assumed_registration_each_axis": 0.25,
+    "assumed_aperture_edge_tolerance": 0.1,
+    "production_accepted": false
+  },
+  "mesh": {
+    "body_count": 34,
+    "vertex_count": 29042,
+    "min": [
+      -82.48000031,
+      -95.52999878,
+      -0.3
+    ],
+    "max": [
+      82.38000031,
+      49.92999954,
+      3.2
+    ],
+    "body_bounds": {
+      "body_00": {
+        "min": [
+          3.40861531,
+          -71.21410972,
+          2.08
+        ],
+        "max": [
+          5.12449666,
+          -69.43801719,
+          2.28575295
+        ]
+      },
+      "body_01": {
+        "min": [
+          0.54881306,
+          -71.21410972,
+          2.08
+        ],
+        "max": [
+          0.8799593,
+          -69.46813804,
+          2.28575295
+        ]
+      },
+      "body_02": {
+        "min": [
+          -6.67060832,
+          -73.9284957,
+          2.08
+        ],
+        "max": [
+          -5.7684782,
+          -72.99468833,
+          2.28575295
+        ]
+      },
+      "body_03": {
+        "min": [
+          -3.23612956,
+          -73.91265708,
+          2.08
+        ],
+        "max": [
+          -3.06202678,
+          -72.99468833,
+          2.28575295
+        ]
+      },
+      "body_04": {
+        "min": [
+          -3.28361491,
+          -72.85223227,
+          2.08
+        ],
+        "max": [
+          -3.01454143,
+          -72.63067466,
+          2.28575295
+        ]
+      },
+      "body_05": {
+        "min": [
+          -8.57246379,
+          -71.21410972,
+          2.08
+        ],
+        "max": [
+          -7.06730632,
+          -68.86605674,
+          2.28575295
+        ]
+      },
+      "body_06": {
+        "min": [
+          -10.62998943,
+          -72.14001304,
+          2.28575295
+        ],
+        "max": [
+          9.59028645,
+          -72.03713828,
+          2.49150591
+        ]
+      },
+      "body_07": {
+        "min": [
+          -1.55842571,
+          -71.21410972,
+          2.08
+        ],
+        "max": [
+          0.12736531,
+          -68.86605674,
+          2.28575295
+        ]
+      },
+      "body_08": {
+        "min": [
+          0.73649617,
+          -74.24502402,
+          2.08
+        ],
+        "max": [
+          1.70195027,
+          -72.99468833,
+          2.28575295
+        ]
+      },
+      "body_09": {
+        "min": [
+          -7.7361906,
+          -68.59823447,
+          2.08
+        ],
+        "max": [
+          -4.53572063,
+          -63.98837119,
+          2.28575295
+        ]
+      },
+      "body_10": {
+        "min": [
+          -0.4821928,
+          -73.9284957,
+          2.08
+        ],
+        "max": [
+          0.59404012,
+          -72.97884971,
+          2.28575295
+        ]
+      },
+      "body_11": {
+        "min": [
+          -2.93540935,
+          -73.9284957,
+          2.08
+        ],
+        "max": [
+          -2.31816081,
+          -72.97884971,
+          2.28575295
+        ]
+      },
+      "body_12": {
+        "min": [
+          2.68614217,
+          -71.21410972,
+          2.08
+        ],
+        "max": [
+          3.01728841,
+          -69.46813804,
+          2.28575295
+        ]
+      },
+      "body_13": {
+        "min": [
+          1.87605305,
+          -73.9284957,
+          2.08
+        ],
+        "max": [
+          2.14509602,
+          -73.69109946,
+          2.28575295
+        ]
+      },
+      "body_14": {
+        "min": [
+          2.33503743,
+          -73.9284957,
+          2.08
+        ],
+        "max": [
+          3.36381551,
+          -72.97884971,
+          2.28575295
+        ]
+      },
+      "body_15": {
+        "min": [
+          0.45851155,
+          -69.19720298,
+          2.08
+        ],
+        "max": [
+          0.97026082,
+          -68.77575522,
+          2.28575295
+        ]
+      },
+      "body_16": {
+        "min": [
+          -2.94316081,
+          -71.21410972,
+          2.08
+        ],
+        "max": [
+          -1.94975261,
+          -68.80584556,
+          2.28575295
+        ]
+      },
+      "body_17": {
+        "min": [
+          2.59584065,
+          -69.19720298,
+          2.08
+        ],
+        "max": [
+          3.10758992,
+          -68.77575522,
+          2.28575295
+        ]
+      },
+      "body_18": {
+        "min": [
+          1.12077351,
+          -71.24420005,
+          2.08
+        ],
+        "max": [
+          2.29478474,
+          -69.43801719,
+          2.28575295
+        ]
+      },
+      "body_19": {
+        "min": [
+          -3.25282268,
+          -68.58511191,
+          2.08
+        ],
+        "max": [
+          2.50120564,
+          -61.57208091,
+          2.28575295
+        ]
+      },
+      "body_20": {
+        "min": [
+          3.55372639,
+          -73.9284957,
+          2.08
+        ],
+        "max": [
+          4.59831258,
+          -72.97884971,
+          2.28575295
+        ]
+      },
+      "body_21": {
+        "min": [
+          -4.41822795,
+          -71.24420005,
+          2.08
+        ],
+        "max": [
+          -3.2441862,
+          -69.43801719,
+          2.28575295
+        ]
+      },
+      "body_22": {
+        "min": [
+          -7.95262126,
+          -73.9284957,
+          2.08
+        ],
+        "max": [
+          -6.89219646,
+          -72.64648276,
+          2.28575295
+        ]
+      },
+      "body_23": {
+        "min": [
+          -0.83039836,
+          -73.91265708,
+          2.08
+        ],
+        "max": [
+          -0.65629558,
+          -72.64648276,
+          2.28575295
+        ]
+      },
+      "body_24": {
+        "min": [
+          -2.11238078,
+          -74.24502402,
+          2.08
+        ],
+        "max": [
+          -1.0519865,
+          -72.97884971,
+          2.28575295
+        ]
+      },
+      "body_25": {
+        "min": [
+          4.81990071,
+          -73.91265708,
+          2.08
+        ],
+        "max": [
+          6.32347127,
+          -72.97884971,
+          2.28575295
+        ]
+      },
+      "body_26": {
+        "min": [
+          -6.76628093,
+          -71.24420005,
+          2.08
+        ],
+        "max": [
+          -4.71925334,
+          -69.43801719,
+          2.28575295
+        ]
+      },
+      "body_27": {
+        "min": [
+          -4.90217571,
+          -68.2307418,
+          2.08
+        ],
+        "max": [
+          -3.22898845,
+          -60.39535361,
+          2.28575295
+        ]
+      },
+      "body_28": {
+        "min": [
+          -5.62602214,
+          -74.24502402,
+          2.08
+        ],
+        "max": [
+          -4.66056804,
+          -72.99468833,
+          2.28575295
+        ]
+      },
+      "body_29": {
+        "min": [
+          -4.54978923,
+          -73.9284957,
+          2.08
+        ],
+        "max": [
+          -3.4735258,
+          -72.64648276,
+          2.28575295
+        ]
+      },
+      "body_30": {
+        "min": [
+          5.54594441,
+          -71.87637168,
+          2.08
+        ],
+        "max": [
+          7.53276082,
+          -69.43801719,
+          2.28575295
+        ]
+      },
+      "body_31": {
+        "min": [
+          -82.48000031,
+          -50.02999954,
+          -5e-08
+        ],
+        "max": [
+          82.38000031,
+          49.92999954,
+          3.2
+        ]
+      },
+      "body_32": {
+        "min": [
+          -82.48000031,
+          -50.02999954,
+          -0.3
+        ],
+        "max": [
+          82.38000031,
+          49.92999954,
+          -5e-08
+        ]
+      },
+      "body_33": {
+        "min": [
+          -80.93000031,
+          -95.52999878,
+          0.0
+        ],
+        "max": [
+          80.93000031,
+          48.47999954,
+          3.0999999
+        ]
+      }
+    },
+    "bare_rigid_bounds": {
+      "min": [
+        -82.48000031,
+        -50.02999954,
+        -5e-08
+      ],
+      "max": [
+        82.38000031,
+        49.92999954,
+        3.2
+      ]
+    },
+    "touch_overlay_confirmed": false,
+    "flat_tail": true,
+    "fit_accepted": false
+  },
+  "ribbon_screens": [
+    {
+      "connector": "J120",
+      "actual_pcb_centre": [
+        7.05,
+        -30.6
+      ],
+      "layer": "bottom",
+      "rotation": 0,
+      "provisional_tail_root_xy": [
+        -1.45,
+        -49.98
+      ],
+      "planar_distance_to_component_origin_mm": 21.16209819464979,
+      "minimum_documented_tail_extension_mm": 45,
+      "conservatively_reserved_max_contact_length_mm": 3.8,
+      "extension_less_contact_less_planar_mm": 20.037901805350213,
+      "accepted": false,
+      "limitations": [
+        "Component origin is not the cable insertion plane",
+        "J121 lateral root inherited from drawing interpretation; exact root and datum not independently established",
+        "Tail extension is a drawing projection, not a guaranteed usable flex arclength",
+        "No height, bend radius, insertion, stiffener, pin order, contact face, slack or collision proof"
+      ]
+    },
+    {
+      "connector": "J121",
+      "actual_pcb_centre": [
+        71.57,
+        -4
+      ],
+      "layer": "top",
+      "rotation": 0,
+      "provisional_tail_root_xy": [
+        71.57,
+        -49.98
+      ],
+      "planar_distance_to_component_origin_mm": 45.98,
+      "minimum_documented_tail_extension_mm": 70.8,
+      "conservatively_reserved_max_contact_length_mm": 5.3,
+      "extension_less_contact_less_planar_mm": 19.520000000000003,
+      "accepted": false,
+      "limitations": [
+        "Component origin is not the cable insertion plane",
+        "J121 lateral root inherited from drawing interpretation; exact root and datum not independently established",
+        "Tail extension is a drawing projection, not a guaranteed usable flex arclength",
+        "No height, bend radius, insertion, stiffener, pin order, contact face, slack or collision proof"
+      ]
+    }
+  ],
+  "carrier_modified": false,
+  "remaining": [
+    "3D touch assembly and enclosure support/tolerance/structure",
+    "Connector insertion planes/contact orientation and actual folded flex proof",
+    "STEP surface-area roundtrip still unaccepted",
+    "Battery, controls, modules, cooling and flex collision assembly"
+  ]
+}

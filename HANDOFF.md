@@ -1,3 +1,13 @@
+# Local display geometry audit — goal ACTIVE, pending next routing milestone push
+
+Accepted carrier remains **ffbbdf3**, **482 tracks / 484 vias / 412 findings**, native SHA256 `ce519b6fb57a7d844fc315e541d5659c3950225c8a68b8992f36a57876ab766e`. No carrier changes. Re-read supplier capacitive drawing and all 34 actual mesh bodies. Mesh is the real **3.5 mm bare-panel/flat-tail** geometry; it does not establish the **5.1 ±0.2 mm capacitive assembly**, touch flex or folded fit. Exact J30/U62 models still missing; carrier's 295 loaded models unchanged.
+
+Maximum panel height100.26 leaves only0.87mm eachside within102mm outer. Illustrative1mmwall+.25mmclearanceeachside needs102.76mm outer; no enclosure size changed/approved and no claim102mmimpossible. Old155.2×87opening fails conservative drawing dimension intervals. New explicit-margin study156.68×88.52 at(−1.38,+2.12) uses assumed±.25registration/±.10openingedge; productionunaccepted. Actual J120is(7.05,−30.6)bottom; historicalfitreview'slocationobsolete. RGB/touchplanardistances21.162/45.98mmto**component origins**, notmatingplanes/foldedreach. Bothribbonsremainunaccepted; bendzones/stiffeners/contactface/pin1/heights/collisionsopen.
+
+See [evidence/mechanical/display-envelope/REVIEW.md](evidence/mechanical/display-envelope/REVIEW.md), `scripts/audit_display_envelope.py`, hashpinned JSON and inspected plot in `dist/display-envelope-audit`. Reproduction byte-matches JSON, meshboundsmatchmetadata within.0001mm, nativehashunchanged. Held locally with power review for next substantial routing push. No user input currently needed; continue dual-module/power/routing/mechanics. No order/payment/merge/site/registry publication.
+
+---
+
 # Local power review and retune — goal ACTIVE, pending next routing milestone push
 
 Accepted carrier remains **ffbbdf3**, source `studies/usb-audio-supply-clock.tsx`, native SHA256`ce519b6fb57a7d844fc315e541d5659c3950225c8a68b8992f36a57876ab766e`, **482tracks/484vias/412findings**. No carrier copper, BOM, enables, CAD or source-build/registry change in this power review. All previous223checkpoint files were hash-checked unchanged before this handoff update. Keep working; not order-ready. This local development work is intentionally held for the next substantial routing checkpoint rather than another small remote push.
