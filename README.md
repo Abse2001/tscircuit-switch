@@ -131,3 +131,7 @@ Five PCM2912A supply/bypass nets now have saved routes. Each local bypass connec
 The full-board checks pass their stated scopes: selected connectivity, independent clearance/placement, all 343 ground pads, preserved geometry/nets/values, display connectors, SD/PCIe assignments and the bounded audio edit. The build still has 855 unconnected-port findings and a preflight routing error. This is **not an order-ready board**; power, display, high-speed, RF, firmware, mechanics and manufacturing qualification remain open.
 
 For current copper-preservation checks, pass `--audio-rework` to the PD, controller and PCIe checkers in addition to their existing flags. Run `python3 scripts/verify_audio_candidate.py dist/index --dac-rework`. Historical defaults remain strict. The exception payload is hash-pinned in `scripts/audio_rework_allowances.py`.
+
+### Schematic preview limitation
+
+The registry may show the isolated AON regulator study in its schematic preview. That study is not the complete carrier schematic. The PCB preview and versioned PCB snapshot show the carrier; a complete current schematic remains unfinished.

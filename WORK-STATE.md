@@ -4,9 +4,9 @@ Goal ACTIVE: finish the four-layer tscircuit switch carrier for official CM4 and
 
 ## Active checkout and publication
 
-Active engineering checkout: `/workspace/scratch/5964a7c816b6/tscircuit-switch-audio-next`, detached worktree initially at81308d825d6a14c9c25dfc61101ee4030a89cf62. Its node_modules symlinks to the original checkout. The original `/workspace/scratch/5964a7c816b6/tscircuit-switch` remains frozen1.0.13 while publisher session86254 runs; log `/tmp/switch-publish-113.log`. Do not modify original1.0.13 manifest/sources while publishing. GitHub currently has1.0.13 plus all audio studies. Version1.0.12 is the last verified registry release until the1.0.13 receipt confirms success.
+Active engineering checkout: `/workspace/scratch/5964a7c816b6/tscircuit-switch-audio-next`, synced to public GitHub main ae1da2d28c64d53da98aac4c547ae853d32338c0. The original checkout remains frozen at1.0.13. Its publisher completed successfully:697 remote files downloaded and SHA-verified, local build f5bec7cf-5ba9-426c-990a-b34c3badde82, no cloud build. Receipt copied here at publication-receipts/1.0.13.json. GitHub has1.0.14 source/build/snapshot; registry1.0.14 upload is next. Never overwrite verified versions with different bytes.
 
-Before publishing1.0.14, wait for the1.0.13 publisher to finish to avoid latest-release races. Copy its receipt into this checkout and update PUBLICATION.json from the confirmed result. Never overwrite a verified version with different bytes. Root publisher session credentials stay outside both repositories; never print/commit them. GitCLI can fetch, connected GitHub blob/tree/commit/update_ref tools can push with expected_sha. Preserve both checkouts and never hard-reset.
+Registry automatically selected isolated AON schematic as release schematic preview. This is NOT a complete carrier schematic. PCB preview is correct dist/index/pcb.svg. Public fake API exposes no preview-update field; do not guess metadata mutations. Publish the explicit limitation until a complete carrier schematic is available. Root publisher credentials remain outside both repositories; never print/commit. GitCLI can fetch; connected GitHub tools can push with expected_sha. Preserve both checkouts; never hard-reset.
 
 ## Checked 1.0.14 board
 
