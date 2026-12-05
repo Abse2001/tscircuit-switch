@@ -1,0 +1,374 @@
+
+> tscircuit-switch@1.0.17 check
+> tsc --noEmit
+
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+{"tracks":392,"vias":411,"errors":536}
+{"routing":{"pcb_port_not_connected_error":535,"pcb_trace_style_warning":10,"pcb_copper_pour_isolated_warning":165},"placement":{"pcb_component_missing_courtyard_warning":1}}
+{
+  "selected_nets": 167,
+  "selected_pcb_ports": 890,
+  "selected_unconnected_ports": [],
+  "pcb_traces": 392,
+  "vias": 411,
+  "remaining_port_connectivity_findings": 535,
+  "complete_board_accepted": false,
+  "phase_candidate_passes": true
+}
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of ground pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "ground_traces": 12,
+  "ground_vias": 29,
+  "contacts": 608,
+  "ground_ports": 344,
+  "ground_port_components": 1,
+  "main_component_ports": 344,
+  "disconnected_ground_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of CTRL_3V3 pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 71,
+  "rail_vias": 58,
+  "contacts": 380,
+  "rail_ports": 72,
+  "rail_port_components": 1,
+  "main_component_ports": 72,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of CTRL_SYS_5V pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 6,
+  "rail_vias": 6,
+  "contacts": 78,
+  "rail_ports": 7,
+  "rail_port_components": 1,
+  "main_component_ports": 7,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of HAPTIC_3V3 pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 17,
+  "rail_vias": 12,
+  "contacts": 171,
+  "rail_ports": 18,
+  "rail_port_components": 1,
+  "main_component_ports": 18,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of MODULE_5V pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 5,
+  "rail_vias": 0,
+  "contacts": 23,
+  "rail_ports": 6,
+  "rail_port_components": 1,
+  "main_component_ports": 6,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of NVME_3V3 pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 8,
+  "rail_vias": 0,
+  "contacts": 41,
+  "rail_ports": 9,
+  "rail_port_components": 1,
+  "main_component_ports": 9,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of HP_3V3 pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 3,
+  "rail_vias": 2,
+  "contacts": 25,
+  "rail_ports": 4,
+  "rail_port_components": 1,
+  "main_component_ports": 4,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of USB_PORT1_VBUS pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 1,
+  "rail_vias": 2,
+  "contacts": 15,
+  "rail_ports": 2,
+  "rail_port_components": 1,
+  "main_component_ports": 2,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of USB_PORT2_VBUS pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 1,
+  "rail_vias": 2,
+  "contacts": 19,
+  "rail_ports": 2,
+  "rail_port_components": 1,
+  "main_component_ports": 2,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of HUB_BUCK_SW pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 1,
+  "rail_vias": 0,
+  "contacts": 2,
+  "rail_ports": 2,
+  "rail_port_components": 1,
+  "main_component_ports": 2,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of HUB_1V8_CORE pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 1,
+  "rail_vias": 2,
+  "contacts": 14,
+  "rail_ports": 2,
+  "rail_port_components": 1,
+  "main_component_ports": 2,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of HUB_1V8_PLL pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 1,
+  "rail_vias": 0,
+  "contacts": 6,
+  "rail_ports": 2,
+  "rail_port_components": 1,
+  "main_component_ports": 2,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of HUB_XTAL1 pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 3,
+  "rail_vias": 0,
+  "contacts": 11,
+  "rail_ports": 4,
+  "rail_port_components": 1,
+  "main_component_ports": 4,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of HUB_XTAL2 pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 3,
+  "rail_vias": 0,
+  "contacts": 12,
+  "rail_ports": 4,
+  "rail_port_components": 1,
+  "main_component_ports": 4,
+  "disconnected_rail_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{'input_sha256': 'cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b', 'source': 'https://jlcpcb.com/capabilities/pcb-capabilities', 'checked_date': '2026-12-05', 'requirement_mm': 0.2, 'measurement': 'Via drill edge to different-net inner-layer wire copper; excludes same-net conductors; copper pours and PTHs require separate review', 'minimum_nearby_clearance_mm': 0.2000000000000001, 'below_requirement_pairs': 0, 'fabrication_accepted': False, 'existing_native_rules_changed': False}
+{"input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b", "scope": "All inner1/inner2 pours against all different-net via drills; PTH review excluded", "requirement_mm": 0.2, "minimum_mm": 0.27295350883567115, "below_requirement": [], "checked_nearby_pairs": 794, "fabrication_accepted": false}
+{"status":"PASS","input_sha256":"cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b","actual_placed_meshes_loaded":293,"failed_mesh_loads":0,"missing_exact_models":["J30","U62"],"moved_meshes":[{"name":"Y10","vertices":1942,"triangles":3864,"all_vertices_match_expected_rigid_transform":true,"maximum_allowed_vertex_error_mm":0.00002},{"name":"C110","vertices":845,"triangles":1686,"all_vertices_match_expected_rigid_transform":true,"maximum_allowed_vertex_error_mm":0.00002},{"name":"C111","vertices":845,"triangles":1686,"all_vertices_match_expected_rigid_transform":true,"maximum_allowed_vertex_error_mm":0.00002}],"other_existing_cad_records_unchanged":true,"new_actual_R125_supplier_mesh_loaded":true,"bottom_component_cavity_fit_accepted":false,"power_operation_accepted":false,"folded_display_cable_fit_accepted":false,"hardware_accepted":false}
+{
+  "status": "CONDITIONAL_SCREEN_NOT_HARDWARE_ACCEPTANCE",
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "clock_hz": 24000000,
+  "crystal": "ABM8-24.000MHZ-B2-T C596897",
+  "required_parallel_load_pf": 18,
+  "load_caps_nominal_pf_each": 33,
+  "assumed_cap_tolerance_fraction": 0.05,
+  "required_symmetric_CS_pf_each_at_nominal_caps": 3,
+  "per_arm_CS_hypothesis_pf": [
+    1,
+    5
+  ],
+  "hypothesis_effective_load_min_pf": 16.174999999999997,
+  "hypothesis_effective_load_max_pf": 19.825,
+  "all_six_signal_centerlines_over_retained_inner1_ground": true,
+  "plane_projection_is_not_HF_return_or_field_acceptance": true,
+  "parasitics_extracted": false,
+  "crystal_shunt_C0_is_not_per_arm_CS": true,
+  "initial_tolerance_ppm": 20,
+  "temperature_stability_ppm": 50,
+  "first_year_aging_ppm_at_25C": 2,
+  "conditional_sum_ppm": 72,
+  "hub_limit_ppm": 350,
+  "conditional_remaining_ppm_before_load_drive_and_other_errors": 278,
+  "crystal_temperature_option_C": [
+    -20,
+    70
+  ],
+  "industrial_temperature_accepted": false,
+  "required_bias_resistor_ohm": 1000000,
+  "capacitor_MPNs": {
+    "legacy_source": "500R07N330JV4T",
+    "current_catalog_and_converted_export": "TFCF500G330J1GV001T",
+    "supplier_code": "C431659",
+    "supplier_raw_title": "500R07N330JV4T",
+    "supplier_explicit_legacy_alias_verified": true,
+    "exact_manufacturer_PCN_retrieved": false
+  },
+  "source_cap_values_and_MPN_preserved": true,
+  "required_before_hardware_acceptance": [
+    "Normalize release BOM to documented C431659 supplier legacy/current alias; confirm exact manufacturer part specification",
+    "Extract board and hub-pin parasitic load; select capacitors using measured/extracted load",
+    "Verify negative resistance, startup across supply/temp and crystal drive within manufacturer limits",
+    "Measure total frequency error and USB operation on powered prototype"
+  ],
+  "hardware_accepted": false
+}
+{
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "scope": "Independent diagnostic of ground pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "ground_traces": 12,
+  "ground_vias": 29,
+  "contacts": 608,
+  "ground_ports": 344,
+  "ground_port_components": 1,
+  "main_component_ports": 344,
+  "disconnected_ground_ports": 0,
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
+OUTSIDE MAIN: []
+{
+  "status": "PASS_BOUNDED_CLOCK_GEOMETRY_ONLY",
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "baseline_sha256": "de0807187e09f8d8bc66b487c02526366aa0280f6a8bb9225284d52e700078b3",
+  "added_tracks": 10,
+  "added_fullstack_vias": 4,
+  "moved_parts_only": [
+    "Y10",
+    "C110",
+    "C111"
+  ],
+  "new_part": "R125 C26083 1Mohm across HUB_XTAL1/HUB_XTAL2",
+  "original_pinout_BOM_other_pads_components_and_prior_copper_exact": true,
+  "all_selected_ports_connected": 890,
+  "all_GND_ports_connected": 344,
+  "tracks": 392,
+  "vias": 411,
+  "remaining_port_findings": 535,
+  "actual_meshes_loaded": 293,
+  "three_moved_actual_meshes_vertex_transforms_checked": true,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "clock_load_startup_drive_frequency_accepted": false,
+  "capacitor_supplier_explicit_alias_documented": true,
+  "exact_capacitor_manufacturer_PCN_retrieved": false,
+  "SYS5V_source_integrated": false,
+  "folded_panel_and_bottom_cavity_fit_accepted": false,
+  "hardware_accepted": false
+}
+{"status": "PASS", "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b", "connectors": 2, "conductive_pads": 64, "checked": "Exact supplier pin table, explicit NC pins, MPN, JLC part, layer-aware mirrored pads and dimensions", "limits": ["Does not qualify FPC mating orientation or cable reach", "Does not qualify video bridge, bias rails, backlight or Linux touch operation", "Supplier Parasolid is now locally tessellated; fold and insertion fit remain unqualified"], "hardware_accepted": false}

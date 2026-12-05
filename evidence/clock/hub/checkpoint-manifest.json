@@ -1,0 +1,261 @@
+{
+  "status": "HASHED_CHECKED_BOUNDED_HUB_CLOCK_ENGINEERING_CHECKPOINT",
+  "parent_commit": "ed696685961f706a53c893119fcec04995eeac4e",
+  "verification_script": "scripts/verify_hub_clock.sh",
+  "complete_script_passed": true,
+  "native_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "tracks": 392,
+  "vias": 411,
+  "unresolved_findings": 535,
+  "new_tracks": 10,
+  "new_fullstack_vias": 4,
+  "selected_nets": 167,
+  "selected_ports": 890,
+  "all_previous_tracks_and_vias_exact": true,
+  "moved_parts_only": [
+    "Y10",
+    "C110",
+    "C111"
+  ],
+  "new_part": "R125 C26083 1Mohm bias",
+  "actual_meshes_loaded": 293,
+  "missing_exact_models": [
+    "J30",
+    "U62"
+  ],
+  "all_six_clock_signal_centerlines_over_inner1_ground": true,
+  "hardware_accepted": false,
+  "order_ready": false,
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 39584,
+      "sha256": "390b3772fff2124bfcc77dbe2de59a4cbde2ee14f581b95c77c65503a4b70587"
+    },
+    {
+      "path": "dist/hub-clock/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "06becd3d76a9944d30ed69bc0ec7c5e35bc8cb97da8d61648e5631d96908cfbb"
+    },
+    {
+      "path": "dist/hub-clock/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "b7d3670a14765773088c1c59133ba80e153d7c4aaf4104fcffb7d07a3fccec1f"
+    },
+    {
+      "path": "dist/hub-clock/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "dcca0abb4b18729fde7ab0e56a6b628b51656c7d7a24ef63236e4f051863ea6e"
+    },
+    {
+      "path": "dist/hub-clock/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "e90079f92073f3fd4b37e7efe6a4b5ba8962f6cdfb618fd58099205429de0d13"
+    },
+    {
+      "path": "dist/hub-clock/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "4bada2ca3da97c3d567e7908d9c68fb43f5e459567709e2db8e1139fe2293da2"
+    },
+    {
+      "path": "dist/hub-clock/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "30932d567d6b61c0cd8cb11354819e8708b114906cd8a24d51b9af98dd9ae282"
+    },
+    {
+      "path": "dist/hub-clock/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "f1370563bcc36f59e011e8c5ddee8a9a56f5ffa341a93414ad5a6f6e1118a4aa"
+    },
+    {
+      "path": "dist/hub-clock/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "1d12c34e5275a8bf637371f3dfb8b1926f1a3e3880905eaf868df3cf722c8090"
+    },
+    {
+      "path": "dist/hub-clock/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "a58f8eb2370d760c4e207e6e5c719a0c4577a90612d90c882821bb3a1ac3da5d"
+    },
+    {
+      "path": "dist/hub-clock/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "38b571eabf71f898292c34dd9fd1f5532c1eab0002e84a6f2f03d2c7f29e030e"
+    },
+    {
+      "path": "dist/hub-clock/acceptance.json",
+      "bytes": 307,
+      "sha256": "41d81026055eca2cdb1cbd0c38eff99dfe07bde936cb0c53726eda0ae84880f6"
+    },
+    {
+      "path": "dist/hub-clock/bounded-verification.json",
+      "bytes": 1051,
+      "sha256": "8a22f69776c0c17cf925308d3567b6a1b9c3761a48325cf5f81dced3d29b28ca"
+    },
+    {
+      "path": "dist/hub-clock/cad-verification.json",
+      "bytes": 1082,
+      "sha256": "faaccaa8800e772e486447a2355aacc86a63c2af4c7c11849b36a02af00cc2a1"
+    },
+    {
+      "path": "dist/hub-clock/circuit.json",
+      "bytes": 12220908,
+      "sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b"
+    },
+    {
+      "path": "dist/hub-clock/clock-electrical-screen.json",
+      "bytes": 4911,
+      "sha256": "39ac0fe72eb23fcac362c2ca7fe7c254ea31a20f20867ef5956d8e21ea84a615"
+    },
+    {
+      "path": "dist/hub-clock/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "1d9ce5f5517be35d3f2953e3961d3f283905e14951f97ba25d9866fc3aad2531"
+    },
+    {
+      "path": "dist/hub-clock/ctrl-3v3-islands.json",
+      "bytes": 19747,
+      "sha256": "8add48256e2f177dca477c73c89623151926b72b49d7f1de882745b83e270656"
+    },
+    {
+      "path": "dist/hub-clock/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "cae6f64fb5d34bcd1db2551d63cdacaa13ae7ef87fe4fa3fb6f8a75cb8dbae0d"
+    },
+    {
+      "path": "dist/hub-clock/ground-islands.json",
+      "bytes": 101525,
+      "sha256": "31d2635cff1559a731a00c0fdbfa5b537269b949ded454a3d7623ef08470ae25"
+    },
+    {
+      "path": "dist/hub-clock/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "776b7a265ebc9a694139b46b99f3427a15cae67988c8403c99e7a8a5069be47b"
+    },
+    {
+      "path": "dist/hub-clock/hub-clock-layers.png",
+      "bytes": 160646,
+      "sha256": "3cf446f2e0fd8dd25fcacaaa792cb686afb200a569c27d3329df8a8f54aa6255"
+    },
+    {
+      "path": "dist/hub-clock/independent-checks.json",
+      "bytes": 341203,
+      "sha256": "b582c7974ca9175972b462af6ca74e58fa0e6f14f70b8ec49a3f7f10bc188b80"
+    },
+    {
+      "path": "dist/hub-clock/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "7468f8b6c34d3ab915182ad2d9278ddfb22fc8672d85431bb79fa18934eccc7e"
+    },
+    {
+      "path": "dist/hub-clock/pcb.svg",
+      "bytes": 6028959,
+      "sha256": "9b6ee0136fd6abb4f203699d1fa18eac97b2e7e53f1ba7daa78e2ccdcfbe285f"
+    },
+    {
+      "path": "dist/hub-clock/power-plane-drill-clearance.json",
+      "bytes": 338,
+      "sha256": "9ad093fadc67d3f7f950f91add62977fe9086ad598f2919554d060d7ed0a1ae5"
+    },
+    {
+      "path": "evidence/HUB-CLOCK.md",
+      "bytes": 6902,
+      "sha256": "9a1c2595d0e4f3749ed70d0df5418e3801f775f2a4cb3918dc1362a83aaec16c"
+    },
+    {
+      "path": "evidence/clock/hub/cad-provider-review.json",
+      "bytes": 954,
+      "sha256": "67876dd23a88e6b4687aec2d66703d3bb9770ed51905e0349822b390518df2b6"
+    },
+    {
+      "path": "evidence/clock/hub/capacitor-query.json",
+      "bytes": 669,
+      "sha256": "92e1d46837e1e867bd6a9973d2a24f937181286eb9dbab8a603c8ef690fd3145"
+    },
+    {
+      "path": "evidence/clock/hub/paths.json",
+      "bytes": 10702,
+      "sha256": "80e772bb0d7baf4829aba635a35ae836b8d78f25d7058eec52f7a6a2f0581ce8"
+    },
+    {
+      "path": "evidence/clock/hub/placement-refinement.json",
+      "bytes": 1657,
+      "sha256": "6b30f4aedcc44e1a4bdccd3c963daefa9948afd99aeac47f612eb3490b7cfceb"
+    },
+    {
+      "path": "evidence/clock/hub/primary-documents.json",
+      "bytes": 1329,
+      "sha256": "40a488a79bc80be949e8e0e92bef1eeb02af0f15d3180139f2856ff74c785d7b"
+    },
+    {
+      "path": "evidence/clock/hub/resistor-import.json",
+      "bytes": 235,
+      "sha256": "53e071c81e01b20eb17d749055b21537cd177e034465bd717e6623bcf026f5ba"
+    },
+    {
+      "path": "evidence/clock/hub/routing-plan.json",
+      "bytes": 26698,
+      "sha256": "09fa0bfde65cfa84ba92a72112c5191bc72037e55d0273dd816d1edfa6e3eaba"
+    },
+    {
+      "path": "evidence/clock/hub/verification.txt",
+      "bytes": 15742,
+      "sha256": "3a60e4ae650fadbbd799c8f5605db6dd1d0fa3c210d8de5b0075a33fbd36724c"
+    },
+    {
+      "path": "imports/HubClock1M.tsx",
+      "bytes": 2041,
+      "sha256": "c4db93d9928f31127e1ba79c3df72273ed69b1f3f1b54c157ae8bbd0689cb12a"
+    },
+    {
+      "path": "scripts/analyze_hub_clock.py",
+      "bytes": 3550,
+      "sha256": "46b20320acad14dea570595c98d6810e42aadb3ee6c8edc6ccd7d3710c3e25b3"
+    },
+    {
+      "path": "scripts/build_hub_clock.tsx",
+      "bytes": 931,
+      "sha256": "6d5c23bb2781b56002b1df5177734d6ef3ec0312a627e8acf6d785f850c5323a"
+    },
+    {
+      "path": "scripts/import_hub_clock_resistor.mjs",
+      "bytes": 1199,
+      "sha256": "414a37aacfaec82bb84c3ed1d0ffddb8bafcb0fbf6a3da3926e0aa6feb4f4426"
+    },
+    {
+      "path": "scripts/local_copper_router.py",
+      "bytes": 5472,
+      "sha256": "f8b7869ca3ea2810d577627994ffe81756e5c054d7abbd8455ec65d5f5b0e713"
+    },
+    {
+      "path": "scripts/plan_hub_clock.py",
+      "bytes": 4692,
+      "sha256": "d9c13907d4232d590a650393547c46b2f935f7ec3b691a88109f474bddced9b7"
+    },
+    {
+      "path": "scripts/plot_hub_clock.py",
+      "bytes": 4296,
+      "sha256": "03db1881e9055327ba192768768dfa30bdc0d3bb263c532a6bb8db02b91c8627"
+    },
+    {
+      "path": "scripts/verify_hub_clock.py",
+      "bytes": 6685,
+      "sha256": "0eddb2e6101bcc36a53d13d4a109d9e2335cc699017e2412f2b1ff309e2498f5"
+    },
+    {
+      "path": "scripts/verify_hub_clock.sh",
+      "bytes": 1328,
+      "sha256": "54e6ad7ed621aa37798b5634df3d59ff8ee27713f5c890ed26b49e11ee35a1ae"
+    },
+    {
+      "path": "scripts/verify_hub_clock_cad.mjs",
+      "bytes": 4215,
+      "sha256": "02e7dc3a1e33819a730de7516aa69fbbbc4114a3a467bfbf9a25b48a1d73db86"
+    },
+    {
+      "path": "studies/hub-clock.tsx",
+      "bytes": 1628,
+      "sha256": "bd72152cde402986d7bea70ca7576154228aac106d58e11ca20183ab1e9b2932"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS_BOUNDED_CLOCK_GEOMETRY_ONLY",
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "baseline_sha256": "de0807187e09f8d8bc66b487c02526366aa0280f6a8bb9225284d52e700078b3",
+  "added_tracks": 10,
+  "added_fullstack_vias": 4,
+  "moved_parts_only": [
+    "Y10",
+    "C110",
+    "C111"
+  ],
+  "new_part": "R125 C26083 1Mohm across HUB_XTAL1/HUB_XTAL2",
+  "original_pinout_BOM_other_pads_components_and_prior_copper_exact": true,
+  "all_selected_ports_connected": 890,
+  "all_GND_ports_connected": 344,
+  "tracks": 392,
+  "vias": 411,
+  "remaining_port_findings": 535,
+  "actual_meshes_loaded": 293,
+  "three_moved_actual_meshes_vertex_transforms_checked": true,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "clock_load_startup_drive_frequency_accepted": false,
+  "capacitor_supplier_explicit_alias_documented": true,
+  "exact_capacitor_manufacturer_PCN_retrieved": false,
+  "SYS5V_source_integrated": false,
+  "folded_panel_and_bottom_cavity_fit_accepted": false,
+  "hardware_accepted": false
+}

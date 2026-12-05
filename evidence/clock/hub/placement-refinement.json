@@ -1,0 +1,79 @@
+{
+  "status": "SAMPLED_COURTYARD_PAD_AND_DIRECT_SIGNAL_PLANE_PROJECTION_PENDING_NATIVE",
+  "rejected_first_xy": [
+    -5.2,
+    27.3
+  ],
+  "rejected_signal_uncovered_centerline_mm": 0.9648813147147463,
+  "rejected_second_xy": [
+    -4.6,
+    26.3
+  ],
+  "second_native_rejections": [
+    "Y10/C110 courtyard overlap",
+    "top GND pour accidental contact with CFG_SEL0"
+  ],
+  "candidates": [
+    [
+      1.3250377353117149,
+      -3.6500000000000004,
+      26.1
+    ],
+    [
+      1.3256036360843306,
+      -3.7,
+      26.1
+    ],
+    [
+      1.3263577948653216,
+      -3.6,
+      26.1
+    ],
+    [
+      1.328053086288345,
+      -3.75,
+      26.1
+    ],
+    [
+      1.3295581972971315,
+      -3.5500000000000003,
+      26.1
+    ],
+    [
+      1.3323756977669619,
+      -3.8000000000000003,
+      26.1
+    ],
+    [
+      1.3346254156129345,
+      -3.5,
+      26.1
+    ],
+    [
+      1.3385533235549483,
+      -3.85,
+      26.1
+    ],
+    [
+      1.3415382961361924,
+      -3.45,
+      26.1
+    ],
+    [
+      1.346560433103542,
+      -3.9000000000000004,
+      26.1
+    ]
+  ],
+  "selected_xy": [
+    -3.65,
+    26.1
+  ],
+  "minimum_courtyard_gap_mm": 0.05,
+  "native_and_actual_copper_check_required": true,
+  "hardware_accepted": false,
+  "search_input_native_sha256": "0866799a5b52b8785d6a187d64e0e50c2e96bfb1248c1b84bd0d0b92fb1d994c",
+  "search_scope": "0.05 mm grid x -7..0.95 y25.5..31.95; fixed Y10/C111/R125 and other component courtyards/pads; direct signal centerline projection over actual inner1 GND; routing/native validation required",
+  "native_placement_stage_passed": true,
+  "final_path_and_native_acceptance_in_separate_reports": true
+}

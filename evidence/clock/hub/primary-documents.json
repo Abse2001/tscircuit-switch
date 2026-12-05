@@ -1,0 +1,32 @@
+{
+  "checked_date": "2026-12-05",
+  "documents": [
+    {
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB2517-Hardware-Design-Checklist-00004211.pdf",
+      "sha256": "e98feb9a89cddd63a55af7c8d0f8f50405c627c47d12ed276c05b1cda524538f",
+      "bytes": 1564496,
+      "status": "READ_PRIMARY_DOCUMENT"
+    },
+    {
+      "url": "https://abracon.com/Resonators/abm8.pdf",
+      "status": "PRIMARY_WEB_TEXT_READ_LOCAL_DOWNLOAD_FAILED",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/USB2517-USB2517i-Data-Sheet-00001598C.pdf",
+      "status": "PRIMARY_WEB_TEXT_READ",
+      "scope": "XTAL pin61/pin60; parallel crystal/load formula; 24 MHz frequency tolerance; main pin62 PLL mapping overrides checklist typo"
+    },
+    {
+      "url": "https://www.lcsc.com/product-detail/C431659.html",
+      "status": "CURRENT_PUBLIC_CATALOG_READ",
+      "scope": "Catalog manufacturer identity disagrees with inherited MPN; equivalence unresolved"
+    },
+    {
+      "url": "https://jlcpcb.com/partdetail/AbraconLLC-ABM8_24_000MHZ_B2T/C596897",
+      "status": "CURRENT_PUBLIC_CATALOG_READ",
+      "scope": "Exact selected crystal and B2 option; no stock/price commitment"
+    }
+  ],
+  "hardware_accepted": false
+}

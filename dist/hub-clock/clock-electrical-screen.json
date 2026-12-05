@@ -1,0 +1,200 @@
+{
+  "status": "CONDITIONAL_SCREEN_NOT_HARDWARE_ACCEPTANCE",
+  "input_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "clock_hz": 24000000,
+  "crystal": "ABM8-24.000MHZ-B2-T C596897",
+  "required_parallel_load_pf": 18,
+  "load_caps_nominal_pf_each": 33,
+  "assumed_cap_tolerance_fraction": 0.05,
+  "required_symmetric_CS_pf_each_at_nominal_caps": 3,
+  "per_arm_CS_hypothesis_pf": [
+    1,
+    5
+  ],
+  "hypothesis_effective_load_min_pf": 16.174999999999997,
+  "hypothesis_effective_load_max_pf": 19.825,
+  "all_six_signal_centerlines_over_retained_inner1_ground": true,
+  "plane_projection_is_not_HF_return_or_field_acceptance": true,
+  "parasitics_extracted": false,
+  "crystal_shunt_C0_is_not_per_arm_CS": true,
+  "initial_tolerance_ppm": 20,
+  "temperature_stability_ppm": 50,
+  "first_year_aging_ppm_at_25C": 2,
+  "conditional_sum_ppm": 72,
+  "hub_limit_ppm": 350,
+  "conditional_remaining_ppm_before_load_drive_and_other_errors": 278,
+  "crystal_temperature_option_C": [
+    -20,
+    70
+  ],
+  "industrial_temperature_accepted": false,
+  "required_bias_resistor_ohm": 1000000,
+  "routes": [
+    {
+      "inner1_ground_under_signal_centerline_uncovered_mm": 0.0,
+      "net": "HUB_XTAL1",
+      "source": [
+        "R125",
+        1
+      ],
+      "destination": [
+        "U10",
+        61
+      ],
+      "length_mm": 1.399492029222031,
+      "width_mm": 0.15,
+      "vias": 0
+    },
+    {
+      "inner1_ground_under_signal_centerline_uncovered_mm": 0.0,
+      "net": "HUB_XTAL1",
+      "source": [
+        "C110",
+        1
+      ],
+      "destination": [
+        "R125",
+        1
+      ],
+      "length_mm": 2.5917290143736578,
+      "width_mm": 0.15,
+      "vias": 0
+    },
+    {
+      "inner1_ground_under_signal_centerline_uncovered_mm": 0.0,
+      "net": "HUB_XTAL1",
+      "source": [
+        "Y10",
+        1
+      ],
+      "destination": [
+        "C110",
+        1
+      ],
+      "length_mm": 1.3250377353117149,
+      "width_mm": 0.15,
+      "vias": 0
+    },
+    {
+      "inner1_ground_under_signal_centerline_uncovered_mm": 0.0,
+      "net": "HUB_XTAL2",
+      "source": [
+        "R125",
+        2
+      ],
+      "destination": [
+        "U10",
+        60
+      ],
+      "length_mm": 1.399492029222031,
+      "width_mm": 0.15,
+      "vias": 0
+    },
+    {
+      "inner1_ground_under_signal_centerline_uncovered_mm": 0.0,
+      "net": "HUB_XTAL2",
+      "source": [
+        "Y10",
+        3
+      ],
+      "destination": [
+        "R125",
+        2
+      ],
+      "length_mm": 5.800134933033779,
+      "width_mm": 0.15,
+      "vias": 0
+    },
+    {
+      "inner1_ground_under_signal_centerline_uncovered_mm": 0.0,
+      "net": "HUB_XTAL2",
+      "source": [
+        "C111",
+        1
+      ],
+      "destination": [
+        "Y10",
+        3
+      ],
+      "length_mm": 1.5901965287347348,
+      "width_mm": 0.15,
+      "vias": 0
+    },
+    {
+      "inner1_ground_under_signal_centerline_uncovered_mm": null,
+      "net": "GND",
+      "source": [
+        "Y10",
+        2
+      ],
+      "destination": [
+        "PLANE",
+        "inner1"
+      ],
+      "length_mm": 0.8000000000000007,
+      "width_mm": 0.3,
+      "vias": 1
+    },
+    {
+      "inner1_ground_under_signal_centerline_uncovered_mm": null,
+      "net": "GND",
+      "source": [
+        "Y10",
+        4
+      ],
+      "destination": [
+        "PLANE",
+        "inner1"
+      ],
+      "length_mm": 0.8000000000000007,
+      "width_mm": 0.3,
+      "vias": 1
+    },
+    {
+      "inner1_ground_under_signal_centerline_uncovered_mm": null,
+      "net": "GND",
+      "source": [
+        "C110",
+        2
+      ],
+      "destination": [
+        "PLANE",
+        "inner1"
+      ],
+      "length_mm": 0.6810384589053411,
+      "width_mm": 0.3,
+      "vias": 1
+    },
+    {
+      "inner1_ground_under_signal_centerline_uncovered_mm": null,
+      "net": "GND",
+      "source": [
+        "C111",
+        2
+      ],
+      "destination": [
+        "PLANE",
+        "inner1"
+      ],
+      "length_mm": 0.5500000000000007,
+      "width_mm": 0.3,
+      "vias": 1
+    }
+  ],
+  "capacitor_MPNs": {
+    "legacy_source": "500R07N330JV4T",
+    "current_catalog_and_converted_export": "TFCF500G330J1GV001T",
+    "supplier_code": "C431659",
+    "supplier_raw_title": "500R07N330JV4T",
+    "supplier_explicit_legacy_alias_verified": true,
+    "exact_manufacturer_PCN_retrieved": false
+  },
+  "source_cap_values_and_MPN_preserved": true,
+  "required_before_hardware_acceptance": [
+    "Normalize release BOM to documented C431659 supplier legacy/current alias; confirm exact manufacturer part specification",
+    "Extract board and hub-pin parasitic load; select capacitors using measured/extracted load",
+    "Verify negative resistance, startup across supply/temp and crystal drive within manufacturer limits",
+    "Measure total frequency error and USB operation on powered prototype"
+  ],
+  "hardware_accepted": false
+}

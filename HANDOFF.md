@@ -1,3 +1,19 @@
+# Hub clock routed and CAD checked — goal ACTIVE
+
+Current development: `studies/hub-clock.tsx`, `dist/hub-clock/circuit.json`, SHA256 `cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b`. **392 tracks / 411 .45/.30 mm full-stack vias / 535 unresolved findings**. Adds ten tracks/four vias to `ed69668`, reducing findings by twelve. All167 selected nets/890 ports pass; all344 GND,72 controller3V3,seven controller5V,18 haptic supply and prior contact/bypass ports stay connected. Original pinout/BOM and prior copper exact, except one new required resistor: **R125 C26083 1 MΩ across USB2517 XTAL1 pin61 / XTAL2 pin60**. All six clock signal tracks are top only.
+
+Y10 moves to(-2,28.3), C110 to(-3.65,26.1)/180°, C111 to(1.25,29.2). Initial C110 placement crossed a plane gap and was rejected; a second native courtyard/pour-contact failure was also rejected. Corrected six signal centerlines all project over retained inner1 GND. Four ground returns land on actual plane geometry. Native/independent hard geometry: zero. Drill/wire≥.200 mm, drill/pour≥.2729535 mm. Ten style,165 isolated-pour (one more after re-pour),one courtyard warning and unrouted preflight remain; floating-pour cleanup pending.
+
+**293 actual carrier meshes load, zero failures**. Three moved meshes pass every-vertex rigid-transform and triangle-index checks; new R125 uses actual supplier mesh. Missing exact J30/LOTES APCI0146-P001A and U62/TLV75533PDYDR unchanged. TI's exact-DYD CAD provider was found, but public preview names PTLV75533PDYDR and no authorized geometry download/equivalence was verified. Registration is required there; continue independent work without blocking on login. True panel mesh remains; STEP/folded ribbons/bezel/cavity fit unaccepted.
+
+C431659 legacy/current alias is explicit in LCSC (500R07N330JV4T → TFCF500G330J1GV001T), supported by Johanson's general unchanged-part GPN policy. Exact manufacturer mapping/PCN not retrieved; bounded source retains legacy MPN. Both33 pF load caps need extracted/measured parasitics: reaching18 pF needs3 pF per arm; hypothetical1–5 pF and±5% caps gives16.175–19.825 pF. Crystal B option−20..70°C, conditional initial+stability+first-year aging72 ppm; load pulling/drive/startup and final350 ppm limit unqualified.
+
+Full `scripts/verify_hub_clock.sh` passed (typecheck, native replay, independent DRC, all selected/rail/ground continuity, drill gates, actual CAD/pose checks, exact source/copper proof, clock projection/sensitivity screen, display connectors and inspected plot). See [evidence/HUB-CLOCK.md](evidence/HUB-CLOCK.md) and hashed checkpoint manifest. Reproduce with `SWITCH_PYTHON=/workspace/switch-python/bin/python scripts/verify_hub_clock.sh`.
+
+Next: broader bounded controller USB escape/rework; protected power/battery/PD/AON startup; exact CM4/RK pin-function/voltage/sequence compatibility, actual SSD/panel support and mechanics/fabrication closure. SYS5V still has no integrated qualified source. **Not order-ready**. Root/build/registry remain verified1.0.17; no site/registry publication, order, payment or merge.
+
+---
+
 # Hub local power and second USB output routed — goal ACTIVE
 
 Development: `studies/hub-local-power.tsx`, `dist/hub-local-power/circuit.json`, SHA256 `de0807187e09f8d8bc66b487c02526366aa0280f6a8bb9225284d52e700078b3`. **382 tracks / 407 .45/.30 mm full-stack vias / 547 unresolved findings**. Six new tracks / six vias, 16 fewer findings. All 165 selected nets / 882 ports pass. USB_PORT2_VBUS now routes at .40 mm / two vias; HUB_BUCK_SW is 1.45 mm / .50 mm top-only. Closer C107/C108 1.8 V filter placement plus explicit ground returns is routed; only these two parts move. Every old track/via and every other part/pad remains exact; all source pin/net assignments, values and enables unchanged.
