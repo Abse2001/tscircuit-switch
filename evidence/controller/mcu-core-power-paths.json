@@ -1,0 +1,340 @@
+{
+  "status": "ROUTED_NATIVE_CHECKS_PENDING",
+  "baseline_sha256": "e95ea64e50bc36ae0312b52e47fcd82e722783ea47768640ef4182c883279182",
+  "net": "CTRL_CORE_1V1",
+  "paths": [
+    {
+      "connection": ".U60 > .pin23",
+      "source": [
+        "U60",
+        23
+      ],
+      "target": [
+        "C608",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 0.599948,
+          "y": -21.425063,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 0.5,
+          "y": -22.35,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 0.179884,
+          "y": -23,
+          "width": 0.25,
+          "layer": "top"
+        }
+      ],
+      "wire_length_mm": 1.6548725505697663,
+      "width_mm": 0.25,
+      "joins_existing_via": null
+    },
+    {
+      "connection": ".U60 > .pin45",
+      "source": [
+        "U60",
+        45
+      ],
+      "target": [
+        "C611",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 1.799844,
+          "y": -14.574937,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 2.15,
+          "y": -11.7,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 2.3,
+          "y": -11.400023999999998,
+          "width": 0.25,
+          "layer": "top"
+        }
+      ],
+      "wire_length_mm": 3.2315710415019505,
+      "width_mm": 0.25,
+      "joins_existing_via": null
+    },
+    {
+      "connection": ".U60 > .pin50",
+      "source": [
+        "U60",
+        50
+      ],
+      "target": [
+        "C611",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": -0.200152,
+          "y": -14.574937,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -0.15,
+          "y": -14.05,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 0.25,
+          "y": -13.65,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 1.15,
+          "y": -13.65,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 1.4,
+          "y": -13.4,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 2.3,
+          "y": -11.400023999999998,
+          "width": 0.25,
+          "layer": "top"
+        }
+      ],
+      "wire_length_mm": 4.539715445362707,
+      "width_mm": 0.25,
+      "joins_existing_via": null
+    },
+    {
+      "connection": ".C609 > .pin1",
+      "source": [
+        "C609",
+        1
+      ],
+      "target": [
+        "C611",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 2.5798319999999997,
+          "y": -23.325063,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 3.05,
+          "y": -23.85,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 3.8,
+          "y": -23.85,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 5.8,
+          "y": -23.75,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 5.8,
+          "y": -23.75,
+          "from_layer": "top",
+          "to_layer": "inner2",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 5.8,
+          "y": -23.75,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 2.15,
+          "y": -17.6,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 2.1,
+          "y": -16.05,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 3.4,
+          "y": -14.75,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "via",
+          "x": 3.4,
+          "y": -14.75,
+          "from_layer": "inner2",
+          "to_layer": "top",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 3.4,
+          "y": -14.75,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 2.3,
+          "y": -11.400023999999998,
+          "width": 0.25,
+          "layer": "top"
+        }
+      ],
+      "wire_length_mm": 17.524018244751304,
+      "width_mm": 0.25,
+      "joins_existing_via": null
+    },
+    {
+      "connection": ".C608 > .pin1",
+      "source": [
+        "C608",
+        1
+      ],
+      "target": [
+        "C609",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 0.179884,
+          "y": -23,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 0.45,
+          "y": -22.5,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 0.45,
+          "y": -22.5,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 0.45,
+          "y": -22.5,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 1.45,
+          "y": -22.0,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 2.7,
+          "y": -21.6,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 3.0,
+          "y": -21.6,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 5.8,
+          "y": -23.75,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "wire_length_mm": 6.8289991174584985,
+      "width_mm": 0.25,
+      "joins_existing_via": [
+        5.8,
+        -23.75,
+        "inner1"
+      ]
+    }
+  ],
+  "error": null,
+  "width_mm": 0.25,
+  "ground_return_guard": {
+    "from": [
+      3.420064,
+      -23.325063
+    ],
+    "to": [
+      5.5,
+      -23.325063
+    ],
+    "width_mm": 0.3,
+    "purpose": "Reserve the existing ground exit beside C609; no new source/net connection"
+  },
+  "current_rating_basis_A": 0.1,
+  "source": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
+  "source_section": "2.10.7, Table193",
+  "charger_or_power_enable_changed": false,
+  "hardware_accepted": false
+}

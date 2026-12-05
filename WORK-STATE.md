@@ -1,3 +1,13 @@
+# Checked MCU core power candidate — goal ACTIVE
+
+Current development source: `studies/mcu-core-power.tsx`; output: `dist/mcu-core-power/circuit.json`. **259 traces / 311 .45/.30 mm full-stack vias / 779 unresolved port findings**. All 154 selected nets / 755 ports, 343 physical GND pads and the 0.20 mm drill-to-inner-wire gate pass. Exactly five 0.25 mm power tracks and three vias complete the RP2040 1.1 V core net; all earlier copper, parts, pin nets and CAD records stay exact.
+
+Routing-only DC scenarios give 12.15 mV and 17.17 mV drop at 100 mA to DVDD23, within the explicitly allocated 22 mV screen budget. These are calculations, not measured power qualification. Upstream 3.3 V, startup and thermal/transient behavior remain unfinished. The existing 293 actual CAD mesh proofs are inherited through exact unchanged records; J30 CAD and folded panel/touch fit remain open. **The carrier is not order-ready.**
+
+See [evidence/MCU-CORE-POWER-CANDIDATE.md](evidence/MCU-CORE-POWER-CANDIDATE.md) for source, reports, actual copper image, rejected ground-isolation diagnostic, assumptions and reproduction. Canonical source/build and registry remain verified 1.0.17; no new registry/site publication or ordering is part of this development checkpoint.
+
+---
+
 # Checked clock-cluster candidate — goal ACTIVE
 
 Current development source: `studies/oscillator-cluster-rework.tsx`, output: `dist/oscillator-cluster-rework/circuit.json`. **254 traces / 308 .45/.30 mm full-stack vias / 791 unresolved port findings**, 153 selected nets / 749 ports pass, and all 343 GND pads remain connected. Independent DRC and the separate 0.20 mm drill-to-inner-wire gate pass.

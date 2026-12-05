@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "input_sha256": "d0e347dc5ff9a3f5e771a960fc3fad3e5e39208c46a35c33803ed1560f77d5bf",
+  "baseline_sha256": "e95ea64e50bc36ae0312b52e47fcd82e722783ea47768640ef4182c883279182",
+  "checks": [
+    "TypeScript",
+    "native build",
+    "independent routing/placement",
+    "154 selected nets / 755 ports",
+    "343 physical GND pads",
+    "0 below 0.20mm drill-to-inner-wire gaps",
+    "five .25mm tracks / three economy vias and all previous copper exact",
+    "all part/pad/pin-net/CAD records unchanged",
+    "routing DC stress screen within 22mV allocation",
+    "saved routing regenerates byte-for-byte"
+  ],
+  "reproduction_script": "scripts/verify_mcu_core_candidate.sh",
+  "constituent_commands_run": true,
+  "goal_status": "ACTIVE",
+  "registry_release_changed": false,
+  "hardware_accepted": false
+}

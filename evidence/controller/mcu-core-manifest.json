@@ -1,0 +1,181 @@
+{
+  "scope": "Checked core supply development candidate, not a new registry release",
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 16243,
+      "sha256": "4944bb95c6a8a16d76100fe799977f828d6dc6c9eff91fe57745788a0473f2b9"
+    },
+    {
+      "path": "WORK-STATE.md",
+      "bytes": 9919,
+      "sha256": "526071b86fec8cdebd0603ab68cb38bfc600254e0e3c1a4aac2cd4ce21e4c677"
+    },
+    {
+      "path": "dist/index/circuit.json",
+      "bytes": 10091309,
+      "sha256": "586e7001e1964dc192c8e779c8661ad7244f4312d5a2bf537046d4720c34c2c4"
+    },
+    {
+      "path": "dist/mcu-core-power/acceptance.json",
+      "bytes": 307,
+      "sha256": "4edb13b23aa7918f2e9fed906c956e8a8edf8c71707d9dde2d92ced4bb74e736"
+    },
+    {
+      "path": "dist/mcu-core-power/bounded-core-verification.json",
+      "bytes": 771,
+      "sha256": "baf48fa06c2308bd04f289a95b6c7fd21af248fbaff3300e600b19760ad81ab1"
+    },
+    {
+      "path": "dist/mcu-core-power/circuit.json",
+      "bytes": 10225418,
+      "sha256": "d0e347dc5ff9a3f5e771a960fc3fad3e5e39208c46a35c33803ed1560f77d5bf"
+    },
+    {
+      "path": "dist/mcu-core-power/core-dc-screen.json",
+      "bytes": 3557,
+      "sha256": "0696ed16c851c1f533fedd03b878586a7d2606c3b762466ab9aa0c26fc6414b3"
+    },
+    {
+      "path": "dist/mcu-core-power/core-power-review.png",
+      "bytes": 332758,
+      "sha256": "170ca39fba88b1927baf5554d28eeccdb4a899945c543999230b91dae28296bc"
+    },
+    {
+      "path": "dist/mcu-core-power/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "049a7f50639652dea3106e06f5f2a28a9904612c3ed2116c664e4ab5d8045534"
+    },
+    {
+      "path": "dist/mcu-core-power/ground-islands.json",
+      "bytes": 96911,
+      "sha256": "69b5802a7a6feb4fc2b353c89a6512a47d45a87a21a2d04bef97ec806373c304"
+    },
+    {
+      "path": "dist/mcu-core-power/independent-checks.json",
+      "bytes": 407788,
+      "sha256": "4fcbc895bf08b4aeb422280721c24596bc67e5f27a03b1501815d80d5e2d4245"
+    },
+    {
+      "path": "dist/mcu-core-power/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "9c91335b9c3d5fadca9c12b34fe02590c3515f501630963ad7298f4901b41f71"
+    },
+    {
+      "path": "dist/mcu-core-power/pcb.svg",
+      "bytes": 4721970,
+      "sha256": "d9ae242500f3a38b7cca54afc816befda291c2d49f8bb90d322e478e464f765b"
+    },
+    {
+      "path": "dist/oscillator-cluster-rework/circuit.json",
+      "bytes": 10191446,
+      "sha256": "e95ea64e50bc36ae0312b52e47fcd82e722783ea47768640ef4182c883279182"
+    },
+    {
+      "path": "evidence/MCU-CORE-POWER-CANDIDATE.md",
+      "bytes": 6033,
+      "sha256": "f74dcf9154716ea56cbaba85f26f5f5967d17c8a16c37fda5ee7531a67b7982c"
+    },
+    {
+      "path": "evidence/controller/mcu-core-ground-isolation-rejected.circuit.json.gz",
+      "bytes": 724866,
+      "sha256": "74731c4673e29f7e2dcfa1a1f2158c829c849a34868a75e6a8ef7d70ef9bdbf3"
+    },
+    {
+      "path": "evidence/controller/mcu-core-ground-isolation-rejected.json",
+      "bytes": 359,
+      "sha256": "06e049e0733001fd0d4264d690c8e838b43b7d8957d145839ea76a2a54cd9fa1"
+    },
+    {
+      "path": "evidence/controller/mcu-core-ground-spur-plan-rejected.json",
+      "bytes": 242,
+      "sha256": "8baf6c230eebd0fa3bb4dad96db7f4612b555a9fda3ae3a15e1fac8caca507bf"
+    },
+    {
+      "path": "evidence/controller/mcu-core-ground-stitch-plan-rejected.json",
+      "bytes": 253,
+      "sha256": "33079f2ac692f072819e6726217f4c5d0c2be2101bc1ac7a3be0bf14fc68197c"
+    },
+    {
+      "path": "evidence/controller/mcu-core-power-paths.json",
+      "bytes": 7175,
+      "sha256": "a46774cd59426fe60bf06cd0fe874fcb27c840bbb802cb135b5c80a0c616defb"
+    },
+    {
+      "path": "evidence/controller/mcu-core-routing-plan.json",
+      "bytes": 24748,
+      "sha256": "cc961d75e0a83acf915805f06730dd77e4f8f0fadb9359e8e87d432b46ec4577"
+    },
+    {
+      "path": "evidence/controller/mcu-core-verification.json",
+      "bytes": 827,
+      "sha256": "64dd2b552c50a1c57f710c8cf2fa87fc6fa04c93c4cc68ccb702df9e283a4a85"
+    },
+    {
+      "path": "index.tsx",
+      "bytes": 1224863,
+      "sha256": "5110ab099dfc286ce3086977b951a8bacb11c44b7d5e72107cf00035f3e0398f"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 96168,
+      "sha256": "a7cce6ddf40a8ae0ae7bf16df5ee23bc7af8b1c732102370c37ffce5bfa0274d"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1788,
+      "sha256": "71ade1d64dba105f4e8bf81408ba9375b3765cff3f52ab6e3c54ef57631c2d22"
+    },
+    {
+      "path": "scripts/analyze_mcu_core_dc.py",
+      "bytes": 5141,
+      "sha256": "f82d0fc7bf529a6812bc3d788fd2bacdc36692977954254ff3add0d5f10a1e71"
+    },
+    {
+      "path": "scripts/build_mcu_core_power.tsx",
+      "bytes": 797,
+      "sha256": "5ac8682dd4522d3bc4bf82fe3f1a19a76f746889fb6ccdd03684049fc40433a5"
+    },
+    {
+      "path": "scripts/local_copper_router.py",
+      "bytes": 5201,
+      "sha256": "b0c66c5c894afa2723061da1ba04d749348b1f9e049d12095f9d1211959ec8e9"
+    },
+    {
+      "path": "scripts/plan_mcu_core_ground.py",
+      "bytes": 3221,
+      "sha256": "589c4fa0716bd7e446034d61867550ca614adfa327f9255cfb56a70f88b6b8cc"
+    },
+    {
+      "path": "scripts/plan_mcu_core_ground_spur.py",
+      "bytes": 2998,
+      "sha256": "32f8a37c510c6025452c47cc5fd1ff523dbefc12ef6b3e9beee762f8fcd83315"
+    },
+    {
+      "path": "scripts/plot_mcu_core_power.py",
+      "bytes": 3788,
+      "sha256": "a6d285e972b324ccd7bdb7362dedca9aa5860dbf0cab290b9a299b1469187d7a"
+    },
+    {
+      "path": "scripts/route_mcu_core_power.py",
+      "bytes": 4601,
+      "sha256": "1e5874e794bd0289bd59d02aade1f4f7f15c85350ee2057062946b88c81db231"
+    },
+    {
+      "path": "scripts/verify_mcu_core_candidate.sh",
+      "bytes": 784,
+      "sha256": "30ed875f1aacdd60fea4e027e3495918442537a7100c99dbfd1b4ad4ab20f124"
+    },
+    {
+      "path": "scripts/verify_mcu_core_power.py",
+      "bytes": 3311,
+      "sha256": "a977dfbd82047b83674954d7e24a35e248dad0aa1e0360e9a377f4c1e36146f8"
+    },
+    {
+      "path": "studies/mcu-core-power.tsx",
+      "bytes": 763,
+      "sha256": "6820ad5de536ee18fc73cdba76e53fa0be2ea532152f9c0a8cae40e27cfd69d5"
+    }
+  ],
+  "hardware_accepted": false
+}
