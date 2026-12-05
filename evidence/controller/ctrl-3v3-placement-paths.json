@@ -1,0 +1,380 @@
+{
+  "status": "PLACEMENT_GEOMETRY_NATIVE_CHECKS_PENDING",
+  "trace_id_prefix": "placed_ctrl_3v3",
+  "net": "CTRL_3V3",
+  "net_source_trace_ids": [
+    "source_trace_1182",
+    "source_trace_1183",
+    "source_trace_1187",
+    "source_trace_1194",
+    "source_trace_1195",
+    "source_trace_1196",
+    "source_trace_1197",
+    "source_trace_1198",
+    "source_trace_1199",
+    "source_trace_1232",
+    "source_trace_1234",
+    "source_trace_1236",
+    "source_trace_1238",
+    "source_trace_1240",
+    "source_trace_1242",
+    "source_trace_1244",
+    "source_trace_1246",
+    "source_trace_1252",
+    "source_trace_1259",
+    "source_trace_1266",
+    "source_trace_1268",
+    "source_trace_1272",
+    "source_trace_1274",
+    "source_trace_1278",
+    "source_trace_1811",
+    "source_trace_1813",
+    "source_trace_1815",
+    "source_trace_1829",
+    "source_trace_1831",
+    "source_trace_1845",
+    "source_trace_1847",
+    "source_trace_1853",
+    "source_trace_1855",
+    "source_trace_1861",
+    "source_trace_1889",
+    "source_trace_1891",
+    "source_trace_1905",
+    "source_trace_1907",
+    "source_trace_1909",
+    "source_trace_1911",
+    "source_trace_1931",
+    "source_trace_1942",
+    "source_trace_1947",
+    "source_trace_1955",
+    "source_trace_1958",
+    "source_trace_1959",
+    "source_trace_1987",
+    "source_trace_1994",
+    "source_trace_1995",
+    "source_trace_2002",
+    "source_trace_2003",
+    "source_trace_2007",
+    "source_trace_2048",
+    "source_trace_2050",
+    "source_trace_2052",
+    "source_trace_2054",
+    "source_trace_2056",
+    "source_trace_2058",
+    "source_trace_2060",
+    "source_trace_2062",
+    "source_trace_2064",
+    "source_trace_2066",
+    "source_trace_2068",
+    "source_trace_2070",
+    "source_trace_2072",
+    "source_trace_2074",
+    "source_trace_2076",
+    "source_trace_2078",
+    "source_trace_2080",
+    "source_trace_2082",
+    "source_trace_2084",
+    "source_trace_2086",
+    "source_trace_451",
+    "source_trace_452",
+    "source_trace_453",
+    "source_trace_454",
+    "source_trace_455",
+    "source_trace_456",
+    "source_trace_457",
+    "source_trace_458",
+    "source_trace_459",
+    "source_trace_460",
+    "source_trace_461",
+    "source_trace_462",
+    "source_trace_463",
+    "source_trace_464",
+    "source_trace_465",
+    "source_trace_466",
+    "source_trace_467",
+    "source_trace_468",
+    "source_trace_469",
+    "source_trace_470",
+    "source_trace_471",
+    "source_trace_472",
+    "source_trace_473",
+    "source_trace_474",
+    "source_trace_475",
+    "source_trace_476",
+    "source_trace_477",
+    "source_trace_478",
+    "source_trace_479",
+    "source_trace_480",
+    "source_trace_481",
+    "source_trace_482",
+    "source_trace_483",
+    "source_trace_484",
+    "source_trace_485",
+    "source_trace_486",
+    "source_trace_487",
+    "source_trace_488",
+    "source_trace_489",
+    "source_trace_490",
+    "source_trace_491",
+    "source_trace_492",
+    "source_trace_493",
+    "source_trace_494",
+    "source_trace_495",
+    "source_trace_496",
+    "source_trace_497",
+    "source_trace_498",
+    "source_trace_499",
+    "source_trace_500",
+    "source_trace_501",
+    "source_trace_502"
+  ],
+  "width_mm": 0.25,
+  "baseline_sha256": "5db054a71e9c48f2a8580431c330cac02c44b1cbdc73fdbf1a4fd1a32604de61",
+  "paths": [
+    {
+      "connection": ".C607 > .pin1",
+      "source": [
+        "C607",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 0.8,
+          "y": -13.120116,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 1.3,
+          "y": -12.670116,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 1.35,
+          "y": -12.570116,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 1.3,
+          "y": -11.220116,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 1.3,
+          "y": -11.220116,
+          "from_layer": "top",
+          "to_layer": "inner2",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 1.3,
+          "y": -11.220116,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 1.3,
+          "y": -11.220116,
+          "width": 0.25,
+          "layer": "inner2"
+        }
+      ],
+      "width_mm": 0.25,
+      "wire_length_mm": 2.1354102098393035
+    },
+    {
+      "connection": ".U113 > .pin10",
+      "source": [
+        "U113",
+        10
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 9.5,
+          "y": -14.5,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 9.25,
+          "y": -14.85,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 9.25,
+          "y": -16.3,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 9.25,
+          "y": -16.3,
+          "from_layer": "top",
+          "to_layer": "inner2",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 9.25,
+          "y": -16.3,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 9.25,
+          "y": -16.3,
+          "width": 0.25,
+          "layer": "inner2"
+        }
+      ],
+      "width_mm": 0.25,
+      "wire_length_mm": 1.8801162633521322
+    },
+    {
+      "connection": ".C604 > .pin1",
+      "source": [
+        "C604",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 5.079884,
+          "y": -15.8,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 5.079884,
+          "y": -16.3,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 5.079884,
+          "y": -16.3,
+          "from_layer": "top",
+          "to_layer": "inner2",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 5.079884,
+          "y": -16.3,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 5.079884,
+          "y": -16.3,
+          "width": 0.25,
+          "layer": "inner2"
+        }
+      ],
+      "width_mm": 0.25
+    },
+    {
+      "connection": ".C606 > .pin1",
+      "source": [
+        "C606",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 5.279884,
+          "y": -14.7,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 4.879884,
+          "y": -14.25,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 4.879884,
+          "y": -14.25,
+          "from_layer": "top",
+          "to_layer": "inner2",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 4.879884,
+          "y": -14.25,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 4.879884,
+          "y": -14.25,
+          "width": 0.25,
+          "layer": "inner2"
+        }
+      ],
+      "width_mm": 0.25
+    }
+  ],
+  "component_changes": {
+    "C604": {
+      "old_center": [
+        5.5,
+        -16.3
+      ],
+      "delta": [
+        0.0,
+        0.5
+      ],
+      "center": [
+        5.5,
+        -15.8
+      ]
+    },
+    "C606": {
+      "old_center": [
+        5.5,
+        -14.5
+      ],
+      "delta": [
+        0.2,
+        -0.2
+      ],
+      "center": [
+        5.7,
+        -14.7
+      ]
+    }
+  },
+  "failed_components": [
+    "C602"
+  ],
+  "hardware_accepted": false
+}

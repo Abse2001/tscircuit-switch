@@ -4,7 +4,7 @@ Source derived from the checked clock search; caller supplies all immutable obst
 import time,math,heapq,json
 from shapely.geometry import Point,LineString
 from shapely.strtree import STRtree
-def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05):
+def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False):
  STEP=step;X0,Y0,X1,Y1=bounds;NX=round((X1-X0)/STEP)+1;NY=round((Y1-Y0)/STEP)+1
  def wire(x,y,l):return {'route_type':'wire','x':x,'y':y,'width':width,'layer':l}
  def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':.45,'via_hole_diameter':.3}
@@ -33,6 +33,7 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
    if q.distance(o['g'])<need:ok=False;break
   vc[key]=ok;return ok
  def h(i,k,l):
+  if goal_is_plane:return .7 if l!=goal[2] else 0.
   x,y=xy(i,k);return math.hypot(x-goal[0],y-goal[1])+(.4 if l!=goal[2] else 0)
  si,sj=round((start[0]-X0)/STEP),round((start[1]-Y0)/STEP);queue=[];cost={};prev={};counter=0
  for i in range(si-1,si+2):
@@ -44,7 +45,7 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
   _,_,g,s=heapq.heappop(queue)
   if g>cost[s]+1e-9:continue
   i,k,l,vias=s;expanded+=1;q=xy(i,k)
-  if l==goal[2] and math.dist(q,goal[:2])<.10001 and edge(q,tuple(goal[:2]),l):winner=s;break
+  if l==goal[2] and (goal_is_plane or (math.dist(q,goal[:2])<.10001 and edge(q,tuple(goal[:2]),l))):winner=s;break
   if expanded>600000 or time.monotonic()-begin>70:break
   for di,dj in [(1,0),(-1,0),(0,1),(0,-1),(1,1),(1,-1),(-1,1),(-1,-1)]:
    ii,kk=i+di,k+dj
@@ -61,6 +62,7 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
     if ng>=cost.get(ss,1e100)-1e-9:continue
     cost[ss]=ng;prev[ss]=s;heapq.heappush(queue,(ng+h(i,k,ll),counter,ng,ss));counter+=1
  if winner is None:raise RuntimeError(f'No bounded route {n}: {expanded} nodes, {time.monotonic()-begin:.1f}s')
+ if goal_is_plane:goal=(*xy(winner[0],winner[1]),goal[2])
  states=[];s=winner
  while s is not None:states.append(s);s=prev[s]
  states.reverse();raw=[wire(start[0],start[1],start[2])]

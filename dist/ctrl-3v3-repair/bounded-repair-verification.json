@@ -1,0 +1,50 @@
+{
+  "status": "PASS_BOUNDED_SUPPLY_REPAIR",
+  "input_sha256": "d896160d22ef0e38329ed1503da8350d251c58efb5864852905da55601c48162",
+  "baseline_sha256": "5db054a71e9c48f2a8580431c330cac02c44b1cbdc73fdbf1a4fd1a32604de61",
+  "moved_capacitors": {
+    "C604": {
+      "old_center": [
+        5.5,
+        -16.3
+      ],
+      "delta": [
+        0.0,
+        0.5
+      ],
+      "center": [
+        5.5,
+        -15.8
+      ]
+    },
+    "C606": {
+      "old_center": [
+        5.5,
+        -14.5
+      ],
+      "delta": [
+        0.2,
+        -0.2
+      ],
+      "center": [
+        5.7,
+        -14.7
+      ]
+    }
+  },
+  "added_power_routes": 6,
+  "changed_signal_nets": [
+    "CTRL_BTN_L_N",
+    "CTRL_BTN_VOLUME_DOWN_N",
+    "HAPTIC_DRIVER_ENABLE"
+  ],
+  "other_copper_exactly_preserved": true,
+  "source_pin_net_values_unchanged": true,
+  "all_343_ground_pads_connected": true,
+  "actual_CAD_meshes_loaded": 293,
+  "remaining_port_findings": 661,
+  "main_3v3_component_ports": 70,
+  "supply_ports_outside_main_component": 2,
+  "full_3v3_rail_accepted": false,
+  "hardware_accepted": false
+}

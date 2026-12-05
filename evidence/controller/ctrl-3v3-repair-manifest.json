@@ -1,0 +1,216 @@
+{
+  "status": "BOUNDED_SUPPLY_REPAIR_NOT_ORDER_READY",
+  "circuit_sha256": "d896160d22ef0e38329ed1503da8350d251c58efb5864852905da55601c48162",
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 18998,
+      "sha256": "4cc94b73924b2b1c3135480ea2d2a4d0d6a511f7e540ea9722e6e81522ed4b38"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/3v3-local-review.png",
+      "bytes": 308121,
+      "sha256": "d2f64b5fc3c5eaf639ab73a24912bcb9d761ff9943ac79787bc9001773eb7049"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/acceptance.json",
+      "bytes": 307,
+      "sha256": "018a3d1aae900b0a723739722cd9fa9570e726e09405a030e981b6c7e042a8e5"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/bounded-repair-verification.json",
+      "bytes": 1089,
+      "sha256": "5d03aba141b84daba4afd865be37f84ca427fd03c16eddd4291e7d596109616b"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/cad-verification.json",
+      "bytes": 687,
+      "sha256": "02deff6a9f00d6c594075c9a271ef9d2a2fd740370ae0dd8d93a8a02ea498eef"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/circuit.json",
+      "bytes": 11837891,
+      "sha256": "d896160d22ef0e38329ed1503da8350d251c58efb5864852905da55601c48162"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/ctrl-3v3-islands.json",
+      "bytes": 20591,
+      "sha256": "118b44c3c4c0b7b5106b9b07fe52659b5986b952e87f1bd543000fd6cbf8df0b"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "1bb7a08918a2a5892c6f97a500673107c3abd7ea9dafb63aa252e60bf5f1ad82"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/ground-islands.json",
+      "bytes": 98407,
+      "sha256": "d623e46f511ae9e21361e439b8c95e8f298e53b8ac88efc1a1590588245e60f9"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/independent-checks.json",
+      "bytes": 379361,
+      "sha256": "f4de5263bb6e6a274995d1d6b054c2f87db170db46f0f7baa139900744a6d96d"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "62f84951e3787aa9b2260cf71c2ce9eb82a8011e69b5156d9e137c7077a872ac"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/local-escape-dc.json",
+      "bytes": 17400,
+      "sha256": "3a826f6515624806d61153f3bbaa8cfde6d1aef14e75cad35d4a479b4d0a63a4"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/pcb.svg",
+      "bytes": 5776863,
+      "sha256": "d29b14b27710198a07a52eda2f2b9e6fac93c3a4bcfe57eb9d6f9b54fda96043"
+    },
+    {
+      "path": "dist/ctrl-3v3-repair/power-plane-drill-clearance.json",
+      "bytes": 354,
+      "sha256": "f439f0934ad0e2193734fe2131458a4c8d03a8cf157376d3ebdae857a1964daf"
+    },
+    {
+      "path": "evidence/CTRL-3V3-REPAIR.md",
+      "bytes": 6235,
+      "sha256": "04479c93d847437eb043dab59b5df89da0cd6b807a2bec59762e2ff8bb3d3889"
+    },
+    {
+      "path": "evidence/controller/3v3-placement-ground-rejected.circuit.json.gz",
+      "bytes": 885608,
+      "sha256": "f8d246dc4ba00da01b3f14da87c431087163f3ad3c998fe822de292b8dc1fbf7"
+    },
+    {
+      "path": "evidence/controller/3v3-placement-ground-rejected.json",
+      "bytes": 281,
+      "sha256": "9646c9cf42ce89d6ce51c3e73ac5849c274a3f4163916c58437ed1e0a4d2dd0e"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-completion-paths.json",
+      "bytes": 6083,
+      "sha256": "1ebd29b70fac7f1c3084cebcad9cf936a219c15b19f3a8df658d66aadcafa5d8"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-core-placement-paths.json",
+      "bytes": 3320,
+      "sha256": "567f41f05a3927df540ece6a446681b348ff994aaa0cfe4d1635ae0edb3209a4"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-core-placement-rejected.txt",
+      "bytes": 11029,
+      "sha256": "1b8a300f15a18f032ccab261748ab2a6496aab9a2a42a2a4942bc41eeb19a9f8"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-haptic-rework-paths.json",
+      "bytes": 13512,
+      "sha256": "0f578437352a429cc8aa7aee7cc320b6ddf7cf1642d7c8d67fc83fbcfae4b94c"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-placement-paths.json",
+      "bytes": 8258,
+      "sha256": "de360c9fde9d7b79279e5121d42fc21e39699d995d973a6ed7d05ef5ad2f2377"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-signal-repair-paths.json",
+      "bytes": 25468,
+      "sha256": "96927353cb56704ad38210bb0476ce39acc1a591b6e27d9f5be035da645c303c"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-west-rework-paths.json",
+      "bytes": 15359,
+      "sha256": "79150177f8265fe80a903ff1cf6f84a52838a6c6a7322ac2108de7b50ccb2c16"
+    },
+    {
+      "path": "scripts/analyze_3v3_repair_escape_dc.py",
+      "bytes": 1930,
+      "sha256": "73b131a00ea05d4c57d521dc4a8b8b57958a596920bba5ec6c227a1797e6b128"
+    },
+    {
+      "path": "scripts/assemble_3v3_repair_plan.py",
+      "bytes": 522,
+      "sha256": "1aa85502fdab3f7e7850c0a62f34186f01959d4db7192500dbfdcb2e4838182e"
+    },
+    {
+      "path": "scripts/audit_repair_plane_drills.py",
+      "bytes": 1966,
+      "sha256": "4b472b2fe1d12e3e6a8178b10b2361e6c4f6af7a901fb1f2c54665c2d947bd4d"
+    },
+    {
+      "path": "scripts/build_ctrl_3v3_placement.tsx",
+      "bytes": 805,
+      "sha256": "3d993c8607be7c6bc14971c6b96f57ed1300d3e563d2f96ffef796be571bd8ff"
+    },
+    {
+      "path": "scripts/build_ctrl_3v3_repair.tsx",
+      "bytes": 799,
+      "sha256": "700ef9b0fef8118b16dccefd6ce319209cd401202c8622bfc0899316d0dae907"
+    },
+    {
+      "path": "scripts/local_copper_router.py",
+      "bytes": 5350,
+      "sha256": "8956c33269167df742cb7854944cf62a5d98d9fe1dc60a63c88586a91141cfbd"
+    },
+    {
+      "path": "scripts/plan_ctrl_3v3_core_placement.py",
+      "bytes": 7367,
+      "sha256": "b950df68c9613694d9a799384e0c69e07cc0d28a3869dcea65b1b3680375f9ea"
+    },
+    {
+      "path": "scripts/plan_ctrl_3v3_placement.py",
+      "bytes": 6049,
+      "sha256": "aaf493a4e133529b401f4d9f0f0ca91551fb621202ffc916460b83fb455dbac6"
+    },
+    {
+      "path": "scripts/plot_ctrl_3v3_repair.py",
+      "bytes": 3815,
+      "sha256": "74f2c16c5f6799c249e7b2d00614fbb6f7e930da89c3c668e45225d60aec80be"
+    },
+    {
+      "path": "scripts/route_ctrl_3v3_completion.py",
+      "bytes": 4159,
+      "sha256": "96804f24f5cb429961b18160cab829e8ea227c12329cc6a3f9e28dda0085e5d2"
+    },
+    {
+      "path": "scripts/route_ctrl_3v3_haptic_rework.py",
+      "bytes": 4703,
+      "sha256": "48d781293606b0651ebf70c0ddc12113f02e02e04667811a9f3386da3d24a3b1"
+    },
+    {
+      "path": "scripts/route_ctrl_3v3_west_rework.py",
+      "bytes": 5759,
+      "sha256": "b9478c1f911c356f92d52475cf5f6c962de368168e4c2915caa03e83e79cc2db"
+    },
+    {
+      "path": "scripts/saved_local_fanout.ts",
+      "bytes": 1473,
+      "sha256": "586a289ebf872584b2d10ae2ca09e4fef75ae9d46fd8888b60078b0a3482f23f"
+    },
+    {
+      "path": "scripts/verify_3v3_repair_cad.mjs",
+      "bytes": 3991,
+      "sha256": "4a9862484522b9a4e89db7dcf86c9257911766f22312cd892f4d6dfda1e20fc0"
+    },
+    {
+      "path": "scripts/verify_ctrl_3v3_repair.py",
+      "bytes": 5349,
+      "sha256": "7702eb0ac4976333fb8ee3e36d54b8ef0a422a24e0e0214a7902a44d87640cbd"
+    },
+    {
+      "path": "scripts/verify_ctrl_3v3_repair.sh",
+      "bytes": 1320,
+      "sha256": "9f4f4d3bef5a9bfb92561b4bf9d1ad1eaee052ddcb7275819cff647559b385ee"
+    },
+    {
+      "path": "studies/ctrl-3v3-placement.tsx",
+      "bytes": 1531,
+      "sha256": "e7ed353f95d25803e996ac20c0329e6a4ee63753ba755f3fde1f985ad5da1f3f"
+    },
+    {
+      "path": "studies/ctrl-3v3-repair.tsx",
+      "bytes": 1795,
+      "sha256": "c9eeefebb50b53cfb0e38c0e221ce6b9ebdb0bc17d6b27a3c29e4695adb0b583"
+    }
+  ]
+}

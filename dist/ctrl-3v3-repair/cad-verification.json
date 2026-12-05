@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "input_sha256": "d896160d22ef0e38329ed1503da8350d251c58efb5864852905da55601c48162",
+  "actual_placed_meshes_loaded": 293,
+  "failed_mesh_loads": 0,
+  "missing_exact_models": [
+    "J30"
+  ],
+  "moved_meshes": [
+    {
+      "name": "C604",
+      "vertices": 845,
+      "rotation_degrees": 0,
+      "max_rigid_transform_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "name": "C606",
+      "vertices": 845,
+      "rotation_degrees": 0,
+      "max_rigid_transform_error_mm": 8.881784197001252e-16
+    }
+  ],
+  "other_cad_records_unchanged": true,
+  "power_operation_accepted": false,
+  "folded_display_cable_fit_accepted": false,
+  "hardware_accepted": false
+}

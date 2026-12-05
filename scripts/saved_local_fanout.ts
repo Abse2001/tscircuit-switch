@@ -10,7 +10,7 @@ export function savedLocalFanout(plan:any) {
    if(matches.some((c:any)=>!allowed.has(c.source_trace_id)))throw new Error(`Conflicting nets at ${p.connection}`);
    const c=matches[0];
    const route=p.route.flatMap((q:any)=>q.route_type==='via'?[{route_type:'wire',x:q.x,y:q.y,width:p.width_mm,layer:q.from_layer},q,{route_type:'wire',x:q.x,y:q.y,width:p.width_mm,layer:q.to_layer}]:[q]);
-   return {type:'pcb_trace',pcb_trace_id:`local_ctrl_3v3_${i}`,connection_name:c.name,source_trace_id:c.source_trace_id,connectsTo:[c.source_trace_id,...c.pointsToConnect.map((q:any)=>q.pointId)].filter(Boolean),route};
+   return {type:'pcb_trace',pcb_trace_id:`${plan.trace_id_prefix??'local_ctrl_3v3'}_${i}`,connection_name:c.name,source_trace_id:c.source_trace_id,connectsTo:[c.source_trace_id,...c.pointsToConnect.map((q:any)=>q.pointId)].filter(Boolean),route};
   });
   return {on(event:string,cb:(event:any)=>void){handlers[event].push(cb);},start(){for(const cb of handlers.complete)cb({type:'complete',traces});},stop(){}};
  };

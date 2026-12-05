@@ -1,3 +1,13 @@
+# Controller supply repair — goal ACTIVE
+
+Current development source: `studies/ctrl-3v3-repair.tsx`; output: `dist/ctrl-3v3-repair/circuit.json`, SHA256 `d896160d22ef0e38329ed1503da8350d251c58efb5864852905da55601c48162`. **328 traces / 371 .45/.30 mm full-stack vias / 661 unresolved port findings**. Six supply pads are repaired; 70/72 physical CTRL_3V3 pads now share U62's output component. **U60 pin22 and C602 pin1 remain disconnected.**
+
+Two capacitors move by .5 mm and (.2,-.2) mm; their real CAD meshes are verified vertexwise. Three explicitly bounded signal paths change to clear power/ground corridors. Every other conductor, part, pad and source pin/net stays exact. All 154 prior selected nets / 755 ports and all 343 GND pads pass. Supplemental inner-wire and plane drill gates pass. All 293 available actual meshes load; exact J30 and folded display/touch fit remain missing/unqualified. **The carrier is not order-ready.**
+
+See [evidence/CTRL-3V3-REPAIR.md](evidence/CTRL-3V3-REPAIR.md), the rejected core/cap placement probe and `scripts/verify_ctrl_3v3_repair.sh`. Rejected C602/C608 moves are not in the candidate. Continue from the two disconnected supply pads, local bypass/core/clock constraints and regulator qualification, then the remaining carrier/module/mechanical checks. Canonical source/build and registry remain verified 1.0.17. No new registry/site publication, order, payment or merge.
+
+---
+
 # Partial controller 3.3 V candidate — goal ACTIVE
 
 Current development source: `studies/ctrl-3v3-local.tsx`; output: `dist/ctrl-3v3-local/circuit.json`, SHA256 `5db054a71e9c48f2a8580431c330cac02c44b1cbdc73fdbf1a4fd1a32604de61`. **322 traces / 364 .45/.30 mm full-stack vias / 673 unresolved port findings**. Adds 63 power routes and 53 vias, preserves every earlier track/via/pad/part/pin net and CAD record. All 154 prior selected nets / 755 ports and all 343 GND pads pass. Supplemental inner-wire and new-plane drill gates pass.
