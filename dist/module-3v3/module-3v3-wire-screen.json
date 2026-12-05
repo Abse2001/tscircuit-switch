@@ -1,0 +1,389 @@
+{
+  "status": "CONDITIONAL_PARTIAL_WIRE_SCREEN_ONLY",
+  "input_sha256": "1e9947d9813900e95ed9e5e440e2094ec45a5bc1676fc1f0d1f6957e5038a429",
+  "branches": [
+    {
+      "source": [
+        "J1",
+        84
+      ],
+      "destination": [
+        -53.75,
+        -9.1,
+        "top"
+      ],
+      "width_mm": 0.25,
+      "wire_length_by_layer_mm": {
+        "top": 1.6700000000000017,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "wire_length_mm": 1.6700000000000017,
+      "fullstack_vias": 0,
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_outer_copper_mm": 0.035,
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohms": 0.003290377142857146,
+          "hypothetical_drop_V_at_100mA": 0.00032903771428571463,
+          "hypothetical_drop_V_at_300mA": 0.0009871131428571438
+        },
+        {
+          "name": "thin_hot",
+          "assumed_outer_copper_mm": 0.025,
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohms": 0.006286158236521745,
+          "hypothetical_drop_V_at_100mA": 0.0006286158236521746,
+          "hypothetical_drop_V_at_300mA": 0.0018858474709565233
+        }
+      ]
+    },
+    {
+      "source": [
+        "J1",
+        86
+      ],
+      "destination": [
+        "J1",
+        84
+      ],
+      "width_mm": 0.25,
+      "wire_length_by_layer_mm": {
+        "top": 0.40000000000000036,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "wire_length_mm": 0.40000000000000036,
+      "fullstack_vias": 0,
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_outer_copper_mm": 0.035,
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohms": 0.0007881142857142863,
+          "hypothetical_drop_V_at_100mA": 7.881142857142865e-05,
+          "hypothetical_drop_V_at_300mA": 0.00023643428571428588
+        },
+        {
+          "name": "thin_hot",
+          "assumed_outer_copper_mm": 0.025,
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohms": 0.0015056666434782621,
+          "hypothetical_drop_V_at_100mA": 0.00015056666434782622,
+          "hypothetical_drop_V_at_300mA": 0.0004516999930434786
+        }
+      ]
+    },
+    {
+      "source": [
+        "J1",
+        78
+      ],
+      "destination": [
+        "J1",
+        84
+      ],
+      "width_mm": 0.25,
+      "wire_length_by_layer_mm": {
+        "top": 2.12980258252567,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "wire_length_mm": 2.12980258252567,
+      "fullstack_vias": 0,
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_outer_copper_mm": 0.035,
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohms": 0.004196319602599149,
+          "hypothetical_drop_V_at_100mA": 0.00041963196025991494,
+          "hypothetical_drop_V_at_300mA": 0.0012588958807797446
+        },
+        {
+          "name": "thin_hot",
+          "assumed_outer_copper_mm": 0.025,
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohms": 0.008016931764256894,
+          "hypothetical_drop_V_at_100mA": 0.0008016931764256894,
+          "hypothetical_drop_V_at_300mA": 0.002405079529277068
+        }
+      ]
+    },
+    {
+      "source": [
+        "U140",
+        1
+      ],
+      "destination": [
+        -53.75,
+        -9.1,
+        "top"
+      ],
+      "width_mm": 0.4,
+      "wire_length_by_layer_mm": {
+        "top": 21.298347372960933,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 23.090686839296293
+      },
+      "wire_length_mm": 44.38903421225723,
+      "fullstack_vias": 2,
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_outer_copper_mm": 0.035,
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohms": 0.05466192498709389,
+          "hypothetical_drop_V_at_100mA": 0.00546619249870939,
+          "hypothetical_drop_V_at_300mA": 0.016398577496128167
+        },
+        {
+          "name": "thin_hot",
+          "assumed_outer_copper_mm": 0.025,
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohms": 0.10113204127901666,
+          "hypothetical_drop_V_at_100mA": 0.010113204127901667,
+          "hypothetical_drop_V_at_300mA": 0.030339612383704997
+        }
+      ]
+    },
+    {
+      "source": [
+        "C1400",
+        1
+      ],
+      "destination": [
+        "U140",
+        1
+      ],
+      "width_mm": 0.25,
+      "wire_length_by_layer_mm": {
+        "top": 1.3430345080847315,
+        "inner1": 0,
+        "inner2": 1.5,
+        "bottom": 0
+      },
+      "wire_length_mm": 2.8430345080847315,
+      "fullstack_vias": 2,
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_outer_copper_mm": 0.035,
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohms": 0.009451424862966825,
+          "hypothetical_drop_V_at_100mA": 0.0009451424862966826,
+          "hypothetical_drop_V_at_300mA": 0.0028354274588900472
+        },
+        {
+          "name": "thin_hot",
+          "assumed_outer_copper_mm": 0.025,
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohms": 0.016818426301832445,
+          "hypothetical_drop_V_at_100mA": 0.0016818426301832446,
+          "hypothetical_drop_V_at_300mA": 0.005045527890549733
+        }
+      ]
+    },
+    {
+      "source": [
+        "R1400",
+        2
+      ],
+      "destination": [
+        "C1400",
+        1
+      ],
+      "width_mm": 0.25,
+      "wire_length_by_layer_mm": {
+        "top": 2.174279880011769,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "wire_length_mm": 2.174279880011769,
+      "fullstack_vias": 0,
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_outer_copper_mm": 0.035,
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohms": 0.004283952586446045,
+          "hypothetical_drop_V_at_100mA": 0.0004283952586446045,
+          "hypothetical_drop_V_at_300mA": 0.0012851857759338134
+        },
+        {
+          "name": "thin_hot",
+          "assumed_outer_copper_mm": 0.025,
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohms": 0.00818435172229909,
+          "hypothetical_drop_V_at_100mA": 0.000818435172229909,
+          "hypothetical_drop_V_at_300mA": 0.0024553055166897267
+        }
+      ]
+    },
+    {
+      "source": [
+        "C500",
+        1
+      ],
+      "destination": [
+        -53.75,
+        -9.1,
+        "top"
+      ],
+      "width_mm": 0.3,
+      "wire_length_by_layer_mm": {
+        "top": 9.148022854484246,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 33.75574025258519
+      },
+      "wire_length_mm": 42.90376310706944,
+      "fullstack_vias": 2,
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_outer_copper_mm": 0.035,
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohms": 0.07044389294913116,
+          "hypothetical_drop_V_at_100mA": 0.007044389294913116,
+          "hypothetical_drop_V_at_300mA": 0.021133167884739346
+        },
+        {
+          "name": "thin_hot",
+          "assumed_outer_copper_mm": 0.025,
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohms": 0.13265817810448008,
+          "hypothetical_drop_V_at_100mA": 0.013265817810448008,
+          "hypothetical_drop_V_at_300mA": 0.03979745343134402
+        }
+      ]
+    },
+    {
+      "source": [
+        "U50",
+        10
+      ],
+      "destination": [
+        "C500",
+        1
+      ],
+      "width_mm": 0.25,
+      "wire_length_by_layer_mm": {
+        "top": 1.3964598096615595,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "wire_length_mm": 1.3964598096615595,
+      "fullstack_vias": 0,
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_outer_copper_mm": 0.035,
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohms": 0.002751424813550318,
+          "hypothetical_drop_V_at_100mA": 0.0002751424813550318,
+          "hypothetical_drop_V_at_300mA": 0.0008254274440650953
+        },
+        {
+          "name": "thin_hot",
+          "assumed_outer_copper_mm": 0.025,
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohms": 0.005256507385913527,
+          "hypothetical_drop_V_at_100mA": 0.0005256507385913528,
+          "hypothetical_drop_V_at_300mA": 0.001576952215774058
+        }
+      ]
+    },
+    {
+      "source": [
+        "R500",
+        1
+      ],
+      "destination": [
+        "C500",
+        1
+      ],
+      "width_mm": 0.25,
+      "wire_length_by_layer_mm": {
+        "top": 7.200359078619815,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "wire_length_mm": 7.200359078619815,
+      "fullstack_vias": 0,
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_outer_copper_mm": 0.035,
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohms": 0.014186764630332069,
+          "hypothetical_drop_V_at_100mA": 0.001418676463033207,
+          "hypothetical_drop_V_at_300mA": 0.00425602938909962
+        },
+        {
+          "name": "thin_hot",
+          "assumed_outer_copper_mm": 0.025,
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohms": 0.0271033512143593,
+          "hypothetical_drop_V_at_100mA": 0.0027103351214359302,
+          "hypothetical_drop_V_at_300mA": 0.008131005364307789
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "100mA and300mA are arbitrary comparisons, not qualified allocated loads or module output guarantees",
+    "No barrel/contact/source/ground/dynamic or parallel-path impedance included",
+    "Two module output pins do not imply balanced current sharing",
+    "GPIO bank, USB mux, SD inrush/steady load and internal module consumption require a complete allocation",
+    "Two-via SD bypass connection is not accepted local HF decoupling; placement/rework remains pending",
+    "Copper thicknesses and etch loss are assumptions, not a fabricator quotation or guaranteed stack",
+    "No supply tolerance, sequencing, thermal, backpower or loop stability acceptance"
+  ],
+  "manufacturing_ready": false,
+  "hardware_accepted": false
+}

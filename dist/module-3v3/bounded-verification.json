@@ -1,0 +1,22 @@
+{
+  "status": "PASS_BOUNDED_ADDITIVE_MODULE_3V3_GEOMETRY",
+  "input_sha256": "1e9947d9813900e95ed9e5e440e2094ec45a5bc1676fc1f0d1f6957e5038a429",
+  "baseline_sha256": "7d25b1ebf70f165b0aaaa5502bc8563d55743e75a61ec3d91839f93959164a0d",
+  "all_prior_parts_pads_placements_pinout_CAD_tracks_vias_exact": true,
+  "added_tracks": 10,
+  "added_fullstack_vias": 7,
+  "tracks": 465,
+  "vias": 472,
+  "remaining_findings": 446,
+  "selected_nets": 173,
+  "selected_ports_connected": 940,
+  "MODULE_3V3_ports_connected": 9,
+  "all_GND_ports_connected": 346,
+  "supplier_meshes_loaded": 295,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "module_voltage_current_sequence_and_PDN_accepted": false,
+  "manufacturing_ready": false
+}

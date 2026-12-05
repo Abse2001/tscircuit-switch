@@ -1,0 +1,60 @@
+{
+  "status": "LOCAL_GROUND_RESTORATION_REQUIRES_NATIVE_CHECKS",
+  "feedback_input_sha256": "02757c9034e71660a4539f8596ac42abb0f5adaef668cb45c7ccb1bcd2f90a82",
+  "net": "GND",
+  "trace_id_prefix": "module_mux_ground",
+  "connections": [
+    ".U50 > .pin5"
+  ],
+  "paths": [
+    {
+      "connection": ".U50 > .pin5",
+      "source": [
+        "U50",
+        5
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": -16,
+          "y": 8.1,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -16.05,
+          "y": 9.0,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": -16.05,
+          "y": 9.0,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": -16.05,
+          "y": 9.0,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": -16.1,
+          "y": 9.0,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "width_mm": 0.25
+    }
+  ],
+  "unrouted": [],
+  "hardware_accepted": false
+}
