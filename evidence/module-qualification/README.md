@@ -1,5 +1,7 @@
 # GPIO reference and shared-supply qualification in progress
 
+Later read-only [exact connector and current-contract audit](connector-fit/README.md) checks both module connector footprints, flags the upstream CAD substitutions and documents the unqualified module 5 V contact-current budget. Its carrier input is the newer 498-track checkpoint; the historical static GPIO screen below remains pinned to its original input.
+
 This static screen is pinned to commit6509c7c,465tracks/472vias/446findings. The later USB/audio checkpoint retains its exact BOM and pin-net assignments. The review changes no copper and is included with that substantial routing checkpoint.
 
 Run `python3 scripts/screen_module_gpio_supply.py`. The script verifies the actual series59kohm SD-limit network and exact module balls, hashes all three archived manufacturer PDFs and emits `gpio-supply-screen.json`. The four added MICROSD physical-graph reports in `dist/module-3v3` prove the pre-existing current-limit, midpoint, output-power and enable connections; they introduce no new routing.

@@ -1,0 +1,2794 @@
+{
+  "inputs": [
+    {
+      "path": "dist/hub-control-escape/circuit.json",
+      "sha256": "e77e41647b79cbe31c50716bfba84aad48ca7a3ec3538bb9aa1fb19a025fed19"
+    },
+    {
+      "path": "evidence/module-0.1.26.circuit.json",
+      "sha256": "6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0"
+    },
+    {
+      "path": "dist/module-connector-footprint/circuit.json",
+      "sha256": "22f179992201c23f4268f0f186653d8a99d9dfa710f377e8edbcb52d3c46011e"
+    }
+  ],
+  "carrier_modified": false,
+  "module_modified": false,
+  "mating_accepted": false,
+  "order_ready": false,
+  "connectors": [
+    {
+      "name": "J1",
+      "carrier_mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+      "module_mpn": "XY-100DP-DF40C",
+      "module_cad_urls": [
+        "https://modelcdn.tscircuit.com/easyeda_models/assets/C531031.obj?uuid=ce99aa9c9b99479886406c51319c4718&cachebust_origin=",
+        "https://modelcdn.tscircuit.com/easyeda_models/assets/C531031.step?uuid=ce99aa9c9b99479886406c51319c4718&cachebust_origin="
+      ],
+      "module_cad_matches_bom": false,
+      "nominal_center_translation_mm": {
+        "x": -40.0,
+        "y": 0.0
+      },
+      "signal_pad_max_center_delta_mm": 0.00024127900861773896,
+      "retention_pad_max_center_delta_mm": 0.024988802692406976,
+      "module_signal_lands_within_drawing_dimensions": true,
+      "supplier_signal_land_width_below_drawing_minimum": true,
+      "module_retention_land_width_below_drawing_minimum": true,
+      "retention_land_review_required": true,
+      "pad_correspondence": [
+        {
+          "module_pad": "1",
+          "supplier_pad": "pin51",
+          "center_delta_mm": 4.647106626740709e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "2",
+          "supplier_pad": "pin50",
+          "center_delta_mm": 4.647106626707453e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "3",
+          "supplier_pad": "pin52",
+          "center_delta_mm": 9.570559022342884e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "4",
+          "supplier_pad": "pin49",
+          "center_delta_mm": 9.570559022326736e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "5",
+          "supplier_pad": "pin53",
+          "center_delta_mm": 0.0001096155098516987,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "6",
+          "supplier_pad": "pin48",
+          "center_delta_mm": 0.00010961550985160472,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "7",
+          "supplier_pad": "pin54",
+          "center_delta_mm": 6.012952685526737e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "8",
+          "supplier_pad": "pin47",
+          "center_delta_mm": 6.012952685509603e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "9",
+          "supplier_pad": "pin55",
+          "center_delta_mm": 1.4681961721538576e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "10",
+          "supplier_pad": "pin46",
+          "center_delta_mm": 1.468196172083684e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "11",
+          "supplier_pad": "pin56",
+          "center_delta_mm": 4.260938863737652e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "12",
+          "supplier_pad": "pin45",
+          "center_delta_mm": 4.260938863713472e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "13",
+          "supplier_pad": "pin57",
+          "center_delta_mm": 9.173636138451299e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "14",
+          "supplier_pad": "pin44",
+          "center_delta_mm": 9.173636138440068e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "15",
+          "supplier_pad": "pin58",
+          "center_delta_mm": 0.00011359383786092704,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "16",
+          "supplier_pad": "pin43",
+          "center_delta_mm": 0.00011359383786083634,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "17",
+          "supplier_pad": "pin59",
+          "center_delta_mm": 6.405903527135407e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "18",
+          "supplier_pad": "pin42",
+          "center_delta_mm": 6.405903527119322e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "19",
+          "supplier_pad": "pin60",
+          "center_delta_mm": 1.7422973339703206e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "20",
+          "supplier_pad": "pin41",
+          "center_delta_mm": 1.7422973339111865e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "21",
+          "supplier_pad": "pin61",
+          "center_delta_mm": 3.87757656284454e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "22",
+          "supplier_pad": "pin40",
+          "center_delta_mm": 3.87757656281797e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "23",
+          "supplier_pad": "pin62",
+          "center_delta_mm": 8.776992651312743e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "24",
+          "supplier_pad": "pin39",
+          "center_delta_mm": 8.776992651306873e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "25",
+          "supplier_pad": "pin63",
+          "center_delta_mm": 0.00011757363650112521,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "26",
+          "supplier_pad": "pin38",
+          "center_delta_mm": 0.0001175736365010814,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "27",
+          "supplier_pad": "pin64",
+          "center_delta_mm": 6.799676462861039e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "28",
+          "supplier_pad": "pin37",
+          "center_delta_mm": 6.799676462853463e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "29",
+          "supplier_pad": "pin65",
+          "center_delta_mm": 2.0580573364294e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "30",
+          "supplier_pad": "pin36",
+          "center_delta_mm": 2.0580573364043692e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "31",
+          "supplier_pad": "pin66",
+          "center_delta_mm": 3.497942252315692e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "32",
+          "supplier_pad": "pin35",
+          "center_delta_mm": 3.497942252300965e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "33",
+          "supplier_pad": "pin67",
+          "center_delta_mm": 8.380668231170937e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "34",
+          "supplier_pad": "pin34",
+          "center_delta_mm": 8.38066823116479e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "35",
+          "supplier_pad": "pin68",
+          "center_delta_mm": 0.00012155476132189157,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "36",
+          "supplier_pad": "pin33",
+          "center_delta_mm": 0.00012155476132184919,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "37",
+          "supplier_pad": "pin69",
+          "center_delta_mm": 7.194136501282607e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "38",
+          "supplier_pad": "pin32",
+          "center_delta_mm": 7.194136501275447e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "39",
+          "supplier_pad": "pin70",
+          "center_delta_mm": 2.399083158220265e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "40",
+          "supplier_pad": "pin31",
+          "center_delta_mm": 2.3990831581987924e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "41",
+          "supplier_pad": "pin71",
+          "center_delta_mm": 3.1233955882175195e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "42",
+          "supplier_pad": "pin30",
+          "center_delta_mm": 3.1233955882175195e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "43",
+          "supplier_pad": "pin72",
+          "center_delta_mm": 7.98471038928054e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "44",
+          "supplier_pad": "pin29",
+          "center_delta_mm": 7.98471038928054e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "45",
+          "supplier_pad": "pin73",
+          "center_delta_mm": 0.0001255370861538152,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "46",
+          "supplier_pad": "pin28",
+          "center_delta_mm": 0.0001255370861538152,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "47",
+          "supplier_pad": "pin74",
+          "center_delta_mm": 7.589176503469556e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "48",
+          "supplier_pad": "pin27",
+          "center_delta_mm": 7.589176503447613e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "49",
+          "supplier_pad": "pin75",
+          "center_delta_mm": 2.7560116110928246e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "50",
+          "supplier_pad": "pin26",
+          "center_delta_mm": 2.7560116110777182e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "51",
+          "supplier_pad": "pin76",
+          "center_delta_mm": 2.7560116110777182e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "52",
+          "supplier_pad": "pin25",
+          "center_delta_mm": 2.7560116110928246e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "53",
+          "supplier_pad": "pin77",
+          "center_delta_mm": 7.589176503447613e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "54",
+          "supplier_pad": "pin24",
+          "center_delta_mm": 7.589176503469556e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "55",
+          "supplier_pad": "pin78",
+          "center_delta_mm": 0.00012952050030805233,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "56",
+          "supplier_pad": "pin23",
+          "center_delta_mm": 0.00012952050030783118,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "57",
+          "supplier_pad": "pin79",
+          "center_delta_mm": 7.98471038928054e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "58",
+          "supplier_pad": "pin22",
+          "center_delta_mm": 7.98471038928054e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "59",
+          "supplier_pad": "pin80",
+          "center_delta_mm": 3.1233955882175195e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "60",
+          "supplier_pad": "pin21",
+          "center_delta_mm": 3.1233955882175195e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "61",
+          "supplier_pad": "pin81",
+          "center_delta_mm": 2.399083158276538e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "62",
+          "supplier_pad": "pin20",
+          "center_delta_mm": 2.39908315829801e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "63",
+          "supplier_pad": "pin82",
+          "center_delta_mm": 7.194136501363102e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "64",
+          "supplier_pad": "pin19",
+          "center_delta_mm": 7.194136501370263e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "65",
+          "supplier_pad": "pin83",
+          "center_delta_mm": 0.0001335049062768342,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "66",
+          "supplier_pad": "pin18",
+          "center_delta_mm": 0.0001335049062768728,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "67",
+          "supplier_pad": "pin84",
+          "center_delta_mm": 8.38066823116479e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "68",
+          "supplier_pad": "pin17",
+          "center_delta_mm": 8.380668231170937e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "69",
+          "supplier_pad": "pin85",
+          "center_delta_mm": 3.497942252300965e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "70",
+          "supplier_pad": "pin16",
+          "center_delta_mm": 3.497942252315692e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "71",
+          "supplier_pad": "pin86",
+          "center_delta_mm": 2.0580573364777348e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "72",
+          "supplier_pad": "pin15",
+          "center_delta_mm": 2.0580573365027653e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "73",
+          "supplier_pad": "pin87",
+          "center_delta_mm": 6.799676462940979e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "74",
+          "supplier_pad": "pin14",
+          "center_delta_mm": 6.799676462948556e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "75",
+          "supplier_pad": "pin88",
+          "center_delta_mm": 0.0001374902178334722,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "76",
+          "supplier_pad": "pin13",
+          "center_delta_mm": 0.00013749021783350965,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "77",
+          "supplier_pad": "pin89",
+          "center_delta_mm": 8.776992651306873e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "78",
+          "supplier_pad": "pin12",
+          "center_delta_mm": 8.776992651312743e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "79",
+          "supplier_pad": "pin90",
+          "center_delta_mm": 3.87757656281797e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "80",
+          "supplier_pad": "pin11",
+          "center_delta_mm": 3.87757656284454e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "81",
+          "supplier_pad": "pin91",
+          "center_delta_mm": 1.742297334043728e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "82",
+          "supplier_pad": "pin10",
+          "center_delta_mm": 0.00024127900861773896,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "83",
+          "supplier_pad": "pin92",
+          "center_delta_mm": 6.405903527031974e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "84",
+          "supplier_pad": "pin9",
+          "center_delta_mm": 0.0001913519270891113,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "85",
+          "supplier_pad": "pin93",
+          "center_delta_mm": 0.00014147635844919472,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "86",
+          "supplier_pad": "pin8",
+          "center_delta_mm": 0.00014147635844926753,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "87",
+          "supplier_pad": "pin94",
+          "center_delta_mm": 9.173636138263858e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "88",
+          "supplier_pad": "pin7",
+          "center_delta_mm": 9.173636138275089e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "89",
+          "supplier_pad": "pin95",
+          "center_delta_mm": 4.260938863713472e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "90",
+          "supplier_pad": "pin6",
+          "center_delta_mm": 4.260938863737652e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "91",
+          "supplier_pad": "pin96",
+          "center_delta_mm": 1.4681961721925742e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "92",
+          "supplier_pad": "pin5",
+          "center_delta_mm": 1.4681961722627478e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "93",
+          "supplier_pad": "pin97",
+          "center_delta_mm": 6.012952685509603e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "94",
+          "supplier_pad": "pin4",
+          "center_delta_mm": 6.012952685526737e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "95",
+          "supplier_pad": "pin98",
+          "center_delta_mm": 0.00014546325996605105,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "96",
+          "supplier_pad": "pin3",
+          "center_delta_mm": 0.00014546325996612187,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "97",
+          "supplier_pad": "pin99",
+          "center_delta_mm": 9.570559022503061e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "98",
+          "supplier_pad": "pin2",
+          "center_delta_mm": 9.570559022519209e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "99",
+          "supplier_pad": "pin100",
+          "center_delta_mm": 4.647106626707453e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "100",
+          "supplier_pad": "pin1",
+          "center_delta_mm": 4.647106626740709e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "MH1",
+          "supplier_pad": "pin101",
+          "center_delta_mm": 0.024988802692406976,
+          "module_size_mm": [
+            0.66,
+            0.3
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.350012
+          ]
+        },
+        {
+          "module_pad": "MH2",
+          "supplier_pad": "pin104",
+          "center_delta_mm": 0.024988802692406973,
+          "module_size_mm": [
+            0.66,
+            0.3
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.350012
+          ]
+        },
+        {
+          "module_pad": "MH3",
+          "supplier_pad": "pin102",
+          "center_delta_mm": 0.024988802692406973,
+          "module_size_mm": [
+            0.66,
+            0.3
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.350012
+          ]
+        },
+        {
+          "module_pad": "MH4",
+          "supplier_pad": "pin103",
+          "center_delta_mm": 0.024988802692406976,
+          "module_size_mm": [
+            0.66,
+            0.3
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.350012
+          ]
+        }
+      ]
+    },
+    {
+      "name": "J2",
+      "carrier_mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+      "module_mpn": "XY-100DP-DF40C",
+      "module_cad_urls": [
+        "https://modelcdn.tscircuit.com/easyeda_models/assets/C531031.obj?uuid=ce99aa9c9b99479886406c51319c4718&cachebust_origin=",
+        "https://modelcdn.tscircuit.com/easyeda_models/assets/C531031.step?uuid=ce99aa9c9b99479886406c51319c4718&cachebust_origin="
+      ],
+      "module_cad_matches_bom": false,
+      "nominal_center_translation_mm": {
+        "x": -40.0,
+        "y": 0.0
+      },
+      "signal_pad_max_center_delta_mm": 0.00024127900861773896,
+      "retention_pad_max_center_delta_mm": 0.024988802692406976,
+      "module_signal_lands_within_drawing_dimensions": true,
+      "supplier_signal_land_width_below_drawing_minimum": true,
+      "module_retention_land_width_below_drawing_minimum": true,
+      "retention_land_review_required": true,
+      "pad_correspondence": [
+        {
+          "module_pad": "1",
+          "supplier_pad": "pin51",
+          "center_delta_mm": 4.647106626740709e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "2",
+          "supplier_pad": "pin50",
+          "center_delta_mm": 4.647106626707453e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "3",
+          "supplier_pad": "pin52",
+          "center_delta_mm": 9.570559022342884e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "4",
+          "supplier_pad": "pin49",
+          "center_delta_mm": 9.570559022326736e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "5",
+          "supplier_pad": "pin53",
+          "center_delta_mm": 0.0001096155098516987,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "6",
+          "supplier_pad": "pin48",
+          "center_delta_mm": 0.00010961550985160472,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "7",
+          "supplier_pad": "pin54",
+          "center_delta_mm": 6.012952685526737e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "8",
+          "supplier_pad": "pin47",
+          "center_delta_mm": 6.012952685509603e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "9",
+          "supplier_pad": "pin55",
+          "center_delta_mm": 1.4681961721538576e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "10",
+          "supplier_pad": "pin46",
+          "center_delta_mm": 1.468196172083684e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "11",
+          "supplier_pad": "pin56",
+          "center_delta_mm": 4.260938863737652e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "12",
+          "supplier_pad": "pin45",
+          "center_delta_mm": 4.260938863713472e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "13",
+          "supplier_pad": "pin57",
+          "center_delta_mm": 9.173636138451299e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "14",
+          "supplier_pad": "pin44",
+          "center_delta_mm": 9.173636138440068e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "15",
+          "supplier_pad": "pin58",
+          "center_delta_mm": 0.00011359383786092704,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "16",
+          "supplier_pad": "pin43",
+          "center_delta_mm": 0.00011359383786083634,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "17",
+          "supplier_pad": "pin59",
+          "center_delta_mm": 6.405903527135407e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "18",
+          "supplier_pad": "pin42",
+          "center_delta_mm": 6.405903527119322e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "19",
+          "supplier_pad": "pin60",
+          "center_delta_mm": 1.7422973339703206e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "20",
+          "supplier_pad": "pin41",
+          "center_delta_mm": 1.7422973339111865e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "21",
+          "supplier_pad": "pin61",
+          "center_delta_mm": 3.87757656284454e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "22",
+          "supplier_pad": "pin40",
+          "center_delta_mm": 3.87757656281797e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "23",
+          "supplier_pad": "pin62",
+          "center_delta_mm": 8.776992651312743e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "24",
+          "supplier_pad": "pin39",
+          "center_delta_mm": 8.776992651306873e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "25",
+          "supplier_pad": "pin63",
+          "center_delta_mm": 0.00011757363650112521,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "26",
+          "supplier_pad": "pin38",
+          "center_delta_mm": 0.0001175736365010814,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "27",
+          "supplier_pad": "pin64",
+          "center_delta_mm": 6.799676462861039e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "28",
+          "supplier_pad": "pin37",
+          "center_delta_mm": 6.799676462853463e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "29",
+          "supplier_pad": "pin65",
+          "center_delta_mm": 2.0580573364294e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "30",
+          "supplier_pad": "pin36",
+          "center_delta_mm": 2.0580573364043692e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "31",
+          "supplier_pad": "pin66",
+          "center_delta_mm": 3.497942252315692e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "32",
+          "supplier_pad": "pin35",
+          "center_delta_mm": 3.497942252300965e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "33",
+          "supplier_pad": "pin67",
+          "center_delta_mm": 8.380668231170937e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "34",
+          "supplier_pad": "pin34",
+          "center_delta_mm": 8.38066823116479e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "35",
+          "supplier_pad": "pin68",
+          "center_delta_mm": 0.00012155476132189157,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "36",
+          "supplier_pad": "pin33",
+          "center_delta_mm": 0.00012155476132184919,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "37",
+          "supplier_pad": "pin69",
+          "center_delta_mm": 7.194136501282607e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "38",
+          "supplier_pad": "pin32",
+          "center_delta_mm": 7.194136501275447e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "39",
+          "supplier_pad": "pin70",
+          "center_delta_mm": 2.399083158220265e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "40",
+          "supplier_pad": "pin31",
+          "center_delta_mm": 2.3990831581987924e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "41",
+          "supplier_pad": "pin71",
+          "center_delta_mm": 3.1233955882175195e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "42",
+          "supplier_pad": "pin30",
+          "center_delta_mm": 3.1233955882175195e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "43",
+          "supplier_pad": "pin72",
+          "center_delta_mm": 7.98471038928054e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "44",
+          "supplier_pad": "pin29",
+          "center_delta_mm": 7.98471038928054e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "45",
+          "supplier_pad": "pin73",
+          "center_delta_mm": 0.0001255370861538152,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "46",
+          "supplier_pad": "pin28",
+          "center_delta_mm": 0.0001255370861538152,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "47",
+          "supplier_pad": "pin74",
+          "center_delta_mm": 7.589176503469556e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "48",
+          "supplier_pad": "pin27",
+          "center_delta_mm": 7.589176503447613e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "49",
+          "supplier_pad": "pin75",
+          "center_delta_mm": 2.7560116110928246e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "50",
+          "supplier_pad": "pin26",
+          "center_delta_mm": 2.7560116110777182e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "51",
+          "supplier_pad": "pin76",
+          "center_delta_mm": 2.7560116110777182e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "52",
+          "supplier_pad": "pin25",
+          "center_delta_mm": 2.7560116110928246e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "53",
+          "supplier_pad": "pin77",
+          "center_delta_mm": 7.589176503447613e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "54",
+          "supplier_pad": "pin24",
+          "center_delta_mm": 7.589176503469556e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "55",
+          "supplier_pad": "pin78",
+          "center_delta_mm": 0.00012952050030805233,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "56",
+          "supplier_pad": "pin23",
+          "center_delta_mm": 0.00012952050030783118,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "57",
+          "supplier_pad": "pin79",
+          "center_delta_mm": 7.98471038928054e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "58",
+          "supplier_pad": "pin22",
+          "center_delta_mm": 7.98471038928054e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "59",
+          "supplier_pad": "pin80",
+          "center_delta_mm": 3.1233955882175195e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "60",
+          "supplier_pad": "pin21",
+          "center_delta_mm": 3.1233955882175195e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "61",
+          "supplier_pad": "pin81",
+          "center_delta_mm": 2.399083158276538e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "62",
+          "supplier_pad": "pin20",
+          "center_delta_mm": 2.39908315829801e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "63",
+          "supplier_pad": "pin82",
+          "center_delta_mm": 7.194136501363102e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "64",
+          "supplier_pad": "pin19",
+          "center_delta_mm": 7.194136501370263e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "65",
+          "supplier_pad": "pin83",
+          "center_delta_mm": 0.0001335049062768342,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "66",
+          "supplier_pad": "pin18",
+          "center_delta_mm": 0.0001335049062768728,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "67",
+          "supplier_pad": "pin84",
+          "center_delta_mm": 8.38066823116479e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "68",
+          "supplier_pad": "pin17",
+          "center_delta_mm": 8.380668231170937e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "69",
+          "supplier_pad": "pin85",
+          "center_delta_mm": 3.497942252300965e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "70",
+          "supplier_pad": "pin16",
+          "center_delta_mm": 3.497942252315692e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "71",
+          "supplier_pad": "pin86",
+          "center_delta_mm": 2.0580573364777348e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "72",
+          "supplier_pad": "pin15",
+          "center_delta_mm": 2.0580573365027653e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "73",
+          "supplier_pad": "pin87",
+          "center_delta_mm": 6.799676462940979e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "74",
+          "supplier_pad": "pin14",
+          "center_delta_mm": 6.799676462948556e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "75",
+          "supplier_pad": "pin88",
+          "center_delta_mm": 0.0001374902178334722,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "76",
+          "supplier_pad": "pin13",
+          "center_delta_mm": 0.00013749021783350965,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "77",
+          "supplier_pad": "pin89",
+          "center_delta_mm": 8.776992651306873e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "78",
+          "supplier_pad": "pin12",
+          "center_delta_mm": 8.776992651312743e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "79",
+          "supplier_pad": "pin90",
+          "center_delta_mm": 3.87757656281797e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "80",
+          "supplier_pad": "pin11",
+          "center_delta_mm": 3.87757656284454e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "81",
+          "supplier_pad": "pin91",
+          "center_delta_mm": 1.742297334043728e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "82",
+          "supplier_pad": "pin10",
+          "center_delta_mm": 0.00024127900861773896,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "83",
+          "supplier_pad": "pin92",
+          "center_delta_mm": 6.405903527031974e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "84",
+          "supplier_pad": "pin9",
+          "center_delta_mm": 0.0001913519270891113,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "85",
+          "supplier_pad": "pin93",
+          "center_delta_mm": 0.00014147635844919472,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "86",
+          "supplier_pad": "pin8",
+          "center_delta_mm": 0.00014147635844926753,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "87",
+          "supplier_pad": "pin94",
+          "center_delta_mm": 9.173636138263858e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "88",
+          "supplier_pad": "pin7",
+          "center_delta_mm": 9.173636138275089e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "89",
+          "supplier_pad": "pin95",
+          "center_delta_mm": 4.260938863713472e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "90",
+          "supplier_pad": "pin6",
+          "center_delta_mm": 4.260938863737652e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "91",
+          "supplier_pad": "pin96",
+          "center_delta_mm": 1.4681961721925742e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "92",
+          "supplier_pad": "pin5",
+          "center_delta_mm": 1.4681961722627478e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "93",
+          "supplier_pad": "pin97",
+          "center_delta_mm": 6.012952685509603e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "94",
+          "supplier_pad": "pin4",
+          "center_delta_mm": 6.012952685526737e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "95",
+          "supplier_pad": "pin98",
+          "center_delta_mm": 0.00014546325996605105,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "96",
+          "supplier_pad": "pin3",
+          "center_delta_mm": 0.00014546325996612187,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "97",
+          "supplier_pad": "pin99",
+          "center_delta_mm": 9.570559022503061e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "98",
+          "supplier_pad": "pin2",
+          "center_delta_mm": 9.570559022519209e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "99",
+          "supplier_pad": "pin100",
+          "center_delta_mm": 4.647106626707453e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "100",
+          "supplier_pad": "pin1",
+          "center_delta_mm": 4.647106626740709e-05,
+          "module_size_mm": [
+            0.66,
+            0.23
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.1999996
+          ]
+        },
+        {
+          "module_pad": "MH1",
+          "supplier_pad": "pin101",
+          "center_delta_mm": 0.024988802692406976,
+          "module_size_mm": [
+            0.66,
+            0.3
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.350012
+          ]
+        },
+        {
+          "module_pad": "MH2",
+          "supplier_pad": "pin104",
+          "center_delta_mm": 0.024988802692406973,
+          "module_size_mm": [
+            0.66,
+            0.3
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.350012
+          ]
+        },
+        {
+          "module_pad": "MH3",
+          "supplier_pad": "pin102",
+          "center_delta_mm": 0.024988802692406973,
+          "module_size_mm": [
+            0.66,
+            0.3
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.350012
+          ]
+        },
+        {
+          "module_pad": "MH4",
+          "supplier_pad": "pin103",
+          "center_delta_mm": 0.024988802692406976,
+          "module_size_mm": [
+            0.66,
+            0.3
+          ],
+          "supplier_size_mm": [
+            0.6599936,
+            0.350012
+          ]
+        }
+      ]
+    }
+  ],
+  "current_contract": {
+    "rated_A_per_contact": 0.3,
+    "module_5V_positive_contacts": [
+      77,
+      79,
+      81,
+      83,
+      85,
+      87
+    ],
+    "nominal_balanced_sum_A": 1.8,
+    "sum_is_qualified_load_limit": false,
+    "provisional_3A_load_average_A_per_contact": 0.5,
+    "converter_capacity_forces_load_current": false,
+    "contact_resistance_max_ohm": 0.09,
+    "contact_resistance_min_ohm": null,
+    "equal_six_contact_parallel_resistance_at_max_ohm": 0.015,
+    "total_path_15mOhm_assumption_qualified": false,
+    "requires": [
+      "load profile including module-sourced peripheral loads",
+      "contact current sharing and temperature review",
+      "cross-brand mating qualification or exact qualified mating pair"
+    ]
+  }
+}
