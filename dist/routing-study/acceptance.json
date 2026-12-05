@@ -1,0 +1,137 @@
+{
+  "selected_nets": 102,
+  "selected_pcb_ports": 280,
+  "selected_unconnected_ports": [
+    "pcb_port_532",
+    "pcb_port_533",
+    "pcb_port_683",
+    "pcb_port_688",
+    "pcb_port_737",
+    "pcb_port_739"
+  ],
+  "independent_drc_errors": [
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.SWAP1 to R113.pin1 overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_0_4",
+      "center": {
+        "x": 5.063814062933477,
+        "y": 14.977555231783583
+      },
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_0_4_pcb_via_1750",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_547",
+        "pcb_port_592"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.CFG_SEL1 to R112.pin1 overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_0_13",
+      "center": {
+        "x": 3.646446974195936,
+        "y": 16.192810186359953
+      },
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_0_13_pcb_via_1739",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_538",
+        "pcb_port_590"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.CFG_SEL1 to R112.pin1 overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_0_13",
+      "center": {
+        "x": 3.646446974195936,
+        "y": 17.25
+      },
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_0_13_pcb_via_1746",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_538",
+        "pcb_port_590"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.CFG_SEL0 to R111.pin1 overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_0_14",
+      "center": {
+        "x": 3.7250599831661124,
+        "y": 17.25
+      },
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_0_14_pcb_via_1746",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_537",
+        "pcb_port_588"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.CFG_SEL0 to R111.pin1 overlaps with .U10 > .imported_pcb_port_536 to net.USB_PORT6_POWER_EN (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_0_14",
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_0_14_source_net_170_mst1_0",
+      "pcb_component_ids": [],
+      "center": {
+        "x": 3.750029491583056,
+        "y": 17.25
+      },
+      "pcb_port_ids": [
+        "pcb_port_537",
+        "pcb_port_588",
+        "pcb_port_535",
+        "pcb_port_731"
+      ]
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "via_trace_clearance_pcb_via_1739_saved_phase_null_0_14",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace U10.CFG_SEL0 to R111.pin1 are too close (clearance: 0.011mm, minimum: 0.12mm)",
+      "pcb_via_id": "pcb_via_1739",
+      "pcb_trace_id": "saved_phase_null_0_14",
+      "minimum_clearance": 0.12,
+      "actual_clearance": 0.011028819415586269,
+      "center": {
+        "x": 3.418407542680067,
+        "y": 16.35580848862555
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "via_pad_clearance_pcb_via_1750_pcb_smtpad_520",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad U10.GANG_EN are too close (clearance: 0.123mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_1750",
+        "pcb_smtpad_520"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.12330166300733102,
+      "center": {
+        "x": 4.899943366269131,
+        "y": 14.849771796373592
+      }
+    }
+  ],
+  "invalid_economy_vias": [],
+  "pcb_traces": 174,
+  "vias": 199,
+  "remaining_port_connectivity_findings": 1622,
+  "complete_board_accepted": false,
+  "phase_candidate_passes": false
+}

@@ -14,7 +14,7 @@ Four-layer Linux handheld carrier for the official Raspberry Pi CM4 and the abse
 
 This editable TSX is newly reconstructed, not the missing original source. It combines the preserved 183-component Circuit JSON, the older 406-component schematic and machine-readable geometry from the v31 layout SVG. Those evidence files remain unchanged in `evidence/`.
 
-There are 278 placed electrical components, including 20 restored 47 kΩ button pull-ups imported from JLCPCB C25792. The native build also emits one graphics container. Two reconstructed 100 nF additions bring the intended logical count to 408, but the latest complete 34-sheet schematic has not been regenerated.
+There are 284 placed electrical components, including 20 restored 47 kΩ button pull-ups imported from JLCPCB C25792. The native build also emits one graphics container. Six SD power components have been added. The complete schematic has not been regenerated.
 
 ## Rebuild and checks
 
@@ -37,13 +37,13 @@ The saved independent checks preserve:
 - All 200 passive types and values: 115 capacitors, 84 resistors and one inductor.
 - All 321 recorded manufacturer/supplier metadata fields.
 
-Strict TypeScript checking passed. Seven default autorouter phases connect 56 selected nets across 151 PCB ports, with 95 traces and 76 vias. An independent rerun found no selected-port connectivity errors and no other routing or placement errors. It still reports **1,868 unconnected-port findings**, while the native output retains one autorouting-preflight error and 136 warnings. This is a partial routing checkpoint, not a complete-board DRC pass.
+Twenty default autorouter phases connect 106 selected nets across 284 PCB ports, with 178 traces and 187 vias. Independent checks on the candidate found no selected-port connectivity errors and no other routing or placement errors. It still reports **1,639 unconnected-port findings**, and the native output retains the remaining-connectivity preflight error. Two trace-angle warnings and source/connector metadata warnings remain. This is a partial routing checkpoint, not a complete-board DRC pass. The canonical replay reports under `dist/index` are the source of truth for acceptance.
 
-The original 1,206 conductive pads and their geometry/nets are preserved; 40 supplier-imported pads were added for the 20 pull-ups and 64 for the display/touch connectors. See `dist/carrier-additions-verification.json` and `dist/routing-candidate/acceptance.json`.
+The original 1,206 conductive pads and their geometry/nets are preserved; 40 supplier-imported pads were added for the 20 pull-ups 64 for the display/touch connectors, and 16 for the SD power circuit. Seven previously empty J1 pins are explicitly connected to the verified SD interface; all other original pin/net assignments are preserved. See `dist/carrier-additions-verification.json` and `dist/index/acceptance.json`.
 
 ## Economy fabrication settings
 
-The routing rules follow the actual `gameboy-advance-dual-rp2350@0.3.19` reference: 0.30 mm through-via drills, 0.45 mm via pads, 0.10 mm minimum trace width, 0.12 mm trace-to-pad clearance, 0.15 mm pad-to-pad/via-to-pad clearance, 0.24 mm via-hole spacing and 0.45 mm plated-hole drill spacing. All 76 generated vias were checked against these dimensions and span all four layers. The router remains `default`, with explicit phases.
+The routing rules follow the actual `gameboy-advance-dual-rp2350@0.3.19` reference: 0.30 mm through-via drills, 0.45 mm via pads, 0.10 mm minimum trace width, 0.12 mm trace-to-pad clearance, 0.15 mm pad-to-pad/via-to-pad clearance, 0.24 mm via-hole spacing and 0.45 mm plated-hole drill spacing. All 187 generated vias were checked against these dimensions and span all four layers. The router remains `default`, with explicit phases.
 
 Target fabrication is four-layer 1.6 mm FR-4, 1 oz outer / 0.5 oz inner copper and green solder mask. No blind/buried vias, HDI or via-in-pad processing is requested. Lead-free HASL is a cost target pending fine-pitch assembly review; high-speed impedance and stackup are not yet qualified. These are cost-oriented settings, not a price quote or free-board guarantee. [JLCPCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities) and `evidence/fabrication-profile.json` document the basis.
 
@@ -79,12 +79,17 @@ The top USB-C, two-pin rechargeable battery connector and bottom cable notch are
 
 ## Publication
 
-Release 1.0.4 was uploaded with prebuilt `dist` files. The registry confirmed `build_source: local` and no cloud build; all 73 uploaded files matched their local SHA-256 hashes. See `PUBLICATION.json`. Source and prebuilt outputs are backed up in the public GitHub repository. Release 1.0.5 adds the selected display/touch connectors and is prepared with current native board output; see the publication receipts for confirmed releases.
+Release 1.0.6 was verified on tscircuit with 189 uploaded files matching SHA-256 and `build_source: local`; no cloud build ran. Release 1.0.7 adds the SD circuit and 50 more routed nets. See `publication-receipts/1.0.7.json` for confirmation once published. GitHub retains the full source and reference PDFs, including files too large for a bounded registry upload. `scripts/publish_prebuilt.py` checks exact source/build hashes, uploads prebuilt dist and verifies downloaded bytes without a cloud-build fallback.
 
 `npm run prepare:registry` creates `dist/index.js` and `dist/index/circuit.json` and verifies them against the editable component and saved native output. See `PUBLISHING.md` for the checkpoint process. No project license has been selected.
 
-## Recovered model checkpoint (1.0.6, publishing pending)
+## Recovered models
 
-After the cloud workspace reset, the verified 1.0.5 source was restored from GitHub. Reproducible imports now restore 164 JLCPCB model assignments, bringing electrical-model coverage to 276 of 278 components. J30 (C841645) and L15 (C2041716) have no 3D model in the retrieved supplier library entries; no substitute geometry is claimed for them. CAD assignment preserves all lands, nets and the validated 95 traces / 76 vias. Connector mating and full electrical readiness remain unqualified.
+After the cloud workspace reset, the verified 1.0.5 source was restored from GitHub. Reproducible imports now restore 164 JLCPCB model assignments, bringing electrical-model coverage to 276 of 278 components at version 1.0.6. The six new SD components also include their exact supplier library models (282 of 284 electrical components now). J30 (C841645) and L15 (C2041716) have no 3D model in the retrieved supplier library entries; no substitute geometry is claimed for them. Model restoration preserved all original lands and net assignments. The later seven SD pin connections are separately documented and verified. Connector mating and full electrical readiness remain unqualified.
 
 The [official 200-pin CM4 comparison](dist/cm4-official-pin-comparison.csv) now uses the manufacturer PDF and records its hash. Reserved pins remain empty and GPIO_VREF uses the module 3.3 V output. Native microSD support requires a CM4 Lite; eMMC variants do not expose that native SD bus. Pin 75 SD power control, PCIe coupling/clock architecture, and power sequencing remain open.
+
+
+## SD and SSD storage
+
+The native microSD socket is connected to the module SD interface and a JLCPCB-imported TPS2553 current-limited supply. It supports the intended CM4 **Lite** / RK3566 connection; official CM4 eMMC variants do not expose native SD. The SSD connector remains present, with PCIe/power integration still unfinished. Global power/ground routing and electrical/firmware acceptance are still required. See [SD pinout and power design](SD-STORAGE.md), [SD verification](dist/index/sd-verification.json), and [recovery notes](WORK-STATE.md).

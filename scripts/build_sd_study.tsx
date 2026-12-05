@@ -1,0 +1,10 @@
+import {Circuit} from '@tscircuit/core';
+import {writeFileSync,mkdirSync} from 'node:fs';
+import {convertCircuitJsonToPcbSvg} from 'circuit-to-svg';
+import Board from '../studies/sd-integration';
+const out='dist/sd-study';mkdirSync(out,{recursive:true});
+const c=new Circuit();c.schematicDisabled=true;c.add(<Board/>);
+await c.renderUntilSettled();const j=c.getCircuitJson();
+writeFileSync(out+'/circuit.json',JSON.stringify(j,null,2));
+writeFileSync(out+'/pcb.svg',convertCircuitJsonToPcbSvg(j,{width:1800,height:900}));
+console.log(JSON.stringify({components:j.filter(x=>x.type==='source_component').length,errors:j.filter(x=>x.type.endsWith('_error')).length}));

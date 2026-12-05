@@ -15,9 +15,11 @@ for n,pins in sorted(cn.items()):
  if n in used or not 2<=len(pins)<=6 or pins!=hn.get(n):continue
  allowed=(n.startswith('AUDIO_') and not any(t in n for t in ['USB','VCC','VDD','XTI','XTO'])) or (n.startswith('CTRL_') and any(t in n for t in ['HAPTIC','IMU','ADC','RUN','DISABLE','FAULT'])) or (n.startswith('USB_PORT') and any(t in n for t in ['OVERCURRENT','POWER_EN'])) or n in ['MIC_BIASED_INPUT','HEADPHONE_L','HEADPHONE_R']
  if allowed:selected.append(n)
+existing_numbers=[int(p['name'].split('-')[-1]) for p in plan['phases'] if p['name'].startswith('local-signals-')]
+start_number=max(existing_numbers,default=0)+1
 new=[]
 for i in range(0,len(selected),4):
- ns=selected[i:i+4];new.append({'name':f'local-signals-{i//4+1}','phaseIndex':len(plan['phases'])+i//4,'nets':ns,'connections':[f'.{ref} > .pin{pin}' for n in ns for ref,pin in sorted(cn[n])]})
+ ns=selected[i:i+4];new.append({'name':f'local-signals-{start_number+i//4}','phaseIndex':len(plan['phases'])+i//4,'nets':ns,'connections':[f'.{ref} > .pin{pin}' for n in ns for ref,pin in sorted(cn[n])]})
 plan['phases']+=new;plan['status']='STUDY: complete historical endpoint coverage, no electrical or full-board acceptance';(r/'evidence/routing-study-plan.json').write_text(json.dumps(plan,indent=2)+'\n')
 rows=['import React, {cloneElement,Children} from "react";','import Board from "../index";','export default () => {const base=Board();return cloneElement(base,{},...Children.toArray(base.props.children),']
 for p in new:

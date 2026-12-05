@@ -1,0 +1,7 @@
+{
+  "raw_path": "evidence/module-0.1.26.circuit.json",
+  "compressed_path": "evidence/module-0.1.26.circuit.json.gz",
+  "raw_sha256": "6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0",
+  "reason": "The original 15.2 MB JSON exceeds the GitHub connector request limit when base64 encoded. This lossless archive reconstructs the exact bytes.",
+  "restore": "python3 scripts/restore_module_backup.py"
+}

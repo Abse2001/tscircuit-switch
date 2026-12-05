@@ -2,7 +2,7 @@
   "manufacturer_source": "https://datasheets.raspberrypi.com/cm4/cm4-datasheet.pdf",
   "manufacturer_pdf_sha256": "d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97",
   "module_input_sha256": "6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0",
-  "carrier_input_sha256": "675727aa6aba48b168d14e65c395aaecfb094be3558832e79ae274e06ed15007",
+  "carrier_input_sha256": "c9a77e8e4d69b06ec42b6af21d143dfaf1011fc17e877312353a6bb8cda464d3",
   "pin_count": 200,
   "reserved_pins": [
     76,
@@ -524,7 +524,9 @@
       "rk_module_nets": [
         "CM4_SD_CLK"
       ],
-      "carrier_nets": []
+      "carrier_nets": [
+        "MICROSD_CLK"
+      ]
     },
     {
       "signal": "GPIO2",
@@ -564,7 +566,9 @@
       "rk_module_nets": [
         "CM4_SD_DAT3"
       ],
-      "carrier_nets": []
+      "carrier_nets": [
+        "MICROSD_DAT3"
+      ]
     },
     {
       "signal": "SD_CMD",
@@ -573,7 +577,9 @@
       "rk_module_nets": [
         "CM4_SD_CMD"
       ],
-      "carrier_nets": []
+      "carrier_nets": [
+        "MICROSD_CMD"
+      ]
     },
     {
       "signal": "SD_DAT0",
@@ -582,7 +588,9 @@
       "rk_module_nets": [
         "CM4_SD_DAT0"
       ],
-      "carrier_nets": []
+      "carrier_nets": [
+        "MICROSD_DAT0"
+      ]
     },
     {
       "signal": "SD_DAT5",
@@ -620,7 +628,9 @@
       "rk_module_nets": [
         "CM4_SD_DAT1"
       ],
-      "carrier_nets": []
+      "carrier_nets": [
+        "MICROSD_DAT1"
+      ]
     },
     {
       "signal": "SD_DAT4",
@@ -636,7 +646,9 @@
       "rk_module_nets": [
         "CM4_SD_DAT2"
       ],
-      "carrier_nets": []
+      "carrier_nets": [
+        "MICROSD_DAT2"
+      ]
     },
     {
       "signal": "SD_DAT7",
@@ -688,7 +700,9 @@
       "rk_module_nets": [
         "SD_PWR_ON"
       ],
-      "carrier_nets": []
+      "carrier_nets": [
+        "MICROSD_PWR_ON"
+      ]
     },
     {
       "signal": "Reserved",
@@ -1904,7 +1918,7 @@
   ],
   "remaining_findings": [
     "CM4 SD pins are available only on Lite variants. An eMMC CM4 cannot use this native microSD connection as an additional storage bus.",
-    "Carrier pin 75 SD_PWR_ON is currently unconnected. Review SD power switching, default-on pull-up and power cycling for both modules.",
+    "Carrier pin 75 connects MICROSD_PWR_ON to the TPS2553 enable and 12 kohm default-on pull-up. Full power budget, power cycling and boot qualification remain open.",
     "CM4 PCIe clock and host TX have onboard AC coupling. RK module clock architecture and coupling still require separate verification; do not add blanket series capacitors.",
     "CM4 GLOBAL_EN has an internal 100 kohm pull-up to 5 V. Carrier control must tolerate it and only pull low; RK EN_3V3 thresholds and sequencing remain to be qualified.",
     "CM4 RUN_PG requires a 220 ohm series resistor when externally driven low. Verify carrier reset control implementation.",

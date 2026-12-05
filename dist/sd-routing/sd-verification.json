@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "4dd7567928ade03e5205310ba0dfb3d35a169e78f6ab3507feb989fe4b37b121",
+  "module_sha256": "6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0",
+  "added_components": 6,
+  "new_host_bindings": {
+    "57": {
+      "signal": "CLK",
+      "rk_ball": "G38"
+    },
+    "61": {
+      "signal": "DAT3",
+      "rk_ball": "1F18"
+    },
+    "62": {
+      "signal": "CMD",
+      "rk_ball": "1E19"
+    },
+    "63": {
+      "signal": "DAT0",
+      "rk_ball": "1E20"
+    },
+    "67": {
+      "signal": "DAT1",
+      "rk_ball": "1F19"
+    },
+    "69": {
+      "signal": "DAT2",
+      "rk_ball": "1D20"
+    },
+    "75": {
+      "signal": "PWR_ON",
+      "rk_ball": "AR9"
+    }
+  },
+  "existing_pin_nets_preserved_except_explicit_sd_bindings": true,
+  "reserved_and_sd_override_pins_unconnected": true,
+  "switch": {
+    "mpn": "TPS2553DBVR",
+    "jlcpcb": "C55266",
+    "current_limit_resistance_ohms": 59000,
+    "resistor_tolerance": 0.01,
+    "current_limit_min_mA": 396.58938966194336,
+    "current_limit_max_mA": 502.1714874553656,
+    "fault_pin": "unconnected open-drain output",
+    "quick_output_discharge": false
+  },
+  "independent_clearance_errors": [],
+  "hardware_accepted": false,
+  "remaining_qualification": [
+    "Native SD only available on CM4 Lite; RK bootloader/device tree must configure SDMMC0 and GPIO3_A4 power enable",
+    "CM4 3.3V rail budget includes this <=510mA limit plus all other carrier loads; both module supply pins required",
+    "RK809 SWOUT1 module 3.3V residual load budget remains unqualified",
+    "No fixed 3.3V data pull-ups added; verify module/internal CMD/DAT bias and cold boot",
+    "Card power-down discharge and minimum off time require measurement; TPS2553 lacks QOD",
+    "Card-detect mechanical switch is not connected to a CPU GPIO; polling/boot detection must be configured",
+    "SD ESD protection, controlled trace geometry and timing/length qualification remain open",
+    "Logical pin compatibility does not establish connector mating geometry or signal-integrity acceptance"
+  ]
+}

@@ -14,7 +14,8 @@
   "include": [
     "index.tsx",
     "scripts/*.tsx",
-    "imports/*.tsx",
-    "circuits/*.tsx"
+    "imports/**/*.tsx",
+    "circuits/**/*.tsx",
+    "studies/**/*.tsx"
   ]
 }

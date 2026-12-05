@@ -1,0 +1,110 @@
+{
+  "components": [
+    {
+      "name": "U140",
+      "pins": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "R1400",
+      "pins": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "R1401",
+      "pins": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "R1402",
+      "pins": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "C1400",
+      "pins": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "C1401",
+      "pins": [
+        1,
+        2
+      ]
+    }
+  ],
+  "host_net_changes": [
+    {
+      "component": "J1",
+      "pin": 57,
+      "old_nets": [],
+      "new_nets": [
+        "MICROSD_CLK"
+      ]
+    },
+    {
+      "component": "J1",
+      "pin": 61,
+      "old_nets": [],
+      "new_nets": [
+        "MICROSD_DAT3"
+      ]
+    },
+    {
+      "component": "J1",
+      "pin": 62,
+      "old_nets": [],
+      "new_nets": [
+        "MICROSD_CMD"
+      ]
+    },
+    {
+      "component": "J1",
+      "pin": 63,
+      "old_nets": [],
+      "new_nets": [
+        "MICROSD_DAT0"
+      ]
+    },
+    {
+      "component": "J1",
+      "pin": 67,
+      "old_nets": [],
+      "new_nets": [
+        "MICROSD_DAT1"
+      ]
+    },
+    {
+      "component": "J1",
+      "pin": 69,
+      "old_nets": [],
+      "new_nets": [
+        "MICROSD_DAT2"
+      ]
+    },
+    {
+      "component": "J1",
+      "pin": 75,
+      "old_nets": [],
+      "new_nets": [
+        "MICROSD_PWR_ON"
+      ]
+    }
+  ],
+  "reason": "Connect native microSD to manufacturer-confirmed CM4 Lite pins and the exact RK3566 module SDMMC0 pins, adding current-limited switched card power.",
+  "electrical_qualification_complete": false
+}

@@ -15,7 +15,7 @@ const pinAttributes = {
   pin1: {requiresPower: true},
   pin6: {isOutput: true},
   pin5: {isOutput: true},
-  pin4: {isOutput: true, isOpenDrain: true}
+  pin4: {isOutput: true, canUseOpenDrain: true, isUsingOpenDrain: true}
 } satisfies NonNullable<ChipProps["pinAttributes"]>
 
 export const TPS2553DBVR = (props: ChipProps<typeof pinLabels>) => {

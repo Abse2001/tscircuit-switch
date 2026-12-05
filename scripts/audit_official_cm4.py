@@ -25,7 +25,7 @@ assert all(not rows[n]['rk_module_nets'] and not rows[n]['carrier_nets'] for n i
 assert rows[78]['carrier_nets']==rows[84]['carrier_nets']==rows[86]['carrier_nets']==['MODULE_3V3']
 report={'manufacturer_source':'https://datasheets.raspberrypi.com/cm4/cm4-datasheet.pdf','manufacturer_pdf_sha256':hashlib.sha256(pdf.read_bytes()).hexdigest(),'module_input_sha256':module['sha256'],'carrier_input_sha256':carrier['sha256'],'pin_count':len(rows),'reserved_pins':reserved,'reserved_pins_unconnected':True,'gpio_vref_connected_to_module_3v3':True,'electrical_compatibility_accepted':False,'pins':list(rows.values()),'remaining_findings':[
 'CM4 SD pins are available only on Lite variants. An eMMC CM4 cannot use this native microSD connection as an additional storage bus.',
-'Carrier pin 75 SD_PWR_ON is currently unconnected. Review SD power switching, default-on pull-up and power cycling for both modules.',
+'Carrier pin 75 connects MICROSD_PWR_ON to the TPS2553 enable and 12 kohm default-on pull-up. Full power budget, power cycling and boot qualification remain open.' if rows[75]['carrier_nets']==['MICROSD_PWR_ON'] else 'Carrier pin 75 SD_PWR_ON is unconnected; SD power switching remains open.',
 'CM4 PCIe clock and host TX have onboard AC coupling. RK module clock architecture and coupling still require separate verification; do not add blanket series capacitors.',
 'CM4 GLOBAL_EN has an internal 100 kohm pull-up to 5 V. Carrier control must tolerate it and only pull low; RK EN_3V3 thresholds and sequencing remain to be qualified.',
 'CM4 RUN_PG requires a 220 ohm series resistor when externally driven low. Verify carrier reset control implementation.',
