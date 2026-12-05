@@ -1,0 +1,21 @@
+{
+  "input_sha256": "ff3e46c49000afda5693e57337fbbd0b4aafc6d6b2d27b1d6b6861cd40091afe",
+  "result": "PASS",
+  "explicitly_moved_components": [
+    "C605",
+    "C609"
+  ],
+  "moved_pads": 4,
+  "other_conductive_pads_unchanged": 1322,
+  "all_pin_nets_unchanged": true,
+  "original_trace_copper_preserved": 178,
+  "ground_ports_connected": 334,
+  "selected_nets": 115,
+  "remaining_unconnected_findings": 938,
+  "hardware_accepted": false,
+  "remaining": [
+    "Full supply routing and decoupling inductance/return-path qualification",
+    "Clock/flash timing and signal integrity",
+    "Remaining schematic, sourcing, manufacturing and mechanical blockers"
+  ]
+}

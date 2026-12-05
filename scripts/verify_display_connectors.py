@@ -1,7 +1,7 @@
 """Check connector pins/pads against the selected supplier drawings, not old DSI J120."""
 from pathlib import Path
 import json,sys,math,hashlib
-R=Path(__file__).resolve().parents[1];path=R/(sys.argv[1] if len(sys.argv)>1 else 'dist/routing-candidate/circuit.json');raw=path.read_bytes();j=json.loads(raw)
+R=Path(__file__).resolve().parents[1];path=R/(sys.argv[1] if len(sys.argv)>1 else 'dist/native-roundtrip.circuit.json');raw=path.read_bytes();j=json.loads(raw)
 expected=json.loads((R/'evidence/display/connector-placement.json').read_text())['components'];cs={c['source_component_id']:c for c in j if c['type']=='source_component'};ps={p['source_port_id']:p for p in j if p['type']=='source_port'};pp={p['pcb_port_id']:p for p in j if p['type']=='pcb_port'};ns={n['source_net_id']:n['name'] for n in j if n['type']=='source_net'};pn={}
 for t in j:
  if t['type']=='source_trace':

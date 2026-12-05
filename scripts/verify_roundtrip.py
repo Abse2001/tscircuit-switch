@@ -1,5 +1,6 @@
 from pathlib import Path
 import json,math,collections
+from controller_placement_allowances import expected_center,moves
 ROOT=Path(__file__).resolve().parents[1]
 a=json.loads((ROOT/'dist/reconstructed.circuit.json').read_text());b=json.loads((ROOT/'dist/native-roundtrip.circuit.json').read_text())
 def pads(a):
@@ -25,7 +26,7 @@ sd=json.loads((ROOT/'evidence/sd/carrier-additions.json').read_text())
 expected_new.update((c['name'],pin) for c in sd['components'] for pin in c['pins'])
 net_changes={(c['component'],c['pin']):c for c in sd['host_net_changes']}
 assert not x.keys()-y.keys() and y.keys()-x.keys()==expected_new
-maxdiff=max(math.dist(x[k][0],y[k][0]) for k in x)
+maxdiff=max(math.dist(expected_center(k,x[k][0]),y[k][0]) for k in x)
 assert maxdiff<1e-6
 for k in x:
  change=net_changes.get(k)
@@ -33,5 +34,5 @@ for k in x:
   assert x[k][1]==set(change['old_nets']) and y[k][1]==set(change['new_nets']),k
  else:assert x[k][1]==y[k][1],k
 boardA=next(r for r in a if r['type']=='pcb_board');boardB=next(r for r in b if r['type']=='pcb_board');assert boardA['outline']==boardB['outline'];assert boardB['num_layers']==4
-report={'scope':'SMT and plated-hole pin identity, center, named nets, outline and layer count','result':'PASS','conductive_pads':len(y),'preserved_conductive_pads':len(x),'added_conductive_pads':len(expected_new),'smt_pads':sum(r['type']=='pcb_smtpad' for r in a),'plated_holes':sum(r['type']=='pcb_plated_hole' for r in a),'maximum_center_difference_mm':maxdiff,'unplanned_pin_net_differences':0,'planned_sd_pin_net_changes':len(net_changes),'layers':4,'native_error_counts':dict(collections.Counter(r['type'] for r in b if r['type'].endswith('_error'))),'native_warning_counts':dict(collections.Counter(r['type'] for r in b if r['type'].endswith('_warning'))),'limitations':['Unrouted connections and preflight autorouting errors remain; not a DRC pass','Native source includes an extra graphics container, not an added electrical component','Exact CAD absent only for J30 and L15; mating and display assembly remain unqualified','Shape and passive value checks are in geometry-values-verification.json; physical package numbering, assembly and operation remain unqualified']}
+report={'scope':'SMT and plated-hole pin identity, center, named nets, outline and layer count','result':'PASS','conductive_pads':len(y),'preserved_conductive_pads':len(x),'added_conductive_pads':len(expected_new),'smt_pads':sum(r['type']=='pcb_smtpad' for r in a),'plated_holes':sum(r['type']=='pcb_plated_hole' for r in a),'maximum_unplanned_center_difference_mm':maxdiff,'explicitly_moved_components':sorted(moves),'unplanned_pin_net_differences':0,'planned_sd_pin_net_changes':len(net_changes),'layers':4,'native_error_counts':dict(collections.Counter(r['type'] for r in b if r['type'].endswith('_error'))),'native_warning_counts':dict(collections.Counter(r['type'] for r in b if r['type'].endswith('_warning'))),'limitations':['Unrouted connections and preflight autorouting errors remain; not a DRC pass','Native source includes an extra graphics container, not an added electrical component','Exact CAD absent only for J30 and L15; mating and display assembly remain unqualified','Shape and passive value checks are in geometry-values-verification.json; physical package numbering, assembly and operation remain unqualified']}
 (ROOT/'dist/roundtrip-verification.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))

@@ -6,13 +6,17 @@
   "added_conductive_pads": 120,
   "smt_pads": 1196,
   "plated_holes": 10,
-  "maximum_center_difference_mm": 7.105427357601002e-15,
+  "maximum_unplanned_center_difference_mm": 7.105427357601002e-15,
+  "explicitly_moved_components": [
+    "C605",
+    "C609"
+  ],
   "unplanned_pin_net_differences": 0,
   "planned_sd_pin_net_changes": 7,
   "layers": 4,
   "native_error_counts": {
     "pcb_autorouting_error": 1,
-    "pcb_port_not_connected_error": 982
+    "pcb_port_not_connected_error": 938
   },
   "native_warning_counts": {
     "source_refdes_convention_warning": 35,
@@ -23,7 +27,7 @@
     "source_missing_manufacturer_part_number_warning": 1,
     "pcb_component_missing_courtyard_warning": 1,
     "pcb_trace_style_warning": 2,
-    "pcb_copper_pour_isolated_warning": 74
+    "pcb_copper_pour_isolated_warning": 84
   },
   "limitations": [
     "Unrouted connections and preflight autorouting errors remain; not a DRC pass",

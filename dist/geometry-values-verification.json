@@ -1,5 +1,9 @@
 {
   "result": "PASS",
+  "explicitly_moved_components": [
+    "C605",
+    "C609"
+  ],
   "scope": "native rebuild geometry and passive semantics compared to reconstructed data",
   "geometry_counts": {
     "pcb_plated_hole": 10,

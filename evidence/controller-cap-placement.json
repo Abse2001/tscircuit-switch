@@ -1,0 +1,92 @@
+{
+  "status": "ACCEPTED_LAYOUT_CHANGE",
+  "reason": "Recover ground connection after controller flash/clock fanout; keep capacitors near MCU supply pads",
+  "moves": [
+    {
+      "name": "C605",
+      "old_center": [
+        -0.8,
+        -12.7
+      ],
+      "new_center": [
+        -5.024936,
+        -14.299929
+      ],
+      "old_rotation": 90,
+      "new_rotation": 180,
+      "anchor_mcu_supply_center": [
+        -3.424936,
+        -15.399929
+      ],
+      "supply_pad_edge_distance_mm": 1.2464276406371337,
+      "pins": [
+        {
+          "pin": 2,
+          "old_center": [
+            -0.8,
+            -12.279884
+          ],
+          "new_center": [
+            -5.445052000000002,
+            -14.299928999999999
+          ]
+        },
+        {
+          "pin": 1,
+          "old_center": [
+            -0.8,
+            -13.120116
+          ],
+          "new_center": [
+            -4.604820000000001,
+            -14.299928999999999
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C609",
+      "old_center": [
+        -2.4,
+        -12.7
+      ],
+      "new_center": [
+        2.999948,
+        -23.325063
+      ],
+      "old_rotation": 90,
+      "new_rotation": 0,
+      "anchor_mcu_supply_center": [
+        0.599948,
+        -21.425063
+      ],
+      "supply_pad_edge_distance_mm": 2.376845359577323,
+      "pins": [
+        {
+          "pin": 2,
+          "old_center": [
+            -2.4,
+            -12.279884
+          ],
+          "new_center": [
+            3.420064,
+            -23.325063
+          ]
+        },
+        {
+          "pin": 1,
+          "old_center": [
+            -2.4,
+            -13.120116
+          ],
+          "new_center": [
+            2.5798319999999997,
+            -23.325063
+          ]
+        }
+      ]
+    }
+  ],
+  "hardware_accepted": false,
+  "validated_candidate_sha256": "ff3e46c49000afda5693e57337fbbd0b4aafc6d6b2d27b1d6b6861cd40091afe"
+}

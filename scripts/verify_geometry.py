@@ -1,5 +1,6 @@
 from pathlib import Path
 import json,math,collections
+from controller_placement_allowances import expected_geometry,moves
 ROOT=Path(__file__).resolve().parents[1]
 a=json.loads((ROOT/'dist/reconstructed.circuit.json').read_text());b=json.loads((ROOT/'dist/native-roundtrip.circuit.json').read_text())
 def canonical(rows):
@@ -36,6 +37,7 @@ def canonical(rows):
   g['mask']=r.get('is_covered_with_solder_mask',False);out[key]=g
  return out
 x,y=canonical(a),canonical(b)
+x={k:expected_geometry(k,g) for k,g in x.items()}
 additions_path=ROOT/'evidence/carrier-additions.json'
 additions=json.loads(additions_path.read_text())['components'] if additions_path.exists() else []
 expected_new={('pcb_smtpad',c['name'],i) for c in additions for i in (1,2)}
@@ -58,5 +60,5 @@ for r in a:
   passives.append(r['name'])
  for k in ['manufacturer_part_number','supplier_part_numbers']:
   if k in r:assert n.get(k)==r[k],(r['name'],k);metadata+=1
-report={'result':'PASS','scope':'native rebuild geometry and passive semantics compared to reconstructed data','geometry_counts':dict(collections.Counter(k[0] for k in x)),'geometry_tolerance_mm':1e-7,'passive_components':len(passives),'passive_refs':passives,'mpn_and_supplier_fields_checked':metadata,'limitations':['Comparison validates conversion fidelity, not correctness of manufacturer dimensions','Added courtyards remain provisional; CAD and complete schematic regeneration open','Unrouted connections remain; no signal integrity, electrical, thermal or manufacturing qualification']}
+report={'result':'PASS','explicitly_moved_components':sorted(moves),'scope':'native rebuild geometry and passive semantics compared to reconstructed data','geometry_counts':dict(collections.Counter(k[0] for k in x)),'geometry_tolerance_mm':1e-7,'passive_components':len(passives),'passive_refs':passives,'mpn_and_supplier_fields_checked':metadata,'limitations':['Comparison validates conversion fidelity, not correctness of manufacturer dimensions','Added courtyards remain provisional; CAD and complete schematic regeneration open','Unrouted connections remain; no signal integrity, electrical, thermal or manufacturing qualification']}
 (ROOT/'dist/geometry-values-verification.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps({k:v for k,v in report.items() if k!='passive_refs'},indent=2))

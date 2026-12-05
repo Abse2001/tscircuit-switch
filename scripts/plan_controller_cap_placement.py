@@ -2,7 +2,7 @@
 No changes to pin nets, pad shapes, values or supplier models. Native checks required.
 """
 import analyze_ground_islands as a
-from shapely.geometry import Point,LineString,box
+from shapely.geometry import Point,LineString,box,Polygon
 from shapely.affinity import rotate,translate
 from shapely.strtree import STRtree
 from shapely.ops import unary_union
@@ -23,6 +23,17 @@ for c in pc.values():
  if c.get('source_component_id') not in sc or sc[c['source_component_id']]['name'] in moving or c.get('layer')!='top':continue
  if sc[c['source_component_id']]['name']=='ImportedBoard':continue
  x=c['center']['x'];y=c['center']['y'];obstacles.append(box(x-c['width']/2,y-c['height']/2,x+c['width']/2,y+c['height']/2).buffer(.1))
+courtyards={};court_obstacles=[]
+for x in j:
+ if x['type'] not in ['pcb_courtyard_rect','pcb_courtyard_outline'] or x.get('layer')!='top':continue
+ if x['type']=='pcb_courtyard_outline':g=Polygon([(p['x'],p['y']) for p in x['outline']])
+ else:
+  cx=x['center']['x'];cy=x['center']['y'];g=box(cx-x['width']/2,cy-x['height']/2,cx+x['width']/2,cy+x['height']/2)
+  g=rotate(g,x.get('ccw_rotation',0),origin=(cx,cy))
+ name=sc[pc[x['pcb_component_id']]['source_component_id']]['name']
+ if name in moving:courtyards[name]=g
+ else:court_obstacles.append(g.buffer(.001))
+ct=STRtree(court_obstacles)
 tree=STRtree(obstacles);by={x['id']:x for x in a.conductors};main=unary_union([by[i]['g'] for i in a.groups[0]['pour_ids'] if 'top' in by[i]['layers']]);plans=[];placed=[]
 for name,anchor in [('C605',(-3.424936,-15.399929)),('C609',(.599948,-21.425063))]:
  c=next(c for c in pc.values() if c.get('source_component_id') in sc and sc[c['source_component_id']]['name']==name);ox=c['center']['x'];oy=c['center']['y'];options=[]
@@ -34,12 +45,14 @@ for name,anchor in [('C605',(-3.424936,-15.399929)),('C609',(.599948,-21.425063)
     # Footprint envelope conservatively represents the passive body and lands.
     envelope=unary_union(shapes).envelope
     if any(obstacles[int(k)].intersects(envelope) for k in tree.query(envelope)):continue
-    if any(envelope.distance(other)<.15 for other in placed):continue
+    court=translate(rotate(courtyards[name],rotation-c['rotation'],origin=(ox,oy)),x-ox,y-oy)
+    if any(court_obstacles[int(k)].intersects(court) for k in ct.query(court)):continue
+    if any(court.distance(other)<.001 for other in placed):continue
     ground=next(g for p,g in zip(padsets[name],shapes) if a.sp[a.pp[p['pcb_port_id']]['source_port_id']]['pin_number']==2)
     if ground.intersection(main).area<.03:continue
     power=next(g for p,g in zip(padsets[name],shapes) if a.sp[a.pp[p['pcb_port_id']]['source_port_id']]['pin_number']==1)
     # Short straight approach from the chosen MCU supply pad to this capacitor.
-    options.append((Point(*anchor).distance(power),math.hypot(x-ox,y-oy),x,y,rotation,envelope,shapes))
+    options.append((Point(*anchor).distance(power),math.hypot(x-ox,y-oy),x,y,rotation,court,shapes))
  if not options:raise ValueError('No clear capacitor candidate '+name)
  best=min(options,key=lambda q:q[:5]);distance,_,x,y,rotation,envelope,shapes=best;placed.append(envelope)
  pins=[]

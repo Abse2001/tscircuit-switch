@@ -1,5 +1,5 @@
 {
-  "input_sha256": "72b72997df010c6ac54a6ca01267f6192f5c159b70f604eef9abd73c9fe8b15e",
+  "input_sha256": "ff3e46c49000afda5693e57337fbbd0b4aafc6d6b2d27b1d6b6861cd40091afe",
   "scope": "Independent rerun of routing and placement checks with original board tolerances",
   "routing": [
     {
@@ -709,42 +709,6 @@
         "pcb_component_254"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_440"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.XIN] is not connected to net [CTRL_XIN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_216"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_441"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [C613.pin1] is not connected to net [CTRL_XIN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_953"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_188"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_442"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [Y60.XTAL1] is not connected to net [CTRL_XIN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1202"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_255"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_443"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -1600,198 +1564,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.QSPI_SD3] is not connected to net [CTRL_QSPI_SD3] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_247"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_515"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R607.pin2] is not connected to net [CTRL_QSPI_SD3] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_298"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_46"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_516"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U61.HOLD_IO3] is not connected to net [CTRL_QSPI_SD3] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1088"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_246"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_517"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.QSPI_SCLK] is not connected to net [CTRL_QSPI_SCLK] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_248"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_518"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U61.SCK] is not connected to net [CTRL_QSPI_SCLK] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1089"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_246"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_519"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.QSPI_SD0] is not connected to net [CTRL_QSPI_SD0] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_249"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_520"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U61.SI_IO0] is not connected to net [CTRL_QSPI_SD0] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1090"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_246"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_521"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.QSPI_SD2] is not connected to net [CTRL_QSPI_SD2] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_250"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_522"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R606.pin2] is not connected to net [CTRL_QSPI_SD2] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_296"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_45"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_523"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U61.WP_IO2] is not connected to net [CTRL_QSPI_SD2] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1085"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_246"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_524"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.QSPI_SD1] is not connected to net [CTRL_QSPI_SD1] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_251"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_525"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U61.SO_IO1] is not connected to net [CTRL_QSPI_SD1] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1084"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_246"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_526"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.QSPI_SS] is not connected to net [CTRL_QSPI_CSN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_252"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_527"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R604.pin2] is not connected to net [CTRL_QSPI_CSN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_292"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_43"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_528"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R605.pin1] is not connected to net [CTRL_QSPI_CSN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_293"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_44"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_529"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U61.CE_N] is not connected to net [CTRL_QSPI_CSN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1083"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_246"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_530"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [U60.GPIO12] is not connected to net [CTRL_BTN_LEFT_STICK_CLICK_N] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -1981,42 +1753,6 @@
         "pcb_component_255"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_578"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R605.pin2] is not connected to net [CTRL_BOOT_BUTTON] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_294"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_44"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_579"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [SW61.pin1] is not connected to net [CTRL_BOOT_BUTTON] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_307"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_50"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_580"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [SW61.pin2] is not connected to net [CTRL_BOOT_BUTTON] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_308"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_50"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_581"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -6040,18 +5776,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.XIN] is not connected to net [CTRL_XIN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_216"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1177"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [U60.XOUT] is not connected to net [CTRL_XOUT] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -6169,78 +5893,6 @@
         "pcb_component_25"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1187"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.QSPI_SD3] is not connected to net [CTRL_QSPI_SD3] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_247"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1188"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.QSPI_SCLK] is not connected to net [CTRL_QSPI_SCLK] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_248"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1189"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.QSPI_SD0] is not connected to net [CTRL_QSPI_SD0] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_249"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1190"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.QSPI_SD2] is not connected to net [CTRL_QSPI_SD2] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_250"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1191"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.QSPI_SD1] is not connected to net [CTRL_QSPI_SD1] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_251"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1192"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U60.QSPI_SS] is not connected to net [CTRL_QSPI_CSN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_252"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_25"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1193"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -6652,42 +6304,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [R604.pin2] is not connected to net [CTRL_QSPI_CSN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_292"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_43"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1269"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R605.pin1] is not connected to net [CTRL_QSPI_CSN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_293"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_44"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1270"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R605.pin2] is not connected to net [CTRL_BOOT_BUTTON] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_294"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_44"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1271"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [R606.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -6700,18 +6316,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [R606.pin2] is not connected to net [CTRL_QSPI_SD2] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_296"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_45"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1273"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [R607.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -6721,18 +6325,6 @@
         "pcb_component_46"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1274"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R607.pin2] is not connected to net [CTRL_QSPI_SD3] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_298"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_46"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1275"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -6781,30 +6373,6 @@
         "pcb_component_49"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1281"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [SW61.pin1] is not connected to net [CTRL_BOOT_BUTTON] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_307"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_50"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1284"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [SW61.pin2] is not connected to net [CTRL_BOOT_BUTTON] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_308"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_50"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1285"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -9460,18 +9028,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [C613.pin1] is not connected to net [CTRL_XIN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_953"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_188"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1817"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [C614.pin1] is not connected to net [CTRL_XTAL_OUT] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -10216,42 +9772,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [U61.CE_N] is not connected to net [CTRL_QSPI_CSN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1083"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_246"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1943"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U61.SO_IO1] is not connected to net [CTRL_QSPI_SD1] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1084"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_246"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1944"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U61.WP_IO2] is not connected to net [CTRL_QSPI_SD2] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1085"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_246"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1945"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [U61.VCC] is not connected to net [CTRL_3V3] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -10261,42 +9781,6 @@
         "pcb_component_246"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1947"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U61.HOLD_IO3] is not connected to net [CTRL_QSPI_SD3] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1088"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_246"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1948"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U61.SCK] is not connected to net [CTRL_QSPI_SCLK] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1089"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_246"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1949"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U61.SI_IO0] is not connected to net [CTRL_QSPI_SD0] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1090"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_246"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1950"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -10969,18 +10453,6 @@
         "pcb_component_254"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2043"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [Y60.XTAL1] is not connected to net [CTRL_XIN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1202"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_255"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2044"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -12402,6 +11874,20 @@
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
+        "x": 2.51494225,
+        "y": -24.9774995
+      },
+      "message": "Copper pour for GND has an isolated island on top near (2.51 mm, -24.98 mm) with no physical connection to a same-net pad or via",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_47",
+      "warning_type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_id": "pcb_copper_pour_47",
+      "source_net_id": "source_net_1",
+      "layer": "top",
+      "center": {
         "x": 2.456896127512686,
         "y": -22.234118685928014
       },
@@ -12410,9 +11896,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_47",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_48",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_47",
+      "pcb_copper_pour_id": "pcb_copper_pour_48",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12424,9 +11910,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_48",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_49",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_48",
+      "pcb_copper_pour_id": "pcb_copper_pour_49",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12438,9 +11924,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_49",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_50",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_49",
+      "pcb_copper_pour_id": "pcb_copper_pour_50",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12452,9 +11938,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_50",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_51",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_50",
+      "pcb_copper_pour_id": "pcb_copper_pour_51",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12466,9 +11952,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_51",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_52",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_51",
+      "pcb_copper_pour_id": "pcb_copper_pour_52",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12480,9 +11966,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_52",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_53",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_52",
+      "pcb_copper_pour_id": "pcb_copper_pour_53",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12494,9 +11980,23 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_53",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_54",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_53",
+      "pcb_copper_pour_id": "pcb_copper_pour_54",
+      "source_net_id": "source_net_1",
+      "layer": "top",
+      "center": {
+        "x": -6.079918066303074,
+        "y": -17.867332556439457
+      },
+      "message": "Copper pour for GND has an isolated island on top near (-6.08 mm, -17.87 mm) with no physical connection to a same-net pad or via",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_55",
+      "warning_type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_id": "pcb_copper_pour_55",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12508,9 +12008,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_54",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_56",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_54",
+      "pcb_copper_pour_id": "pcb_copper_pour_56",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12522,9 +12022,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_55",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_57",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_55",
+      "pcb_copper_pour_id": "pcb_copper_pour_57",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12536,9 +12036,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_56",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_58",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_56",
+      "pcb_copper_pour_id": "pcb_copper_pour_58",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12550,9 +12050,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_57",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_59",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_57",
+      "pcb_copper_pour_id": "pcb_copper_pour_59",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12564,9 +12064,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_58",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_60",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_58",
+      "pcb_copper_pour_id": "pcb_copper_pour_60",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12578,9 +12078,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_59",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_61",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_59",
+      "pcb_copper_pour_id": "pcb_copper_pour_61",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12592,9 +12092,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_61",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_64",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_61",
+      "pcb_copper_pour_id": "pcb_copper_pour_64",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12606,9 +12106,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_62",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_65",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_62",
+      "pcb_copper_pour_id": "pcb_copper_pour_65",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12620,9 +12120,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_63",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_66",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_63",
+      "pcb_copper_pour_id": "pcb_copper_pour_66",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12634,9 +12134,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_64",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_67",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_64",
+      "pcb_copper_pour_id": "pcb_copper_pour_67",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12648,9 +12148,23 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_66",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_69",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_66",
+      "pcb_copper_pour_id": "pcb_copper_pour_69",
+      "source_net_id": "source_net_1",
+      "layer": "top",
+      "center": {
+        "x": -4.740379649718195,
+        "y": -12.052350365808191
+      },
+      "message": "Copper pour for GND has an isolated island on top near (-4.74 mm, -12.05 mm) with no physical connection to a same-net pad or via",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_70",
+      "warning_type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_id": "pcb_copper_pour_70",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12662,9 +12176,107 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_68",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_71",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_68",
+      "pcb_copper_pour_id": "pcb_copper_pour_71",
+      "source_net_id": "source_net_1",
+      "layer": "top",
+      "center": {
+        "x": -0.7380097081430145,
+        "y": -12.88071416000802
+      },
+      "message": "Copper pour for GND has an isolated island on top near (-0.74 mm, -12.88 mm) with no physical connection to a same-net pad or via",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_72",
+      "warning_type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_id": "pcb_copper_pour_72",
+      "source_net_id": "source_net_1",
+      "layer": "top",
+      "center": {
+        "x": -2.3084773180938365,
+        "y": -12.569062681044281
+      },
+      "message": "Copper pour for GND has an isolated island on top near (-2.31 mm, -12.57 mm) with no physical connection to a same-net pad or via",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_74",
+      "warning_type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_id": "pcb_copper_pour_74",
+      "source_net_id": "source_net_1",
+      "layer": "top",
+      "center": {
+        "x": -5.191543383602093,
+        "y": -11.045702319716813
+      },
+      "message": "Copper pour for GND has an isolated island on top near (-5.19 mm, -11.05 mm) with no physical connection to a same-net pad or via",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_75",
+      "warning_type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_id": "pcb_copper_pour_75",
+      "source_net_id": "source_net_1",
+      "layer": "top",
+      "center": {
+        "x": -5.170363195296638,
+        "y": -10.010000999999999
+      },
+      "message": "Copper pour for GND has an isolated island on top near (-5.17 mm, -10.01 mm) with no physical connection to a same-net pad or via",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_76",
+      "warning_type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_id": "pcb_copper_pour_76",
+      "source_net_id": "source_net_1",
+      "layer": "top",
+      "center": {
+        "x": -6,
+        "y": -8.865912631710742
+      },
+      "message": "Copper pour for GND has an isolated island on top near (-6.00 mm, -8.87 mm) with no physical connection to a same-net pad or via",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_77",
+      "warning_type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_id": "pcb_copper_pour_77",
+      "source_net_id": "source_net_1",
+      "layer": "top",
+      "center": {
+        "x": -1.9548759341512398,
+        "y": -10.256112008045267
+      },
+      "message": "Copper pour for GND has an isolated island on top near (-1.95 mm, -10.26 mm) with no physical connection to a same-net pad or via",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_78",
+      "warning_type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_id": "pcb_copper_pour_78",
+      "source_net_id": "source_net_1",
+      "layer": "top",
+      "center": {
+        "x": -4.601768558447517,
+        "y": -7.319234248424992
+      },
+      "message": "Copper pour for GND has an isolated island on top near (-4.60 mm, -7.32 mm) with no physical connection to a same-net pad or via",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_79",
+      "warning_type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_id": "pcb_copper_pour_79",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12676,9 +12288,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_69",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_80",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_69",
+      "pcb_copper_pour_id": "pcb_copper_pour_80",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12690,9 +12302,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_70",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_81",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_70",
+      "pcb_copper_pour_id": "pcb_copper_pour_81",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12704,9 +12316,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_72",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_83",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_72",
+      "pcb_copper_pour_id": "pcb_copper_pour_83",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12718,9 +12330,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_73",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_84",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_73",
+      "pcb_copper_pour_id": "pcb_copper_pour_84",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12732,9 +12344,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_74",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_85",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_74",
+      "pcb_copper_pour_id": "pcb_copper_pour_85",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -12746,9 +12358,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_76",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_87",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_76",
+      "pcb_copper_pour_id": "pcb_copper_pour_87",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -12760,9 +12372,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_77",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_88",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_77",
+      "pcb_copper_pour_id": "pcb_copper_pour_88",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -12774,9 +12386,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_78",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_89",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_78",
+      "pcb_copper_pour_id": "pcb_copper_pour_89",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -12788,9 +12400,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_79",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_90",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_79",
+      "pcb_copper_pour_id": "pcb_copper_pour_90",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -12802,9 +12414,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_80",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_91",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_80",
+      "pcb_copper_pour_id": "pcb_copper_pour_91",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -12816,9 +12428,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_81",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_92",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_81",
+      "pcb_copper_pour_id": "pcb_copper_pour_92",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -12830,9 +12442,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_82",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_93",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_82",
+      "pcb_copper_pour_id": "pcb_copper_pour_93",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -12844,9 +12456,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_85",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_96",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_85",
+      "pcb_copper_pour_id": "pcb_copper_pour_96",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -12858,9 +12470,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_87",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_98",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_87",
+      "pcb_copper_pour_id": "pcb_copper_pour_98",
       "source_net_id": "source_net_1",
       "layer": "bottom",
       "center": {
@@ -12872,9 +12484,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_88",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_99",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_88",
+      "pcb_copper_pour_id": "pcb_copper_pour_99",
       "source_net_id": "source_net_1",
       "layer": "bottom",
       "center": {
@@ -12898,9 +12510,9 @@
   ],
   "counts": {
     "routing": {
-      "pcb_port_not_connected_error": 982,
+      "pcb_port_not_connected_error": 938,
       "pcb_trace_style_warning": 2,
-      "pcb_copper_pour_isolated_warning": 74
+      "pcb_copper_pour_isolated_warning": 84
     },
     "placement": {
       "pcb_component_missing_courtyard_warning": 1
