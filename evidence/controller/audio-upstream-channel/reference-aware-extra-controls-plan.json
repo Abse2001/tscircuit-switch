@@ -1,0 +1,27 @@
+{
+  "status": "PARTIAL_UNAPPLIED_NO_BOARD_COPPER_CHANGED",
+  "baseline_sha256": "6087fb2334b9a8676f9646f2f052072fcf49bba213ceffc22bcb38a9f0edbd8b",
+  "candidate": null,
+  "trials": [
+    {
+      "stage": "joint-pair",
+      "max_virtual_fields": 0,
+      "reason": "No bounded route USB_PAIR_CORRIDOR: 8454 nodes, 2.3s"
+    },
+    {
+      "stage": "joint-pair",
+      "max_virtual_fields": 2,
+      "reason": "No bounded route USB_PAIR_CORRIDOR: 24251 nodes, 4.8s"
+    },
+    {
+      "stage": "joint-pair",
+      "max_virtual_fields": 4,
+      "reason": "No bounded route USB_PAIR_CORRIDOR: 40105 nodes, 5.8s"
+    }
+  ],
+  "actual_ground_reference_impedance_full_USB_channel_pullup_and_hardware_accepted": false,
+  "native_board_files_changed": false,
+  "reference_aware_obstacle_projection": true,
+  "extra_reference_controls": true,
+  "reference_proxy_expansion_mm": 0.23
+}

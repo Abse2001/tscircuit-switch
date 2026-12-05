@@ -1,0 +1,74 @@
+{
+  "status": "PASS_NATIVE_SCOPE_AND_ROUTING_ONLY_REFERENCE_UNQUALIFIED",
+  "input_sha256": "82a318d4a7decfd9fd622086e13b8934682c79056ac99cb315f137ca3b6208c4",
+  "baseline_sha256": "6087fb2334b9a8676f9646f2f052072fcf49bba213ceffc22bcb38a9f0edbd8b",
+  "tracks": 543,
+  "vias": 555,
+  "remaining_findings": 282,
+  "reworked_old_tracks": [
+    "hub_3v3_16",
+    "hub_3v3_18",
+    "saved_phase_null_0_4",
+    "saved_phase_null_16_4"
+  ],
+  "unchanged_old_tracks_geometry_and_binding": 537,
+  "all_original_parts_pads_poses_pin_net_bindings_CAD_and_board_exact": true,
+  "all_other_old_trace_geometry_exact_ignoring_only_pour_contact_annotations": true,
+  "original_trace_bindings_exact": true,
+  "minimum_all_wire_width_mm": 0.1,
+  "all_vias_fullstack_0p45_0p30": true,
+  "GND_ports_connected": 346,
+  "CTRL3V3_ports_connected": 72,
+  "legs": [
+    {
+      "net": "USB_PORT3_N",
+      "wire_length_mm": 54.796068167514576,
+      "signal_vias": 4,
+      "reference_diagnostics": {
+        "top": {
+          "wire_mm": 18.262997957244416,
+          "without_actual_adjacent_main_GND_mm": 3.476603433942314,
+          "outside_0p6mm_diagnostic_via_zones_without_main_GND_mm": 1.5674247796478715
+        },
+        "bottom": {
+          "wire_mm": 36.533070210270154,
+          "without_actual_adjacent_main_GND_mm": 36.533070210270154,
+          "outside_0p6mm_diagnostic_via_zones_without_main_GND_mm": 33.88584346135919
+        }
+      },
+      "centreline_chains_simple": true
+    },
+    {
+      "net": "USB_PORT3_P",
+      "wire_length_mm": 54.93964205009479,
+      "signal_vias": 4,
+      "reference_diagnostics": {
+        "top": {
+          "wire_mm": 18.868893359436182,
+          "without_actual_adjacent_main_GND_mm": 3.7444392343208395,
+          "outside_0p6mm_diagnostic_via_zones_without_main_GND_mm": 1.5273931475103202
+        },
+        "bottom": {
+          "wire_mm": 36.07074869065861,
+          "without_actual_adjacent_main_GND_mm": 36.07074869065861,
+          "outside_0p6mm_diagnostic_via_zones_without_main_GND_mm": 33.11259018260371
+        }
+      },
+      "centreline_chains_simple": true
+    }
+  ],
+  "wire_centreline_skew_mm": 0.1435738825802133,
+  "pair_nominal_width_mm": 0.3,
+  "pair_nominal_gap_mm": 0.15,
+  "minimum_N_P_wire_copper_gap_by_layer_mm": {
+    "top": 0.1499999999999995,
+    "bottom": 0.14999999999999858
+  },
+  "Dplus_pullup_branch_present": false,
+  "pullup_branch_wire_length_mm": null,
+  "diagnostic_via_radius_is_USB_limit": false,
+  "wire_skew_is_timing_or_USB_acceptance": false,
+  "actual_GND_reference_return_inductance_impedance_eye_and_USB_accepted": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}
