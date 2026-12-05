@@ -1,0 +1,186 @@
+{
+  "status": "ROUTE_GEOMETRY_AND_TRADEOFFS_ONLY",
+  "input_sha256": "720d513fff82973ac2642fb017d951e0e445da754b4f558d1b0a04f51b6d0740",
+  "paths": [
+    {
+      "net": "CTRL_USB_N",
+      "new": {
+        "wire_length_mm": 10.531531335922327,
+        "by_layer_mm": {
+          "top": 5.491442050998895,
+          "bottom": 5.040089284923433
+        },
+        "vias": 2,
+        "widths_mm": [
+          0.1
+        ]
+      },
+      "source": [
+        "U60",
+        46
+      ],
+      "destination": [
+        "R600",
+        1
+      ]
+    },
+    {
+      "net": "CTRL_USB_P",
+      "new": {
+        "wire_length_mm": 10.426760381014297,
+        "by_layer_mm": {
+          "top": 5.11397765209753,
+          "bottom": 5.312782728916768
+        },
+        "vias": 2,
+        "widths_mm": [
+          0.1
+        ]
+      },
+      "source": [
+        "U60",
+        47
+      ],
+      "destination": [
+        "R601",
+        1
+      ]
+    },
+    {
+      "net": "CTRL_SWITCH_USB_N",
+      "new": {
+        "wire_length_mm": 4.4895905199108395,
+        "by_layer_mm": {
+          "top": 1.4090061597609675,
+          "bottom": 3.080584360149872
+        },
+        "vias": 2,
+        "widths_mm": [
+          0.1
+        ]
+      },
+      "source": [
+        "R600",
+        2
+      ],
+      "destination": [
+        "U113",
+        7
+      ]
+    },
+    {
+      "net": "CTRL_SWITCH_USB_P",
+      "new": {
+        "wire_length_mm": 5.438984694664557,
+        "by_layer_mm": {
+          "top": 2.422875297560013,
+          "bottom": 3.016109397104544
+        },
+        "vias": 2,
+        "widths_mm": [
+          0.1
+        ]
+      },
+      "source": [
+        "R601",
+        2
+      ],
+      "destination": [
+        "U113",
+        8
+      ]
+    },
+    {
+      "net": "CTRL_ADC_RIGHT_X",
+      "new": {
+        "wire_length_mm": 13.722924037032843,
+        "by_layer_mm": {
+          "top": 3.7008555676856103,
+          "inner2": 10.022068469347234
+        },
+        "vias": 2,
+        "widths_mm": [
+          0.1
+        ]
+      },
+      "replaces_trace": "saved_phase_null_11_4",
+      "old": {
+        "wire_length_mm": 20.10013673484965,
+        "by_layer_mm": {
+          "top": 13.108337375864801,
+          "inner2": 6.991799358984846
+        },
+        "vias": 2,
+        "widths_mm": [
+          0.1
+        ]
+      }
+    },
+    {
+      "net": "CTRL_HAPTIC_ENABLE",
+      "new": {
+        "wire_length_mm": 52.28118424654159,
+        "by_layer_mm": {
+          "top": 9.268709041491846,
+          "inner2": 2.728094573140748,
+          "inner1": 40.284380631908995
+        },
+        "vias": 3,
+        "widths_mm": [
+          0.1
+        ]
+      },
+      "replaces_trace": "saved_phase_null_12_6",
+      "old": {
+        "wire_length_mm": 48.40674624786703,
+        "by_layer_mm": {
+          "top": 8.566975589097366,
+          "inner1": 39.83977065876966
+        },
+        "vias": 2,
+        "widths_mm": [
+          0.1
+        ]
+      }
+    },
+    {
+      "net": "CTRL_CORE_1V1",
+      "new": {
+        "wire_length_mm": 4.1811599830627015,
+        "by_layer_mm": {
+          "top": 1.5871352188723296,
+          "bottom": 2.594024764190372
+        },
+        "vias": 2,
+        "widths_mm": [
+          0.25
+        ]
+      },
+      "replaces_trace": "saved_phase_null_73_2",
+      "old": {
+        "wire_length_mm": 4.539715445362708,
+        "by_layer_mm": {
+          "top": 4.539715445362708
+        },
+        "vias": 0,
+        "widths_mm": [
+          0.25
+        ]
+      }
+    }
+  ],
+  "series_resistors_ohm": 27,
+  "USB_copper_total_N_mm": 15.021121855833167,
+  "USB_copper_total_P_mm": 15.865745075678854,
+  "absolute_copper_length_difference_mm": 0.8446232198456869,
+  "limits": [
+    "Series resistor package, internal silicon delay and via electrical length excluded from copper-length difference",
+    "Independent geometric routes do not establish90ohm differential impedance, coupling, common-mode behavior, skew or return continuity",
+    "Bottom layer reference is not qualified by an inner1GND projection through inner2power copper",
+    "Three prior escapes changed; core branch length/via tradeoff must be qualified for supply impedance, transient response and bypass effectiveness",
+    "Controller USB is RP2040 full speed; complete controller host path and Linux operation unaccepted"
+  ],
+  "USB_SI_accepted": false,
+  "core_supply_operation_accepted": false,
+  "hardware_accepted": false
+}

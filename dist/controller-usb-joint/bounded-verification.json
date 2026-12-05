@@ -1,0 +1,25 @@
+{
+  "status": "PASS_BOUNDED_JOINT_USB_GEOMETRY_AND_CONNECTIVITY",
+  "input_sha256": "720d513fff82973ac2642fb017d951e0e445da754b4f558d1b0a04f51b6d0740",
+  "baseline_sha256": "2e0fb978371ec4b5036c7ad42bed61c22e3eb9df1b1bcb3a8dc2cb2da6dd2374",
+  "replaced_traces": [
+    "saved_phase_null_11_4",
+    "saved_phase_null_12_6",
+    "saved_phase_null_73_2"
+  ],
+  "added_USB_routes": 4,
+  "all_other_copper_exact": true,
+  "all_original_parts_pads_placements_pinout_and_CAD_exact": true,
+  "tracks": 447,
+  "vias": 460,
+  "remaining_port_findings": 461,
+  "selected_nets": 172,
+  "selected_ports_connected": 931,
+  "ground_ports_connected": 346,
+  "actual_meshes_loaded": 295,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "USB_SI_core_supply_and_hardware_accepted": false
+}

@@ -1,0 +1,902 @@
+{
+  "input_sha256": "720d513fff82973ac2642fb017d951e0e445da754b4f558d1b0a04f51b6d0740",
+  "scope": "Independent diagnostic of CTRL_3V3 pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 71,
+  "rail_vias": 58,
+  "contacts": 380,
+  "rail_ports": 72,
+  "rail_port_components": 1,
+  "main_component_ports": 72,
+  "disconnected_rail_ports": 0,
+  "groups": [
+    {
+      "ports": [
+        {
+          "id": "pcb_port_245",
+          "kind": "port",
+          "label": "U60.pin49",
+          "layers": [
+            "top"
+          ],
+          "x": 0.199898,
+          "y": -14.574937
+        },
+        {
+          "id": "pcb_port_244",
+          "kind": "port",
+          "label": "U60.pin48",
+          "layers": [
+            "top"
+          ],
+          "x": 0.599948,
+          "y": -14.574937
+        },
+        {
+          "id": "pcb_port_240",
+          "kind": "port",
+          "label": "U60.pin44",
+          "layers": [
+            "top"
+          ],
+          "x": 2.199894,
+          "y": -14.574937
+        },
+        {
+          "id": "pcb_port_239",
+          "kind": "port",
+          "label": "U60.pin43",
+          "layers": [
+            "top"
+          ],
+          "x": 2.599944,
+          "y": -14.574937
+        },
+        {
+          "id": "pcb_port_238",
+          "kind": "port",
+          "label": "U60.pin42",
+          "layers": [
+            "top"
+          ],
+          "x": 3.424936,
+          "y": -15.399929
+        },
+        {
+          "id": "pcb_port_229",
+          "kind": "port",
+          "label": "U60.pin33",
+          "layers": [
+            "top"
+          ],
+          "x": 3.424936,
+          "y": -18.999871
+        },
+        {
+          "id": "pcb_port_218",
+          "kind": "port",
+          "label": "U60.pin22",
+          "layers": [
+            "top"
+          ],
+          "x": 0.199898,
+          "y": -21.425063
+        },
+        {
+          "id": "pcb_port_206",
+          "kind": "port",
+          "label": "U60.pin10",
+          "layers": [
+            "top"
+          ],
+          "x": -3.424936,
+          "y": -18.999871
+        },
+        {
+          "id": "pcb_port_197",
+          "kind": "port",
+          "label": "U60.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -3.424936,
+          "y": -15.399929
+        },
+        {
+          "id": "pcb_port_254",
+          "kind": "port",
+          "label": "C600.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -4.879884,
+          "y": -15.4
+        },
+        {
+          "id": "pcb_port_256",
+          "kind": "port",
+          "label": "C601.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -4.879884,
+          "y": -19
+        },
+        {
+          "id": "pcb_port_258",
+          "kind": "port",
+          "label": "C602.pin1",
+          "layers": [
+            "bottom"
+          ],
+          "x": -1.720116,
+          "y": -23
+        },
+        {
+          "id": "pcb_port_260",
+          "kind": "port",
+          "label": "C603.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 5.079884,
+          "y": -19
+        },
+        {
+          "id": "pcb_port_262",
+          "kind": "port",
+          "label": "C604.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 5.079884,
+          "y": -15.8
+        },
+        {
+          "id": "pcb_port_264",
+          "kind": "port",
+          "label": "C605.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -4.60482,
+          "y": -14.299929
+        },
+        {
+          "id": "pcb_port_266",
+          "kind": "port",
+          "label": "C606.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 5.279884,
+          "y": -14.7
+        },
+        {
+          "id": "pcb_port_268",
+          "kind": "port",
+          "label": "C607.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 0.8,
+          "y": -13.120116
+        },
+        {
+          "id": "pcb_port_274",
+          "kind": "port",
+          "label": "C610.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 4,
+          "y": -12.500024
+        },
+        {
+          "id": "pcb_port_282",
+          "kind": "port",
+          "label": "U62.pin5",
+          "layers": [
+            "top"
+          ],
+          "x": 12.7175,
+          "y": -18.95
+        },
+        {
+          "id": "pcb_port_290",
+          "kind": "port",
+          "label": "R603.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -3.432816,
+          "y": -25.6
+        },
+        {
+          "id": "pcb_port_292",
+          "kind": "port",
+          "label": "R604.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -7.432816,
+          "y": -11
+        },
+        {
+          "id": "pcb_port_296",
+          "kind": "port",
+          "label": "R606.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -7.432816,
+          "y": -8.8
+        },
+        {
+          "id": "pcb_port_298",
+          "kind": "port",
+          "label": "R607.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -5.432816,
+          "y": -8.8
+        },
+        {
+          "id": "pcb_port_302",
+          "kind": "port",
+          "label": "C616.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 11.200023999999999,
+          "y": -19
+        },
+        {
+          "id": "pcb_port_948",
+          "kind": "port",
+          "label": "C1103.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 18.079884,
+          "y": -12.05
+        },
+        {
+          "id": "pcb_port_950",
+          "kind": "port",
+          "label": "C1104.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 7.720116,
+          "y": -12.4
+        },
+        {
+          "id": "pcb_port_952",
+          "kind": "port",
+          "label": "C612.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -9.579884,
+          "y": -6.9
+        },
+        {
+          "id": "pcb_port_966",
+          "kind": "port",
+          "label": "C624.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 4.5,
+          "y": 29.720116
+        },
+        {
+          "id": "pcb_port_968",
+          "kind": "port",
+          "label": "C625.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 7.579884,
+          "y": 31.25
+        },
+        {
+          "id": "pcb_port_982",
+          "kind": "port",
+          "label": "C636.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 12.420116,
+          "y": 18.8
+        },
+        {
+          "id": "pcb_port_984",
+          "kind": "port",
+          "label": "C637.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 14,
+          "y": 17.100023999999998
+        },
+        {
+          "id": "pcb_port_990",
+          "kind": "port",
+          "label": "C640.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 24.420116,
+          "y": 18.8
+        },
+        {
+          "id": "pcb_port_992",
+          "kind": "port",
+          "label": "C641.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 26,
+          "y": 17.100023999999998
+        },
+        {
+          "id": "pcb_port_998",
+          "kind": "port",
+          "label": "C644.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 32.320116,
+          "y": 12.65
+        },
+        {
+          "id": "pcb_port_1026",
+          "kind": "port",
+          "label": "R1100.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 17.567184,
+          "y": -3.2
+        },
+        {
+          "id": "pcb_port_1028",
+          "kind": "port",
+          "label": "R1103.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 18.067184,
+          "y": -14.3
+        },
+        {
+          "id": "pcb_port_1042",
+          "kind": "port",
+          "label": "R630.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 2.567184,
+          "y": 34.8
+        },
+        {
+          "id": "pcb_port_1044",
+          "kind": "port",
+          "label": "R631.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 5.567184,
+          "y": 34.8
+        },
+        {
+          "id": "pcb_port_1046",
+          "kind": "port",
+          "label": "R632.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 31.567184,
+          "y": 18.5
+        },
+        {
+          "id": "pcb_port_1048",
+          "kind": "port",
+          "label": "R633.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 31.567184,
+          "y": 21.5
+        },
+        {
+          "id": "pcb_port_1069",
+          "kind": "port",
+          "label": "U112.pin5",
+          "layers": [
+            "top"
+          ],
+          "x": 16.3,
+          "y": -12.05
+        },
+        {
+          "id": "pcb_port_1083",
+          "kind": "port",
+          "label": "U113.pin10",
+          "layers": [
+            "top"
+          ],
+          "x": 9.5,
+          "y": -14.5
+        },
+        {
+          "id": "pcb_port_1088",
+          "kind": "port",
+          "label": "U61.pin8",
+          "layers": [
+            "top"
+          ],
+          "x": -7.542284,
+          "y": -6.905
+        },
+        {
+          "id": "pcb_port_1096",
+          "kind": "port",
+          "label": "U63.pin5",
+          "layers": [
+            "top"
+          ],
+          "x": 4.5,
+          "y": 31.0875
+        },
+        {
+          "id": "pcb_port_1099",
+          "kind": "port",
+          "label": "U63.pin8",
+          "layers": [
+            "top"
+          ],
+          "x": 6.1625,
+          "y": 31.25
+        },
+        {
+          "id": "pcb_port_1103",
+          "kind": "port",
+          "label": "U63.pin12",
+          "layers": [
+            "top"
+          ],
+          "x": 5.5,
+          "y": 32.9125
+        },
+        {
+          "id": "pcb_port_1133",
+          "kind": "port",
+          "label": "U67.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 14.025,
+          "y": 18.8
+        },
+        {
+          "id": "pcb_port_1140",
+          "kind": "port",
+          "label": "U67.pin5",
+          "layers": [
+            "top"
+          ],
+          "x": 15.975,
+          "y": 23.2
+        },
+        {
+          "id": "pcb_port_1141",
+          "kind": "port",
+          "label": "U68.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 26.025,
+          "y": 18.8
+        },
+        {
+          "id": "pcb_port_1148",
+          "kind": "port",
+          "label": "U68.pin5",
+          "layers": [
+            "top"
+          ],
+          "x": 27.975,
+          "y": 23.2
+        },
+        {
+          "id": "pcb_port_1149",
+          "kind": "port",
+          "label": "U69.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 33.9,
+          "y": 12.65
+        },
+        {
+          "id": "pcb_port_1153",
+          "kind": "port",
+          "label": "U69.pin5",
+          "layers": [
+            "top"
+          ],
+          "x": 36.1,
+          "y": 12
+        },
+        {
+          "id": "pcb_port_1207",
+          "kind": "port",
+          "label": "R650.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -94.432816,
+          "y": -5.5
+        },
+        {
+          "id": "pcb_port_1209",
+          "kind": "port",
+          "label": "R651.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -94.432816,
+          "y": -24.5
+        },
+        {
+          "id": "pcb_port_1211",
+          "kind": "port",
+          "label": "R652.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -109.932816,
+          "y": -9
+        },
+        {
+          "id": "pcb_port_1213",
+          "kind": "port",
+          "label": "R653.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -90.932816,
+          "y": -21
+        },
+        {
+          "id": "pcb_port_1215",
+          "kind": "port",
+          "label": "R654.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 109.067184,
+          "y": 25
+        },
+        {
+          "id": "pcb_port_1217",
+          "kind": "port",
+          "label": "R655.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 93.567184,
+          "y": 9.5
+        },
+        {
+          "id": "pcb_port_1219",
+          "kind": "port",
+          "label": "R656.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 93.567184,
+          "y": 28.5
+        },
+        {
+          "id": "pcb_port_1221",
+          "kind": "port",
+          "label": "R657.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 84.067184,
+          "y": 19
+        },
+        {
+          "id": "pcb_port_1223",
+          "kind": "port",
+          "label": "R658.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -106.432816,
+          "y": 36
+        },
+        {
+          "id": "pcb_port_1225",
+          "kind": "port",
+          "label": "R659.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 105.567184,
+          "y": 36
+        },
+        {
+          "id": "pcb_port_1227",
+          "kind": "port",
+          "label": "R660.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -94.432816,
+          "y": 36
+        },
+        {
+          "id": "pcb_port_1229",
+          "kind": "port",
+          "label": "R661.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 93.567184,
+          "y": 36
+        },
+        {
+          "id": "pcb_port_1231",
+          "kind": "port",
+          "label": "R662.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -94.432816,
+          "y": 19
+        },
+        {
+          "id": "pcb_port_1233",
+          "kind": "port",
+          "label": "R663.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 93.567184,
+          "y": -15
+        },
+        {
+          "id": "pcb_port_1235",
+          "kind": "port",
+          "label": "R664.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 81.567184,
+          "y": 34
+        },
+        {
+          "id": "pcb_port_1237",
+          "kind": "port",
+          "label": "R665.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -88.432816,
+          "y": 28
+        },
+        {
+          "id": "pcb_port_1239",
+          "kind": "port",
+          "label": "R666.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 97.567184,
+          "y": -36
+        },
+        {
+          "id": "pcb_port_1241",
+          "kind": "port",
+          "label": "R667.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -98.432816,
+          "y": -36
+        },
+        {
+          "id": "pcb_port_1243",
+          "kind": "port",
+          "label": "R668.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 45.567184,
+          "y": 40.5
+        },
+        {
+          "id": "pcb_port_1245",
+          "kind": "port",
+          "label": "R669.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 57.567184,
+          "y": 40.5
+        }
+      ],
+      "port_count": 72,
+      "pour_ids": [
+        "pcb_copper_pour_202"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 17593.498181040693
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_206"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 20.40162211856537
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_219"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 11.901349487683518
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_212"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 4.063198672437133
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_217"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 1.3617123324186893
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_210"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.704669021014779
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_207"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.1785359265241069
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_218"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.17065174301460015
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_208"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.07591285345685471
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_213"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.03022186610113885
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_205"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.029815371834064165
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_211"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.02254481025190955
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_204"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.01937554298479506
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_209"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0050617435657770845
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_203"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.001104294693443268
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_216"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0007140529592745807
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_214"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0007140529592744464
+    },
+    {
+      "ports": [],
+      "port_count": 0,
+      "pour_ids": [
+        "pcb_copper_pour_215"
+      ],
+      "pour_count": 1,
+      "total_pour_area_mm2": 0.0007140529592744296
+    }
+  ],
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}

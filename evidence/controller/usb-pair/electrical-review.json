@@ -1,0 +1,29 @@
+{
+  "checked_date": "2026-12-05",
+  "RP2040_source": "https://datasheets.raspberrypi.com/rp2040/hardware-design-with-rp2040.pdf",
+  "RP2040_document": "Release2,build2026-08-20,section2.4.1,page11",
+  "requirements": {
+    "full_speed_Mbps": 12,
+    "series_resistance_ohm": 27,
+    "series_resistor_near_chip": true,
+    "differential_target_ohm": 90,
+    "solid_uninterrupted_ground_below_tracks": true
+  },
+  "JLC_source": "https://jlcpcb.com/impedance",
+  "reference_stack_name": "JLC04161H-7628",
+  "reference_finished_thickness_mm": 1.6,
+  "reference_outer_copper_mm": 0.035,
+  "reference_outer_dielectric_mm": 0.2104,
+  "reference_inner_copper_mm": 0.0152,
+  "reference_core_mm": 1.065,
+  "reference_prepreg_Dk": 4.4,
+  "reference_core_Dk": 4.6,
+  "stackup_order_or_price_committed": false,
+  "implemented_USB_width_mm": 0.1,
+  "geometry_is_controlled_differential_pair": false,
+  "bottom_reference_and_ground_return_accepted": false,
+  "impedance_or_manufacturing_accepted": false,
+  "next": "Constrain coupled geometry, neckdowns, termination placement and real ground references using an explicit manufacturable stack; current geometric connectivity is not USB acceptance.",
+  "wider_uniform_point25mm_trial_status": "REJECTED_NO_COPPER_APPLIED",
+  "wider_uniform_point25mm_trial_applied": false
+}

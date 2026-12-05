@@ -1,0 +1,455 @@
+{
+  "status": "REJECTED_NO_COPPER_APPLIED",
+  "baseline_sha256": "2e0fb978371ec4b5036c7ad42bed61c22e3eb9df1b1bcb3a8dc2cb2da6dd2374",
+  "unchanged_all_copper_except_listed_replacements": true,
+  "trials": [
+    {
+      "removed_candidates": [
+        "saved_phase_null_11_4",
+        "saved_phase_null_12_6",
+        "saved_phase_null_73_2"
+      ],
+      "first_USB_leg": "N",
+      "paths": [
+        {
+          "net": "CTRL_USB_N",
+          "source": [
+            "U60",
+            46
+          ],
+          "destination": [
+            "R600",
+            1
+          ],
+          "width_mm": 0.25,
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 1.400048,
+              "y": -14.574937,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -13.9,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": 1.4,
+              "y": -13.9,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -13.9,
+              "width": 0.25,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": 2.25,
+              "y": -13.2,
+              "width": 0.25,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": 5.45,
+              "y": -10.9,
+              "width": 0.25,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "via",
+              "x": 5.45,
+              "y": -10.9,
+              "from_layer": "bottom",
+              "to_layer": "top",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 5.45,
+              "y": -10.9,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 6.9,
+              "y": -14.85,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 7.167184,
+              "y": -15.4,
+              "width": 0.25,
+              "layer": "top"
+            }
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "net": "CTRL_USB_P",
+          "reason": "No bounded route CTRL_USB_P: 43197 nodes, 9.9s"
+        }
+      ]
+    },
+    {
+      "removed_candidates": [
+        "saved_phase_null_11_4",
+        "saved_phase_null_12_6",
+        "saved_phase_null_73_2"
+      ],
+      "first_USB_leg": "P",
+      "paths": [
+        {
+          "net": "CTRL_USB_P",
+          "source": [
+            "U60",
+            47
+          ],
+          "destination": [
+            "R601",
+            1
+          ],
+          "width_mm": 0.25,
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 0.999998,
+              "y": -14.574937,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.05,
+              "y": -14.05,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.2,
+              "y": -13.9,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -13.75,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": 1.4,
+              "y": -13.75,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 1.4,
+              "y": -13.75,
+              "width": 0.25,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": 5.45,
+              "y": -10.9,
+              "width": 0.25,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "via",
+              "x": 5.45,
+              "y": -10.9,
+              "from_layer": "bottom",
+              "to_layer": "top",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 5.45,
+              "y": -10.9,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 6.35,
+              "y": -12.75,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 7.167184,
+              "y": -13.8,
+              "width": 0.25,
+              "layer": "top"
+            }
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "net": "CTRL_USB_N",
+          "reason": "No bounded route CTRL_USB_N: 42915 nodes, 9.9s"
+        }
+      ]
+    },
+    {
+      "removed_candidates": [
+        "saved_phase_null_11_4",
+        "saved_phase_null_12_6",
+        "saved_phase_null_73_1",
+        "saved_phase_null_73_2"
+      ],
+      "first_USB_leg": "N",
+      "paths": [
+        {
+          "net": "CTRL_USB_N",
+          "source": [
+            "U60",
+            46
+          ],
+          "destination": [
+            "R600",
+            1
+          ],
+          "width_mm": 0.25,
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 1.400048,
+              "y": -14.574937,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.45,
+              "y": -14.05,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.8,
+              "y": -13.7,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": 1.8,
+              "y": -13.7,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 1.8,
+              "y": -13.7,
+              "width": 0.25,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": 2.15,
+              "y": -13.25,
+              "width": 0.25,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": 5.45,
+              "y": -10.9,
+              "width": 0.25,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "via",
+              "x": 5.45,
+              "y": -10.9,
+              "from_layer": "bottom",
+              "to_layer": "top",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 5.45,
+              "y": -10.9,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 6.9,
+              "y": -14.85,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 7.167184,
+              "y": -15.4,
+              "width": 0.25,
+              "layer": "top"
+            }
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "net": "CTRL_USB_P",
+          "reason": "No bounded route CTRL_USB_P: 44097 nodes, 10.0s"
+        }
+      ]
+    },
+    {
+      "removed_candidates": [
+        "saved_phase_null_11_4",
+        "saved_phase_null_12_6",
+        "saved_phase_null_73_1",
+        "saved_phase_null_73_2"
+      ],
+      "first_USB_leg": "P",
+      "paths": [
+        {
+          "net": "CTRL_USB_P",
+          "source": [
+            "U60",
+            47
+          ],
+          "destination": [
+            "R601",
+            1
+          ],
+          "width_mm": 0.25,
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 0.999998,
+              "y": -14.574937,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.05,
+              "y": -14.05,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.2,
+              "y": -13.9,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 1.8,
+              "y": -13.6,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": 1.8,
+              "y": -13.6,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 1.8,
+              "y": -13.6,
+              "width": 0.25,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": 2.15,
+              "y": -13.25,
+              "width": 0.25,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": 5.45,
+              "y": -10.9,
+              "width": 0.25,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "via",
+              "x": 5.45,
+              "y": -10.9,
+              "from_layer": "bottom",
+              "to_layer": "top",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 5.45,
+              "y": -10.9,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 6.35,
+              "y": -12.75,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 7.167184,
+              "y": -13.8,
+              "width": 0.25,
+              "layer": "top"
+            }
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "net": "CTRL_USB_N",
+          "reason": "No bounded route CTRL_USB_N: 43419 nodes, 9.9s"
+        }
+      ]
+    }
+  ],
+  "candidate": null,
+  "hardware_accepted": false
+}
