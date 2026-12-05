@@ -1,0 +1,473 @@
+{
+  "ripple_screen": {
+    "method": "TI Eq5+6, summed capacitive and ESR ripple estimates; no switching parasitics",
+    "effective_Cout_requirement_F": 0.0001,
+    "ESR_requirement_max_ohm": 0.002,
+    "maximum_estimated_ripple_pp_V": 0.04287864340943032,
+    "ripple_cases": [
+      {
+        "Cout_effective_F": 0.0001,
+        "ESR_ohm": 0.0005,
+        "Vin_V": 3.0,
+        "output_A": 1.0,
+        "estimated_capacitive_ripple_pp_V": 0.009596984323787293,
+        "estimated_ESR_ripple_pp_V": 0.001485564603295334,
+        "sum_estimated_ripple_pp_V": 0.011082548927082627
+      },
+      {
+        "Cout_effective_F": 0.0001,
+        "ESR_ohm": 0.0005,
+        "Vin_V": 3.0,
+        "output_A": 3.0,
+        "estimated_capacitive_ripple_pp_V": 0.028790952971361878,
+        "estimated_ESR_ripple_pp_V": 0.00352192260951711,
+        "sum_estimated_ripple_pp_V": 0.03231287558087899
+      },
+      {
+        "Cout_effective_F": 0.0001,
+        "ESR_ohm": 0.0005,
+        "Vin_V": 4.4,
+        "output_A": 1.0,
+        "estimated_capacitive_ripple_pp_V": 0.003469516402160756,
+        "estimated_ESR_ripple_pp_V": 0.0009420355568208543,
+        "sum_estimated_ripple_pp_V": 0.00441155195898161
+      },
+      {
+        "Cout_effective_F": 0.0001,
+        "ESR_ohm": 0.0005,
+        "Vin_V": 4.4,
+        "output_A": 3.0,
+        "estimated_capacitive_ripple_pp_V": 0.010408549206482268,
+        "estimated_ESR_ripple_pp_V": 0.0023304614701538835,
+        "sum_estimated_ripple_pp_V": 0.012739010676636152
+      },
+      {
+        "Cout_effective_F": 0.0001,
+        "ESR_ohm": 0.002,
+        "Vin_V": 3.0,
+        "output_A": 1.0,
+        "estimated_capacitive_ripple_pp_V": 0.009596984323787293,
+        "estimated_ESR_ripple_pp_V": 0.005942258413181336,
+        "sum_estimated_ripple_pp_V": 0.01553924273696863
+      },
+      {
+        "Cout_effective_F": 0.0001,
+        "ESR_ohm": 0.002,
+        "Vin_V": 3.0,
+        "output_A": 3.0,
+        "estimated_capacitive_ripple_pp_V": 0.028790952971361878,
+        "estimated_ESR_ripple_pp_V": 0.01408769043806844,
+        "sum_estimated_ripple_pp_V": 0.04287864340943032
+      },
+      {
+        "Cout_effective_F": 0.0001,
+        "ESR_ohm": 0.002,
+        "Vin_V": 4.4,
+        "output_A": 1.0,
+        "estimated_capacitive_ripple_pp_V": 0.003469516402160756,
+        "estimated_ESR_ripple_pp_V": 0.0037681422272834173,
+        "sum_estimated_ripple_pp_V": 0.007237658629444173
+      },
+      {
+        "Cout_effective_F": 0.0001,
+        "ESR_ohm": 0.002,
+        "Vin_V": 4.4,
+        "output_A": 3.0,
+        "estimated_capacitive_ripple_pp_V": 0.010408549206482268,
+        "estimated_ESR_ripple_pp_V": 0.009321845880615534,
+        "sum_estimated_ripple_pp_V": 0.019730395087097802
+      },
+      {
+        "Cout_effective_F": 0.0003,
+        "ESR_ohm": 0.0005,
+        "Vin_V": 3.0,
+        "output_A": 1.0,
+        "estimated_capacitive_ripple_pp_V": 0.003198994774595765,
+        "estimated_ESR_ripple_pp_V": 0.001485564603295334,
+        "sum_estimated_ripple_pp_V": 0.004684559377891099
+      },
+      {
+        "Cout_effective_F": 0.0003,
+        "ESR_ohm": 0.0005,
+        "Vin_V": 3.0,
+        "output_A": 3.0,
+        "estimated_capacitive_ripple_pp_V": 0.009596984323787295,
+        "estimated_ESR_ripple_pp_V": 0.00352192260951711,
+        "sum_estimated_ripple_pp_V": 0.013118906933304406
+      },
+      {
+        "Cout_effective_F": 0.0003,
+        "ESR_ohm": 0.0005,
+        "Vin_V": 4.4,
+        "output_A": 1.0,
+        "estimated_capacitive_ripple_pp_V": 0.0011565054673869188,
+        "estimated_ESR_ripple_pp_V": 0.0009420355568208543,
+        "sum_estimated_ripple_pp_V": 0.002098541024207773
+      },
+      {
+        "Cout_effective_F": 0.0003,
+        "ESR_ohm": 0.0005,
+        "Vin_V": 4.4,
+        "output_A": 3.0,
+        "estimated_capacitive_ripple_pp_V": 0.0034695164021607567,
+        "estimated_ESR_ripple_pp_V": 0.0023304614701538835,
+        "sum_estimated_ripple_pp_V": 0.00579997787231464
+      },
+      {
+        "Cout_effective_F": 0.0003,
+        "ESR_ohm": 0.002,
+        "Vin_V": 3.0,
+        "output_A": 1.0,
+        "estimated_capacitive_ripple_pp_V": 0.003198994774595765,
+        "estimated_ESR_ripple_pp_V": 0.005942258413181336,
+        "sum_estimated_ripple_pp_V": 0.009141253187777101
+      },
+      {
+        "Cout_effective_F": 0.0003,
+        "ESR_ohm": 0.002,
+        "Vin_V": 3.0,
+        "output_A": 3.0,
+        "estimated_capacitive_ripple_pp_V": 0.009596984323787295,
+        "estimated_ESR_ripple_pp_V": 0.01408769043806844,
+        "sum_estimated_ripple_pp_V": 0.023684674761855734
+      },
+      {
+        "Cout_effective_F": 0.0003,
+        "ESR_ohm": 0.002,
+        "Vin_V": 4.4,
+        "output_A": 1.0,
+        "estimated_capacitive_ripple_pp_V": 0.0011565054673869188,
+        "estimated_ESR_ripple_pp_V": 0.0037681422272834173,
+        "sum_estimated_ripple_pp_V": 0.004924647694670336
+      },
+      {
+        "Cout_effective_F": 0.0003,
+        "ESR_ohm": 0.002,
+        "Vin_V": 4.4,
+        "output_A": 3.0,
+        "estimated_capacitive_ripple_pp_V": 0.0034695164021607567,
+        "estimated_ESR_ripple_pp_V": 0.009321845880615534,
+        "sum_estimated_ripple_pp_V": 0.01279136228277629
+      }
+    ],
+    "BOM_effective_values_qualified": false,
+    "rejected_previous_assumption": {
+      "Cout_F": 4e-05,
+      "ESR_ohm": 0.008,
+      "estimated_ripple_pp_V": 0.12832814418067845
+    }
+  },
+  "status": "ISOLATED_DEVELOPMENT_SCREEN_NOT_CARRIER_QUALIFICATION",
+  "input_sha256": "5f2df88abafd0412f7d42c06a83d6bf5a406e7264f592e2bdaf247414d10dadf",
+  "nominal_output_V": 5.052,
+  "feedback_screen": {
+    "assumed_temperature_excursion_from25C_C": 100,
+    "resistors": {
+      "R1940": [
+        68000,
+        0.001,
+        2.5e-05
+      ],
+      "R1941": [
+        6200,
+        0.01,
+        0.0001
+      ],
+      "R1942": [
+        10000,
+        0.001,
+        2.5e-05
+      ]
+    },
+    "assumed_bias_magnitude_A": 2e-08,
+    "Vref_range_V": [
+      0.588,
+      0.612
+    ],
+    "output_low_V": 4.913040299611361,
+    "output_high_V": 5.1927129158655285,
+    "TCR_and_bias_are_not_verified_all_corner_bounds": true
+  },
+  "current_screen": [
+    {
+      "Vin_V": 3.0,
+      "output_A": 1.0,
+      "assumed_efficiency": 0.85,
+      "input_average_A": 2.036358006221776,
+      "inductor_peak_A": 2.971129206590668,
+      "inductor_ripple_pp_A": 1.869542400737784,
+      "inductor_RMS_A": 2.106660784713546,
+      "total_converter_loss_W": 0.9163611027997993,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 3.0,
+      "output_A": 1.0,
+      "assumed_efficiency": 0.9,
+      "input_average_A": 1.9232270058761216,
+      "inductor_peak_A": 2.8579982062450138,
+      "inductor_ripple_pp_A": 1.869542400737784,
+      "inductor_RMS_A": 1.9975154188335063,
+      "total_converter_loss_W": 0.5769681017628367,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 3.0,
+      "output_A": 3.0,
+      "assumed_efficiency": 0.85,
+      "input_average_A": 6.1090740186653285,
+      "inductor_peak_A": 7.04384521903422,
+      "inductor_ripple_pp_A": 1.869542400737784,
+      "inductor_RMS_A": 6.1328664666596255,
+      "total_converter_loss_W": 2.749083308399398,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 3.0,
+      "output_A": 3.0,
+      "assumed_efficiency": 0.9,
+      "input_average_A": 5.769681017628365,
+      "inductor_peak_A": 6.7044522179972565,
+      "inductor_ripple_pp_A": 1.869542400737784,
+      "inductor_RMS_A": 5.7948671061144665,
+      "total_converter_loss_W": 1.7309043052885105,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 3.0,
+      "output_A": 4.0,
+      "assumed_efficiency": 0.85,
+      "input_average_A": 8.145432024887103,
+      "inductor_peak_A": 9.080203225255996,
+      "inductor_ripple_pp_A": 1.869542400737784,
+      "inductor_RMS_A": 8.163291530038773,
+      "total_converter_loss_W": 3.6654444111991973,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 3.0,
+      "output_A": 4.0,
+      "assumed_efficiency": 0.9,
+      "input_average_A": 7.692908023504486,
+      "inductor_peak_A": 8.627679223873379,
+      "inductor_ripple_pp_A": 1.869542400737784,
+      "inductor_RMS_A": 7.7118155832751905,
+      "total_converter_loss_W": 2.307872407051347,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 3.6,
+      "output_A": 1.0,
+      "assumed_efficiency": 0.85,
+      "input_average_A": 1.6969650051848133,
+      "inductor_peak_A": 2.5117486387927594,
+      "inductor_ripple_pp_A": 1.6295672672158923,
+      "inductor_RMS_A": 1.7609602547153118,
+      "total_converter_loss_W": 0.9163611027997993,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 3.6,
+      "output_A": 1.0,
+      "assumed_efficiency": 0.9,
+      "input_average_A": 1.6026891715634346,
+      "inductor_peak_A": 2.4174728051713807,
+      "inductor_ripple_pp_A": 1.6295672672158923,
+      "inductor_RMS_A": 1.6703003833178662,
+      "total_converter_loss_W": 0.5769681017628367,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 3.6,
+      "output_A": 3.0,
+      "assumed_efficiency": 0.85,
+      "input_average_A": 5.09089501555444,
+      "inductor_peak_A": 5.905678649162386,
+      "inductor_ripple_pp_A": 1.6295672672158923,
+      "inductor_RMS_A": 5.112582796323417,
+      "total_converter_loss_W": 2.749083308399398,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 3.6,
+      "output_A": 3.0,
+      "assumed_efficiency": 0.9,
+      "input_average_A": 4.808067514690304,
+      "inductor_peak_A": 5.62285114829825,
+      "inductor_ripple_pp_A": 1.6295672672158923,
+      "inductor_RMS_A": 4.831025151630378,
+      "total_converter_loss_W": 1.7309043052885105,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 3.6,
+      "output_A": 4.0,
+      "assumed_efficiency": 0.85,
+      "input_average_A": 6.787860020739253,
+      "inductor_peak_A": 7.602643654347199,
+      "inductor_ripple_pp_A": 1.6295672672158923,
+      "inductor_RMS_A": 6.804140978184933,
+      "total_converter_loss_W": 3.6654444111991973,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 3.6,
+      "output_A": 4.0,
+      "assumed_efficiency": 0.9,
+      "input_average_A": 6.410756686253738,
+      "inductor_peak_A": 7.225540319861684,
+      "inductor_ripple_pp_A": 1.6295672672158923,
+      "inductor_RMS_A": 6.427992850043639,
+      "total_converter_loss_W": 2.307872407051347,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 4.4,
+      "output_A": 1.0,
+      "assumed_efficiency": 0.85,
+      "input_average_A": 1.388425913333029,
+      "inductor_peak_A": 1.8840711136417085,
+      "inductor_ripple_pp_A": 0.9912904006173593,
+      "inductor_RMS_A": 1.4176087512701332,
+      "total_converter_loss_W": 0.9163611027997993,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 4.4,
+      "output_A": 1.0,
+      "assumed_efficiency": 0.9,
+      "input_average_A": 1.3112911403700829,
+      "inductor_peak_A": 1.8069363406787624,
+      "inductor_ripple_pp_A": 0.9912904006173593,
+      "inductor_RMS_A": 1.3421521931867797,
+      "total_converter_loss_W": 0.5769681017628367,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 4.4,
+      "output_A": 3.0,
+      "assumed_efficiency": 0.85,
+      "input_average_A": 4.1652777399990875,
+      "inductor_peak_A": 4.660922940307767,
+      "inductor_ripple_pp_A": 0.9912904006173593,
+      "inductor_RMS_A": 4.175096011613975,
+      "total_converter_loss_W": 2.749083308399398,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 4.4,
+      "output_A": 3.0,
+      "assumed_efficiency": 0.9,
+      "input_average_A": 3.9338734211102486,
+      "inductor_peak_A": 4.429518621418929,
+      "inductor_ripple_pp_A": 0.9912904006173593,
+      "inductor_RMS_A": 3.944267758175231,
+      "total_converter_loss_W": 1.7309043052885105,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 4.4,
+      "output_A": 4.0,
+      "assumed_efficiency": 0.85,
+      "input_average_A": 5.553703653332116,
+      "inductor_peak_A": 6.0493488536407956,
+      "inductor_ripple_pp_A": 0.9912904006173593,
+      "inductor_RMS_A": 5.56107114896919,
+      "total_converter_loss_W": 3.6654444111991973,
+      "below_12A_datasheet_test_condition_reference": true
+    },
+    {
+      "Vin_V": 4.4,
+      "output_A": 4.0,
+      "assumed_efficiency": 0.9,
+      "input_average_A": 5.2451645614803315,
+      "inductor_peak_A": 5.740809761789011,
+      "inductor_ripple_pp_A": 0.9912904006173593,
+      "inductor_RMS_A": 5.252964813500293,
+      "total_converter_loss_W": 2.307872407051347,
+      "below_12A_datasheet_test_condition_reference": true
+    }
+  ],
+  "operating_assumptions": {
+    "Vin_V": [
+      3,
+      4.4
+    ],
+    "design_output_A": 3,
+    "4A_is_stress_only_not_approved_peak": true,
+    "L_min_H": 1.54e-06,
+    "f_min_Hz": 440000,
+    "cell_pack_connector_input_path_qualified": false,
+    "12A_limit_reference_test_conditions": "VIN7.2V,VOUT16V,L2.2uH,-20C..125C; not a demonstrated limit at the proposed operating point",
+    "inductor": "104CDMCCDS-2R2MC, TI recommended table18A saturation/15A heating reference; actual hot/fault/dynamic ratings remain unqualified"
+  },
+  "loop_screen": {
+    "method": "TI TPS61288 Eq7, ideal continuous-time CCM power stage and gm*Zcomp*Vref/Vout; ideal duty D=1-Vin/Vout; no Cp",
+    "RC_ohm": 10000,
+    "Cc_F": 2e-08,
+    "engineering_corner_cases": 512,
+    "all_cases_pass_45deg_and_fc_limit": true,
+    "minimum_phase_margin_deg": 63.55834522681381,
+    "crossover_range_Hz": [
+      546.4548678968401,
+      6031.630435027683
+    ],
+    "worst_phase_case": {
+      "Vin_V": 3.0,
+      "output_A": 2.0,
+      "Cout_effective_F": 0.0003,
+      "L_effective_H": 2.86e-06,
+      "assumed_gm_S": 0.000135,
+      "assumed_Kcomp_A_per_V": 10.8,
+      "Cc_factor": 0.75,
+      "Rc_factor": 0.99,
+      "ESR_ohm": 0.0005,
+      "crossover_Hz": 799.6192378513836,
+      "phase_margin_deg": 63.55834522681381,
+      "RHP_zero_Hz": 49568.213925768454,
+      "crossover_limit_Hz": 9913.64278515369,
+      "pass_screen": true
+    },
+    "actual_gm_Kcomp_tolerance_bounds_known": false,
+    "gain_margin_qualified": false,
+    "scope_limitations": [
+      "gm\u00b125% and Kcomp\u00b120% are engineering assumptions; manufacturer provides typical values, not these guarantees",
+      "Cout100..300uF/ESR0.5..2mohm and L1.54..2.86uH are hypotheses, not measured/guaranteed BOM values",
+      "CCM grid covers2A and3A endpoints; PFM/SOO light-load behavior below2A and startup/shutdown are not qualified; frequency model omits sampling, delays and parasitics",
+      "Does not qualify line/load transient voltage, phase/gain margins on actual PCB or output fault response"
+    ]
+  },
+  "module_voltage_allocations": [
+    {
+      "assumed_power_path_resistance_ohm": 0.02,
+      "output_A": 3,
+      "module_min_V_with25mV_ripple_and50mV_droop": 4.778040299611361,
+      "module_max_V_with25mV_ripple_and25mV_overshoot": 5.242712915865529
+    },
+    {
+      "assumed_power_path_resistance_ohm": 0.03,
+      "output_A": 3,
+      "module_min_V_with25mV_ripple_and50mV_droop": 4.748040299611361,
+      "module_max_V_with25mV_ripple_and25mV_overshoot": 5.242712915865529
+    },
+    {
+      "assumed_power_path_resistance_ohm": 0.05,
+      "output_A": 3,
+      "module_min_V_with25mV_ripple_and50mV_droop": 4.688040299611361,
+      "module_max_V_with25mV_ripple_and25mV_overshoot": 5.242712915865529
+    }
+  ],
+  "maximum_3A_path_resistance_ohm_under_ripple_droop_assumptions": 0.029346766537120376,
+  "remaining": [
+    "Choose/qualify high-current protected pouch pack, VH wiring/polarity/temperature sensor and charger SYS path; screened5035 pack cable2A cannot feed15W at low battery",
+    "Integrate independent protected AON startup so boost start does not depend on its unpowered loads",
+    "Provide true output disconnect and validated UV/OV/enable sequencing; boost disabled state is not isolated output",
+    "Qualify low-loss output switch and full path resistance against MODULE5V 4.75..5.25V including dynamic and thermal conditions",
+    "Verify capacitor effective values/ESR and inductor hot saturation, faults, loss, current waveform and temperature",
+    "Verify compensation on actual switching model/bench with manufacturer guidance, phase>45deg and gain>10dB plus real transient limits",
+    "Complete compact power/return/feedback layout, EMI and enclosure thermal review before carrier integration"
+  ],
+  "primary_source": "https://www.ti.com/lit/ds/symlink/tps61288.pdf",
+  "datasheet_sha256": "3d9ec18fbba349164b8d355144ff7085f5dd49f7cf971e7a7e88cebd17237cec",
+  "hardware_accepted": false
+}

@@ -1,0 +1,193 @@
+{
+  "status": "HASHED_CHECKED_ISOLATED_DEVELOPMENT_STUDY",
+  "parent_commit": "fd1d10761ee49dbb09682d3a8b094c98c312978e",
+  "full_verification_script": "scripts/verify_boost_5v.sh",
+  "complete_script_passed": true,
+  "carrier_native_unchanged_sha256": "3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0",
+  "boost_native_sha256": "5f2df88abafd0412f7d42c06a83d6bf5a406e7264f592e2bdaf247414d10dadf",
+  "actual_boost_meshes": 22,
+  "missing_exact_boost_models": [
+    "U194/TPS61288LRQQR"
+  ],
+  "carrier_routes_added": 0,
+  "SYS5V_source_integrated": false,
+  "whole_board_accepted": false,
+  "hardware_accepted": false,
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 27873,
+      "sha256": "d39c5d69c21a33339bafe2341ce1487cc7e825fa0f94f15c0f15b214730cbf12"
+    },
+    {
+      "path": "dist/boost-5v/electrical-screens.png",
+      "bytes": 265840,
+      "sha256": "36f99b4902111585ef04638e4aa11ddbdac1ea33fb187279482f2cdec930cc83"
+    },
+    {
+      "path": "dist/boost-5v/independent-placement.json",
+      "bytes": 151,
+      "sha256": "419832b5540001986b7c2e554105ffc64cccfee20b7042b8cfd9551704266161"
+    },
+    {
+      "path": "dist/boost-5v/pcb.circuit.json",
+      "bytes": 262846,
+      "sha256": "5f2df88abafd0412f7d42c06a83d6bf5a406e7264f592e2bdaf247414d10dadf"
+    },
+    {
+      "path": "dist/boost-5v/pcb.png",
+      "bytes": 55354,
+      "sha256": "5f34d67473bc9d035b8b9917b63ff756c8a0b0f9e8749e4f6e06eb4ce02e14dc"
+    },
+    {
+      "path": "dist/boost-5v/pcb.svg",
+      "bytes": 126055,
+      "sha256": "5fe89eb1c6d9c71f43b203c8b518176cb2e4d4f36538a50da8b782c117291b96"
+    },
+    {
+      "path": "dist/boost-5v/provenance.json",
+      "bytes": 177,
+      "sha256": "5ad33e45af959c4e94e3dce59c9de78a61ad9c4277aed701cc29284fc6f70195"
+    },
+    {
+      "path": "dist/boost-5v/schematic.circuit.json",
+      "bytes": 145120,
+      "sha256": "ad8a97adea08b41a347ad18e77869ffeade378796016120862361a87a4b052de"
+    },
+    {
+      "path": "dist/boost-5v/schematic.png",
+      "bytes": 120717,
+      "sha256": "8e1246885e9d7804f65223d3514a2c4f84a220408abcc2f2767fa7cc256c0306"
+    },
+    {
+      "path": "dist/boost-5v/schematic.svg",
+      "bytes": 193962,
+      "sha256": "411df89c35927847ebdaecf6fa1f574383eb2c1719217e60bf751922764274bd"
+    },
+    {
+      "path": "dist/boost-5v/static-verification.json",
+      "bytes": 1115,
+      "sha256": "699ff050c978f4578772cc62347b6d668c67e55202b73ef08e287a08beb3463c"
+    },
+    {
+      "path": "evidence/BOOST-5V-DEVELOPMENT.md",
+      "bytes": 8093,
+      "sha256": "5ff25fcc08b53d1bf0d23a884aaf97a8adb63d74cac37d66079cb4b1b309df67"
+    },
+    {
+      "path": "evidence/power/boost-5v/electrical-screen.json",
+      "bytes": 17072,
+      "sha256": "79414a7bba4b02e0a0b097649d766d9286354e75505859b8b2d9cbf16c8145b6"
+    },
+    {
+      "path": "evidence/power/boost-5v/ic-model-query.json",
+      "bytes": 277,
+      "sha256": "30bc9023fedcaae8444b550b1564fc5ef429076f533fa33f309f2c5eeeefd868"
+    },
+    {
+      "path": "evidence/power/boost-5v/output-path-review.json",
+      "bytes": 1786,
+      "sha256": "36c50278d581acc2e77b292886bcff891db53016798634d1013e488a2a3c4225"
+    },
+    {
+      "path": "evidence/power/boost-5v/placed-meshes.json",
+      "bytes": 6991,
+      "sha256": "5aad82b1d38585ccae40599685aebacaec695244b0a362032c83237d24429348"
+    },
+    {
+      "path": "evidence/power/boost-5v/primary-documents.json",
+      "bytes": 755,
+      "sha256": "cebb39c56e2f0bd651dd2cdecb916ae9df06bb73e7afb23b8221668657bd9ff0"
+    },
+    {
+      "path": "evidence/power/boost-5v/supplier-geometry.json",
+      "bytes": 5875,
+      "sha256": "280477912e7c0848a4417822e748a8af9c36b288787d3b328c64dc4c5920cd10"
+    },
+    {
+      "path": "evidence/power/boost-5v/supplier-imports.json",
+      "bytes": 1484,
+      "sha256": "506109c8506585b09b9185666dceefd25b1caf3fb6b307ac9f3172144f907711"
+    },
+    {
+      "path": "imports/R0603_6k2_1pct.tsx",
+      "bytes": 2145,
+      "sha256": "d7b3041f75b04d8ca5683c8809c223dc3c72f7f4ba28cdec115e8eb3c64ae9ed"
+    },
+    {
+      "path": "imports/RT0603BRD0710KL.tsx",
+      "bytes": 2148,
+      "sha256": "4afda03269f2fff12aba78a333289e55f7e951573c6342b017d678f87248762f"
+    },
+    {
+      "path": "imports/RT0603BRD0768KL.tsx",
+      "bytes": 2152,
+      "sha256": "a8e205e6ae158561bc98799feb297ac115bc6c6f385c1f5a9ddad089a6af0718"
+    },
+    {
+      "path": "imports/Sumida104CDMCCDS_2R2MC.tsx",
+      "bytes": 2349,
+      "sha256": "749112cc0bf6161ad612ee486b8735444cdb93d82ea78df2f3278d86b982742f"
+    },
+    {
+      "path": "mechanical/supplier-models/962e52e1600d4d30ad4a9539b7c7ca52.obj",
+      "bytes": 61191,
+      "sha256": "a00cd0340febfbefc2ff1263dae230960e38cdb948202642f55250bca8d56f58"
+    },
+    {
+      "path": "scripts/analyze_boost_5v.py",
+      "bytes": 8316,
+      "sha256": "72fc8a89e82e33f49283bc4310137ab185a15836e1fd92795e24570e0ef59c18"
+    },
+    {
+      "path": "scripts/build_boost_5v.tsx",
+      "bytes": 1580,
+      "sha256": "09b7924d04b6318e556dc67a82d543e3bd6d6682442a89e93edb12f4f65c2fa8"
+    },
+    {
+      "path": "scripts/check_boost_placement.mjs",
+      "bytes": 656,
+      "sha256": "c22c4264b3daf79b7f40f41e28ccf4f58e291c956b0747c7325e0d3dfcdd670b"
+    },
+    {
+      "path": "scripts/import_boost_review_parts.mjs",
+      "bytes": 1699,
+      "sha256": "f334229d62378fd5e507045716417604006dab2b126494c97ac78ba5c0cc0a23"
+    },
+    {
+      "path": "scripts/plot_boost_5v.py",
+      "bytes": 3411,
+      "sha256": "87c25b43ae53e09b2a46341a83a83de06f11569e8d6d1e47ca2c83914c76dca2"
+    },
+    {
+      "path": "scripts/recover_auxiliary_supplier_models.py",
+      "bytes": 2698,
+      "sha256": "285f29da020465157c07d032c40714375a51c64bb3f0f25d571439425d0cac02"
+    },
+    {
+      "path": "scripts/review_boost_output_path.py",
+      "bytes": 2265,
+      "sha256": "c45104ced4b2c9ba55291f0d93d2d3d51b17a50db8aa9ea6f8d6850474bd86e0"
+    },
+    {
+      "path": "scripts/verify_boost_5v.py",
+      "bytes": 4832,
+      "sha256": "a6b25dfdef66862480a10fd6e7c74a05af3054d26cef86de4dbba68c05358bd3"
+    },
+    {
+      "path": "scripts/verify_boost_5v.sh",
+      "bytes": 648,
+      "sha256": "ec18bdc39d6657beca669df9235e75ea517e7c54dcc443d6f26b95157b612497"
+    },
+    {
+      "path": "scripts/verify_boost_supplier_cad.mjs",
+      "bytes": 2274,
+      "sha256": "b73e50c3e7b6d0695e7bbfe638dce599d31dfd2ff0d3ce965e79664c3c001c43"
+    },
+    {
+      "path": "studies/boost-5v.tsx",
+      "bytes": 3956,
+      "sha256": "b422c527de3c8bab44950d6dc0f0896b7691cc8d22b8fc805c42e978df34e987"
+    }
+  ]
+}

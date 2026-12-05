@@ -1,0 +1,32 @@
+{
+  "pcb_input_sha256": "5f2df88abafd0412f7d42c06a83d6bf5a406e7264f592e2bdaf247414d10dadf",
+  "status": "TPS25947_NOT_ACCEPTED_FOR_CURRENT_3A_ALLOCATION",
+  "source": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+  "revision": "SLVSFC9C May2026",
+  "part_considered": "TPS259470LRPWR / C3662793",
+  "true_reverse_blocking_family": true,
+  "R_on_max_ohm_at3A_full_temperature": 0.045,
+  "operating_voltage_window_required_V": [
+    4.75,
+    5.25
+  ],
+  "assumed_output_A": 3,
+  "conditional_boost_min_V": 4.913040299611361,
+  "ripple_negative_allocation_V": 0.025,
+  "transient_droop_allocation_V": 0.05,
+  "available_total_series_resistance_ohm": 0.029346766537120376,
+  "switch_only_drop_V": 0.135,
+  "module_voltage_after_switch_only_and_dynamic_allocations_V": 4.703040299611361,
+  "PCB_and_connectors_included_in_that_voltage": false,
+  "decision": "Do not install this part as the3A output disconnect under these assumptions. Need a lower-loss isolated path or revised regulated-voltage/load/transient budget. Lower-current separate branches must be checked on their own constraints.",
+  "additional_requirements": [
+    "Boost EN does not establish true input/output disconnection; validate passive conduction/backfeed and undervoltage behavior",
+    "Output stage must be held off until regulated voltage is valid and must respond safely to faults/reset/brownout",
+    "Protect MODULE5V against overshoot/overvoltage with actual thresholds/tolerances/response; boost19V OVP is not5V module protection",
+    "Cold-start AON must not depend on the unpowered main boost output",
+    "Check aggregate module/SYS5V/display/SSD/USB/audio/haptic demand against the provisional3A envelope"
+  ],
+  "part_installed": false,
+  "carrier_modified": false,
+  "hardware_accepted": false
+}

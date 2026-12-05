@@ -1,0 +1,28 @@
+{
+  "status": "PASS_STATIC_PIN_VALUE_PLACEMENT_AND_ISOLATION_ONLY",
+  "pcb_input_sha256": "5f2df88abafd0412f7d42c06a83d6bf5a406e7264f592e2bdaf247414d10dadf",
+  "schematic_input_sha256": "ad8a97adea08b41a347ad18e77869ffeade378796016120862361a87a4b052de",
+  "components": 23,
+  "TPS61288_manufacturer_pin_functions_checked": true,
+  "bootstrap_capacitor_BST_to_SW_not_GND": true,
+  "VCC_is_regulator_output_with_2_2uF": true,
+  "feedback_nominal_V": 5.052,
+  "compensation_R_ohm": 10000,
+  "compensation_C_F": 2e-08,
+  "start_input_default_100k_to_GND": true,
+  "carrier_native_unchanged": true,
+  "actual_fixture_meshes_loaded": 22,
+  "missing_exact_models": [
+    "U194/TPS61288LRQQR"
+  ],
+  "routes": 0,
+  "fabrication_rule_baseline_matches_carrier": true,
+  "full_supplier_land_and_assembly_qualification_accepted": false,
+  "power_layout_accepted": false,
+  "SYS5V_source_integrated": false,
+  "output_disconnect_accepted": false,
+  "battery_and_input_path_accepted": false,
+  "dynamic_voltage_gain_margin_and_thermal_accepted": false,
+  "whole_board_load_budget_accepted": false,
+  "hardware_accepted": false
+}

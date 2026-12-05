@@ -1,3 +1,19 @@
+# Isolated 5 V boost study checked — goal ACTIVE
+
+Carrier source/output stays `studies/haptic-supply.tsx` / `dist/haptic-supply/circuit.json`: **359 tracks / 397 .45/.30 mm vias / 605 unresolved port findings**, SHA256 `3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0`. No carrier copper, devices, pins or enables changed in this checkpoint.
+
+Added `studies/boost-5v.tsx`: isolated **23-part TPS61288L + Sumida 2.2 µH** review, nominal 5.052 V, COMP 10 kΩ / 20 nF, ten 22 µF / 25 V output capacitors, EN 100 kΩ default-low, separate protected 1S/start/raw-output boundaries. `dist/boost-5v/pcb.circuit.json` SHA256 `5f2df88abafd0412f7d42c06a83d6bf5a406e7264f592e2bdaf247414d10dadf`. Source pin/value/isolation and independent placement pass; native schematic/PCB and PNG rendering pass. **Zero routes; not integrated or electrically qualified.** The full `scripts/verify_boost_5v.sh` passed, including the prior 17-part startup CAD regression.
+
+512 assumed heavy-load CCM corners pass the analytical phase/crossover screen (minimum 63.56°), not SPICE/hardware stability. The larger output bank must prove ≥100 µF effective and ≤2 mΩ ESR; nominal 220 µF is not proof. Conditional input at 3 V / 3 A output / 85% efficiency is 6.11 A average / 7.04 A peak. The screened 5035 pack cable at 2 A is inadequate for this point. Actual pack, input/charger/AON paths and whole-carrier load budget remain unqualified.
+
+Output path is the next constraint: conditional 3 A budget is 29.35 mΩ total including switch/PCB/connectors. TPS259470's 45 mΩ maximum fails this allocation; **not installed**. Design a lower-loss true disconnect/current-protected path and valid-power UV/OV/reset/inrush sequencing, or revise regulation/load/transient budgets before integration. Boost EN / 19 V OVP are not a qualified 5 V disconnect/protection solution.
+
+CAD: 22 actual boost-study meshes load; exact U194/TPS61288 model missing, no substitution. One more Sumida supplier mesh is bundled: 43 supplier OBJ files total plus Bourns. Carrier 292 meshes and missing J30/U62 are unchanged; startup 17 meshes still load. Local schematic sheet sizing/export was corrected; remote viewer and full mechanical/folded-ribbon/STEP fit remain unverified.
+
+See [evidence/BOOST-5V-DEVELOPMENT.md](evidence/BOOST-5V-DEVELOPMENT.md), receipts under `evidence/power/boost-5v/`, and `scripts/verify_boost_5v.sh`. **Not order-ready.** Continue the power path, remaining routing, exact CM4/RK3566 compatibility and display/fabrication/mechanical acceptance. Canonical source/build and registry remain verified 1.0.17. No registry/site publication, order, payment or merge.
+
+---
+
 # Haptic supply routing and startup CAD recovered — goal ACTIVE
 
 Current development source: `studies/haptic-supply.tsx`; output: `dist/haptic-supply/circuit.json`, SHA256 `3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0`. **359 tracks / 397 .45/.30 mm full-stack vias / 605 unresolved port findings**. All 157 selected nets / 853 ports pass; all 344 GND, 72 CTRL_3V3, seven CTRL_SYS_5V and 18 HAPTIC_3V3 pads connect. Native hard geometry checks and both drill gates pass; six style warnings, 158 isolated pours, one missing courtyard and retained unrouted preflight remain.
