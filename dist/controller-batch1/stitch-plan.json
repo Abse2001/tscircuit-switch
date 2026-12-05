@@ -1,0 +1,31 @@
+{
+  "status": "DIAGNOSTIC_CANDIDATES",
+  "vias": [
+    {
+      "name": "VG11",
+      "x": -2.0,
+      "y": -18.9251,
+      "joins_ports": [
+        "U60.pin57",
+        "U60.pin19"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    }
+  ],
+  "unresolved_groups": [
+    [
+      "C605.pin2"
+    ],
+    [
+      "C609.pin2"
+    ]
+  ],
+  "hardware_accepted": false
+}

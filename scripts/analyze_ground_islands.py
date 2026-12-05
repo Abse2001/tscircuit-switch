@@ -25,6 +25,8 @@ def pad_shape(p):
   if 'hole_diameter' in p:g=g.difference(Point(0,0).buffer(p['hole_diameter']/2,quad_segs=128))
   elif 'hole_width' in p:g=g.difference(pill(p['hole_width'],p['hole_height']))
  return translate(rotate(g,rot,origin=(0,0)),p['x'],p['y'])
+traceids={x['source_trace_id'] for x in j if x['type']=='source_trace' and any(ns[n]=='GND' for n in x.get('connected_source_net_ids',[]))}
+ground_pcb_trace_ids={x['pcb_trace_id'] for x in j if x['type']=='pcb_trace' and (x.get('source_trace_id') in traceids or ns.get(x.get('source_trace_id'))=='GND')}
 conductors=[]
 for x in j:
  if x['type']=='pcb_copper_pour' and ns.get(x.get('source_net_id'))=='GND':
@@ -34,12 +36,18 @@ for x in j:
   p=pp[x['pcb_port_id']];s=sp[p['source_port_id']]
   if 'GND' not in pn[s['source_port_id']]:continue
   conductors.append({'id':x['pcb_port_id'],'kind':'port','label':f'{sc[s["source_component_id"]]}.pin{s["pin_number"]}','layers':x.get('layers',[x.get('layer')]),'g':pad_shape(x),'x':p['x'],'y':p['y']})
- elif x['type']=='pcb_via' and ns.get(x.get('source_net_id'))=='GND':
+ elif x['type']=='pcb_via' and (ns.get(x.get('source_net_id'))=='GND' or x.get('pcb_trace_id') in ground_pcb_trace_ids):
   g=Point(x['x'],x['y']).buffer(x['outer_diameter']/2,quad_segs=128).difference(Point(x['x'],x['y']).buffer(x['hole_diameter']/2,quad_segs=128))
   conductors.append({'id':x['pcb_via_id'],'kind':'via','layers':x['layers'],'g':g})
-# Ground traces require explicit swept-copper geometry before analysis.
-traceids={x['source_trace_id'] for x in j if x['type']=='source_trace' and any(ns[n]=='GND' for n in x.get('connected_source_net_ids',[]))}
-assert not any(x['type']=='pcb_trace' and x.get('source_trace_id') in traceids for x in j),'Extend analyzer for GND traces before use'
+# Explicit manual ground traces are swept at their recorded copper width.
+for x in j:
+ if x['type']!='pcb_trace' or x['pcb_trace_id'] not in ground_pcb_trace_ids:continue
+ for segment,(u,v) in enumerate(zip(x['route'],x['route'][1:])):
+  if u['route_type']=='wire' and v['route_type']=='wire':
+   assert u['layer']==v['layer'],'Layer transition without an explicit via'
+   assert abs(u['width']-v['width'])<1e-9,'Variable-width ground segment needs a tapered polygon'
+   g=LineString([(u['x'],u['y']),(v['x'],v['y'])]).buffer(u['width']/2,quad_segs=128)
+   conductors.append({'id':x['pcb_trace_id']+':'+str(segment),'kind':'trace','layers':[u['layer']],'g':g})
 invalid=[x['id'] for x in conductors if not x['g'].is_valid];assert not invalid,invalid[:10]
 parent=list(range(len(conductors)))
 def find(i):
@@ -60,5 +68,5 @@ for members in components.values():
  ports=[{k:v for k,v in x.items() if k!='g'} for x in members if x['kind']=='port'];pours=[x for x in members if x['kind']=='pour']
  groups.append({'ports':ports,'port_count':len(ports),'pour_ids':[x['id'] for x in pours],'pour_count':len(pours),'total_pour_area_mm2':sum(x['g'].area for x in pours)})
 groups.sort(key=lambda x:(x['port_count'],x['total_pour_area_mm2']),reverse=True)
-out={'input_sha256':hashlib.sha256((directory/'circuit.json').read_bytes()).hexdigest(),'scope':'Independent diagnostic of ground pads, plated barrels, stitching vias and pours; no geometry changes','ground_vias':sum(x['kind']=='via' for x in conductors),'contacts':contacts,'ground_ports':sum(g['port_count'] for g in groups),'ground_port_components':sum(g['port_count']>0 for g in groups),'main_component_ports':groups[0]['port_count'],'disconnected_ground_ports':sum(g['port_count'] for g in groups[1:]),'groups':groups,'hardware_accepted':False,'limitations':['Arc outlines sampled with 128 segments per quadrant','No SI, antenna keepout or thermal qualification','Floating copper retained and reported; not accepted manufacturing output']}
+out={'input_sha256':hashlib.sha256((directory/'circuit.json').read_bytes()).hexdigest(),'scope':'Independent diagnostic of ground pads, plated barrels, stitching vias, swept traces and pours; no geometry changes','ground_traces':len(ground_pcb_trace_ids),'ground_vias':sum(x['kind']=='via' for x in conductors),'contacts':contacts,'ground_ports':sum(g['port_count'] for g in groups),'ground_port_components':sum(g['port_count']>0 for g in groups),'main_component_ports':groups[0]['port_count'],'disconnected_ground_ports':sum(g['port_count'] for g in groups[1:]),'groups':groups,'hardware_accepted':False,'limitations':['Arc outlines sampled with 128 segments per quadrant','No SI, antenna keepout or thermal qualification','Floating copper retained and reported; not accepted manufacturing output']}
 (directory/'ground-islands.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps({k:v for k,v in out.items() if k!='groups'},indent=2));print('OUTSIDE MAIN:',[(g['port_count'],[p['label'] for p in g['ports']]) for g in groups[1:] if g['port_count']])

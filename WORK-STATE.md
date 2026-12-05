@@ -1,8 +1,10 @@
+Latest experiment: the 22-phase controller run exceeded Node's default 2 GB heap during phase 9. A bounded 4 GB run recovered the first 8 phases, yielding 192 traces / 214 vias with no clearance errors. It disconnected four ground pads in three islands; adding VG11 reconnects the MCU ground island, leaving C605.2 and C609.2 isolated. No legal straight ground spurs fit. An isolated placement study now evaluates moving only C605/C609 near MCU supply pins, preserving values, nets, imported lands and models. Main/index remains the verified 1.0.8 ground checkpoint until candidate continuity, clearance and explicit movement validation pass. Nothing from these controller studies is accepted yet.
+
 # Current continuation state — 1.0.8
 
 Keep working. Hardware is NOT ready to order. User is asleep and explicitly authorizes continued engineering and public backups despite lost sessions. No purchases, orders, merges, or resuming the paused CPU/RAM/MT8395 work.
 
-Verified public release is 1.0.7: 310 files downloaded and SHA-256 checked, build_source local, no cloud build. Receipt: publication-receipts/1.0.7.json. GitHub main 9d93db06b5dc325e16c5cb9ea6b70dfa3c57151c contains full source, exact evidence (large module JSON losslessly gzipped), receipt and study scripts. Primary recovery: https://github.com/Abse2001/tscircuit-switch . Private credentials must never be committed.
+Verified public release is 1.0.8: 390 files downloaded and SHA-256 checked, build_source local, no cloud build. Receipt: publication-receipts/1.0.8.json. GitHub main 1fb0033c34a13d3c6c715dfe2c1c72311b11c9c2 contains full source, exact evidence (large module JSON losslessly gzipped), receipt and study scripts. Primary recovery: https://github.com/Abse2001/tscircuit-switch . Private credentials must never be committed.
 
 Local 1.0.8 adds circuits/ground-network.tsx: three 0.2 mm-clearance pours, ten tented 0.45/0.30 mm full-stack stitching vias. Native replay exactly matches the independently checked ground candidate. All 334 ground pads share one physical component (independent Shapely polygon/barrel/via-annulus audit). 107 checked nets / 618 PCB ports; 178 traces / 197 vias; zero checked-port disconnections or clearance/placement errors. 982 unconnected-port findings and one preflight error remain, plus 74 isolated-copper and two trace-angle warnings. No full-board acceptance; antenna keep-outs, return paths and thermal design remain open. Existing signal routes split inner1 copper; it is not an unbroken plane.
 
@@ -10,7 +12,7 @@ Canonical source/circuit hashes and acceptance are in dist/registry-preparation.
 
 Next controller routing study: scripts/prepare_controller_routing.py, scripts/route_controller.tsx, studies/controller-routing.tsx. 22 single-net default phases, all endpoint sets equal the saved older schematic. CTRL_RUN is excluded because historical U111.1 is absent from the reconstructed net; do not silently discard this missing reset-circuit endpoint. Candidate results are not accepted until independent checks, ground continuity and deterministic path replay pass. The six-net USB repair candidate connects terminals but creates clearance/via-in-pad errors and remains rejected. Do not promote it.
 
-The registry preview now copies the current reconstructed SVG into dist/index/pcb.svg instead of selecting an older candidate image. Before a new upload, freeze/hash the source and dist, package_review.py, publish_prebuilt.py; successful downloaded-hash verification and local-build registration are required. See receipts; don't claim 1.0.8 public until confirmed.
+The registry preview now copies the current reconstructed SVG into dist/index/pcb.svg instead of selecting an older candidate image. Before a new upload, freeze/hash the source and dist, package_review.py, publish_prebuilt.py; successful downloaded-hash verification and local-build registration are required. Release 1.0.8 is confirmed; receipt records all 390 remote file hashes and local build registration.
 
 Historical details below remain useful; newer state above supersedes counts/publication status.
 
