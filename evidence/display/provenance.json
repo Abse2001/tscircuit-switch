@@ -29,6 +29,10 @@
     "C49166976.pdf": {
       "source": "https://atta.szlcsc.com/upload/public/pdf/source/20250613/962FE238EEFB3FAEE15735E02E67BE89.pdf",
       "sha256": "ac93e3b45e9c4b7519c317b8beedce2b9c6080c630341f3ac25add8ca7773697"
+    },
+    "EK79001.pdf": {
+      "source": "User uploaded supplier PDF; supplier link https://www.buydisplay.com/download/ic/EK79001.pdf",
+      "sha256": "75a1a9e05ab6e952028350f28fd3187f99d3603b8d01f8320a8718c9320403d6"
     }
   },
   "original_cad": {
@@ -44,5 +48,22 @@
     "Touch drawing shows 800x480 touch coordinates although the LCD is 1024x600; verify controller raw range and Linux axis scaling.",
     "Panel VCOM electrical table lists min 3.4, typ 3.2, max 3.5 V; do not choose a VCOM setting from this contradictory row."
   ],
-  "engineering_status": "Connectors being placed; bridge, bias, backlight, touch integration and mechanical mating remain unqualified"
+  "engineering_status": "Connectors being placed; bridge, bias, backlight, touch integration and mechanical mating remain unqualified",
+  "user_upload_verification": [
+    {
+      "uploaded_name": "ER-CON50HT-1 (2).pdf",
+      "matches_existing": "ER-CON50HT-1.pdf",
+      "sha256": "44584b15b4eba4ccb9616a944eecd206648d0aaa905436926359d9731e31d979"
+    },
+    {
+      "uploaded_name": "ER-TFT070-6_Datasheet.pdf",
+      "matches_existing": "ER-TFT070-6_Datasheet.pdf",
+      "sha256": "21ce7d782821a9a4c8ce7afb1136ed0cb56bf5e8ff7268b86b4a1a3bf797f9be"
+    },
+    {
+      "uploaded_name": "ER-TFT070-6 (1).zip",
+      "matches_existing": "ER-TFT070-6.zip",
+      "sha256": "2fb597e325f7877d297de43f05ad42892e542410fbeecd1c3c1e81c94e02da46"
+    }
+  ]
 }

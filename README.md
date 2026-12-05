@@ -14,7 +14,7 @@ Four-layer Linux handheld carrier for the official Raspberry Pi CM4 and the abse
 
 This editable TSX is newly reconstructed, not the missing original source. It combines the preserved 183-component Circuit JSON, the older 406-component schematic and machine-readable geometry from the v31 layout SVG. Those evidence files remain unchanged in `evidence/`.
 
-There are 276 placed electrical components, including 20 restored 47 kΩ button pull-ups imported from JLCPCB C25792. The native build also emits one graphics container. Two reconstructed 100 nF additions bring the intended logical count to 408, but the latest complete 34-sheet schematic has not been regenerated.
+There are 278 placed electrical components, including 20 restored 47 kΩ button pull-ups imported from JLCPCB C25792. The native build also emits one graphics container. Two reconstructed 100 nF additions bring the intended logical count to 408, but the latest complete 34-sheet schematic has not been regenerated.
 
 ## Rebuild and checks
 
@@ -37,17 +37,23 @@ The saved independent checks preserve:
 - All 200 passive types and values: 115 capacitors, 84 resistors and one inductor.
 - All 321 recorded manufacturer/supplier metadata fields.
 
-Strict TypeScript checking passed. Six default autorouter phases connect 52 selected nets across 143 PCB ports, with 91 traces and 66 vias. An independent rerun found no selected-port connectivity errors and no other routing or placement errors. It still reports **1,820 unconnected-port findings**, while the native output retains one autorouting-preflight error and 128 warnings. This is a partial routing checkpoint, not a complete-board DRC pass.
+Strict TypeScript checking passed. Seven default autorouter phases connect 56 selected nets across 151 PCB ports, with 95 traces and 76 vias. An independent rerun found no selected-port connectivity errors and no other routing or placement errors. It still reports **1,868 unconnected-port findings**, while the native output retains one autorouting-preflight error and 136 warnings. This is a partial routing checkpoint, not a complete-board DRC pass.
 
-The original 1,206 conductive pads and their geometry/nets are preserved; 40 supplier-imported pads were added for the 20 pull-ups. See `dist/carrier-additions-verification.json` and `dist/routing-candidate/acceptance.json`.
+The original 1,206 conductive pads and their geometry/nets are preserved; 40 supplier-imported pads were added for the 20 pull-ups and 64 for the display/touch connectors. See `dist/carrier-additions-verification.json` and `dist/routing-candidate/acceptance.json`.
 
 ## Economy fabrication settings
 
-The routing rules follow the actual `gameboy-advance-dual-rp2350@0.3.19` reference: 0.30 mm through-via drills, 0.45 mm via pads, 0.10 mm minimum trace width, 0.12 mm trace-to-pad clearance, 0.15 mm pad-to-pad/via-to-pad clearance, 0.24 mm via-hole spacing and 0.45 mm plated-hole drill spacing. All 66 generated vias were checked against these dimensions and span all four layers. The router remains `default`, with explicit phases.
+The routing rules follow the actual `gameboy-advance-dual-rp2350@0.3.19` reference: 0.30 mm through-via drills, 0.45 mm via pads, 0.10 mm minimum trace width, 0.12 mm trace-to-pad clearance, 0.15 mm pad-to-pad/via-to-pad clearance, 0.24 mm via-hole spacing and 0.45 mm plated-hole drill spacing. All 76 generated vias were checked against these dimensions and span all four layers. The router remains `default`, with explicit phases.
 
 Target fabrication is four-layer 1.6 mm FR-4, 1 oz outer / 0.5 oz inner copper and green solder mask. No blind/buried vias, HDI or via-in-pad processing is requested. Lead-free HASL is a cost target pending fine-pitch assembly review; high-speed impedance and stackup are not yet qualified. These are cost-oriented settings, not a price quote or free-board guarantee. [JLCPCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities) and `evidence/fabrication-profile.json` document the basis.
 
 To reproduce routing, run `npm run route`, `npm run verify:routing` and `python3 scripts/verify_additions.py dist/routing-candidate/circuit.json`. Inspect the candidate before promoting it to the canonical dist output.
+
+## Selected display connectors
+
+The board includes JLCPCB-imported **J120 C19273957**, HC-FPC-0.5-50P-CSH20 (50-pin display), and **J121 C49166976**, HC-FPC-0.5-10P-FHH10 (10-pin capacitive touch). Both use their actual library OBJ/STEP model references and supplier pin tables. J120 signal land width is adjusted to the manufacturer’s 0.35 mm nominal recommendation; the untouched library imports are retained for comparison.
+
+The four new routed nets only join duplicated connector contacts. Video, touch control and display power remain unfinished; the screen is not yet operational. The supplier’s original [display CAD](evidence/display/supplier-cad/ER-TFT070-6.x_t), drawings and user-uploaded EK79001 datasheet are preserved. The original display model has not yet been imported or used for an accepted 3D assembly fit. See [display integration](DISPLAY-INTEGRATION.md) and [connector verification](dist/display-connector-verification.json).
 
 ## Module connector audit
 
@@ -65,7 +71,7 @@ python3 scripts/audit_module_interface.py /path/to/module-0.1.25/index.circuit.j
 
 - Exact CM4/RK3566 connector mating, pin compatibility, power limits and display/PCIe behavior.
 - Single-cell battery charging, protection, thermal design, fuel gauge integration and real runtime.
-- Display interface, touch, final panel selection, flex cables and enclosure fit.
+- Selected ER-TFT070-6 RGB display: video bridge, power, touch operation, flex cables and enclosure fit.
 - SSD/SD integration, antenna implementation, control mechanics and firmware.
 - Routing, complete schematic regeneration, manufacturer courtyards/CAD and full-layout validation.
 
@@ -73,6 +79,6 @@ The top USB-C, two-pin rechargeable battery connector and bottom cable notch are
 
 ## Publication
 
-Release 1.0.3 was uploaded with prebuilt `dist` files. The registry confirmed `build_source: local` and no cloud build; all 42 uploaded files matched their local SHA-256 hashes. See `PUBLICATION.json`. Source and prebuilt outputs are backed up in the public GitHub repository. The partial-routing increment is prepared as release 1.0.4 with current native board output.
+Release 1.0.4 was uploaded with prebuilt `dist` files. The registry confirmed `build_source: local` and no cloud build; all 73 uploaded files matched their local SHA-256 hashes. See `PUBLICATION.json`. Source and prebuilt outputs are backed up in the public GitHub repository. Release 1.0.5 adds the selected display/touch connectors and is prepared with current native board output; see the publication receipts for confirmed releases.
 
 `npm run prepare:registry` creates `dist/index.js` and `dist/index/circuit.json` and verifies them against the editable component and saved native output. See `PUBLISHING.md` for the checkpoint process. No project license has been selected.

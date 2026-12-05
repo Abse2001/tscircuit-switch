@@ -4919,6 +4919,99 @@ export const HandheldCarrierReconstructed = () => (<board autorouter="default" a
       </footprint>} />
     {/* RESTORED_BUTTON_PULLUPS_END */}
 
+
+
+    {/* DISPLAY_CONNECTORS_BEGIN */}
+<chip name="J120" noSchematicRepresentation pcbX={-1.45} pcbY={-22} layer="bottom" manufacturerPartNumber="HC-FPC-0.5-50P-CSH20" supplierPartNumbers={{"jlcpcb":["C19273957"]}} pinLabels={{"pin1": ["LCD_LED_A", "pin1"], "pin2": ["LCD_LED_A", "pin2"], "pin3": ["LCD_LED_K", "pin3"], "pin4": ["LCD_LED_K", "pin4"], "pin5": ["GND", "pin5"], "pin6": ["LCD_VCOM", "pin6"], "pin7": ["LCD_DVDD", "pin7"], "pin8": ["LCD_MODE", "pin8"], "pin9": ["LCD_DE", "pin9"], "pin10": ["LCD_VSYNC", "pin10"], "pin11": ["LCD_HSYNC", "pin11"], "pin12": ["LCD_B7", "pin12"], "pin13": ["LCD_B6", "pin13"], "pin14": ["LCD_B5", "pin14"], "pin15": ["LCD_B4", "pin15"], "pin16": ["LCD_B3", "pin16"], "pin17": ["LCD_B2", "pin17"], "pin18": ["LCD_B1", "pin18"], "pin19": ["LCD_B0", "pin19"], "pin20": ["LCD_G7", "pin20"], "pin21": ["LCD_G6", "pin21"], "pin22": ["LCD_G5", "pin22"], "pin23": ["LCD_G4", "pin23"], "pin24": ["LCD_G3", "pin24"], "pin25": ["LCD_G2", "pin25"], "pin26": ["LCD_G1", "pin26"], "pin27": ["LCD_G0", "pin27"], "pin28": ["LCD_R7", "pin28"], "pin29": ["LCD_R6", "pin29"], "pin30": ["LCD_R5", "pin30"], "pin31": ["LCD_R4", "pin31"], "pin32": ["LCD_R3", "pin32"], "pin33": ["LCD_R2", "pin33"], "pin34": ["LCD_R1", "pin34"], "pin35": ["LCD_R0", "pin35"], "pin36": ["GND", "pin36"], "pin37": ["LCD_DCLK", "pin37"], "pin38": ["GND", "pin38"], "pin39": ["LCD_LR", "pin39"], "pin40": ["LCD_UD", "pin40"], "pin41": ["LCD_VGH", "pin41"], "pin42": ["LCD_VGL", "pin42"], "pin43": ["LCD_AVDD", "pin43"], "pin44": ["LCD_RESET_N", "pin44"], "pin45": ["NC_45", "pin45"], "pin46": ["LCD_VCOM", "pin46"], "pin47": ["LCD_DITHB", "pin47"], "pin48": ["GND", "pin48"], "pin49": ["NC_49", "pin49"], "pin50": ["NC_50", "pin50"], "pin51": ["MOUNT_51", "pin51"], "pin52": ["MOUNT_52", "pin52"]}} connections={{"pin1": "net.LCD_LED_A", "pin2": "net.LCD_LED_A", "pin3": "net.LCD_LED_K", "pin4": "net.LCD_LED_K", "pin5": "net.GND", "pin6": "net.LCD_VCOM", "pin7": "net.LCD_DVDD", "pin8": "net.LCD_MODE", "pin9": "net.LCD_DE", "pin10": "net.LCD_VSYNC", "pin11": "net.LCD_HSYNC", "pin36": "net.GND", "pin37": "net.LCD_DCLK", "pin38": "net.GND", "pin39": "net.LCD_LR", "pin40": "net.LCD_UD", "pin41": "net.LCD_VGH", "pin42": "net.LCD_VGL", "pin43": "net.LCD_AVDD", "pin44": "net.LCD_RESET_N", "pin46": "net.LCD_VCOM", "pin47": "net.LCD_DITHB", "pin48": "net.GND", "pin12": "net.LCD_B7", "pin13": "net.LCD_B6", "pin14": "net.LCD_B5", "pin15": "net.LCD_B4", "pin16": "net.LCD_B3", "pin17": "net.LCD_B2", "pin18": "net.LCD_B1", "pin19": "net.LCD_B0", "pin20": "net.LCD_G7", "pin21": "net.LCD_G6", "pin22": "net.LCD_G5", "pin23": "net.LCD_G4", "pin24": "net.LCD_G3", "pin25": "net.LCD_G2", "pin26": "net.LCD_G1", "pin27": "net.LCD_G0", "pin28": "net.LCD_R7", "pin29": "net.LCD_R6", "pin30": "net.LCD_R5", "pin31": "net.LCD_R4", "pin32": "net.LCD_R3", "pin33": "net.LCD_R2", "pin34": "net.LCD_R1", "pin35": "net.LCD_R0"}} footprint={<footprint>
+        <smtpad portHints={["pin52"]} pcbX="14.199997mm" pcbY="-0.5999607mm" width="2.499995mm" height="3.1999936mm" shape="rect" />
+<smtpad portHints={["pin51"]} pcbX="-14.199997mm" pcbY="-0.5999607mm" width="2.499995mm" height="3.1999936mm" shape="rect" />
+<smtpad portHints={["pin50"]} pcbX="-12.249785mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin49"]} pcbX="-11.749913mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin48"]} pcbX="-11.249787mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin47"]} pcbX="-10.749915mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin46"]} pcbX="-10.249789mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin45"]} pcbX="-9.749917mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin44"]} pcbX="-9.249791mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin43"]} pcbX="-8.749919mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin42"]} pcbX="-8.249793mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin41"]} pcbX="-7.749921mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin40"]} pcbX="-7.249795mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin39"]} pcbX="-6.749923mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin38"]} pcbX="-6.249797mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin37"]} pcbX="-5.749925mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin36"]} pcbX="-5.249799mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin35"]} pcbX="-4.749927mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin34"]} pcbX="-4.249801mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin33"]} pcbX="-3.749929mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin32"]} pcbX="-3.249803mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin31"]} pcbX="-2.749931mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin30"]} pcbX="-2.249805mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin29"]} pcbX="-1.749933mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin28"]} pcbX="-1.249807mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin27"]} pcbX="-0.749935mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin26"]} pcbX="-0.249809mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin25"]} pcbX="0.250063mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin24"]} pcbX="0.750189mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin23"]} pcbX="1.250061mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin22"]} pcbX="1.750187mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin21"]} pcbX="2.250059mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin20"]} pcbX="2.750185mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin19"]} pcbX="3.250057mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin18"]} pcbX="3.750183mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin17"]} pcbX="4.250055mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin16"]} pcbX="4.750181mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin15"]} pcbX="5.250053mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin14"]} pcbX="5.750179mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin13"]} pcbX="6.250051mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin12"]} pcbX="6.750177mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin11"]} pcbX="7.250049mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin10"]} pcbX="7.750175mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin9"]} pcbX="8.250047mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin8"]} pcbX="8.750173mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin7"]} pcbX="9.250045mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin6"]} pcbX="9.750171mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin5"]} pcbX="10.250043mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin4"]} pcbX="10.750169mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin3"]} pcbX="11.250041mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin2"]} pcbX="11.750167mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="12.250039mm" pcbY="1.2999593mm" width="0.35mm" height="1.7999964mm" shape="rect" />
+<silkscreenpath route={[{"x":-15.493847599999981,"y":-3.5869752999998354},{"x":-15.493847599999981,"y":-2.426855699999919}]} />
+<silkscreenpath route={[{"x":15.494101600000022,"y":-3.5869752999998354},{"x":-15.493847599999981,"y":-3.5869752999998354}]} />
+<silkscreenpath route={[{"x":15.494101600000022,"y":-2.426855699999919},{"x":15.494101600000022,"y":-3.5869752999998354}]} />
+<silkscreentext text="J120" pcbX="0.000127mm" pcbY="3.2041993mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-15.699994499999889,"y":2.4499574999999822},{"x":15.699994500000003,"y":2.4499574999999822},{"x":15.699994500000003,"y":-4.124960499999929},{"x":-15.699994499999889,"y":-4.124960499999929},{"x":-15.699994499999889,"y":2.4499574999999822}]} />
+      </footprint>} cadModel={{
+        objUrl: "https://modelcdn.tscircuit.com/easyeda_models/assets/C19273957.obj?uuid=43726f44426f467281ee1d6fd2637565",
+        stepUrl: "https://modelcdn.tscircuit.com/easyeda_models/assets/C19273957.step?uuid=43726f44426f467281ee1d6fd2637565",
+        pcbRotationOffset: 0,
+        modelOriginPosition: { x: -0.00012700000002041634, y: 0.6999725999998647, z: -1 },
+      }} />
+<chip name="J121" noSchematicRepresentation pcbX={71.57} pcbY={-4} layer="top" manufacturerPartNumber="HC-FPC-0.5-10P-FHH10" supplierPartNumbers={{"jlcpcb":["C49166976"]}} pinLabels={{"pin1": ["GND", "pin1"], "pin2": ["CTP_SDA", "pin2"], "pin3": ["CTP_SCL", "pin3"], "pin4": ["CTP_RESET", "pin4"], "pin5": ["CTP_INT", "pin5"], "pin6": ["NC_6", "pin6"], "pin7": ["CTP_VDD", "pin7"], "pin8": ["CTP_VDD", "pin8"], "pin9": ["GND", "pin9"], "pin10": ["GND", "pin10"], "pin11": ["MOUNT_11", "pin11"], "pin12": ["MOUNT_12", "pin12"]}} connections={{"pin1": "net.GND", "pin2": "net.CTP_SDA", "pin3": "net.CTP_SCL", "pin4": "net.CTP_RESET", "pin5": "net.CTP_INT", "pin7": "net.CTP_VDD", "pin8": "net.CTP_VDD", "pin9": "net.GND", "pin10": "net.GND"}} footprint={<footprint>
+        <smtpad portHints={["pin10"]} pcbX="2.249551mm" pcbY="1.249934mm" width="0.299974mm" height="0.7999984mm" shape="rect" />
+<smtpad portHints={["pin9"]} pcbX="1.749679mm" pcbY="1.249934mm" width="0.299974mm" height="0.7999984mm" shape="rect" />
+<smtpad portHints={["pin8"]} pcbX="1.249553mm" pcbY="1.249934mm" width="0.299974mm" height="0.7999984mm" shape="rect" />
+<smtpad portHints={["pin7"]} pcbX="0.749681mm" pcbY="1.249934mm" width="0.299974mm" height="0.7999984mm" shape="rect" />
+<smtpad portHints={["pin6"]} pcbX="0.249555mm" pcbY="1.249934mm" width="0.299974mm" height="0.7999984mm" shape="rect" />
+<smtpad portHints={["pin5"]} pcbX="-0.250317mm" pcbY="1.249934mm" width="0.299974mm" height="0.7999984mm" shape="rect" />
+<smtpad portHints={["pin4"]} pcbX="-0.750443mm" pcbY="1.249934mm" width="0.299974mm" height="0.7999984mm" shape="rect" />
+<smtpad portHints={["pin3"]} pcbX="-1.250315mm" pcbY="1.249934mm" width="0.299974mm" height="0.7999984mm" shape="rect" />
+<smtpad portHints={["pin2"]} pcbX="-1.750441mm" pcbY="1.249934mm" width="0.299974mm" height="0.7999984mm" shape="rect" />
+<smtpad portHints={["pin1"]} pcbX="-2.250313mm" pcbY="1.249934mm" width="0.299974mm" height="0.7999984mm" shape="rect" />
+<smtpad portHints={["pin11"]} pcbX="3.194939mm" pcbY="-1.249934mm" width="0.350012mm" height="0.7999984mm" shape="rect" />
+<smtpad portHints={["pin12"]} pcbX="-3.194939mm" pcbY="-1.249934mm" width="0.350012mm" height="0.7999984mm" shape="rect" />
+<silkscreenpath route={[{"x":-2.8424123999999438,"y":-1.7969991999999593},{"x":2.7999690000001465,"y":-1.7969991999999593}]} />
+<silkscreenpath route={[{"x":2.630779599999869,"y":1.102995000000078},{"x":3.499967599999991,"y":1.102995000000078},{"x":3.499967599999991,"y":-0.597001599999885}]} />
+<silkscreenpath route={[{"x":-3.5000184000000445,"y":-0.6594093999999586},{"x":-3.5000184000000445,"y":1.102995000000078},{"x":-2.631338400000004,"y":1.102995000000078}]} />
+<silkscreentext text="J121" pcbX="-0.012827mm" pcbY="2.679448mm" anchorAlignment="center" fontSize="1mm" />
+<courtyardoutline outline={[{"x":-3.754996799999958,"y":1.9269842000001063},{"x":3.7549713999999312,"y":1.9269842000001063},{"x":3.7549713999999312,"y":-2.0730087999999114},{"x":-3.754996799999958,"y":-2.0730087999999114},{"x":-3.754996799999958,"y":1.9269842000001063}]} />
+      </footprint>} cadModel={{
+        objUrl: "https://modelcdn.tscircuit.com/easyeda_models/assets/C49166976.obj?uuid=4bb78557183641219d7160c83a1a41ab",
+        stepUrl: "https://modelcdn.tscircuit.com/easyeda_models/assets/C49166976.step?uuid=4bb78557183641219d7160c83a1a41ab",
+        pcbRotationOffset: 0,
+        modelOriginPosition: { x: 0.005012700000070147, y: -0.07698770000004052, z: -0.02 },
+      }} />
+    {/* DISPLAY_CONNECTORS_END */}
+
     {/* ROUTING_PHASES_BEGIN */}
     <autoroutingphase name="hub-straps" phaseIndex={0} connections={[".R110 > .pin1", ".U10 > .pin13", ".R119 > .pin1", ".U10 > .pin15", ".R118 > .pin1", ".U10 > .pin17", ".R117 > .pin1", ".U10 > .pin31", ".R116 > .pin1", ".U10 > .pin33", ".R122 > .pin1", ".U10 > .pin34", ".R123 > .pin1", ".U10 > .pin40", ".R111 > .pin1", ".U10 > .pin41", ".R112 > .pin1", ".U10 > .pin42", ".R124 > .pin1", ".U10 > .pin45", ".R115 > .pin1", ".U10 > .pin47", ".R121 > .pin1", ".U10 > .pin48", ".R114 > .pin1", ".U10 > .pin49", ".R120 > .pin1", ".U10 > .pin50", ".R113 > .pin1", ".U10 > .pin51", ".R100 > .pin1", ".U10 > .pin63", ".R101 > .pin2", ".U10 > .pin43"]} />
     <autoroutingphase name="local-haptic-control" phaseIndex={1} connections={[".C632 > .pin1", ".U64 > .pin1", ".C634 > .pin1", ".U65 > .pin1", ".U64 > .pin2", ".U67 > .pin7", ".U64 > .pin3", ".U67 > .pin6", ".U65 > .pin2", ".U68 > .pin7", ".U65 > .pin3", ".U68 > .pin6"]} />
@@ -4926,6 +5019,7 @@ export const HandheldCarrierReconstructed = () => (<board autorouter="default" a
     <autoroutingphase name="control-buttons-1" phaseIndex={3} connections={[".R654 > .pin2", ".SW604 > .pin1", ".SW604 > .pin3", ".U60 > .pin6", ".R655 > .pin2", ".SW605 > .pin1", ".SW605 > .pin3", ".U60 > .pin7", ".R667 > .pin2", ".SW617 > .pin1", ".SW617 > .pin3", ".U60 > .pin28", ".R651 > .pin2", ".SW601 > .pin1", ".SW601 > .pin3", ".U60 > .pin3", ".R652 > .pin2", ".SW602 > .pin1", ".SW602 > .pin3", ".U60 > .pin4", ".R653 > .pin2", ".SW603 > .pin1", ".SW603 > .pin3", ".U60 > .pin5"]} />
     <autoroutingphase name="control-buttons-2" phaseIndex={4} connections={[".R650 > .pin2", ".SW600 > .pin1", ".SW600 > .pin3", ".U60 > .pin2", ".R666 > .pin2", ".SW616 > .pin1", ".SW616 > .pin3", ".U60 > .pin27", ".R658 > .pin2", ".SW608 > .pin1", ".SW608 > .pin3", ".U60 > .pin11", ".R665 > .pin2", ".SW615 > .pin1", ".SW615 > .pin3", ".U60 > .pin18", ".R664 > .pin2", ".SW614 > .pin1", ".SW614 > .pin3", ".U60 > .pin17", ".R659 > .pin2", ".SW609 > .pin1", ".SW609 > .pin3", ".U60 > .pin12"]} />
     <autoroutingphase name="control-buttons-3" phaseIndex={5} connections={[".R669 > .pin2", ".SW619 > .pin1", ".U60 > .pin30", ".R668 > .pin2", ".SW618 > .pin1", ".U60 > .pin29", ".R656 > .pin2", ".SW606 > .pin1", ".SW606 > .pin3", ".U60 > .pin8", ".R657 > .pin2", ".SW607 > .pin1", ".SW607 > .pin3", ".U60 > .pin9", ".R660 > .pin2", ".SW610 > .pin1", ".SW610 > .pin3", ".U60 > .pin13", ".R661 > .pin2", ".SW611 > .pin1", ".SW611 > .pin3", ".U60 > .pin14"]} />
+    <autoroutingphase name="display-connector-local-ties" phaseIndex={6} connections={[".J120 > .pin1", ".J120 > .pin2", ".J120 > .pin3", ".J120 > .pin4", ".J120 > .pin6", ".J120 > .pin46", ".J121 > .pin7", ".J121 > .pin8"]} />
     {/* ROUTING_PHASES_END */}
 </board>);
 export default HandheldCarrierReconstructed;

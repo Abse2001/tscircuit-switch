@@ -1,0 +1,32 @@
+{
+  "source": "https://www.buydisplay.com/download/3D/ER-TFT070-6.zip",
+  "source_model": "evidence/display/supplier-cad/ER-TFT070-6.x_t",
+  "sha256": "1d38242562e7e3856fbd7e5cff8ad913b2f72346bce821dcb4896e642ab4745e",
+  "byte_identical_to_supplier_archive": true,
+  "format": "Parasolid text",
+  "cad_application": "SOLIDWORKS 2015",
+  "model_date": "2023-09-12",
+  "imported": false,
+  "conversion_investigation": {
+    "FreeCAD": "No verified Parasolid importer in installed runtime",
+    "sldprt2step": {
+      "repository": "https://github.com/BlinkingSun/sldprt2step",
+      "commit": "fa954124f4f126e0c465c8f96454978ac80b812e",
+      "result": "Reader accepts neutral binary XT embedded in SLDPRT, not this text X_T; not used to generate geometry"
+    },
+    "CAD_Exchanger": "Supports X_T conversion; no installed licensed converter has been verified",
+    "Lasertally": {
+      "url": "https://lasertally.app/x_t-to-step",
+      "result": "File transfer permission declined; no file loaded or conversion performed. Returned to JLCPCB connector work."
+    }
+  },
+  "required_checks": [
+    "Import original model with a supported Parasolid tool; preserve source unchanged",
+    "Confirm body count, units, LCD versus capacitive overlay and flex contents",
+    "Compare panel dimensions and connector contact datum to supplier drawings",
+    "Export STEP and tessellated viewer model from imported geometry with documented chord tolerance",
+    "Check assembled cable insertion, bend zones, pin order, enclosure and battery/module interference"
+  ],
+  "substitute_panel_geometry_used": false,
+  "assembly_fit_accepted": false
+}

@@ -1,5 +1,5 @@
 {
-  "input_sha256": "ac464bb8f73085291ff2e048938b64dd9b498d3ed064bf88c6bb4aa8a05c1aae",
+  "input_sha256": "e8807c2090a778361b2b7a31fdbe0cd7c372aa56a2fbb2a9c207a6884d95d787",
   "scope": "Independent rerun of routing and placement checks with original board tolerances",
   "routing": [
     {
@@ -21841,6 +21841,582 @@
         "pcb_component_276"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2086"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1250"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2092"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_DVDD] is not connected to net [LCD_DVDD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1252"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2094"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_MODE] is not connected to net [LCD_MODE] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1253"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2095"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_DE] is not connected to net [LCD_DE] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1254"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2096"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_VSYNC] is not connected to net [LCD_VSYNC] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1255"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2097"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_HSYNC] is not connected to net [LCD_HSYNC] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1256"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2098"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1281"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2099"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_DCLK] is not connected to net [LCD_DCLK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1282"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2100"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1283"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2101"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_LR] is not connected to net [LCD_LR] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1284"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2102"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_UD] is not connected to net [LCD_UD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1285"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2103"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_VGH] is not connected to net [LCD_VGH] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1286"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2104"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_VGL] is not connected to net [LCD_VGL] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1287"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2105"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_AVDD] is not connected to net [LCD_AVDD] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1288"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2106"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_RESET_N] is not connected to net [LCD_RESET_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1289"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2107"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_DITHB] is not connected to net [LCD_DITHB] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1292"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2109"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1293"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2110"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_B7] is not connected to net [LCD_B7] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1257"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2111"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_B6] is not connected to net [LCD_B6] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1258"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2112"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_B5] is not connected to net [LCD_B5] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1259"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2113"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_B4] is not connected to net [LCD_B4] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1260"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2114"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_B3] is not connected to net [LCD_B3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1261"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2115"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_B2] is not connected to net [LCD_B2] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1262"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2116"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_B1] is not connected to net [LCD_B1] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1263"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2117"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_B0] is not connected to net [LCD_B0] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1264"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2118"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_G7] is not connected to net [LCD_G7] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1265"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2119"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_G6] is not connected to net [LCD_G6] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1266"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2120"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_G5] is not connected to net [LCD_G5] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1267"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2121"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_G4] is not connected to net [LCD_G4] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1268"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2122"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_G3] is not connected to net [LCD_G3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1269"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2123"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_G2] is not connected to net [LCD_G2] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1270"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2124"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_G1] is not connected to net [LCD_G1] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1271"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2125"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_G0] is not connected to net [LCD_G0] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1272"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2126"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_R7] is not connected to net [LCD_R7] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1273"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2127"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_R6] is not connected to net [LCD_R6] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1274"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2128"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_R5] is not connected to net [LCD_R5] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1275"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2129"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_R4] is not connected to net [LCD_R4] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1276"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2130"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_R3] is not connected to net [LCD_R3] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1277"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2131"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_R2] is not connected to net [LCD_R2] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1278"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2132"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_R1] is not connected to net [LCD_R1] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1279"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2133"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J120.LCD_R0] is not connected to net [LCD_R0] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1280"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_277"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2134"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J121.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1298"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_278"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2135"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J121.CTP_SDA] is not connected to net [CTP_SDA] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1299"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_278"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2136"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J121.CTP_SCL] is not connected to net [CTP_SCL] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1300"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_278"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2137"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J121.CTP_RESET] is not connected to net [CTP_RESET] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1301"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_278"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2138"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J121.CTP_INT] is not connected to net [CTP_INT] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1302"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_278"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2139"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J121.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1306"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_278"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2142"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "message": "Port [J121.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_1307"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_278"
+      ],
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2143"
     }
   ],
   "placement": [
@@ -21856,7 +22432,7 @@
   ],
   "counts": {
     "routing": {
-      "pcb_port_not_connected_error": 1820
+      "pcb_port_not_connected_error": 1868
     },
     "placement": {
       "pcb_component_missing_courtyard_warning": 1

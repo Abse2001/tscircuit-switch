@@ -3,20 +3,20 @@
   "status": "prepared locally; not uploaded",
   "cli_reference": "https://github.com/tscircuit/cli/blob/main/lib/shared/circuit-json-build-cache.ts",
   "push_reference": "https://github.com/tscircuit/cli/blob/main/lib/shared/push-snippet.ts",
-  "source_sha256": "68cd4391d35f53c6e3b967b7e4d4ee10920b5e1c5d1e8e14fb085bb4a67bd33e",
-  "compiled_js_sha256": "2a06d8fd4b86c8a51bc8deebf7fe3b4a790fec1cd90136c4bad573884939fcc3",
-  "circuit_json_sha256": "ac464bb8f73085291ff2e048938b64dd9b498d3ed064bf88c6bb4aa8a05c1aae",
+  "source_sha256": "aca8e40d6670caf9a04e13080efe8481b5e305a0d507cd64320d3484cf36af08",
+  "compiled_js_sha256": "3054bebd03af3c2b228280b9b0dee592b00f3f9d3f6d1000df55fcadcb99d8de",
+  "circuit_json_sha256": "e8807c2090a778361b2b7a31fdbe0cd7c372aa56a2fbb2a9c207a6884d95d787",
   "checks": {
     "compiled_component_equals_source": true,
     "canonical_circuit_json_equals_native_roundtrip": true
   },
-  "remaining_native_errors": 1821,
+  "remaining_native_errors": 1869,
   "hardware_accepted": false,
   "notes": [
     "dist/index/circuit.json follows the current CLI output path for index.tsx.",
     "All native diagnostics remain present. This is a partially routed board; remaining connectivity errors are retained.",
-    "Native circuit output includes six default autorouter phases, supplier-imported button pull-ups and independently checked economy through-vias.",
-    "No complete current schematic or new manufacturer CAD is generated here.",
+    "Native circuit output includes seven default autorouter phases, selected RGB/touch connectors, supplier-imported button pull-ups and independently checked economy through-vias.",
+    "Original manufacturer Parasolid CAD is preserved unchanged; display assembly fit and a complete current schematic remain unqualified.",
     "Use tsci push index.tsx --include-dist and verify create_local succeeds; the stock CLI otherwise falls back to a cloud build."
   ]
 }

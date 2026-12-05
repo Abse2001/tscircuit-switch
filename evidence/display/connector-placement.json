@@ -1,0 +1,555 @@
+{
+  "selected_panel": "ER-TFT070-6 + ER-TPC070-6",
+  "source": "Supplier display page 9 and capacitive-touch drawing pin table",
+  "components": [
+    {
+      "name": "J120",
+      "jlcpcb": "C19273957",
+      "mpn": "HC-FPC-0.5-50P-CSH20",
+      "x": -1.45,
+      "y": -22,
+      "layer": "bottom",
+      "pins": 50,
+      "pin_nets": {
+        "1": "LCD_LED_A",
+        "2": "LCD_LED_A",
+        "3": "LCD_LED_K",
+        "4": "LCD_LED_K",
+        "5": "GND",
+        "6": "LCD_VCOM",
+        "7": "LCD_DVDD",
+        "8": "LCD_MODE",
+        "9": "LCD_DE",
+        "10": "LCD_VSYNC",
+        "11": "LCD_HSYNC",
+        "36": "GND",
+        "37": "LCD_DCLK",
+        "38": "GND",
+        "39": "LCD_LR",
+        "40": "LCD_UD",
+        "41": "LCD_VGH",
+        "42": "LCD_VGL",
+        "43": "LCD_AVDD",
+        "44": "LCD_RESET_N",
+        "46": "LCD_VCOM",
+        "47": "LCD_DITHB",
+        "48": "GND",
+        "12": "LCD_B7",
+        "13": "LCD_B6",
+        "14": "LCD_B5",
+        "15": "LCD_B4",
+        "16": "LCD_B3",
+        "17": "LCD_B2",
+        "18": "LCD_B1",
+        "19": "LCD_B0",
+        "20": "LCD_G7",
+        "21": "LCD_G6",
+        "22": "LCD_G5",
+        "23": "LCD_G4",
+        "24": "LCD_G3",
+        "25": "LCD_G2",
+        "26": "LCD_G1",
+        "27": "LCD_G0",
+        "28": "LCD_R7",
+        "29": "LCD_R6",
+        "30": "LCD_R5",
+        "31": "LCD_R4",
+        "32": "LCD_R3",
+        "33": "LCD_R2",
+        "34": "LCD_R1",
+        "35": "LCD_R0"
+      },
+      "intentional_nc": [
+        45,
+        49,
+        50
+      ],
+      "mounting_pads_unassigned": [
+        51,
+        52
+      ],
+      "pads": [
+        {
+          "pin": 52,
+          "local_x": 14.199997,
+          "local_y": -0.5999607,
+          "width": 2.499995,
+          "height": 3.1999936
+        },
+        {
+          "pin": 51,
+          "local_x": -14.199997,
+          "local_y": -0.5999607,
+          "width": 2.499995,
+          "height": 3.1999936
+        },
+        {
+          "pin": 50,
+          "local_x": -12.249785,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 49,
+          "local_x": -11.749913,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 48,
+          "local_x": -11.249787,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 47,
+          "local_x": -10.749915,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 46,
+          "local_x": -10.249789,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 45,
+          "local_x": -9.749917,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 44,
+          "local_x": -9.249791,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 43,
+          "local_x": -8.749919,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 42,
+          "local_x": -8.249793,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 41,
+          "local_x": -7.749921,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 40,
+          "local_x": -7.249795,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 39,
+          "local_x": -6.749923,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 38,
+          "local_x": -6.249797,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 37,
+          "local_x": -5.749925,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 36,
+          "local_x": -5.249799,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 35,
+          "local_x": -4.749927,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 34,
+          "local_x": -4.249801,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 33,
+          "local_x": -3.749929,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 32,
+          "local_x": -3.249803,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 31,
+          "local_x": -2.749931,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 30,
+          "local_x": -2.249805,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 29,
+          "local_x": -1.749933,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 28,
+          "local_x": -1.249807,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 27,
+          "local_x": -0.749935,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 26,
+          "local_x": -0.249809,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 25,
+          "local_x": 0.250063,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 24,
+          "local_x": 0.750189,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 23,
+          "local_x": 1.250061,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 22,
+          "local_x": 1.750187,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 21,
+          "local_x": 2.250059,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 20,
+          "local_x": 2.750185,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 19,
+          "local_x": 3.250057,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 18,
+          "local_x": 3.750183,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 17,
+          "local_x": 4.250055,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 16,
+          "local_x": 4.750181,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 15,
+          "local_x": 5.250053,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 14,
+          "local_x": 5.750179,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 13,
+          "local_x": 6.250051,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 12,
+          "local_x": 6.750177,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 11,
+          "local_x": 7.250049,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 10,
+          "local_x": 7.750175,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 9,
+          "local_x": 8.250047,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 8,
+          "local_x": 8.750173,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 7,
+          "local_x": 9.250045,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 6,
+          "local_x": 9.750171,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 5,
+          "local_x": 10.250043,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 4,
+          "local_x": 10.750169,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 3,
+          "local_x": 11.250041,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 2,
+          "local_x": 11.750167,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        },
+        {
+          "pin": 1,
+          "local_x": 12.250039,
+          "local_y": 1.2999593,
+          "width": 0.35,
+          "height": 1.7999964
+        }
+      ],
+      "mechanical_status": "Provisional fold-back placement; mating/contact orientation and CAD assembly still unqualified"
+    },
+    {
+      "name": "J121",
+      "jlcpcb": "C49166976",
+      "mpn": "HC-FPC-0.5-10P-FHH10",
+      "x": 71.57,
+      "y": -4,
+      "layer": "top",
+      "pins": 10,
+      "pin_nets": {
+        "1": "GND",
+        "2": "CTP_SDA",
+        "3": "CTP_SCL",
+        "4": "CTP_RESET",
+        "5": "CTP_INT",
+        "7": "CTP_VDD",
+        "8": "CTP_VDD",
+        "9": "GND",
+        "10": "GND"
+      },
+      "intentional_nc": [
+        6
+      ],
+      "mounting_pads_unassigned": [
+        11,
+        12
+      ],
+      "pads": [
+        {
+          "pin": 10,
+          "local_x": 2.249551,
+          "local_y": 1.249934,
+          "width": 0.299974,
+          "height": 0.7999984
+        },
+        {
+          "pin": 9,
+          "local_x": 1.749679,
+          "local_y": 1.249934,
+          "width": 0.299974,
+          "height": 0.7999984
+        },
+        {
+          "pin": 8,
+          "local_x": 1.249553,
+          "local_y": 1.249934,
+          "width": 0.299974,
+          "height": 0.7999984
+        },
+        {
+          "pin": 7,
+          "local_x": 0.749681,
+          "local_y": 1.249934,
+          "width": 0.299974,
+          "height": 0.7999984
+        },
+        {
+          "pin": 6,
+          "local_x": 0.249555,
+          "local_y": 1.249934,
+          "width": 0.299974,
+          "height": 0.7999984
+        },
+        {
+          "pin": 5,
+          "local_x": -0.250317,
+          "local_y": 1.249934,
+          "width": 0.299974,
+          "height": 0.7999984
+        },
+        {
+          "pin": 4,
+          "local_x": -0.750443,
+          "local_y": 1.249934,
+          "width": 0.299974,
+          "height": 0.7999984
+        },
+        {
+          "pin": 3,
+          "local_x": -1.250315,
+          "local_y": 1.249934,
+          "width": 0.299974,
+          "height": 0.7999984
+        },
+        {
+          "pin": 2,
+          "local_x": -1.750441,
+          "local_y": 1.249934,
+          "width": 0.299974,
+          "height": 0.7999984
+        },
+        {
+          "pin": 1,
+          "local_x": -2.250313,
+          "local_y": 1.249934,
+          "width": 0.299974,
+          "height": 0.7999984
+        },
+        {
+          "pin": 11,
+          "local_x": 3.194939,
+          "local_y": -1.249934,
+          "width": 0.350012,
+          "height": 0.7999984
+        },
+        {
+          "pin": 12,
+          "local_x": -3.194939,
+          "local_y": -1.249934,
+          "width": 0.350012,
+          "height": 0.7999984
+        }
+      ],
+      "mechanical_status": "Provisional fold-back placement; mating/contact orientation and CAD assembly still unqualified"
+    }
+  ],
+  "hardware_accepted": false
+}

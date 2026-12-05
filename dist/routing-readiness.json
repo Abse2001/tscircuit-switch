@@ -2,11 +2,6 @@
   "ready_for_complete_routing": false,
   "historical_missing_components": [
     {
-      "name": "J120",
-      "mpn": null,
-      "type": "simple_connector"
-    },
-    {
       "name": "C300",
       "mpn": null,
       "type": "simple_capacitor"
@@ -662,9 +657,9 @@
       "type": "simple_capacitor"
     }
   ],
-  "missing_count": 132,
+  "missing_count": 131,
   "note": "Historical schematic includes superseded power circuitry: classify and replace it, do not blindly restore it. Selected phases have complete historical pin endpoint coverage, which is not electrical qualification.",
-  "selected_net_count": 52,
+  "selected_net_count": 56,
   "selected_phases": [
     {
       "name": "hub-straps",
@@ -907,6 +902,26 @@
         ".SW611 > .pin1",
         ".SW611 > .pin3",
         ".U60 > .pin14"
+      ]
+    },
+    {
+      "name": "display-connector-local-ties",
+      "phaseIndex": 6,
+      "nets": [
+        "LCD_LED_A",
+        "LCD_LED_K",
+        "LCD_VCOM",
+        "CTP_VDD"
+      ],
+      "connections": [
+        ".J120 > .pin1",
+        ".J120 > .pin2",
+        ".J120 > .pin3",
+        ".J120 > .pin4",
+        ".J120 > .pin6",
+        ".J120 > .pin46",
+        ".J121 > .pin7",
+        ".J121 > .pin8"
       ]
     }
   ],

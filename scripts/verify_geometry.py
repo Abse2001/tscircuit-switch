@@ -39,6 +39,9 @@ x,y=canonical(a),canonical(b)
 additions_path=ROOT/'evidence/carrier-additions.json'
 additions=json.loads(additions_path.read_text())['components'] if additions_path.exists() else []
 expected_new={('pcb_smtpad',c['name'],i) for c in additions for i in (1,2)}
+display_path=ROOT/'evidence/display/connector-placement.json'
+if display_path.exists():
+ expected_new.update({('pcb_smtpad',c['name'],pad['pin']) for c in json.loads(display_path.read_text())['components'] for pad in c['pads']})
 assert not x.keys()-y.keys() and y.keys()-x.keys()==expected_new,('Unexpected geometry identifiers',x.keys()-y.keys(),y.keys()-x.keys())
 diff=[(k,x[k],y[k]) for k in x if x[k]!=y[k]]
 assert not diff,json.dumps(diff[:3])

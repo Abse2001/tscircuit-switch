@@ -18,6 +18,9 @@ x,y=pads(a),pads(b)
 additions_path=ROOT/'evidence/carrier-additions.json'
 additions=json.loads(additions_path.read_text())['components'] if additions_path.exists() else []
 expected_new={(c['name'],i) for c in additions for i in (1,2)}
+display_path=ROOT/'evidence/display/connector-placement.json'
+if display_path.exists():
+ expected_new.update({(c['name'],pad['pin']) for c in json.loads(display_path.read_text())['components'] for pad in c['pads']})
 assert not x.keys()-y.keys() and y.keys()-x.keys()==expected_new
 maxdiff=max(math.dist(x[k][0],y[k][0]) for k in x)
 assert maxdiff<1e-6
