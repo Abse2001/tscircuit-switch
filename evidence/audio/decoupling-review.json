@@ -1,0 +1,83 @@
+{
+  "status": "Route study, not hardware acceptance",
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/pcm2912a.pdf",
+  "datasheet_sha256": "61d048c255190975933032c6ff712c6b780d8390cbc40821a54fd29b62adbf32",
+  "reference": "SLES230A pages 3\u20134, 24 and 27",
+  "nets": {
+    "AUDIO_VCCA": [
+      [
+        "C701",
+        1
+      ],
+      [
+        "U70",
+        15
+      ]
+    ],
+    "AUDIO_VCCL": [
+      [
+        "C702",
+        1
+      ],
+      [
+        "U70",
+        19
+      ]
+    ],
+    "AUDIO_VCCR": [
+      [
+        "C703",
+        1
+      ],
+      [
+        "U70",
+        21
+      ]
+    ],
+    "AUDIO_VCCP": [
+      [
+        "C704",
+        1
+      ],
+      [
+        "U70",
+        23
+      ],
+      [
+        "U70",
+        24
+      ],
+      [
+        "U70",
+        26
+      ],
+      [
+        "U70",
+        27
+      ]
+    ],
+    "AUDIO_VDD": [
+      [
+        "C700",
+        1
+      ],
+      [
+        "R702",
+        1
+      ],
+      [
+        "U70",
+        5
+      ]
+    ]
+  },
+  "capacitors": "Existing C700\u2013C704 each 1uF; source pin and value checks required",
+  "strap_notes": "MAMP23 high enables preamp; POWER24 high declares 500mA; TEST1 27 must be high. Existing ties to VCCP26 preserved. Whole USB port power budget and suspend remain unqualified.",
+  "route_width_mm": 0.2,
+  "remaining": [
+    "Decoupling loop/return path and effective capacitance review",
+    "USB data and oscillator routing and verification",
+    "Actual rail/port power and audio functional tests"
+  ],
+  "hardware_accepted": false
+}

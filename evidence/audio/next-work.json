@@ -1,0 +1,39 @@
+{
+  "main_version": "1.0.13",
+  "main_git_commit": "70cea3e2c0fc6f7542636c5c6b921d7d85c82dd1",
+  "main_sha256": "7807b9d4101cf95278bfb1d18cddd64a1369d17b71711f732b505c83e50a4f49",
+  "status": "Repaired saved-path candidate passed independent gates; not canonical yet",
+  "default_candidate": "dist/audio-decoupling: clearance and ground pass, but VCCL/VCCR bypass branches are 11.63mm and7.56mm with two vias each; reject local bypass quality",
+  "short_candidate": "dist/audio-short-decoupling: two accidental contacts against old AUDIO_DAC_R; rejected",
+  "next_candidate": "studies/audio-dac-rework.tsx fixes short capacitor paths then reroutes only four AUDIO_DAC_R branches with default router",
+  "preservation_gate": "scripts/verify_audio_candidate.py <directory> --dac-rework; all other pads,nets,values,copper preserved. Old DAC-only via positions allowed only when no other old trace shares them.",
+  "remaining": "Freeze 1.0.13 source/helpers before canonical promotion. Explicitly update the main preservation gates to permit only the four pinned AUDIO_DAC_R branches and their exclusive vias. Preserve every other prior pad/net/value/copper. Keep original versions strict by default. Rebuild, validate all interfaces, publish a new version. Do not change verified releases.",
+  "hardware_accepted": false,
+  "accepted_candidate": {
+    "source": "studies/audio-ground-repair.tsx",
+    "directory": "dist/audio-ground-repair",
+    "sha256": "f1423ea9dacaa755ee6bb7c235f04ebfa8f3af0c0e6641620e836b54b14bd153",
+    "selected_nets": 141,
+    "selected_ports": 716,
+    "traces": 233,
+    "vias": 259,
+    "unconnected_findings": 855,
+    "all_ground_pads_connected": 343,
+    "added_ground_via": "VG13(44,-21.8), 0.45/0.30mm throughvia",
+    "unchanged_pads": 1369,
+    "prior_traces_preserved": 220,
+    "intentional_reworked_audio_DAC_R_branches": 4,
+    "exclusive_old_DAC_vias_replaced": 4,
+    "local_bypass_lengths_mm": [
+      1.931176,
+      2.419476,
+      2.096862,
+      2.262547,
+      2.418476
+    ],
+    "local_bypass_vias": 0,
+    "default_routing_plus_manual_corrections": "Default phases for five rails and AUDIO_DAC_R; manual C702/C703 direct bypass paths and a short detour around VG6; one ground stitch",
+    "warnings": "100 isolated pours and2 trace-angle warnings; not manufacturing accepted"
+  },
+  "rejected_rework": "dist/audio-dac-rework had one trace/VG6 overlap and five stranded ground pads; corrected in accepted candidate"
+}
