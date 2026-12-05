@@ -1,0 +1,106 @@
+{
+  "status": "UNAPPLIED_ROUTING_FEASIBILITY_AND_PUBLIC_STACKUP_CHECKPOINT",
+  "native_baseline_sha256": "6087fb2334b9a8676f9646f2f052072fcf49bba213ceffc22bcb38a9f0edbd8b",
+  "parent_board_commit": "a98c438",
+  "native_copper_changed": false,
+  "remote_push_held": true,
+  "order_ready": false,
+  "goal_status": "ACTIVE",
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 95889,
+      "sha256": "28d4755c358b81209549032cf72d20b9773d0df85bc90dcaa897f7f48cada3c7"
+    },
+    {
+      "path": "evidence/controller/audio-upstream/README.md",
+      "bytes": 4423,
+      "sha256": "b1b0762771ae41f9ba71b934d0a49c4cd40e039361504d521a00f6991959d8a1"
+    },
+    {
+      "path": "evidence/controller/audio-upstream/hub-breakout-candidate.png",
+      "bytes": 421443,
+      "sha256": "cc0bbe9d09aeadf381647870dc41fbbc236b0ea0f5bb4d27400d08bed455b4f4"
+    },
+    {
+      "path": "evidence/controller/audio-upstream/hub-breakout-candidate.svg",
+      "bytes": 1160388,
+      "sha256": "a751b61df5c6c535d92d86de74221e0b4f04e48f44e62a47f95e85a3656fb41e"
+    },
+    {
+      "path": "evidence/controller/audio-upstream/hub-breakout-probe.json",
+      "bytes": 13554,
+      "sha256": "02cfaeff1b26424c5ee965b10ff7c584bdd326117d5a5aa50d234ea81f99885e"
+    },
+    {
+      "path": "evidence/controller/audio-upstream/joint-breakout-probe.json",
+      "bytes": 121363,
+      "sha256": "6084e89f4cc92a455caaaffca54b525a05864be9f01a02688cf96d8be740df49"
+    },
+    {
+      "path": "evidence/controller/audio-upstream/probe-integrity.json",
+      "bytes": 927,
+      "sha256": "1dd7894fcb98c713430d9fba86c3e23788f3577d41a1677216fa8c93703a3ad5"
+    },
+    {
+      "path": "evidence/controller/audio-upstream/supply-rework-full-trace-probe.json",
+      "bytes": 5217,
+      "sha256": "c03ab3699dad1cb52471ad02c0689b0fed5120e9625acd3a233668410faa47c2"
+    },
+    {
+      "path": "evidence/controller/audio-upstream/supply-rework-probe.json",
+      "bytes": 6756,
+      "sha256": "8248a518ddd617086ec4036b34c7488d928d79e9c7938411eaa1638f00bb866f"
+    },
+    {
+      "path": "evidence/controller/audio-upstream/supply-wall-diagnostic.json",
+      "bytes": 18757,
+      "sha256": "7a119da1addb170fc16abe14e3a07302a44da93cbcfdad8911945bb82d981ce0"
+    },
+    {
+      "path": "evidence/fabrication/usb-stackup/README.md",
+      "bytes": 3399,
+      "sha256": "9435988347b1cbc3ff9a29081e5b4140a701e2ecf29ed3b4b749985f64d9161c"
+    },
+    {
+      "path": "evidence/fabrication/usb-stackup/public-parameters.json",
+      "bytes": 20046,
+      "sha256": "392191299b3930e2aa464cd5d01b69eeaff7a369552689f9095eddf9572f0da4"
+    },
+    {
+      "path": "scripts/capture_jlc_stackup.py",
+      "bytes": 4048,
+      "sha256": "077861d8d600e63b45acc642e7eda1335fd85a43ad7c1882c8faf3102206a9cc"
+    },
+    {
+      "path": "scripts/plot_audio_upstream_probe.py",
+      "bytes": 2434,
+      "sha256": "1bc6a89eed142345819b4ca61c33f000d4757ff29e766f5442a71afb7d82e3c5"
+    },
+    {
+      "path": "scripts/probe_audio_joint_breakout.py",
+      "bytes": 3457,
+      "sha256": "eaa617e228cde313ad97128025961bcc51d5ac7710a00d040f903cf15f6bdb15"
+    },
+    {
+      "path": "scripts/probe_audio_supply_rework.py",
+      "bytes": 1931,
+      "sha256": "cd65c42f91a030150a540f7c81e8c0933061343e8714ef7f1f9dbf254e4826db"
+    },
+    {
+      "path": "scripts/probe_audio_supply_wall.py",
+      "bytes": 1369,
+      "sha256": "2525c6f33e2d7b2dbf36ad9c261f08053906ee6470f6507cd6582e7c35dab1b0"
+    },
+    {
+      "path": "scripts/probe_audio_upstream_escapes.py",
+      "bytes": 1798,
+      "sha256": "3c37b06b7a972162b2b781db36b3d0014ec09d3e4ef3b63d1eff386883c712bb"
+    },
+    {
+      "path": "scripts/verify_audio_upstream_probe.py",
+      "bytes": 4332,
+      "sha256": "7d92f109a0ee8d7168e5363bb6d5bfd2c4da2c330c10f48fcc213eda76b3d20f"
+    }
+  ]
+}

@@ -1,0 +1,6924 @@
+{
+  "status": "NO_PAIR_IN_BOUNDED_SEARCH_NO_COPPER_APPLIED",
+  "baseline_sha256": "6087fb2334b9a8676f9646f2f052072fcf49bba213ceffc22bcb38a9f0edbd8b",
+  "candidate": null,
+  "first_via_grid_mm": 0.1,
+  "wire_search_grid_mm": 0.05,
+  "local_half_width_mm": 4,
+  "maximum_first_sites_per_order_and_width": 96,
+  "rejected_trials": [
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -3.7125,
+        19.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 427 nodes, 0.1s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -3.7125,
+        19.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 403 nodes, 0.1s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -3.7125,
+        19.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 445 nodes, 0.1s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -5.9125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -5.9125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -5.9125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.9125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.9125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.9125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.9125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 869 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -5.9125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -5.9125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -5.9125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -5.5125,
+        16.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.9125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.9125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 894 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -3.7125,
+        19.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 600 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -3.7125,
+        19.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 574 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -3.7125,
+        19.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 619 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -5.9125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -5.9125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -5.9125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.9125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.9125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.9125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.9125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1050 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -5.9125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -5.9125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -5.9125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -5.5125,
+        16.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.9125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.9125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1106 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -3.7125,
+        19.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 707 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -3.7125,
+        19.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 684 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -3.7125,
+        19.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 727 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -5.9125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -5.9125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -5.9125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.0125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.1125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.2125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.3125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.4125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.5125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.9125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.9125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.9125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.6125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.8125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.9125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "first_site": [
+        -6.7125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_N: 1266 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -5.9125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -5.9125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -5.9125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.0125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.1125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.2125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.3125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.4125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.5125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.6125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.85
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.45
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.35
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.7125,
+        17.95
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.25
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -5.5125,
+        16.55
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.15
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.9125,
+        18.75
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.8125,
+        18.05
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.3s"
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "first_site": [
+        -6.9125,
+        18.65
+      ],
+      "reason": "No bounded route USB_PORT3_P: 1324 nodes, 0.2s"
+    }
+  ],
+  "ground_reference_full_channel_impedance_and_hardware_accepted": false
+}

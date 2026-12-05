@@ -1,3 +1,15 @@
+# Upstream USB breakout and stackup investigation — goal ACTIVE
+
+The saved board remains local `a98c438`: **541 tracks / 552 vias / 290 findings**, SHA256 `6087fb2334b9a8676f9646f2f052072fcf49bba213ceffc22bcb38a9f0edbd8b`. No copper was applied this continuation. All 669 prior manifest paths matched before this intentional handoff update. Last verified remote is `3177068963d68c097c7a2d756c7713ae4ba48f9e`; hold small checkpoints for the next substantial routing push. [Probes, plot and reproduction](evidence/controller/audio-upstream/README.md).
+
+Ten greedy and 576 alternative first-site hub USB fanout trials found no paired escape within the bounded search with saved copper immutable. Nine diagnostic removal cases identify `hub_3v3_18`, a HUB_3V3 underbody track, as a useful rework candidate: omitting only it permits both 0.30 mm escapes. A same-width 0.20 mm supply candidate retains its first 16 original route nodes including its first via. Only the suffix changes, still with two 0.45/0.30 mm vias. An independent screen of 14 wire segments and three newly proposed vias passes against prior copper and the reserved pair breakouts. Native board and source files are unchanged. The candidate is **unapplied and has no native, ground, power, reference or USB acceptance**. Coordinate the long paired trunk and reference before adopting it. The earlier full-track trial is retained as an unselected diagnostic. The saved/candidate top-bottom plot was inspected. CAD remains unchanged: the existing checked report records 295 loaded meshes and exact J30/U62 models missing; folded ribbon fit is unverified. No redundant native build or CAD rerun is claimed.
+
+[Fresh public JLC parameters](evidence/fabrication/usb-stackup/README.md) identify nominal 1.6 mm, 1 oz outer / 0.5 oz inner Standard 7628 with 0.2104 mm / Er4.4 outer dielectric; 3313 and 1080 alternatives differ. The current live API's preferred mask values (1.0/0.6/1.0 mil) and taper (0.5 mil) differ from the guide's 1.2/0.6/1.2 and 0.7 mil. Record both without mixing them. The public calculator result websocket failed with HTTP503/upstream timeout before any calculation POST, so **no impedance result or 90 ohm acceptance**. No login is needed for the independent work.
+
+Continue the complete USB channel/reference and bounded supply rework, protected power, dual-module electrical/mechanical qualification, actual display ribbons, and fabrication closure. Goal ACTIVE, not order-ready. No order, payment, merge or publication. Nothing needed from the user.
+
+---
+
 # Local codec USB reference checkpoint — goal ACTIVE
 
 Latest checked development is `studies/audio-usb-pair.tsx`, native `dist/audio-usb-pair/circuit.json`, SHA256 **6087fb2334b9a8676f9646f2f052072fcf49bba213ceffc22bcb38a9f0edbd8b**: **541 tracks / 552 vias / 290 unresolved findings**. Last verified remote remains 3177068963d68c097c7a2d756c7713ae4ba48f9e (539/546/298). Hold this small engineering checkpoint locally for the next larger routing push, per the user's preference. No registry/site release. [Evidence and reproduction](evidence/controller/audio-usb/README.md).

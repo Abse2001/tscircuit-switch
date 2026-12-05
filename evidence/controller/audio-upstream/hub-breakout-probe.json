@@ -1,0 +1,575 @@
+{
+  "status": "FEASIBILITY_ONLY_NO_COPPER_APPLIED",
+  "baseline_sha256": "6087fb2334b9a8676f9646f2f052072fcf49bba213ceffc22bcb38a9f0edbd8b",
+  "trials": [
+    {
+      "width_mm": 0.3,
+      "order": [
+        6,
+        7
+      ],
+      "paths": [
+        {
+          "net": "USB_PORT3_N",
+          "source": [
+            "U10",
+            6
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -4.4125,
+              "y": 19.25,
+              "width": 0.3,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.3,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": -3.7125,
+              "y": 19.25,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.3,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.3,
+              "layer": "bottom"
+            }
+          ],
+          "wire_length_mm": 0.6999999999999997
+        }
+      ],
+      "failure": {
+        "net": "USB_PORT3_P",
+        "reason": "No bounded route USB_PORT3_P: 204 nodes, 0.0s"
+      }
+    },
+    {
+      "width_mm": 0.3,
+      "order": [
+        7,
+        6
+      ],
+      "paths": [],
+      "failure": {
+        "net": "USB_PORT3_P",
+        "reason": "No bounded route USB_PORT3_P: 281 nodes, 0.1s"
+      }
+    },
+    {
+      "width_mm": 0.25,
+      "order": [
+        6,
+        7
+      ],
+      "paths": [
+        {
+          "net": "USB_PORT3_N",
+          "source": [
+            "U10",
+            6
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -4.4125,
+              "y": 19.25,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.25,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": -3.7125,
+              "y": 19.25,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.25,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.25,
+              "layer": "bottom"
+            }
+          ],
+          "wire_length_mm": 0.6999999999999997
+        }
+      ],
+      "failure": {
+        "net": "USB_PORT3_P",
+        "reason": "No bounded route USB_PORT3_P: 336 nodes, 0.1s"
+      }
+    },
+    {
+      "width_mm": 0.25,
+      "order": [
+        7,
+        6
+      ],
+      "paths": [],
+      "failure": {
+        "net": "USB_PORT3_P",
+        "reason": "No bounded route USB_PORT3_P: 434 nodes, 0.1s"
+      }
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        6,
+        7
+      ],
+      "paths": [
+        {
+          "net": "USB_PORT3_N",
+          "source": [
+            "U10",
+            6
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -4.4125,
+              "y": 19.25,
+              "width": 0.2,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.2,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": -3.7125,
+              "y": 19.25,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.2,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.2,
+              "layer": "bottom"
+            }
+          ],
+          "wire_length_mm": 0.6999999999999997
+        }
+      ],
+      "failure": {
+        "net": "USB_PORT3_P",
+        "reason": "No bounded route USB_PORT3_P: 427 nodes, 0.1s"
+      }
+    },
+    {
+      "width_mm": 0.2,
+      "order": [
+        7,
+        6
+      ],
+      "paths": [
+        {
+          "net": "USB_PORT3_P",
+          "source": [
+            "U10",
+            7
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -4.4125,
+              "y": 18.75,
+              "width": 0.2,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -4.0625,
+              "y": 18.75,
+              "width": 0.2,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.1,
+              "width": 0.2,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.3125,
+              "y": 19.95,
+              "width": 0.2,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.1625,
+              "y": 20.5,
+              "width": 0.2,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": -3.1625,
+              "y": 20.5,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": -3.1625,
+              "y": 20.5,
+              "width": 0.2,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.1625,
+              "y": 20.5,
+              "width": 0.2,
+              "layer": "bottom"
+            }
+          ],
+          "wire_length_mm": 2.3544771707829484
+        }
+      ],
+      "failure": {
+        "net": "USB_PORT3_N",
+        "reason": "No bounded route USB_PORT3_N: 170 nodes, 0.0s"
+      }
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        6,
+        7
+      ],
+      "paths": [
+        {
+          "net": "USB_PORT3_N",
+          "source": [
+            "U10",
+            6
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -4.4125,
+              "y": 19.25,
+              "width": 0.15,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.15,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": -3.7125,
+              "y": 19.25,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.15,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.15,
+              "layer": "bottom"
+            }
+          ],
+          "wire_length_mm": 0.6999999999999997
+        }
+      ],
+      "failure": {
+        "net": "USB_PORT3_P",
+        "reason": "No bounded route USB_PORT3_P: 600 nodes, 0.1s"
+      }
+    },
+    {
+      "width_mm": 0.15,
+      "order": [
+        7,
+        6
+      ],
+      "paths": [
+        {
+          "net": "USB_PORT3_P",
+          "source": [
+            "U10",
+            7
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -4.4125,
+              "y": 18.75,
+              "width": 0.15,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -4.0625,
+              "y": 18.75,
+              "width": 0.15,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7625,
+              "y": 19.05,
+              "width": 0.15,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.3125,
+              "y": 20.0,
+              "width": 0.15,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.1625,
+              "y": 20.5,
+              "width": 0.15,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": -3.1625,
+              "y": 20.5,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": -3.1625,
+              "y": 20.5,
+              "width": 0.15,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.1625,
+              "y": 20.5,
+              "width": 0.15,
+              "layer": "bottom"
+            }
+          ],
+          "wire_length_mm": 2.3474691962388876
+        }
+      ],
+      "failure": {
+        "net": "USB_PORT3_N",
+        "reason": "No bounded route USB_PORT3_N: 230 nodes, 0.1s"
+      }
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        6,
+        7
+      ],
+      "paths": [
+        {
+          "net": "USB_PORT3_N",
+          "source": [
+            "U10",
+            6
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -4.4125,
+              "y": 19.25,
+              "width": 0.1,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.1,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": -3.7125,
+              "y": 19.25,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.1,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.7125,
+              "y": 19.25,
+              "width": 0.1,
+              "layer": "bottom"
+            }
+          ],
+          "wire_length_mm": 0.6999999999999997
+        }
+      ],
+      "failure": {
+        "net": "USB_PORT3_P",
+        "reason": "No bounded route USB_PORT3_P: 707 nodes, 0.1s"
+      }
+    },
+    {
+      "width_mm": 0.1,
+      "order": [
+        7,
+        6
+      ],
+      "paths": [
+        {
+          "net": "USB_PORT3_P",
+          "source": [
+            "U10",
+            7
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -4.4125,
+              "y": 18.75,
+              "width": 0.1,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -4.1125,
+              "y": 18.75,
+              "width": 0.1,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.8125,
+              "y": 19.05,
+              "width": 0.1,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.3625,
+              "y": 19.95,
+              "width": 0.1,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.1625,
+              "y": 20.5,
+              "width": 0.1,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": -3.1625,
+              "y": 20.5,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": -3.1625,
+              "y": 20.5,
+              "width": 0.1,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": -3.1625,
+              "y": 20.5,
+              "width": 0.1,
+              "layer": "bottom"
+            }
+          ],
+          "wire_length_mm": 2.3157296541228147
+        }
+      ],
+      "failure": {
+        "net": "USB_PORT3_N",
+        "reason": "No bounded route USB_PORT3_N: 265 nodes, 0.1s"
+      }
+    }
+  ],
+  "actual_pair_reference_impedance_and_complete_connection_accepted": false,
+  "hardware_accepted": false
+}

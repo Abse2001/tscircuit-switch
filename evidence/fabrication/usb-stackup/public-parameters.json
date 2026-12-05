@@ -1,0 +1,705 @@
+{
+  "captured_at_utc": "2026-12-05T22:30:14.637673+00:00",
+  "status": "PUBLIC_PARAMETERS_ONLY_NO_IMPEDANCE_RESULT",
+  "receipts": {
+    "templates": {
+      "url": "https://jlcpcb.com/api/jlcTools/impedance/selectPageImpedanceDefaultTemplate",
+      "method": "POST_READ_ONLY_PUBLIC_QUERY",
+      "arguments": {
+        "pageNum": 1,
+        "pageSize": 99999,
+        "plateLayerNumber": 4,
+        "plateThickness": 1.6,
+        "cuprumThickness": 1,
+        "boardType": 1,
+        "usePurpose": 1,
+        "innerCopperThickness": 0.5
+      },
+      "raw_response_sha256": "721f98ce280ccdbdc098dbd0257419ffc8504e17a4841fd6bc09f3f3382b786d"
+    },
+    "models": {
+      "url": "https://jlcpcb.com/api/jlcTools/impedance/selectPageImpedancePicture",
+      "method": "POST_READ_ONLY_PUBLIC_QUERY",
+      "arguments": {
+        "layerNumber": null,
+        "pageNum": 1,
+        "pageSize": 999,
+        "usePurpose": 1
+      },
+      "raw_response_sha256": "20721a7d7f51e4eca1861d8c0d21700e2b18fc8e41dd28399da51a5482fdbd43"
+    },
+    "mask": {
+      "url": "https://jlcpcb.com/api/jlcTools/impedance/impedance-config/coverlay/list",
+      "method": "POST_READ_ONLY_PUBLIC_QUERY",
+      "arguments": {},
+      "raw_response_sha256": "602179dd694026db26dfb326a83f71fd9e66920539b73a86101210695814de1b"
+    },
+    "copper": {
+      "url": "https://jlcpcb.com/api/jlcTools/impedance/impedance-config/copper-trace-width/list",
+      "method": "POST_READ_ONLY_PUBLIC_QUERY",
+      "arguments": {},
+      "raw_response_sha256": "140cf6c528668b23c764f9fe9e6053ff979eea93b0555e25b726c24b5c11a3ca"
+    }
+  },
+  "selected_public_stackups": [
+    {
+      "receptionDisplayName": "JLC04161H-1080(Finished thickness1.52mm\u00b110%)",
+      "appointName": "JLC04161H-1080",
+      "plateThickness": 1.6,
+      "plateLayerNumber": 4,
+      "cuprumThickness": 1.0,
+      "innerCopperThickness": 0.5,
+      "impedanceDefaultTemplateAccessId": "d4f4b1369ec0416fa53046fcf2ae0bba",
+      "layers": [
+        {
+          "layerName": "L1",
+          "material": "Copper",
+          "materialName": "1oz",
+          "dielectricThick": 0.0,
+          "dielectricConstant": 4.2,
+          "topConductorThick": 0.035,
+          "botConductorThick": 0.0
+        },
+        {
+          "layerName": null,
+          "material": "Prepreg",
+          "materialName": "1080  RC67% 3.3mil",
+          "dielectricThick": 0.0764,
+          "dielectricConstant": 3.91,
+          "topConductorThick": 0.0,
+          "botConductorThick": 0.0
+        },
+        {
+          "layerName": "L2/L3",
+          "material": "Core",
+          "materialName": "1.3mm H/HOZ with copper",
+          "dielectricThick": 1.265,
+          "dielectricConstant": 4.42,
+          "topConductorThick": 0.0152,
+          "botConductorThick": 0.0152
+        },
+        {
+          "layerName": null,
+          "material": "Prepreg",
+          "materialName": "1080  RC67% 3.3mil",
+          "dielectricThick": 0.0764,
+          "dielectricConstant": 3.91,
+          "topConductorThick": 0.0,
+          "botConductorThick": 0.0
+        },
+        {
+          "layerName": "L4",
+          "material": "Copper",
+          "materialName": "1oz",
+          "dielectricThick": 0.0,
+          "dielectricConstant": 4.2,
+          "topConductorThick": 0.035,
+          "botConductorThick": 0.0
+        }
+      ]
+    },
+    {
+      "receptionDisplayName": "JLC04161H-3313(Finished thickness1.56mm\u00b110%)",
+      "appointName": "JLC04161H-3313",
+      "plateThickness": 1.6,
+      "plateLayerNumber": 4,
+      "cuprumThickness": 1.0,
+      "innerCopperThickness": 0.5,
+      "impedanceDefaultTemplateAccessId": "6381a6960c0a46dba4daf70c97bd5dce",
+      "layers": [
+        {
+          "layerName": "L1",
+          "material": "Copper",
+          "materialName": "1oz",
+          "dielectricThick": 0.0,
+          "dielectricConstant": 4.2,
+          "topConductorThick": 0.035,
+          "botConductorThick": 0.0
+        },
+        {
+          "layerName": null,
+          "material": "Prepreg",
+          "materialName": "3313 RC57% 4.2mil",
+          "dielectricThick": 0.0994,
+          "dielectricConstant": 4.1,
+          "topConductorThick": 0.0,
+          "botConductorThick": 0.0
+        },
+        {
+          "layerName": "L2/L3",
+          "material": "Core",
+          "materialName": "1.3mm H/HOZ with copper",
+          "dielectricThick": 1.265,
+          "dielectricConstant": 4.42,
+          "topConductorThick": 0.0152,
+          "botConductorThick": 0.0152
+        },
+        {
+          "layerName": null,
+          "material": "Prepreg",
+          "materialName": "3313 RC57% 4.2mil",
+          "dielectricThick": 0.0994,
+          "dielectricConstant": 4.1,
+          "topConductorThick": 0.0,
+          "botConductorThick": 0.0
+        },
+        {
+          "layerName": "L4",
+          "material": "Copper",
+          "materialName": "1oz",
+          "dielectricThick": 0.0,
+          "dielectricConstant": 4.2,
+          "topConductorThick": 0.035,
+          "botConductorThick": 0.0
+        }
+      ]
+    },
+    {
+      "receptionDisplayName": "JLC04161H-7628(Standard/Finished thickness1.59mm\u00b110%)",
+      "appointName": "JLC04161H-7628",
+      "plateThickness": 1.6,
+      "plateLayerNumber": 4,
+      "cuprumThickness": 1.0,
+      "innerCopperThickness": 0.5,
+      "impedanceDefaultTemplateAccessId": "30726297697b4c18a0946278a48fb7d8",
+      "layers": [
+        {
+          "layerName": "L1",
+          "material": "Copper",
+          "materialName": "1oz",
+          "dielectricThick": 0.0,
+          "dielectricConstant": 4.2,
+          "topConductorThick": 0.035,
+          "botConductorThick": 0.0
+        },
+        {
+          "layerName": null,
+          "material": "Prepreg",
+          "materialName": "7628, RC 49%, 8.6 mil",
+          "dielectricThick": 0.2104,
+          "dielectricConstant": 4.4,
+          "topConductorThick": 0.0,
+          "botConductorThick": 0.0
+        },
+        {
+          "layerName": "L2/L3",
+          "material": "Core",
+          "materialName": "1.1mm H/HOZ with copper",
+          "dielectricThick": 1.065,
+          "dielectricConstant": 4.38,
+          "topConductorThick": 0.0152,
+          "botConductorThick": 0.0152
+        },
+        {
+          "layerName": null,
+          "material": "Prepreg",
+          "materialName": "7628, RC 49%, 8.6 mil",
+          "dielectricThick": 0.2104,
+          "dielectricConstant": 4.4,
+          "topConductorThick": 0.0,
+          "botConductorThick": 0.0
+        },
+        {
+          "layerName": "L4",
+          "material": "Copper",
+          "materialName": "1oz",
+          "dielectricThick": 0.0,
+          "dielectricConstant": 4.2,
+          "topConductorThick": 0.035,
+          "botConductorThick": 0.0
+        }
+      ]
+    },
+    {
+      "receptionDisplayName": "No requirement",
+      "appointName": "JLC04161H-7628",
+      "plateThickness": 1.6,
+      "plateLayerNumber": 4,
+      "cuprumThickness": 1.0,
+      "innerCopperThickness": 0.5,
+      "impedanceDefaultTemplateAccessId": "d299f4844d734833a89bdf80a65e3427",
+      "layers": [
+        {
+          "layerName": "L1",
+          "material": "Copper",
+          "materialName": "1oz",
+          "dielectricThick": 0.0,
+          "dielectricConstant": 4.2,
+          "topConductorThick": 0.035,
+          "botConductorThick": 0.0
+        },
+        {
+          "layerName": null,
+          "material": "Prepreg",
+          "materialName": "7628, RC 49%, 8.6 mil",
+          "dielectricThick": 0.2104,
+          "dielectricConstant": 4.4,
+          "topConductorThick": 0.0,
+          "botConductorThick": 0.0
+        },
+        {
+          "layerName": "L2/L3",
+          "material": "Core",
+          "materialName": "1.1mm H/HOZ with copper",
+          "dielectricThick": 1.065,
+          "dielectricConstant": 4.38,
+          "topConductorThick": 0.0152,
+          "botConductorThick": 0.0152
+        },
+        {
+          "layerName": null,
+          "material": "Prepreg",
+          "materialName": "7628, RC 49%, 8.6 mil",
+          "dielectricThick": 0.2104,
+          "dielectricConstant": 4.4,
+          "topConductorThick": 0.0,
+          "botConductorThick": 0.0
+        },
+        {
+          "layerName": "L4",
+          "material": "Copper",
+          "materialName": "1oz",
+          "dielectricThick": 0.0,
+          "dielectricConstant": 4.2,
+          "topConductorThick": 0.035,
+          "botConductorThick": 0.0
+        }
+      ]
+    }
+  ],
+  "outer_differential_models": [
+    {
+      "pictureName": "Differential Pair (Non coplanar)",
+      "impedanceType": "DiffEdgeCoupledCoatedMicrostrip1B",
+      "impedancePictureAccessId": "90e941d10ec9400baba2bd4d6bd28a99",
+      "layerNumber": 1,
+      "impedancePattern": 1,
+      "parameters": [
+        {
+          "paramName": "H1",
+          "readme": "Substrate 1 Dielectric",
+          "defaultValue": 5.0,
+          "displayStatus": 2
+        },
+        {
+          "paramName": "Er1",
+          "readme": "Substrate 1 Height",
+          "defaultValue": 4.3,
+          "displayStatus": 1
+        },
+        {
+          "paramName": "H2",
+          "readme": "Substrate 2 Dielectric",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "Er2",
+          "readme": "Substrate 2 Height",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "H3",
+          "readme": "Substrate 3 Dielectric",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "Er3",
+          "readme": "Substrate 3 Height",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "H4",
+          "readme": "Substrate 4 Dielectric",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "Er4",
+          "readme": "Substrate 4 Height",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "W1",
+          "readme": "Lower Trace Width",
+          "defaultValue": 5.2,
+          "displayStatus": 1
+        },
+        {
+          "paramName": "W2",
+          "readme": "Upper Trace Width",
+          "defaultValue": 4.5,
+          "displayStatus": 2
+        },
+        {
+          "paramName": "G1",
+          "readme": "Lower Ground Strip Width",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "G2",
+          "readme": "Upper Ground Strip Width",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "S1",
+          "readme": "Trace Separation",
+          "defaultValue": 8.0,
+          "displayStatus": 2
+        },
+        {
+          "paramName": "D1",
+          "readme": "Ground Strip Separation",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "O1",
+          "readme": "Trace Offset",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "T1",
+          "readme": "Trace Thickness",
+          "defaultValue": 1.6,
+          "displayStatus": 1
+        },
+        {
+          "paramName": "REr",
+          "readme": "Separation Region Dielectric",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "C1",
+          "readme": "Coating Above Substrate",
+          "defaultValue": 1.2,
+          "displayStatus": 1
+        },
+        {
+          "paramName": "C2",
+          "readme": "Coating Above Trace",
+          "defaultValue": 0.6,
+          "displayStatus": 1
+        },
+        {
+          "paramName": "C3",
+          "readme": "Coating Between Traces",
+          "defaultValue": 1.2,
+          "displayStatus": 1
+        },
+        {
+          "paramName": "CEr",
+          "readme": "Coating Dielectric",
+          "defaultValue": 3.8,
+          "displayStatus": 1
+        },
+        {
+          "paramName": "HZ0",
+          "readme": "\u534a\u6210\u54c1\u963b\u503c",
+          "defaultValue": 108.0,
+          "displayStatus": 4
+        }
+      ]
+    },
+    {
+      "pictureName": "Differential Pair (Non coplanar, without solder mask)",
+      "impedanceType": "DiffEdgeCoupledSurfaceMicrostrip1B",
+      "impedancePictureAccessId": "571bd23961d94a72b3ebe69d0d7329f3",
+      "layerNumber": 1,
+      "impedancePattern": 1,
+      "parameters": [
+        {
+          "paramName": "H1",
+          "readme": "Substrate 1 Dielectric",
+          "defaultValue": 8.0,
+          "displayStatus": 2
+        },
+        {
+          "paramName": "Er1",
+          "readme": "Substrate 1 Height",
+          "defaultValue": 4.3,
+          "displayStatus": 1
+        },
+        {
+          "paramName": "H2",
+          "readme": "Substrate 2 Dielectric",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "Er2",
+          "readme": "Substrate 2 Height",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "H3",
+          "readme": "Substrate 3 Dielectric",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "Er3",
+          "readme": "Substrate 3 Height",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "H4",
+          "readme": "Substrate 4 Dielectric",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "Er4",
+          "readme": "Substrate 4 Height",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "W1",
+          "readme": "Lower Trace Width",
+          "defaultValue": 5.2,
+          "displayStatus": 1
+        },
+        {
+          "paramName": "W2",
+          "readme": "Upper Trace Width",
+          "defaultValue": 8.0,
+          "displayStatus": 2
+        },
+        {
+          "paramName": "G1",
+          "readme": "Lower Ground Strip Width",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "G2",
+          "readme": "Upper Ground Strip Width",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "S1",
+          "readme": "Trace Separation",
+          "defaultValue": 5.0,
+          "displayStatus": 2
+        },
+        {
+          "paramName": "D1",
+          "readme": "Ground Strip Separation",
+          "defaultValue": 8.0,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "O1",
+          "readme": "Trace Offset",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "T1",
+          "readme": "Trace Thickness",
+          "defaultValue": 1.6,
+          "displayStatus": 1
+        },
+        {
+          "paramName": "REr",
+          "readme": "Separation Region Dielectric",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "C1",
+          "readme": "Coating Above Substrate",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "C2",
+          "readme": "Coating Above Trace",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "C3",
+          "readme": "Coating Between Traces",
+          "defaultValue": null,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "CEr",
+          "readme": "Coating Dielectric",
+          "defaultValue": 3.8,
+          "displayStatus": 4
+        },
+        {
+          "paramName": "HZ0",
+          "readme": "\u534a\u6210\u54c1\u963b\u503c",
+          "defaultValue": 108.0,
+          "displayStatus": 4
+        }
+      ]
+    }
+  ],
+  "mask_configuration": [
+    {
+      "systemCopperThickness": 1.0,
+      "coatingAboveSubstrate": 1.0,
+      "coatingAboveTrace": 0.6,
+      "coatingBetweenTraces": 1.0,
+      "layerType": 1,
+      "baseCopperThickness": 0.33
+    },
+    {
+      "systemCopperThickness": 1.0,
+      "coatingAboveSubstrate": 1.0,
+      "coatingAboveTrace": 0.6,
+      "coatingBetweenTraces": 1.0,
+      "layerType": 1,
+      "baseCopperThickness": 0.5
+    },
+    {
+      "systemCopperThickness": 0.5,
+      "coatingAboveSubstrate": 1.0,
+      "coatingAboveTrace": 0.6,
+      "coatingBetweenTraces": 1.0,
+      "layerType": 2,
+      "baseCopperThickness": 0.5
+    },
+    {
+      "systemCopperThickness": 1.5,
+      "coatingAboveSubstrate": 1.0,
+      "coatingAboveTrace": 0.6,
+      "coatingBetweenTraces": 1.0,
+      "layerType": 1,
+      "baseCopperThickness": 1.0
+    },
+    {
+      "systemCopperThickness": 1.0,
+      "coatingAboveSubstrate": 1.0,
+      "coatingAboveTrace": 0.6,
+      "coatingBetweenTraces": 1.0,
+      "layerType": 2,
+      "baseCopperThickness": 1.0
+    },
+    {
+      "systemCopperThickness": 2.0,
+      "coatingAboveSubstrate": 1.2,
+      "coatingAboveTrace": 0.8,
+      "coatingBetweenTraces": 1.2,
+      "layerType": 1,
+      "baseCopperThickness": 1.5
+    },
+    {
+      "systemCopperThickness": 1.5,
+      "coatingAboveSubstrate": 1.0,
+      "coatingAboveTrace": 0.6,
+      "coatingBetweenTraces": 1.0,
+      "layerType": 2,
+      "baseCopperThickness": 1.5
+    },
+    {
+      "systemCopperThickness": 2.5,
+      "coatingAboveSubstrate": 1.2,
+      "coatingAboveTrace": 0.8,
+      "coatingBetweenTraces": 1.2,
+      "layerType": 1,
+      "baseCopperThickness": 2.0
+    },
+    {
+      "systemCopperThickness": 2.0,
+      "coatingAboveSubstrate": 1.2,
+      "coatingAboveTrace": 0.8,
+      "coatingBetweenTraces": 1.2,
+      "layerType": 2,
+      "baseCopperThickness": 2.0
+    }
+  ],
+  "trace_configuration": [
+    {
+      "baseCopperThickness": 0.33,
+      "systemCopperThickness": 1.0,
+      "traceCopperThickness": 1.2,
+      "traceWidthDelta": 0.5,
+      "layerType": 1
+    },
+    {
+      "baseCopperThickness": 0.5,
+      "systemCopperThickness": 1.0,
+      "traceCopperThickness": 1.6,
+      "traceWidthDelta": 0.5,
+      "layerType": 1
+    },
+    {
+      "baseCopperThickness": 1.0,
+      "systemCopperThickness": 1.5,
+      "traceCopperThickness": 2.2,
+      "traceWidthDelta": 1.0,
+      "layerType": 1
+    },
+    {
+      "baseCopperThickness": 1.5,
+      "systemCopperThickness": 2.0,
+      "traceCopperThickness": 2.85,
+      "traceWidthDelta": 1.0,
+      "layerType": 1
+    },
+    {
+      "baseCopperThickness": 2.0,
+      "systemCopperThickness": 2.5,
+      "traceCopperThickness": 3.5,
+      "traceWidthDelta": 1.2,
+      "layerType": 1
+    },
+    {
+      "baseCopperThickness": 2.0,
+      "systemCopperThickness": 2.0,
+      "traceCopperThickness": 2.5,
+      "traceWidthDelta": 1.2,
+      "layerType": 2
+    },
+    {
+      "baseCopperThickness": 1.5,
+      "systemCopperThickness": 1.5,
+      "traceCopperThickness": 1.9,
+      "traceWidthDelta": 1.0,
+      "layerType": 2
+    },
+    {
+      "baseCopperThickness": 1.0,
+      "systemCopperThickness": 1.0,
+      "traceCopperThickness": 1.2,
+      "traceWidthDelta": 0.8,
+      "layerType": 2
+    },
+    {
+      "baseCopperThickness": 0.5,
+      "systemCopperThickness": 0.5,
+      "traceCopperThickness": 0.6,
+      "traceWidthDelta": 0.5,
+      "layerType": 2
+    }
+  ],
+  "current_frontend_selection_rule": "Match systemCopperThickness and layerType; prefer baseCopperThickness0.5 if multiple entries; choose traceThickness/traceWidthDelta and mask C1/C2/C3 from that entry. Observed in current public frontend JS, not an agreed fabrication contract.",
+  "guide_discrepancies": {
+    "guide_W1_minus_W2_mil": 0.7,
+    "API_1oz_outer_preferred_W1_minus_W2_mil": 0.5,
+    "guide_C1_C3_mil": 1.2,
+    "API_1oz_outer_preferred_C1_C3_mil": 1.0,
+    "stackup_page_generic_core_Er": 4.6,
+    "API_7628_core_Er": 4.38
+  },
+  "selected_order_stackup": null,
+  "board_impedance_accepted": false,
+  "hardware_accepted": false
+}
