@@ -1,0 +1,11 @@
+import {Circuit} from '@tscircuit/core';
+import {writeFileSync,mkdirSync,readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {convertCircuitJsonToPcbSvg} from 'circuit-to-svg';
+import Board from '../studies/usb-pd-placement';
+const dir='dist/usb-pd-placement';mkdirSync(dir,{recursive:true});
+const c=new Circuit();c.schematicDisabled=true;c.add(<Board/>);await c.renderUntilSettled();
+const j=c.getCircuitJson();writeFileSync(`${dir}/circuit.json`,JSON.stringify(j,null,2));
+writeFileSync(`${dir}/pcb.svg`,convertCircuitJsonToPcbSvg(j,{width:1800,height:900}));
+writeFileSync(`${dir}/provenance.json`,JSON.stringify({status:'PLACEMENT STUDY ONLY; NOT ACCEPTED CARRIER',main_sha256:createHash('sha256').update(readFileSync('index.tsx')).digest('hex'),study_sha256:createHash('sha256').update(readFileSync('studies/usb-pd-placement.tsx')).digest('hex'),support_sha256:createHash('sha256').update(readFileSync('studies/usb-pd-controller.tsx')).digest('hex'),hardware_accepted:false},null,2));
+console.log(JSON.stringify({components:j.filter(x=>x.type==='source_component').length,errors:j.filter(x=>x.type.endsWith('_error')).length}));

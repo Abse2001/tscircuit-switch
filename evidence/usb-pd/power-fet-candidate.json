@@ -1,0 +1,48 @@
+{
+  "status": "IMPORTED CANDIDATE ONLY; NOT A DROP-IN APPROVAL",
+  "mpn": "DMP4015SPSQ-13",
+  "jlcpcb": "C384564",
+  "manufacturer_url": "https://www.diodes.com/datasheet/download/DMP4015SPSQ.pdf",
+  "manufacturer_revision": "DS36681 Rev8-2 July2026, web text inspected; direct PDF download403, drawing not visually verified",
+  "supplier_url": "https://jlcpcb.com/partdetail/DiodesIncorporated-DMP4015SPSQ13/C384564",
+  "catalog_stock_evidence": {
+    "source": "https://www.lcsc.com/product-detail/New-Arrivals_Diodes-Incorporated-DMP4015SPSQ-13_C384564.html",
+    "reported_stock": 1682,
+    "reported_qty1_usd": 1.0522,
+    "reported_qty10_usd": 0.8457,
+    "limitation": "Search-index snapshot crawled about2months ago, NOT live JLC availability or a quotation"
+  },
+  "datasheet_ratings": {
+    "Vds_V": -40,
+    "Vgs_absolute_V": 25,
+    "Rds_max_ohm_at_Vgs_minus10": 0.011,
+    "Rds_max_ohm_at_Vgs_minus4_5": 0.015,
+    "Qg_typ_nC_at_Vgs_minus5": 47.5
+  },
+  "supplier_pin_labels": {
+    "1": "S3",
+    "2": "S2",
+    "3": "S1",
+    "4": "G",
+    "5": "D1",
+    "6": "D2",
+    "7": "D3",
+    "8": "D4 and exposed drain polygon"
+  },
+  "power_screen": {
+    "input_current_A": 3,
+    "pair_conduction_loss_W_at_25C_using_Rds4_5max": 0.27,
+    "assumptions": "Two FETs, each gate driven to at least4.5V magnitude; ignores temperature increase and switching/inrush loss"
+  },
+  "not_drop_in_reasons": [
+    "Reference100k/22k gate divider gives only4.10V |Vgs| at5V input, below this candidate guaranteed4.5V Rds specification; redesign gate network or choose a part qualified at lower gate drive",
+    "Gate charge47.5nC is larger than reference STL6P3LLH6 12nC; turn-on/off and hard-reset timing require analysis",
+    "Continuous current/thermal ratings depend strongly on copper area;2.1W/11A catalog headline assumes thermal board conditions unlike an unqualified carrier",
+    "Need safe operating area/inrush analysis for actual input capacitance, reverse-current blocking and transient/clamp design",
+    "Supplier physical land pattern includes9 copper objects with exposed drain assigned pin8; compare all dimensions against actual manufacturer drawing before placement",
+    "JLC live stock/price still unresolved"
+  ],
+  "supplier_source_sha256": "5d2d17d54634bed6b241929c6aa19c3c5ce676d8a8cad4b7af7b6ac7f50a1397",
+  "import_sha256": "091137b8ccc75d44e1d1445fe1e84ed1aa01e81da084b99177249f2cb78278c9",
+  "hardware_accepted": false
+}

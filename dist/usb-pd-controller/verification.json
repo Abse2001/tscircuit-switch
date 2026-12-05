@@ -1,0 +1,78 @@
+{
+  "status": "PASS: controller support study only",
+  "outputs": {
+    "schematic": {
+      "sha256": "6f8e757802ccf02fb20b2430c4b65d822010567a2bed4cc9223cf6b9f6e347fd",
+      "components": 10,
+      "native_errors": 0
+    },
+    "pcb": {
+      "sha256": "d43230476430ccf1762f2938545d54825ebd20623e8b8628f97963568a196505",
+      "components": 10,
+      "native_errors": 0
+    }
+  },
+  "manufacturer_pin_assignments_checked": 25,
+  "conductive_pads": 43,
+  "supplier_cad_components": 10,
+  "carrier_boundary_pin_names_checked": [
+    [
+      "J90",
+      6,
+      "PD_CC1"
+    ],
+    [
+      "J90",
+      12,
+      "PD_CC2"
+    ],
+    [
+      "J90",
+      15,
+      "USB_C_INPUT_VBUS"
+    ],
+    [
+      "J90",
+      16,
+      "USB_C_INPUT_VBUS"
+    ],
+    [
+      "U97",
+      14,
+      "PD_RESET"
+    ],
+    [
+      "U97",
+      15,
+      "PD_ALERT_N"
+    ],
+    [
+      "U97",
+      16,
+      "PD_ATTACH_N"
+    ],
+    [
+      "U97",
+      42,
+      "PD_SCL"
+    ],
+    [
+      "U97",
+      43,
+      "PD_SDA"
+    ]
+  ],
+  "carrier_has_been_modified": false,
+  "hardware_accepted": false,
+  "remaining": [
+    "Verify and program/read back NVM PDOs; factory defaults include 20V and must not be mistaken for a fixed 5V input",
+    "Source back-to-back PMOS power path, gate clamp/RC, current limiting, input/sink transient protection and discharge networks; gate output is not a regulated supply",
+    "AON 3V3 valid with battery-only operation; otherwise unpowered I2C pins pull low. Do not connect VSYS directly to 1S LiPo below 3V",
+    "1uF C15849 is nominal 50V X5R; verify DC-bias/effective capacitance at actual rails",
+    "Conservative charge/input current until advertised Type-C current or a negotiated PD contract is read; controller attachment alone does not authorize 3A",
+    "10k I2C pulls require measured bus capacitance/rise time qualification; nominal 118pF limit at 100kHz excludes tolerance margin",
+    "VBUS_SENSE and DISCH boundaries require rated series resistors; neither directly shorted to VBUS",
+    "CC ESD, thermal/power layout, NVM programming fixture, battery protection and charger/boost sequencing",
+    "Live JLC stock/price and assembly availability still unverified"
+  ]
+}

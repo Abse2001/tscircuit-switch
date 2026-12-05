@@ -1,0 +1,32 @@
+{
+  "status": "Live-router candidate and saved-path replay both pass full-layout preservation, independent clearance, selected-net connectivity and343-port GND checks",
+  "routes": {
+    "pd-cc1": {
+      "segments": 2,
+      "trace_length_mm": 21.461740247413932,
+      "vias": 0
+    },
+    "pd-cc2": {
+      "segments": 2,
+      "trace_length_mm": 19.505376819213275,
+      "vias": 2
+    },
+    "pd-reg1v2": {
+      "segments": 1,
+      "trace_length_mm": 2.6417924461997577,
+      "vias": 0
+    },
+    "pd-reg2v7": {
+      "segments": 1,
+      "trace_length_mm": 1.9035333918332893,
+      "vias": 0
+    }
+  },
+  "limits": [
+    "Trace length excludes via vertical electrical length",
+    "No EMC or power-integrity acceptance",
+    "MCU I2C/reset/status, AON and VBUS power/discharge networks still incomplete"
+  ],
+  "live_sha256": "99181b7faf322a015df4ff4f313dc714e269503be7dc653697506b7550d2d29a",
+  "replay_sha256": "4b0beee7dec0543614c58596d03207d42ef6cf9fa13de485958b4f419b5c02f7"
+}

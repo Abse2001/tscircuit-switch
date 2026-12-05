@@ -1,0 +1,40 @@
+{
+  "status": "Proposed AON regulator, not connected to carrier",
+  "mpn": "TPS63031DSKR",
+  "jlcpcb": "C15516",
+  "primary_source": "https://www.ti.com/lit/ds/symlink/tps63031.pdf",
+  "revision": "SLVS696D April2020",
+  "supplier": "https://jlcpcb.com/partdetail/TexasInstruments-TPS63031DSKR/C15516",
+  "input_domain": "1S charger SYS/protected battery power path only; never USB-C raw5-20V",
+  "input_operating_V": [
+    1.8,
+    5.5
+  ],
+  "output_fixed_V": 3.3,
+  "proposed_pin_nets": {
+    "1": "AON_3V3",
+    "2": "AON_SW2",
+    "3": "GND",
+    "4": "AON_SW1",
+    "5": "SYS_1S",
+    "6": "AON_ENABLE_REVIEW",
+    "7": "GND",
+    "8": "SYS_1S_FILTERED",
+    "9": "GND",
+    "10": "AON_3V3",
+    "EP": "GND"
+  },
+  "critical_details": [
+    "FB10 senses VOUT on fixed3.3V part; do not ground it or use the adjustable-version divider",
+    "PS/SYNC7 low enables power-save",
+    "EN6 startup must not depend on unpowered MCU; choose qualified hardware UVLO/ship path",
+    "VINA8 filtering/100nF, input10uF, output2x10uF, nominal1.5uH require actual supplier voltage/current/DC-bias model review",
+    "Must support both battery and charger SYS cold-start; BQ25798 remains development only",
+    "Cannot claim500-900mA across all battery voltages from catalog headline; budget actual AON MCU/PD current and converter curves",
+    "Live JLC stock and pricing not verified; LCSC indexed snapshot reported7800 units/$1.0429qty1, not a current quote"
+  ],
+  "hardware_accepted": false,
+  "supplier_import": "imports/TPS63031DSKR.tsx",
+  "supplier_import_sha256": "b924067ff1ba955e157ecd7a013aeeb7a819651e23122a6d3d4d8f8d6a764b62",
+  "pin_table_check": "Imported pins1..10/EP11 match manufacturer Table Pin Functions; full electrical/layout verification remains"
+}

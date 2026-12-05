@@ -12,6 +12,8 @@ Four-layer Linux handheld carrier for the official Raspberry Pi CM4 and the abse
 
 [Open the exported SVG](https://github.com/Abse2001/tscircuit-switch/blob/main/dist/reconstructed.svg) if the interactive viewer cannot start. The cloud review browser lacks a WebGPU adapter; this is a viewer limitation, not a successful visual hardware check.
 
+Supplier component source: **[JLCEDA/EasyEDA Official Library](https://easyeda.com)** ([JLCEDA](https://lceda.cn/)); see [source notices](SOURCING-NOTICES.md).
+
 ## Source provenance
 
 This editable TSX is newly reconstructed, not the missing original source. It combines the preserved 183-component Circuit JSON, the older 406-component schematic and machine-readable geometry from the v31 layout SVG. Those evidence files remain unchanged in `evidence/`.
