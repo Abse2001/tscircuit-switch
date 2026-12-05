@@ -1,0 +1,278 @@
+{
+  "status": "HASHED_CHECKED_BOUNDED_HUB_SUPPLY_ENGINEERING_CHECKPOINT",
+  "parent_commit": "832ab9845554614042a3cd7ebcbb59699f24438b",
+  "verification_script": "scripts/verify_hub_3v3.sh",
+  "complete_script_passed": true,
+  "native_sha256": "4468ecec6b41d83eb88063c2ae3562116983f0a3a89a806c8bebdaa0bb8053e7",
+  "tracks": 425,
+  "vias": 436,
+  "unresolved_findings": 477,
+  "added_tracks": 33,
+  "added_fullstack_vias": 25,
+  "selected_nets": 168,
+  "selected_ports": 919,
+  "all_ground_ports_connected": 344,
+  "all_original_source_pads_parts_CAD_tracks_and_vias_exact": true,
+  "pours_recalculated_and_ground_restoration_checked": true,
+  "actual_supplier_meshes_loaded": 293,
+  "failed_mesh_loads": 0,
+  "missing_exact_models": [
+    "J30",
+    "U62"
+  ],
+  "controller_USB_combined_trial_rejected_and_never_applied": true,
+  "hardware_accepted": false,
+  "order_ready": false,
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 42939,
+      "sha256": "a46d820cda33f4942908e1db29dec5482d67ba852256c2a27269f8d4e39bd390"
+    },
+    {
+      "path": "dist/hub-3v3/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "61a169c605fc4f54a0605b524aecfcf03a69f0bb34b89ece68824a7d7bb9dc73"
+    },
+    {
+      "path": "dist/hub-3v3/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "19186f9daa97a170ead86473736eb1633b9ce837d525af728a2eb9c75930b3b0"
+    },
+    {
+      "path": "dist/hub-3v3/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "5e9baa20e60602973fbd997a80d95d2d3f538f3912e71749e2a9c208d2e83f68"
+    },
+    {
+      "path": "dist/hub-3v3/HUB_3V3-islands.json",
+      "bytes": 6780,
+      "sha256": "acde0d2d7394ce5e719295edac154fec885a7948f7f311c3ffc159708cf89789"
+    },
+    {
+      "path": "dist/hub-3v3/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "591b693a4af1a08f8b6c3670c4fed24f14b2ecf4076fb3b5e775db8bf658003e"
+    },
+    {
+      "path": "dist/hub-3v3/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "31d47d9c2054090efddb4820e9ac941cff84674712b950261cc79eae3b4300d2"
+    },
+    {
+      "path": "dist/hub-3v3/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "245d157e8af0c5eb39611c878c4711e61a672bd18e7d21341676896f0e791e06"
+    },
+    {
+      "path": "dist/hub-3v3/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "a1666220d810b8973f1fd13204f3cae9f2482dc3ad14dd4e49bd7a22c7ca4abb"
+    },
+    {
+      "path": "dist/hub-3v3/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "97e99add6cff01a733edad2f4f9ce1a8dcfebd2aa3c191ed5bba083b9d8a37d9"
+    },
+    {
+      "path": "dist/hub-3v3/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "88d6b07afb2ce68a91894f88be18f94b2abe4068a89f1d738d12c8e15aa7fded"
+    },
+    {
+      "path": "dist/hub-3v3/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "e0c196e35a37e6d5d85100ced7d0bdd13bcc900c7daf1a45f0bf3dd2c99c9e00"
+    },
+    {
+      "path": "dist/hub-3v3/acceptance.json",
+      "bytes": 307,
+      "sha256": "ba465b2917d8bb38e96e5f55f949325bc265b51f26fb77d4e54014f38a29f153"
+    },
+    {
+      "path": "dist/hub-3v3/bounded-verification.json",
+      "bytes": 735,
+      "sha256": "6158929f432389616ea6329b7660ec0f0ed09908dd7c75c2adc94acd0e7c4b31"
+    },
+    {
+      "path": "dist/hub-3v3/cad-verification.json",
+      "bytes": 501,
+      "sha256": "e26bec85e4032ebf3142536f9e5de086d92fb22b0826c799ec9ac5cb735fc058"
+    },
+    {
+      "path": "dist/hub-3v3/circuit.json",
+      "bytes": 12510321,
+      "sha256": "4468ecec6b41d83eb88063c2ae3562116983f0a3a89a806c8bebdaa0bb8053e7"
+    },
+    {
+      "path": "dist/hub-3v3/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "dff4b4c9f01cd5657ad66409c198e51ec0b43838ea42bee60b10de05afe42e34"
+    },
+    {
+      "path": "dist/hub-3v3/ctrl-3v3-islands.json",
+      "bytes": 19748,
+      "sha256": "577107112c3b52e5d3b799af456abff50be666f0f4fe3207ba550a17f66e3745"
+    },
+    {
+      "path": "dist/hub-3v3/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "39b76753f287ef5455a3aa9e39e73c029c04e6c0714d2aed7a3edaeb747a50ed"
+    },
+    {
+      "path": "dist/hub-3v3/ground-islands.json",
+      "bytes": 104158,
+      "sha256": "422b5c1cb4daee627c1de74e9e80c983eafb0123739dfd9ea13fca92c37bf3f9"
+    },
+    {
+      "path": "dist/hub-3v3/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "13036c2a155f96f0a35978868f5f3f3d7d98c47f3801cf3821ab5b76896fabba"
+    },
+    {
+      "path": "dist/hub-3v3/hub-3v3-layers.png",
+      "bytes": 448377,
+      "sha256": "d791749e5d8e55101893209c6adf601a97cf262cab4f5d2bd7e0ada4b2b1f8c0"
+    },
+    {
+      "path": "dist/hub-3v3/hub-dc-screen.json",
+      "bytes": 24300,
+      "sha256": "588e67c2f79c6895564b03a5fe978496fd551513f89b6409441a6b561307df19"
+    },
+    {
+      "path": "dist/hub-3v3/independent-checks.json",
+      "bytes": 328642,
+      "sha256": "dcbe68e3e58c0a4623029d632cbbc1df2fd975b942c3f30c32f5c36529692c70"
+    },
+    {
+      "path": "dist/hub-3v3/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "e8bb9e9edce204e33e963f503f745c4603d6821c7ffda4212d48d268858a554f"
+    },
+    {
+      "path": "dist/hub-3v3/pcb.svg",
+      "bytes": 6218818,
+      "sha256": "e6659d93c825acd9d0d1c619e8bd5e92e050d1a3a13798554752ac1cd7279c78"
+    },
+    {
+      "path": "dist/hub-3v3/power-plane-drill-clearance.json",
+      "bytes": 338,
+      "sha256": "776ae9caab8a0ce2e1690b95356a77954fcd5c4d064d0945e991b7efe3364f8a"
+    },
+    {
+      "path": "evidence/HUB-3V3-DISTRIBUTION.md",
+      "bytes": 7542,
+      "sha256": "71ad7c5b581625c103f6d8dd8f0ecf10cae82a7d7eca5b30aa4b6c4e5523e976"
+    },
+    {
+      "path": "evidence/controller/usb-pair/bounded-rework-trial.json",
+      "bytes": 10393,
+      "sha256": "9dcc785a3d7cb6c741483ac4ad9e08024b09c8f063d9fe6701f73b46c3b4bcb6"
+    },
+    {
+      "path": "evidence/controller/usb-pair/wider-N-trial.json",
+      "bytes": 1635,
+      "sha256": "513d8b1092afb9f3f025ac104b39e878bc075dd9771b0daaefb4aa1828c6f519"
+    },
+    {
+      "path": "evidence/power/hub-3v3/baseline-islands.json",
+      "bytes": 10612,
+      "sha256": "3491ab2042e0734fc87666f5007f5ae278219573397d1b9585045412ae3ebc9f"
+    },
+    {
+      "path": "evidence/power/hub-3v3/buck-local-seed.json",
+      "bytes": 5737,
+      "sha256": "356b9c92cc33bb7e5e9099fb2d55adbef85b7c726e514ebe582e70f4fd20402a"
+    },
+    {
+      "path": "evidence/power/hub-3v3/distribution-seed.json",
+      "bytes": 35569,
+      "sha256": "09266a130c1edbed2bca377f017d2cccd4652acbaa06efd8406571e18efe7f7d"
+    },
+    {
+      "path": "evidence/power/hub-3v3/ground-paths.json",
+      "bytes": 5513,
+      "sha256": "3a800626228d0783a361c0f22c7af6cb4a314ac67e34d1f4dcbf9735503c06b7"
+    },
+    {
+      "path": "evidence/power/hub-3v3/paths.json",
+      "bytes": 38730,
+      "sha256": "ab4306afc32af7a317b324de1ced672944aa622fa6f70275bc48f1198ae4ed50"
+    },
+    {
+      "path": "evidence/power/hub-3v3/rejected-before-ground-stitches-ground.json",
+      "bytes": 105109,
+      "sha256": "ba3977033a96dd704f732b8767c01ad074633252b2afaa8d976f73e929b5ed17"
+    },
+    {
+      "path": "evidence/power/hub-3v3/rejected-before-ground-stitches-summary.json",
+      "bytes": 721,
+      "sha256": "d1e25e8b90209fdc8294e5b88e0cce6cf3e0ccc0c8f7f1a0a98e25b7e928d8df"
+    },
+    {
+      "path": "evidence/power/hub-3v3/rejected-before-ground-stitches.circuit.json.gz",
+      "bytes": 944117,
+      "sha256": "f331fb84dc276782c800465ca4e56371554699c6beebba8883f9dd21d3813fc5"
+    },
+    {
+      "path": "evidence/power/hub-3v3/routing-plan.json",
+      "bytes": 26936,
+      "sha256": "43d2e119c50f45e906290e55a1b299ad3c6a528ccf58f36f0135378aca0da861"
+    },
+    {
+      "path": "evidence/power/hub-3v3/verification.txt",
+      "bytes": 13244,
+      "sha256": "a205efade58a898cc2edcfd3a9987b8785dd272606bd6845eb305773c9a4d46f"
+    },
+    {
+      "path": "scripts/analyze_hub_3v3.py",
+      "bytes": 3438,
+      "sha256": "779f93b94d0af7269a9759251b569f847f7024a3c928749f55d542cd2afa8d58"
+    },
+    {
+      "path": "scripts/build_hub_3v3.tsx",
+      "bytes": 928,
+      "sha256": "44d243d7afe0ca57678ba9f057665d4bbd4160a8fdb57fd894f5f17313a5584a"
+    },
+    {
+      "path": "scripts/plan_controller_usb_rework.py",
+      "bytes": 4737,
+      "sha256": "fd4cacf91a0271eea2e76730ce4be0450eb379906d06af3da4d3f99a37ae935f"
+    },
+    {
+      "path": "scripts/plan_hub_3v3.py",
+      "bytes": 4462,
+      "sha256": "3d50512a684284d58605b9e94af0a4ea6254ce84bdba860202edc42c81050299"
+    },
+    {
+      "path": "scripts/plan_hub_3v3_ground.py",
+      "bytes": 3791,
+      "sha256": "2c0763e590011eef66cbe08f72fdbf07cbd7543f67b3b6e31ef762ad5646b366"
+    },
+    {
+      "path": "scripts/plot_hub_3v3.py",
+      "bytes": 4314,
+      "sha256": "d9ef7ccf9c749729c2afc670226cb57e624bf938ae59e208fb31bc1b3a4e7245"
+    },
+    {
+      "path": "scripts/verify_hub_3v3.py",
+      "bytes": 4932,
+      "sha256": "bd31e1c4c78f4e0a6ee2b2f368b8ccd787a2b5a0182eadc63eff73a7a35e3f33"
+    },
+    {
+      "path": "scripts/verify_hub_3v3.sh",
+      "bytes": 1304,
+      "sha256": "0a372c973499fac43bcacd6c6aba27229486193d5f1f6589ee7f44b9aabc2257"
+    },
+    {
+      "path": "scripts/verify_hub_3v3_cad.mjs",
+      "bytes": 3867,
+      "sha256": "11ecd9402bf763d446d156122677d9177494840df902644e6b5002bf7d970285"
+    },
+    {
+      "path": "studies/hub-3v3.tsx",
+      "bytes": 1140,
+      "sha256": "26d92607fdb70d38c22ebf5fe1bd1c79d7b9356909d1a6a8f927c9db8621238f"
+    }
+  ]
+}

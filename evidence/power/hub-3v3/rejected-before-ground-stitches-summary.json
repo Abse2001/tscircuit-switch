@@ -1,0 +1,30 @@
+{
+  "status": "REJECTED_AND_REPAIRED_IN_SUCCESSOR",
+  "input_sha256": "cd3c054709caf22945d8b71361c36aa6012f514285c255ae4938942c428a4135",
+  "supply_ports_connected": 29,
+  "ground_ports_connected": 337,
+  "ground_ports_disconnected": 7,
+  "ground_groups_to_repair": [
+    [
+      "C109.pin2",
+      "C638.pin2",
+      "C639.pin2"
+    ],
+    [
+      "R201.pin2"
+    ],
+    [
+      "R202.pin2"
+    ],
+    [
+      "U10.pin19"
+    ],
+    [
+      "U10.pin65"
+    ]
+  ],
+  "native_port_findings": 1127,
+  "reason_for_large_native_count": "Native ground anchor component was isolated; independent full-net graph quantified seven actually isolated pads",
+  "restoration_plan": "ground-paths.json",
+  "hardware_accepted": false
+}

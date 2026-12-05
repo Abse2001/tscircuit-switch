@@ -1,0 +1,86 @@
+{
+  "removed": [
+    "saved_phase_null_11_4",
+    "saved_phase_null_12_6"
+  ],
+  "route": [
+    {
+      "route_type": "wire",
+      "x": 1.400048,
+      "y": -14.574937,
+      "width": 0.1,
+      "layer": "top"
+    },
+    {
+      "route_type": "wire",
+      "x": 1.4,
+      "y": -14.95,
+      "width": 0.1,
+      "layer": "top"
+    },
+    {
+      "route_type": "wire",
+      "x": 0.95,
+      "y": -15.4,
+      "width": 0.1,
+      "layer": "top"
+    },
+    {
+      "route_type": "via",
+      "x": 0.95,
+      "y": -15.4,
+      "from_layer": "top",
+      "to_layer": "bottom",
+      "via_diameter": 0.45,
+      "via_hole_diameter": 0.3
+    },
+    {
+      "route_type": "wire",
+      "x": 0.95,
+      "y": -15.4,
+      "width": 0.1,
+      "layer": "bottom"
+    },
+    {
+      "route_type": "wire",
+      "x": 2.05,
+      "y": -13.45,
+      "width": 0.1,
+      "layer": "bottom"
+    },
+    {
+      "route_type": "wire",
+      "x": 5.45,
+      "y": -10.9,
+      "width": 0.1,
+      "layer": "bottom"
+    },
+    {
+      "route_type": "via",
+      "x": 5.45,
+      "y": -10.9,
+      "from_layer": "bottom",
+      "to_layer": "top",
+      "via_diameter": 0.45,
+      "via_hole_diameter": 0.3
+    },
+    {
+      "route_type": "wire",
+      "x": 5.45,
+      "y": -10.9,
+      "width": 0.1,
+      "layer": "top"
+    },
+    {
+      "route_type": "wire",
+      "x": 7.167184,
+      "y": -15.4,
+      "width": 0.1,
+      "layer": "top"
+    }
+  ],
+  "status": "PLAN_ONLY_NOT_APPLIED",
+  "baseline_sha256": "cc57e45f29d3d7e42adbe0f99870ad6b324b68b404861b1308bd1eaf08eb450b",
+  "only_one_signal_not_complete_pair": true,
+  "hardware_accepted": false
+}

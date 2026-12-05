@@ -1,0 +1,983 @@
+{
+  "status": "CONDITIONAL_TREE_DC_ONLY",
+  "input_sha256": "4468ecec6b41d83eb88063c2ae3562116983f0a3a89a806c8bebdaa0bb8053e7",
+  "source": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/USB2517-USB2517i-Data-Sheet-00001598C.pdf",
+  "datasheet_table": "8-2 p50, note8-6 p51",
+  "published_7_HS_ports_typ_mA": 420,
+  "published_7_HS_ports_max_mA": 460,
+  "published_current_all_supplies_combined": true,
+  "published_max_test_condition_not_universal_fault_peak_bound": true,
+  "hypothesis": "Concentrate460mA at each of seven hub3V3 pins in turn, plus1mA at each same-net pullup terminal; no actual pin-current allocation or pullup bound claimed",
+  "scenarios": [
+    {
+      "name": "nominal",
+      "outer_copper_um": 35,
+      "barrel_plating_um": 25,
+      "etch_loss_mm": 0,
+      "temperature_C": 20,
+      "segments": [
+        {
+          "source": [
+            "C152",
+            1
+          ],
+          "destination": [
+            "L15",
+            2
+          ],
+          "R_ohm": 0.004614572164925596,
+          "length_mm": 2.810499288382758,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U15",
+            6
+          ],
+          "destination": [
+            "L15",
+            2
+          ],
+          "R_ohm": 0.012321728873435654,
+          "length_mm": 5.0030221643880255,
+          "full_stack_barrels": 0,
+          "width_mm": 0.2
+        },
+        {
+          "source": [
+            "R151",
+            2
+          ],
+          "destination": [
+            "U15",
+            6
+          ],
+          "R_ohm": 0.013427875052433601,
+          "length_mm": 4.574597572730676,
+          "full_stack_barrels": 2,
+          "width_mm": 0.2
+        },
+        {
+          "source": [
+            "C109",
+            1
+          ],
+          "destination": [
+            "L15",
+            2
+          ],
+          "R_ohm": 0.02294820352950613,
+          "length_mm": 18.63543210052702,
+          "full_stack_barrels": 0,
+          "width_mm": 0.4
+        },
+        {
+          "source": [
+            "C106",
+            1
+          ],
+          "destination": [
+            "C109",
+            1
+          ],
+          "R_ohm": 0.005195155606200624,
+          "length_mm": 3.1641028924075716,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "C105",
+            1
+          ],
+          "destination": [
+            "C106",
+            1
+          ],
+          "R_ohm": 0.004459833140939642,
+          "length_mm": 2.7162556832869043,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "C104",
+            1
+          ],
+          "destination": [
+            "C105",
+            1
+          ],
+          "R_ohm": 0.004459833140939645,
+          "length_mm": 2.716255683286906,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "C103",
+            1
+          ],
+          "destination": [
+            "C104",
+            1
+          ],
+          "R_ohm": 0.0044598331409396435,
+          "length_mm": 2.7162556832869047,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "C102",
+            1
+          ],
+          "destination": [
+            "C103",
+            1
+          ],
+          "R_ohm": 0.0072580762822021284,
+          "length_mm": 3.104188291379629,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "C101",
+            1
+          ],
+          "destination": [
+            "C102",
+            1
+          ],
+          "R_ohm": 0.0044598331409396435,
+          "length_mm": 2.7162556832869047,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "C100",
+            1
+          ],
+          "destination": [
+            "C101",
+            1
+          ],
+          "R_ohm": 0.0044598331409396435,
+          "length_mm": 2.716255683286905,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            57
+          ],
+          "destination": [
+            "C103",
+            1
+          ],
+          "R_ohm": 0.004289350492576149,
+          "length_mm": 2.6124234438543827,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            52
+          ],
+          "destination": [
+            "C104",
+            1
+          ],
+          "R_ohm": 0.004346787811435211,
+          "length_mm": 2.647405569609612,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            64
+          ],
+          "destination": [
+            "C102",
+            1
+          ],
+          "R_ohm": 0.0071386085560100915,
+          "length_mm": 3.031426625195383,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R101",
+            1
+          ],
+          "destination": [
+            "C109",
+            1
+          ],
+          "R_ohm": 0.006569345185064216,
+          "length_mm": 4.001051301808252,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            5
+          ],
+          "destination": [
+            "C101",
+            1
+          ],
+          "R_ohm": 0.01271983347838675,
+          "length_mm": 7.746998348205383,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            46
+          ],
+          "destination": [
+            "C103",
+            1
+          ],
+          "R_ohm": 0.03186539145959055,
+          "length_mm": 18.091242198721766,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            10
+          ],
+          "destination": [
+            "C101",
+            1
+          ],
+          "R_ohm": 0.016381263610724273,
+          "length_mm": 9.976987697946916,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            24
+          ],
+          "destination": [
+            "C103",
+            1
+          ],
+          "R_ohm": 0.040159400752067025,
+          "length_mm": 15.428465316201319,
+          "full_stack_barrels": 2,
+          "width_mm": 0.2
+        },
+        {
+          "source": [
+            "R210",
+            2
+          ],
+          "destination": [
+            "C152",
+            1
+          ],
+          "R_ohm": 0.042774713272857756,
+          "length_mm": 24.73555072768381,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R124",
+            2
+          ],
+          "destination": [
+            "C106",
+            1
+          ],
+          "R_ohm": 0.04575953103156544,
+          "length_mm": 26.55345017469254,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R123",
+            2
+          ],
+          "destination": [
+            "R124",
+            2
+          ],
+          "R_ohm": 0.007064989950121342,
+          "length_mm": 4.302923113472974,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R214",
+            2
+          ],
+          "destination": [
+            "R210",
+            2
+          ],
+          "R_ohm": 0.017232682372562574,
+          "length_mm": 9.179209402097994,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R211",
+            2
+          ],
+          "destination": [
+            "R210",
+            2
+          ],
+          "R_ohm": 0.01699069814506731,
+          "length_mm": 10.34816302338786,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R215",
+            2
+          ],
+          "destination": [
+            "R211",
+            2
+          ],
+          "R_ohm": 0.01807969713528135,
+          "length_mm": 9.69508266245456,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R212",
+            2
+          ],
+          "destination": [
+            "R211",
+            2
+          ],
+          "R_ohm": 0.019078779125437994,
+          "length_mm": 10.303572273628848,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R216",
+            2
+          ],
+          "destination": [
+            "R212",
+            2
+          ],
+          "R_ohm": 0.015129702989294551,
+          "length_mm": 9.214726298584264,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R213",
+            2
+          ],
+          "destination": [
+            "R212",
+            2
+          ],
+          "R_ohm": 0.016990698145067318,
+          "length_mm": 10.348163023387865,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        }
+      ],
+      "comparisons": [
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            57
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.021152851085307768,
+          "conditional_max_all_hub_pin_drop_V": 0.021152851085307768,
+          "maximum_edge_current_A": 0.463
+        },
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            52
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.019127749007150696,
+          "conditional_max_all_hub_pin_drop_V": 0.019127749007150696,
+          "maximum_edge_current_A": 0.463
+        },
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            64
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.02580222488430036,
+          "conditional_max_all_hub_pin_drop_V": 0.02580222488430036,
+          "maximum_edge_current_A": 0.463
+        },
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            5
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.030421111593425858,
+          "conditional_max_all_hub_pin_drop_V": 0.030421111593425858,
+          "maximum_edge_current_A": 0.463
+        },
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            46
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.03383782993013439,
+          "conditional_max_all_hub_pin_drop_V": 0.03383782993013439,
+          "maximum_edge_current_A": 0.463
+        },
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            10
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.03210536945430112,
+          "conditional_max_all_hub_pin_drop_V": 0.03210536945430112,
+          "maximum_edge_current_A": 0.463
+        },
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            24
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.03765307420467357,
+          "conditional_max_all_hub_pin_drop_V": 0.03765307420467357,
+          "maximum_edge_current_A": 0.463
+        }
+      ],
+      "worst_conditional_hub_drop_V": 0.03765307420467357
+    },
+    {
+      "name": "thin_hot",
+      "outer_copper_um": 25,
+      "barrel_plating_um": 18,
+      "etch_loss_mm": 0.02,
+      "temperature_C": 85,
+      "segments": [
+        {
+          "source": [
+            "C152",
+            1
+          ],
+          "destination": [
+            "L15",
+            2
+          ],
+          "R_ohm": 0.00869004693668376,
+          "length_mm": 2.810499288382758,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U15",
+            6
+          ],
+          "destination": [
+            "L15",
+            2
+          ],
+          "R_ohm": 0.02406337813312967,
+          "length_mm": 5.0030221643880255,
+          "full_stack_barrels": 0,
+          "width_mm": 0.2
+        },
+        {
+          "source": [
+            "R151",
+            2
+          ],
+          "destination": [
+            "U15",
+            6
+          ],
+          "R_ohm": 0.02585431944411064,
+          "length_mm": 4.574597572730676,
+          "full_stack_barrels": 2,
+          "width_mm": 0.2
+        },
+        {
+          "source": [
+            "C109",
+            1
+          ],
+          "destination": [
+            "L15",
+            2
+          ],
+          "R_ohm": 0.042457316810069326,
+          "length_mm": 18.63543210052702,
+          "full_stack_barrels": 0,
+          "width_mm": 0.4
+        },
+        {
+          "source": [
+            "C106",
+            1
+          ],
+          "destination": [
+            "C109",
+            1
+          ],
+          "R_ohm": 0.009783387158706861,
+          "length_mm": 3.1641028924075716,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "C105",
+            1
+          ],
+          "destination": [
+            "C106",
+            1
+          ],
+          "R_ohm": 0.00839864627518901,
+          "length_mm": 2.7162556832869043,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "C104",
+            1
+          ],
+          "destination": [
+            "C105",
+            1
+          ],
+          "R_ohm": 0.008398646275189017,
+          "length_mm": 2.716255683286906,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "C103",
+            1
+          ],
+          "destination": [
+            "C104",
+            1
+          ],
+          "R_ohm": 0.008398646275189013,
+          "length_mm": 2.7162556832869047,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "C102",
+            1
+          ],
+          "destination": [
+            "C103",
+            1
+          ],
+          "R_ohm": 0.013449695964574553,
+          "length_mm": 3.104188291379629,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "C101",
+            1
+          ],
+          "destination": [
+            "C102",
+            1
+          ],
+          "R_ohm": 0.008398646275189013,
+          "length_mm": 2.7162556832869047,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "C100",
+            1
+          ],
+          "destination": [
+            "C101",
+            1
+          ],
+          "R_ohm": 0.008398646275189013,
+          "length_mm": 2.716255683286905,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            57
+          ],
+          "destination": [
+            "C103",
+            1
+          ],
+          "R_ohm": 0.00807759761385709,
+          "length_mm": 2.6124234438543827,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            52
+          ],
+          "destination": [
+            "C104",
+            1
+          ],
+          "R_ohm": 0.008185762136799505,
+          "length_mm": 2.647405569609612,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            64
+          ],
+          "destination": [
+            "C102",
+            1
+          ],
+          "R_ohm": 0.013224717329302863,
+          "length_mm": 3.031426625195383,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R101",
+            1
+          ],
+          "destination": [
+            "C109",
+            1
+          ],
+          "R_ohm": 0.012371226618883307,
+          "length_mm": 4.001051301808252,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            5
+          ],
+          "destination": [
+            "C101",
+            1
+          ],
+          "R_ohm": 0.023953672410660966,
+          "length_mm": 7.746998348205383,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            46
+          ],
+          "destination": [
+            "C103",
+            1
+          ],
+          "R_ohm": 0.05978957672375301,
+          "length_mm": 18.091242198721766,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            10
+          ],
+          "destination": [
+            "C101",
+            1
+          ],
+          "R_ohm": 0.03084878610012568,
+          "length_mm": 9.976987697946916,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "U10",
+            24
+          ],
+          "destination": [
+            "C103",
+            1
+          ],
+          "R_ohm": 0.0780589100168292,
+          "length_mm": 15.428465316201319,
+          "full_stack_barrels": 2,
+          "width_mm": 0.2
+        },
+        {
+          "source": [
+            "R210",
+            2
+          ],
+          "destination": [
+            "C152",
+            1
+          ],
+          "R_ohm": 0.08033373882945248,
+          "length_mm": 24.73555072768381,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R124",
+            2
+          ],
+          "destination": [
+            "C106",
+            1
+          ],
+          "R_ohm": 0.0859546730122068,
+          "length_mm": 26.55345017469254,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R123",
+            2
+          ],
+          "destination": [
+            "R124",
+            2
+          ],
+          "R_ohm": 0.013304612449319755,
+          "length_mm": 4.302923113472974,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R214",
+            2
+          ],
+          "destination": [
+            "R210",
+            2
+          ],
+          "R_ohm": 0.032233624788789085,
+          "length_mm": 9.179209402097994,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R211",
+            2
+          ],
+          "destination": [
+            "R210",
+            2
+          ],
+          "R_ohm": 0.03199645797933713,
+          "length_mm": 10.34816302338786,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R215",
+            2
+          ],
+          "destination": [
+            "R211",
+            2
+          ],
+          "R_ohm": 0.03382870181457202,
+          "length_mm": 9.69508266245456,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R212",
+            2
+          ],
+          "destination": [
+            "R211",
+            2
+          ],
+          "R_ohm": 0.03571014804138526,
+          "length_mm": 10.303572273628848,
+          "full_stack_barrels": 2,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R216",
+            2
+          ],
+          "destination": [
+            "R212",
+            2
+          ],
+          "R_ohm": 0.028491878426864764,
+          "length_mm": 9.214726298584264,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        },
+        {
+          "source": [
+            "R213",
+            2
+          ],
+          "destination": [
+            "R212",
+            2
+          ],
+          "R_ohm": 0.03199645797933715,
+          "length_mm": 10.348163023387865,
+          "full_stack_barrels": 0,
+          "width_mm": 0.3
+        }
+      ],
+      "comparisons": [
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            57
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.03948348931251977,
+          "conditional_max_all_hub_pin_drop_V": 0.03948348931251977,
+          "maximum_edge_current_A": 0.463
+        },
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            52
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.035669867706486336,
+          "conditional_max_all_hub_pin_drop_V": 0.035669867706486336,
+          "maximum_edge_current_A": 0.463
+        },
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            64
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.04803802452532912,
+          "conditional_max_all_hub_pin_drop_V": 0.04803802452532912,
+          "maximum_edge_current_A": 0.463
+        },
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            5
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.05683672114934079,
+          "conditional_max_all_hub_pin_drop_V": 0.05683672114934079,
+          "maximum_edge_current_A": 0.463
+        },
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            46
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.0632709997030719,
+          "conditional_max_all_hub_pin_drop_V": 0.0632709997030719,
+          "maximum_edge_current_A": 0.463
+        },
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            10
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.060008473446494556,
+          "conditional_max_all_hub_pin_drop_V": 0.060008473446494556,
+          "maximum_edge_current_A": 0.463
+        },
+        {
+          "concentrated_hub_load_pin": [
+            "U10",
+            24
+          ],
+          "hypothetical_hub_current_A": 0.46,
+          "hypothetical_each_pullup_current_A": 0.001,
+          "conditional_pin_drop_V": 0.07167489301788693,
+          "conditional_max_all_hub_pin_drop_V": 0.07167489301788693,
+          "maximum_edge_current_A": 0.463
+        }
+      ],
+      "worst_conditional_hub_drop_V": 0.07167489301788693
+    }
+  ],
+  "limits": [
+    "Only intended route-tree edge endpoints modeled; same-net crossings/parallel copper can reduce DC R",
+    "Ground return/source impedance, switching/transient load and source regulation excluded",
+    "Barrel charged full1.6mm conservatively; stack/plating not fabrication acceptance",
+    "Bypass placement/effective C/ESR/ESL, regulator loop/stability and temperature require separate qualification",
+    "No qualified SYS5V source or supply enables added"
+  ],
+  "hardware_accepted": false
+}
