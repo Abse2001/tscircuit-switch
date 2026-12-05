@@ -1,0 +1,20 @@
+Async effect error in PcbTraceRender "autorouting":
+Error: Saved phase path ".U70 > .pin10" must select a connection in this phase
+    at <anonymous> (/workspace/tscircuit-switch/node_modules/@tscircuit/core/dist/index.js:25019:13)
+    at Array.map (<anonymous>)
+    at getValidatedCompleteSavedPaths (/workspace/tscircuit-switch/node_modules/@tscircuit/core/dist/index.js:25017:32)
+    at getSavedAutoroutingPhaseTracesFromPaths (/workspace/tscircuit-switch/node_modules/@tscircuit/core/dist/index.js:24857:15)
+    at getSavedAutoroutingPhaseTraces (/workspace/tscircuit-switch/node_modules/@tscircuit/core/dist/index.js:24814:10)
+    at Group_getRoutingPhasePlans.plan.getPrecomputedRoutingResult (/workspace/tscircuit-switch/node_modules/@tscircuit/core/dist/index.js:164178:51)
+    at Board._runLocalAutorouting (/workspace/tscircuit-switch/node_modules/@tscircuit/core/dist/index.js:166658:26)
+    at <anonymous> (/workspace/tscircuit-switch/node_modules/@tscircuit/core/dist/index.js:166921:22)
+    at Board._queueAsyncEffect (/workspace/tscircuit-switch/node_modules/@tscircuit/core/dist/chunk-HMVGI23W.js:328:16)
+    at Board._startAsyncAutorouting (/workspace/tscircuit-switch/node_modules/@tscircuit/core/dist/index.js:166919:12)
+/workspace/tscircuit-switch/scripts/build_audio_local.tsx:2
+const c=new Circuit();c.schematicDisabled=true;c.add(<Board/>);await c.renderUntilSettled();const j=c.getCircuitJson(),hard=j.filter(x=>x.type.endsWith('_error')&&!['pcb_port_not_connected_error','pcb_autorouting_error'].includes(x.type));if(['C112','C113'].some(n=>j.filter(x=>x.type==='source_component'&&x.name===n).length!==1))throw new Error('New capacitor count mismatch');if(hard.length||j.filter(x=>x.type==='pcb_trace').length<(495)){const raw=JSON.stringify(j,null,2),sha=createHash('sha256').update(raw).digest('hex'),dir='evidence/power/audio-local';mkdirSync(dir,{recursive:true});writeFileSync(dir+'/rejected-'+sha.slice(0,12)+'.circuit.json.gz',gzipSync(raw));writeFileSync(dir+'/rejected-'+sha.slice(0,12)+'.json',JSON.stringify({status:'REJECTED_NATIVE_CHECKS',input_sha256:sha,actual_tracks:j.filter(x=>x.type==='pcb_trace').length,actual_vias:j.filter(x=>x.type==='pcb_via').length,required_tracks:495,hard_errors:hard,hardware_accepted:false},null,2));throw new Error('Reject USB switch cluster candidate '+JSON.stringify(hard));}const d=process.argv[2]??'dist/audio-local';mkdirSync(d,{recursive:true});writeFileSync(d+'/circuit.json',JSON.stringify(j,null,2));writeFileSync(d+'/pcb.svg',convertCircuitJsonToPcbSvg(j,{width:1800,height:900}));console.log(JSON.stringify({tracks:j.filter(x=>x.type==='pcb_trace').length,vias:j.filter(x=>x.type==='pcb_via').length,errors:j.filter(x=>x.type.endsWith('_error')).length}));
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  ^
+
+Error: Reject USB switch cluster candidate [{"type":"pcb_placement_error","pcb_placement_error_id":"pcb_placement_error_0","error_type":"pcb_placement_error","message":"Copper pour unnamed copper pour (GND) shorts to U10.CFG_SEL0 on top (accidental copper contact)","subcircuit_id":"subcircuit_source_group_0"}]
+    at <anonymous> (/workspace/tscircuit-switch/scripts/build_audio_local.tsx:2:979)
+
+Node.js v24.22.3

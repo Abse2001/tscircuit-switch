@@ -1,0 +1,22 @@
+{
+  "status": "PASS_BOUNDED_ADDITIVE_USB_REMAINING_BRANCHES_GEOMETRY",
+  "input_sha256": "44cb4d75469c1c6207504dbee2d826167122c82fd40b0c46caa7b6a6c51d5e60",
+  "baseline_sha256": "ce519b6fb57a7d844fc315e541d5659c3950225c8a68b8992f36a57876ab766e",
+  "all_prior_parts_pads_placements_pinout_CAD_tracks_vias_exact": true,
+  "added_tracks": 3,
+  "added_fullstack_vias": 6,
+  "tracks": 485,
+  "vias": 490,
+  "remaining_findings": 400,
+  "selected_nets": 180,
+  "selected_ports_connected": 963,
+  "new_cluster_ports_connected": 6,
+  "all_GND_ports_connected": 346,
+  "supplier_meshes_loaded": 295,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "module_voltage_current_sequence_and_PDN_accepted": false,
+  "manufacturing_ready": false
+}

@@ -1,0 +1,17 @@
+{
+  "status": "REJECTED_NATIVE_CHECKS",
+  "input_sha256": "7beb590cf29bdf0fb1b25c827a734a80074b991e409d532efd91e3c757d86969",
+  "actual_tracks": 0,
+  "actual_vias": 22,
+  "required_tracks": 495,
+  "hard_errors": [
+    {
+      "type": "pcb_placement_error",
+      "pcb_placement_error_id": "pcb_placement_error_0",
+      "error_type": "pcb_placement_error",
+      "message": "Copper pour unnamed copper pour (GND) shorts to U10.CFG_SEL0 on top (accidental copper contact)",
+      "subcircuit_id": "subcircuit_source_group_0"
+    }
+  ],
+  "hardware_accepted": false
+}

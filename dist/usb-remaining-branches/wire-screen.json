@@ -1,0 +1,141 @@
+{
+  "status": "CONDITIONAL_PARTIAL_WIRE_SCREEN_ONLY",
+  "input_sha256": "44cb4d75469c1c6207504dbee2d826167122c82fd40b0c46caa7b6a6c51d5e60",
+  "branches": [
+    {
+      "net": "USB_PORT4_VBUS",
+      "source": [
+        "C213",
+        1
+      ],
+      "destination": [
+        "U20",
+        10
+      ],
+      "width_mm": 0.4,
+      "wire_length_by_layer_mm": {
+        "top": 1.2366631779757784,
+        "inner1": 0,
+        "inner2": 38.32719623259515,
+        "bottom": 0
+      },
+      "wire_length_mm": 39.56385941057093,
+      "fullstack_vias": 2,
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_outer_copper_mm": 0.035,
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohms": 0.11020063589854374,
+          "comparison_current_A": 0.5,
+          "partial_wire_drop_V": 0.05510031794927187
+        },
+        {
+          "name": "thin_hot",
+          "assumed_outer_copper_mm": 0.025,
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohms": 0.1847368514781776,
+          "comparison_current_A": 0.5,
+          "partial_wire_drop_V": 0.0923684257390888
+        }
+      ]
+    },
+    {
+      "net": "USB_PORT5_VBUS",
+      "source": [
+        "C214",
+        1
+      ],
+      "destination": [
+        "U21",
+        15
+      ],
+      "width_mm": 0.4,
+      "wire_length_by_layer_mm": {
+        "top": 18.405026200173538,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 24.55103705951599
+      },
+      "wire_length_mm": 42.95606325968953,
+      "fullstack_vias": 2,
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_outer_copper_mm": 0.035,
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohms": 0.052897323614074815,
+          "comparison_current_A": 0.5,
+          "partial_wire_drop_V": 0.026448661807037407
+        },
+        {
+          "name": "thin_hot",
+          "assumed_outer_copper_mm": 0.025,
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohms": 0.09786728726716454,
+          "comparison_current_A": 0.5,
+          "partial_wire_drop_V": 0.04893364363358227
+        }
+      ]
+    },
+    {
+      "net": "USB_PORT6_VBUS",
+      "source": [
+        "C215",
+        1
+      ],
+      "destination": [
+        "U21",
+        14
+      ],
+      "width_mm": 0.4,
+      "wire_length_by_layer_mm": {
+        "top": 23.72797323394784,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 11.703027843299381
+      },
+      "wire_length_mm": 35.43100107724722,
+      "fullstack_vias": 2,
+      "scenarios": [
+        {
+          "name": "nominal",
+          "assumed_outer_copper_mm": 0.035,
+          "assumed_inner_copper_mm": 0.0152,
+          "assumed_width_loss_mm": 0,
+          "assumed_temperature_C": 20,
+          "partial_wire_R_ohms": 0.04363074704083872,
+          "comparison_current_A": 0.5,
+          "partial_wire_drop_V": 0.02181537352041936
+        },
+        {
+          "name": "thin_hot",
+          "assumed_outer_copper_mm": 0.025,
+          "assumed_inner_copper_mm": 0.012,
+          "assumed_width_loss_mm": 0.02,
+          "assumed_temperature_C": 85,
+          "partial_wire_R_ohms": 0.0807228525488309,
+          "comparison_current_A": 0.5,
+          "partial_wire_drop_V": 0.04036142627441545
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "0.5 A is a comparison with switch continuous rating; not an allocated load or short-circuit limit",
+    "No via/contact/source/return impedance, capacitor impedance, thermal or dynamic qualification",
+    "Long remote output capacitors do not replace local switching-loop bypass placement review",
+    "Fabricator copper thickness and etch assumptions are not guaranteed stackup",
+    "USB signal routes remain deferred; no USB functional, impedance or complete supply acceptance"
+  ],
+  "manufacturing_ready": false,
+  "hardware_accepted": false
+}

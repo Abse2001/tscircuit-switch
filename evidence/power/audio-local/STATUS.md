@@ -1,0 +1,3 @@
+# Rejected duplicate-route experiment
+
+INACTIVE / NOT APPLIED. A temporary inventory counted PCB tracks only when source_trace_id referenced a source_trace record. The saved historical routes can reference source_net_id directly; consequently all proposed AUDIO local capacitor routes already existed. Native build rejected duplicate phase selection and emitted a pour placement error in the aborted build. This is not evidence of a short in the accepted carrier. Rejected native gzip/log retained. Fixed the inventory by resolving both source-net and source-trace IDs. No old route replaced, no new native promoted. Removed unused guarded source/build/planner scaffolds; only diagnostic artifacts remain. Parent remains ffbbdf3 / ce519b6f / 482 tracks /484 vias.

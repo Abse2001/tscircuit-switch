@@ -1,3 +1,13 @@
+# Local USB branches routed — goal ACTIVE, held for next substantial routing push
+
+New verified development `studies/usb-remaining-branches.tsx`, native `dist/usb-remaining-branches/circuit.json`, SHA256 **44cb4d75469c1c6207504dbee2d826167122c82fd40b0c46caa7b6a6c51d5e60**. **485tracks/490full-stack.45/.30vias/400unresolvedfindings**. Adds3tracks/6vias for U20.OUT4→C213, U21.OUT1→C214, U21.OUT2→C215 at.40mm. All previous482tracks/484vias, parts/pads/pins/placement/values/enables/CAD/rules exact.180selectednets/963ports,346GND and all previously checked graphs pass. No ground repair. Minimuminnerdrillwire.200mm/pour.272953509mm. Original controllerUSB and clock references do not worsen.295actualmeshesload; exactJ30/U62missing.30style/246isolatedpour/1courtyardwarnings remain; notorder-ready.
+
+Nativebuild/typecheck, independentchecks, exactadditivescope, graph/drill/CAD/connector/controlchecks and inspectedplot passed in stages. Reproduce `SWITCH_PYTHON=/workspace/switch-python/bin/python bash scripts/verify_usb_remaining_branches.sh`. Long35–43mmoutputbranches and capacitor placement still require power/PDN/transient/thermal allocation; conditionalwireonlyscreens do not accept supplyperformance. No sourceintegration. See [evidence/USB-REMAINING-BRANCHES.md](evidence/USB-REMAINING-BRANCHES.md) and new checkpointmanifest.
+
+Rejected localcapacitor work: inventory missed source_net-ID savedtracks and proposedduplicates; nativeguardrejected; diagnosticretained, unusedscaffoldsremoved, inventoryfixed. AUDIO_USB_N/P individuallyplanned but mixedlayers; reversedorder couldnotkeepbothontop withinbounds. **Neither signalpathapplied**; coordinatedpair/returnworkneeded. Three frozenpowerpathsreplayexactly; separate boundedsearchscript writesnonpromotedresults. Earlier power/display localcommits6ea2013/9b4aa9e are retained. No new remotepush for this small routingincrement. Remote origin/main remainsffbbdf3 unless externallyupdated; canonicalregistry1.0.17unchanged. Continue toward board-onlyprototypeorderready, separatehardwareacceptance. No user input needed. Noorder/payment/merge/site/registrypublication.
+
+---
+
 # Local display geometry audit — goal ACTIVE, pending next routing milestone push
 
 Accepted carrier remains **ffbbdf3**, **482 tracks / 484 vias / 412 findings**, native SHA256 `ce519b6fb57a7d844fc315e541d5659c3950225c8a68b8992f36a57876ab766e`. No carrier changes. Re-read supplier capacitive drawing and all 34 actual mesh bodies. Mesh is the real **3.5 mm bare-panel/flat-tail** geometry; it does not establish the **5.1 ±0.2 mm capacitive assembly**, touch flex or folded fit. Exact J30/U62 models still missing; carrier's 295 loaded models unchanged.
