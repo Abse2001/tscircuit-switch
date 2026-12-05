@@ -1,5 +1,5 @@
 import React,{Children,cloneElement} from 'react';
-import Board from '../index';
+import Board from './pre-ground-board';
 // Diagnostic coverage study. Existing inner-layer signals may split the pour;
 // RF antenna keep-outs and complete high-speed return paths are not qualified.
 export default()=>{const base=Board();return cloneElement(base,{},...Children.toArray(base.props.children),

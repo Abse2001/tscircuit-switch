@@ -9,7 +9,9 @@ def collect(rows):
  for t in rows:
   if t['type']=='source_trace':
    for p in t.get('connected_source_port_ids',[]):pn.setdefault(p,set()).update(ns[n] for n in t.get('connected_source_net_ids',[]))
- return {c['name']:c for c in cs.values()},{(cs[p['source_component_id']]['name'],str(p['pin_number'])):pn.get(i,set()) for i,p in ps.items()},ps
+ manual={x['source_manually_placed_via_id'] for x in rows if x['type']=='source_manually_placed_via'}
+ assert all(p['source_component_id'] in cs or p['source_component_id'] in manual for p in ps.values()),'Unknown source port owner'
+ return {c['name']:c for c in cs.values()},{(cs[p['source_component_id']]['name'],str(p['pin_number'])):pn.get(i,set()) for i,p in ps.items() if p['source_component_id'] in cs},ps
 current,nets,ports=collect(j);old,oldnets,_=collect(historical);pp={p['pcb_port_id']:p for p in j if p['type']=='pcb_port'}
 for c in spec:
  n=c['name'];assert current[n]['resistance']==old[n]['resistance']==47000,n

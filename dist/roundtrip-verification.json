@@ -12,7 +12,7 @@
   "layers": 4,
   "native_error_counts": {
     "pcb_autorouting_error": 1,
-    "pcb_port_not_connected_error": 1639
+    "pcb_port_not_connected_error": 982
   },
   "native_warning_counts": {
     "source_refdes_convention_warning": 35,
@@ -22,7 +22,8 @@
     "pcb_connector_not_in_accessible_orientation_warning": 3,
     "source_missing_manufacturer_part_number_warning": 1,
     "pcb_component_missing_courtyard_warning": 1,
-    "pcb_trace_style_warning": 2
+    "pcb_trace_style_warning": 2,
+    "pcb_copper_pour_isolated_warning": 74
   },
   "limitations": [
     "Unrouted connections and preflight autorouting errors remain; not a DRC pass",

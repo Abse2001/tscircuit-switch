@@ -1,0 +1,206 @@
+{
+  "selected_nets": 112,
+  "selected_pcb_ports": 302,
+  "selected_unconnected_ports": [],
+  "independent_drc_errors": [
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.NON_REM1 to R123.pin1 is too close to .U10 > .imported_pcb_port_533 to net.USB_PORT7_POWER_EN (gap: 0.035mm)",
+      "pcb_trace_id": "saved_phase_null_0_1",
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_0_1_source_net_174_mst1_0",
+      "pcb_component_ids": [],
+      "center": {
+        "x": 5.033748601576043,
+        "y": 15.625058191029076
+      },
+      "pcb_port_ids": [
+        "pcb_port_536",
+        "pcb_port_612",
+        "pcb_port_532",
+        "pcb_port_737"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.GANG_EN to R122.pin1 is too close to .U10 > .imported_pcb_port_533 to net.USB_PORT7_POWER_EN (gap: 0.101mm)",
+      "pcb_trace_id": "saved_phase_null_0_2",
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_0_2_source_net_174_mst1_0",
+      "pcb_component_ids": [],
+      "center": {
+        "x": 5.121189846022181,
+        "y": 14.251017116806633
+      },
+      "pcb_port_ids": [
+        "pcb_port_530",
+        "pcb_port_610",
+        "pcb_port_532",
+        "pcb_port_737"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.CFG_SEL1 to R112.pin1 overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_0_13",
+      "center": {
+        "x": 3.646446974195936,
+        "y": 16.199
+      },
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_0_13_pcb_via_3423",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_538",
+        "pcb_port_590"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.CFG_SEL1 to R112.pin1 is too close to .U10 > .imported_pcb_port_534 to net.USB_PORT7_OVERCURRENT_N (gap: 0.029mm)",
+      "pcb_trace_id": "saved_phase_null_0_13",
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_0_13_source_net_175_mst1_0",
+      "pcb_component_ids": [],
+      "center": {
+        "x": 3.710722987097968,
+        "y": 16.199
+      },
+      "pcb_port_ids": [
+        "pcb_port_538",
+        "pcb_port_590",
+        "pcb_port_533",
+        "pcb_port_739"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.RBIAS to R100.pin1 overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_0_16",
+      "center": {
+        "x": 3.395266647242061,
+        "y": 20.09073335275794
+      },
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_0_16_pcb_via_3424",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_559",
+        "pcb_port_582"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.RBIAS to R100.pin1 is too close to .U10 > .imported_pcb_port_534 to net.USB_PORT7_OVERCURRENT_N (gap: 0.032mm)",
+      "pcb_trace_id": "saved_phase_null_0_16",
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_0_16_source_net_175_mst1_0",
+      "pcb_component_ids": [],
+      "center": {
+        "x": 3.441892757766528,
+        "y": 20.137359463282408
+      },
+      "pcb_port_ids": [
+        "pcb_port_559",
+        "pcb_port_582",
+        "pcb_port_533",
+        "pcb_port_739"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.RBIAS to R100.pin1 is too close to .U10 > .imported_pcb_port_536 to net.USB_PORT6_POWER_EN (gap: 0.095mm)",
+      "pcb_trace_id": "saved_phase_null_0_16",
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_0_16_source_net_170_mst1_0",
+      "pcb_component_ids": [],
+      "center": {
+        "x": 4.9187678742804355,
+        "y": 18.429698377158697
+      },
+      "pcb_port_ids": [
+        "pcb_port_559",
+        "pcb_port_582",
+        "pcb_port_535",
+        "pcb_port_731"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.OC3_N to U20.OC3_N overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_16_6",
+      "center": {
+        "x": 4.323999999999996,
+        "y": 16.775
+      },
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_16_6_pcb_via_3411",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_518",
+        "pcb_port_672"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U10.OC3_N to U20.OC3_N overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_16_6",
+      "center": {
+        "x": 4.323999999999996,
+        "y": 17.25
+      },
+      "source_trace_id": "",
+      "pcb_trace_error_id": "overlap_saved_phase_null_16_6_pcb_via_3416",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_518",
+        "pcb_port_672"
+      ]
+    },
+    {
+      "type": "pcb_via_clearance_error",
+      "pcb_error_id": "different_net_vias_close_pcb_via_3411_pcb_via_3416",
+      "message": "Vias unnamed via and unnamed via from different nets are too close together (gap: 0.185mm)",
+      "error_type": "pcb_via_clearance_error",
+      "pcb_via_ids": [
+        "pcb_via_3411",
+        "pcb_via_3416"
+      ],
+      "minimum_clearance": 0.24,
+      "actual_clearance": 0.18541219597369132,
+      "pcb_center": {
+        "x": 4.381249999999999,
+        "y": 17.0125
+      }
+    },
+    {
+      "type": "pcb_placement_error",
+      "pcb_placement_error_id": "via_in_pad_pcb_via_3411_pcb_smtpad_524",
+      "error_type": "pcb_placement_error",
+      "message": "Via hole at (4.43mm, 16.77mm) overlaps SMD pad U10.OC6_N at (4.41mm, 16.75mm)",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_placement_error",
+      "pcb_placement_error_id": "via_in_pad_pcb_via_3416_pcb_smtpad_525",
+      "error_type": "pcb_placement_error",
+      "message": "Via hole at (4.33mm, 17.25mm) overlaps SMD pad U10.PWR6 at (4.41mm, 17.25mm)",
+      "subcircuit_id": "subcircuit_source_group_0"
+    }
+  ],
+  "invalid_economy_vias": [],
+  "pcb_traces": 190,
+  "vias": 236,
+  "remaining_port_connectivity_findings": 1603,
+  "complete_board_accepted": false,
+  "phase_candidate_passes": false
+}

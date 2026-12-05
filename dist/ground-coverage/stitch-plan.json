@@ -1,0 +1,173 @@
+{
+  "status": "DIAGNOSTIC_CANDIDATES",
+  "vias": [
+    {
+      "name": "VG1",
+      "x": 25.7,
+      "y": 14.6,
+      "joins_ports": [
+        "C635.pin2",
+        "C641.pin2",
+        "U65.pin8",
+        "U68.pin4"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    },
+    {
+      "name": "VG2",
+      "x": 15.3,
+      "y": 13.6,
+      "joins_ports": [
+        "C633.pin2",
+        "C637.pin2",
+        "U64.pin8"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    },
+    {
+      "name": "VG3",
+      "x": -2.95,
+      "y": 15.2875,
+      "joins_ports": [
+        "U10.pin19",
+        "U10.pin65"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    },
+    {
+      "name": "VG4",
+      "x": 43.325,
+      "y": 23.765,
+      "joins_ports": [
+        "U20.pin5"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    },
+    {
+      "name": "VG5",
+      "x": 7.1201,
+      "y": -18.1,
+      "joins_ports": [
+        "C603.pin2"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    },
+    {
+      "name": "VG6",
+      "x": 43.5,
+      "y": -8.4,
+      "joins_ports": [
+        "C703.pin2"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    },
+    {
+      "name": "VG7",
+      "x": 15.975,
+      "y": 17.5,
+      "joins_ports": [
+        "U67.pin4"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    },
+    {
+      "name": "VG8",
+      "x": 9.95,
+      "y": -13.125,
+      "joins_ports": [
+        "U113.pin9"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    },
+    {
+      "name": "VG9",
+      "x": 11.8,
+      "y": -14.0,
+      "joins_ports": [
+        "U113.pin5"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    },
+    {
+      "name": "VG10",
+      "x": 41.0,
+      "y": -26.0,
+      "joins_ports": [
+        "C741.pin1"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    }
+  ],
+  "unresolved_groups": [],
+  "hardware_accepted": false
+}
