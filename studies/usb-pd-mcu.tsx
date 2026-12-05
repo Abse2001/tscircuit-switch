@@ -1,5 +1,5 @@
 import {cloneElement} from 'react';
-import Board from '../index';
+import Board from './baselines/1.0.12/index';
 // Isolated candidate. Preserve the complete board and default routing constraints.
 export default()=>{const base=Board();return cloneElement(base,{},base.props.children,
 <autoroutingphase name="pd-reset" phaseIndex={48} connections={[".R1904 > .pin1", ".U90 > .pin6", ".U97 > .pin14"]}/>,

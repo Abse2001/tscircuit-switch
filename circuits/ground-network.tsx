@@ -14,4 +14,5 @@ export const GroundNetwork=()=> (<>
 <via name="VG8" pcbX={9.95} pcbY={-13.125} holeDiameter="0.3mm" outerDiameter="0.45mm" fromLayer="top" toLayer="bottom" connectsTo="net.GND" tented="both_sides"/>
 <via name="VG9" pcbX={11.8} pcbY={-14.0} holeDiameter="0.3mm" outerDiameter="0.45mm" fromLayer="top" toLayer="bottom" connectsTo="net.GND" tented="both_sides"/>
 <via name="VG10" pcbX={41.0} pcbY={-26.0} holeDiameter="0.3mm" outerDiameter="0.45mm" fromLayer="top" toLayer="bottom" connectsTo="net.GND" tented="both_sides"/>
+<via name="VG12" pcbX={7.1} pcbY={42.8499} holeDiameter="0.3mm" outerDiameter="0.45mm" fromLayer="top" toLayer="bottom" connectsTo="net.GND" tented="both_sides"/>
 </>);

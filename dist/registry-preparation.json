@@ -3,14 +3,14 @@
   "status": "prepared locally; not uploaded",
   "cli_reference": "https://github.com/tscircuit/cli/blob/main/lib/shared/circuit-json-build-cache.ts",
   "push_reference": "https://github.com/tscircuit/cli/blob/main/lib/shared/push-snippet.ts",
-  "source_sha256": "2266378a2b4f4be5705f141bfb0a05ff14abcd2f1c613635e051c64cb0e2ed20",
-  "compiled_js_sha256": "c80a0f09ec425f7d39139af1e8e17f3cd148b50df5a8f391e45ac77c524567d5",
-  "circuit_json_sha256": "4b0beee7dec0543614c58596d03207d42ef6cf9fa13de485958b4f419b5c02f7",
+  "source_sha256": "63df266b89f90e8be8884e440c25e0d745aa81a10b823a11c8fda554b2c5f95f",
+  "compiled_js_sha256": "54fd8e3dcb91aca9ba175b2e3f3b7023ab1eb866ef99e5ab71a730dcd973e812",
+  "circuit_json_sha256": "7807b9d4101cf95278bfb1d18cddd64a1369d17b71711f732b505c83e50a4f49",
   "checks": {
     "compiled_component_equals_source": true,
     "canonical_circuit_json_equals_native_roundtrip": true
   },
-  "remaining_native_errors": 904,
+  "remaining_native_errors": 884,
   "hardware_accepted": false,
   "notes": [
     "dist/index/circuit.json follows the current CLI output path for index.tsx.",

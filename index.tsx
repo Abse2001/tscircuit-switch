@@ -1,3 +1,4 @@
+import {UsbPdMcuRouting} from "./circuits/usb-pd-mcu-routing";
 import {UsbPdSupport} from "./circuits/usb-pd-support";
 import {UsbPdRouting} from "./circuits/usb-pd-routing";
 import {PcieControlRouting} from "./circuits/pcie-control-routing";
@@ -5047,5 +5048,6 @@ export const HandheldCarrierReconstructed = () => (<board autorouter="default" a
 <PcieControlRouting/>
 <UsbPdSupport/>
 <UsbPdRouting/>
+<UsbPdMcuRouting/>
 </board>);
 export default HandheldCarrierReconstructed;
