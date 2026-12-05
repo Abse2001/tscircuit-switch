@@ -1,0 +1,131 @@
+# tscircuit Switch — engineering handoff
+
+Updated 2026-12-05. Goal ACTIVE. **The board is not order-ready.**
+
+## Start here
+
+This repository is the durable source of truth. The cloud workspace reset removed the newer unpushed engineering checkout. The surviving GitHub checkpoint is version 1.0.14 at commit 64ba4b29bec9c050758c557ec470c0d049c06e35. It was cloned and its canonical Circuit JSON hash verified again during recovery.
+
+**Do not confuse recorded results from the lost checkout with recoverable source or validated files in this checkout.** This handoff preserves those results so work can be resumed without silently reverting the engineering context. No newer route geometry has been reconstructed or promoted by this recovery commit.
+
+Public project: https://tscircuit.com/abse/tscircuit-switch
+Repository: https://github.com/Abse2001/tscircuit-switch
+Surviving snapshot: https://raw.githubusercontent.com/Abse2001/tscircuit-switch/main/dist/pcb-review-1.0.14.png
+
+## User requirements and authorization
+
+- Four-layer Linux handheld carrier for official Raspberry Pi CM4 and the exact abse RK3566 LPDDR4 module (not RK3356).
+- Switch-style handheld dimensions and controls; top-facing USB-C, HDMI, SSD and SD support, WiFi/Bluetooth, improved stereo sound.
+- BuyDisplay ER-TFT070-6, 7-inch 1024×600 RGB display with capacitive touch. Use actual supplier mechanical model and verify cable reach and connector mating.
+- Bottom rechargeable LiPo, 10 Ah or greater target, bottom-edge two-pin JST and cable notch; CPU-accessible battery temperature/percentage. Runtime target 6–8 hours remains unproven.
+- Source affordable stocked assembly parts from JLCPCB and use real supplier footprints/models. Speakers can be DigiKey sourced.
+- Official CM4 reserved pins remain empty. Both modules must be checked electrically and mechanically; dual compatibility is not yet qualified.
+- Default autorouter and routing phases; pcbpath/manual traces if needed. User also suggested fanout solver and copper pours, using the dual-RP2350 reference.
+- Economy full-stack vias: 0.45 mm pad, 0.30 mm drill. No blind/buried vias. Preserve the original clearance/manufacturing gates.
+- Focus on substantial routing batches; avoid pushing every small change. Explicit latest request authorizes this GitHub backup and handoff.
+- No orders, purchases or merges. Do not resume paused CPU/RAM or MT8395 work. Do not start subagents without authorization.
+
+## Recoverable and reverified state: 1.0.14
+
+Canonical artifact: dist/index/circuit.json.
+SHA256: 987774e0af4d30655024db065cf71d7ab5f957847c8574e50bd2619ce0b29b5b
+
+- 233 traces, 259 economy full-stack vias, 55 saved phases.
+- 141 selected nets / 716 ports.
+- 855 unconnected-port findings plus one autorouting preflight error.
+- Prior saved checks report all 343 ground pads physically joined, no selected-port connectivity failures, and no independent clearance/placement failures. Those physical checks were not rerun during this recovery.
+- The recovered JSON contains 117 copper-pour fragments; source declares three ground pours (top, inner1, bottom). Fragment count is not the number of declared pours.
+- 294 placed electrical parts, 1,369 conductive pads. Exact J30/L15 supplier CAD is still missing.
+- Inner1 carries signals, so its ground pour is not a continuous reference plane.
+- See dist/index acceptance and preservation reports, README.md, WORK-STATE.md and evidence/ for the surviving detailed evidence.
+
+Existing public WORK-STATE.md includes stale local paths and pre-publication wording. Its detailed 1.0.14 engineering notes remain useful, but this handoff supersedes its workspace/publication status.
+
+## Recorded newer progress — files missing after reset
+
+The following was preserved in conversation context, not recovered from disk. Do not claim these outputs are available in GitHub or ready for manufacture.
+
+### Local 1.0.15
+
+Reported validated canonical SHA256:
+c8906547c38d3a06addde0973d94d15bacb9826c37e0abf258a92fa2b572c5c2
+
+247 traces, 298 vias, 147 selected nets / 736 ports; 816 unconnected-port findings + one preflight error. Reported all 343 ground pads connected and zero independent clearance/placement failures, preserving all 1.0.14 copper and pads.
+
+Added nets:
+AON_FAULT_N, CTRL_BTN_LEFT_STICK_CLICK_N, CTRL_RUN, HAPTIC_DRIVER_ENABLE, USB_PORT5_OVERCURRENT_N, USB_PORT5_POWER_EN.
+
+Added 14 traces and 39 vias, including ground stitches:
+VG14 (10.6,-18.1), VG15 (-1.5,-23.8201), VG16 (65.325,22.455), all 0.45/0.30 mm full-stack.
+
+Lost files included:
+circuits/control-completion-routing.tsx,
+evidence/control-completion/final-routing-plan.json,
+dist/control-completion-final/preservation-verification.json,
+and frozen studies/baselines/1.0.15.
+Typecheck, native build, registry preparation, roundtrip/geometry and preservation checks reportedly passed.
+
+### HDMI control candidate / local 1.0.16 integration
+
+Reported independently accepted isolated candidate SHA256:
+e98094498fd5f9cc50751087cfc7ff242baded0c3e84956a9dfdd24640c8d5fa
+
+250 traces, 304 vias, 150 selected nets / 742 ports; 804 unconnected-port findings + one preflight error. Reported all 343 ground pads connected, no independent clearance/placement failures and preservation of all 1.0.15 copper.
+
+Added HDMI_DDC_SCL, HDMI_DDC_SDA and HDMI_HPD: three traces, six vias.
+
+Main-source promotion created circuits/hdmi-control-routing.tsx, added it to index.tsx and changed the local package version to 1.0.16. A sequential canonical build/check command was launched. Its final logs and main artifact did not survive the reset. **Canonical 1.0.16 integration completion is unverified.** Do not recreate its claimed success merely from the isolated candidate's recorded metrics.
+
+Lost scripts/reports included scripts/route_hdmi_controls.tsx, scripts/verify_hdmi_controls.py, studies/hdmi-controls.tsx, evidence/hdmi/control-routing-plan.json, control-pin-review.json, control-saved-paths.json and dist/hdmi-controls/.
+
+### Deferred and rejected escape experiments
+
+Five deferred nets:
+USB_PORT6_POWER_EN, USB_PORT6_OVERCURRENT_N, USB_PORT7_POWER_EN, USB_PORT7_OVERCURRENT_N, CTRL_BTN_RIGHT_STICK_CLICK_N.
+
+Default attempts and bounded local A* experiments did not produce an accepted improvement for these five nets.
+- Right-stick signal escaped, but isolated U60 pin19 GND. No legal reconnect was found while preserving all accepted copper.
+- Removing CTRL_BTN_MINUS_N or CTRL_BTN_ZL_N diagnostically opened a corridor; neither removed net was restored in an accepted layout.
+- Hub escape tests temporarily replaced one HUB_STRAP_40 branch (U10 pin40 to R123 pin1), opening three USB control routes. Restoring the strap caused conflicts; ground connectivity also regressed.
+- Some U21 tails conflicted with new ground via VG16. Diagnostic prefix repairs did not yield an accepted complete candidate.
+- HUB_STRAP_41 also appeared as a blocker. Removing blockers is diagnostic evidence, not an accepted board.
+- Do not promote these experiments or weaken clearances. Their scripts/layouts are missing after reset.
+
+## Interface decisions worth preserving
+
+Exact module reference: abse/rk3566-lpddr4-module@0.1.26.
+Expected Circuit JSON SHA256:
+6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0
+Use scripts/fetch_module_reference.py to restore with hash verification.
+
+HDMI mapping:
+- Official CM4 pin153 = carrier J2.53 = module HDMI_HPD_PORT = J80.19.
+- CM4 pin199 = J2.99 = HDMI_SDA_PORT = J80.16.
+- CM4 pin200 = J2.100 = HDMI_SCL_PORT = J80.15.
+Official CM4 HPD/DDC are documented as 5 V tolerant. Rockchip's dedicated HDMI PHY HPDIN supports the 5 V signal, whereas its DDC SoC pins require translation. Module R31 is 1 kΩ series and R44 is 100 kΩ pull-down (not a divider). Q1 is the module DDC MOSFET translator with pull-ups to 5 V.
+Remaining: exact translator pin/rail sequencing and powered-off behavior, HPD debounce/ESD, HDMI 5 V limiting, TMDS impedance/skew and mechanical mating. Full HDMI compatibility remains unqualified.
+
+SD works through the native interface for CM4 Lite; eMMC-equipped CM4 does not expose that SD interface. Exact RK SD pin mapping was checked. PCIe reset and CLKREQ were wired; reference clock/data/SSD supply remain unqualified.
+Cross-vendor module connectors still need physical mating/stack-height verification.
+
+## Major remaining electrical and mechanical work
+
+USB-C input protection/FETs, discharge, current limiting and PD policy; AON cold start and charger sequencing; main supplies; USB data and high-speed interfaces; display bridge/bias/backlight/touch; WiFi/Bluetooth; actual battery/protection/temperature telemetry; full schematic, firmware, thermal/EMI, enclosure and folded-FPC fit.
+
+BQ25798 startup dependency: CE disabled and ILIM_HIZ low can deadlock an empty-battery system if the MCU is powered only from SYS. Isolated AON/startup studies are not an installed qualified solution.
+STUSB4500 POWER_OK2/3 can stay asserted after detach and must not alone qualify live charging power.
+A TPS259470ARPWR C3662799 eFuse import/review was reported but not installed; those newer files are missing.
+Exact J30 C841645 and L15 C2041716 CAD missing; alternate models are not automatically drop-in.
+
+## Resume procedure
+
+1. Preserve this recovered checkout and the public baseline. Search any separately restored workspace/backup for the lost files before reconstructing. The original missing path was /workspace/scratch/5964a7c816b6/tscircuit-switch-audio-next.
+2. If the newer canonical JSON or source is recovered, verify hashes above and independently replay it. Never infer route geometry from counts.
+3. Otherwise restart engineering from the verified 1.0.14 source. Rebuild the six control nets and three HDMI nets in separate candidates, retaining previous copper/pad identities and all 343 physical ground connections.
+4. Review actual dual-RP2350 reference source, then test fanout support in the pinned core version. This review started but was interrupted; no fanout change was accepted. Existing ground pours already help the board; additions must be validated against islands and actual ground connectivity.
+5. npm ci; NODE_OPTIONS=--max-old-space-size=4096 npm run check; npm run build; npm run verify. Routing scripts and saved acceptance plans are under scripts/ and evidence/.
+6. For each candidate run independent clearance/placement checks, selected-net connectivity, economy-via validation, strict previous-copper/pad preservation, and physical ground-island analysis (requires Shapely). Original rules stay unchanged.
+7. Avoid repeatedly rebuilding/publishing historical studies. Save canonical outputs, source, validation and handoff together after substantial work.
+8. SHA256-MANIFEST.json belongs to the release it describes. Refresh it only for a new reviewed publication; do not claim it covers this handoff automatically.
+
+No hardware order or manufacturing release is authorized by this handoff.
