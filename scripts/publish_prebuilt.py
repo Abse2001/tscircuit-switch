@@ -5,7 +5,7 @@ this repository. --dry-run needs no credentials and performs no network writes.
 Re-running a completed version verifies it without creating another local build.
 """
 from pathlib import Path
-import urllib.request,urllib.error,json,gzip,base64,hashlib,concurrent.futures,argparse,time,subprocess
+import urllib.request,urllib.error,json,gzip,base64,hashlib,concurrent.futures,argparse,time,subprocess,zipfile,io
 r=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser();parser.add_argument('--dry-run',action='store_true');args=parser.parse_args()
 version=json.loads((r/'package.json').read_text())['version'];name='abse/tscircuit-switch@'+version
@@ -17,10 +17,18 @@ for p in paths:
  try:record={'file_path':p,'content_text':b.decode('utf8')}
  except UnicodeDecodeError:record={'file_path':p,'content_base64':base64.b64encode(b).decode()}
  if len(json.dumps(payload([record])))>=2900000:
-  assert p.endswith('.pdf'),('Source/build file too large; do not silently omit',p)
-  omitted[p]={'reason':'Reference PDF exceeds bounded registry upload; preserve exact PDF on GitHub','sha256':hashlib.sha256(b).hexdigest()}
+  if p.endswith('.zip'):
+   with zipfile.ZipFile(io.BytesIO(b)) as archive:
+    members={n:hashlib.sha256(archive.read(n)).hexdigest() for n in archive.namelist() if not n.endswith('/')}
+   assert members and all(manifest['files'].get(n)==digest for n,digest in members.items()),('Archive contains files not separately preserved',p)
+   omitted[p]={'reason':'Redundant ZIP exceeds registry upload; every member is separately uploaded and byte-verified; exact ZIP preserved on GitHub','sha256':hashlib.sha256(b).hexdigest(),'separately_preserved_members':members}
+  else:
+   assert p.endswith('.pdf'),('Source/build file too large; do not silently omit',p)
+   omitted[p]={'reason':'Reference PDF exceeds bounded registry upload; preserve exact PDF on GitHub','sha256':hashlib.sha256(b).hexdigest()}
  else:files.append(record)
 paths=[x['file_path'] for x in files]
+for p,info in omitted.items():
+ assert set(info.get('separately_preserved_members',{})).issubset(paths),('Redundant archive member also omitted',p)
 def batches(group):
  p=payload(group)
  if len(json.dumps(p))<2900000:yield p;return
@@ -41,6 +49,20 @@ except urllib.error.HTTPError as e:
  if e.code!=404:raise
  existing=api('package_releases/create',{'package_name_with_version':name})
 if not receipt.exists():
+ # Resume an interrupted upload only after comparing remote bytes. Never infer
+ # success from a filename or overwrite a verified release with different bytes.
+ present=api('package_files/list',{'package_name_with_version':name})['package_files']
+ present={x['file_path']:x for x in present if x['file_path'] in paths}
+ def already_current(p):
+  req=urllib.request.Request('https://registry-api.tscircuit.com/package_files/download?package_file_id='+present[p]['package_file_id'],headers={'Authorization':'Bearer '+token})
+  try:
+   with urllib.request.urlopen(req,timeout=120) as res:b=res.read()
+   return p if hashlib.sha256(b).digest()==hashlib.sha256((r/p).read_bytes()).digest() else None
+  except (TimeoutError,urllib.error.URLError):return None
+ with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:current={p for p in pool.map(already_current,present) if p}
+ pending=[x for x in files if x['file_path'] not in current]
+ groups=list(batches(pending)) if pending else []
+ print('Resuming verified files',len(current),'pending',len(pending),'batches',len(groups),flush=True)
  for i,p in enumerate(groups):
   api('package_files/upload_archive',p);print('Uploaded bounded batch',i+1,'of',len(groups),flush=True)
 remote=api('package_files/list',{'package_name_with_version':name})['package_files'];by={x['file_path']:x for x in remote};assert set(by)==set(paths),(set(paths)-set(by),set(by)-set(paths))

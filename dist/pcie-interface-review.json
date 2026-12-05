@@ -1,0 +1,480 @@
+{
+  "module_sha256": "6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0",
+  "carrier_sha256": "0314b4239dc5183d804bad2e53571ecf298f0addd4e0317828752eaacc5d270a",
+  "result": "GRAPH_AUDIT_PASS_NOT_HARDWARE_ACCEPTANCE",
+  "module_pcie": [
+    {
+      "global_pin": 102,
+      "rk_ball": "1B13",
+      "nets": [
+        "CM4_PCIe_CLK_nREQ"
+      ],
+      "members": [
+        {
+          "component": "U1",
+          "port": "1B13",
+          "pin": 28
+        },
+        {
+          "component": "R42",
+          "port": "pin1",
+          "pin": 1
+        },
+        {
+          "component": "J2",
+          "port": "2",
+          "pin": 2
+        }
+      ]
+    },
+    {
+      "global_pin": 109,
+      "rk_ball": "B26",
+      "nets": [
+        "CM4_PCIe_nRST"
+      ],
+      "members": [
+        {
+          "component": "U1",
+          "port": "B26",
+          "pin": 253
+        },
+        {
+          "component": "J2",
+          "port": "9",
+          "pin": 9
+        }
+      ]
+    },
+    {
+      "global_pin": 110,
+      "rk_ball": "1K19",
+      "nets": [
+        "PCIE20_REFCLKP"
+      ],
+      "members": [
+        {
+          "component": "U1",
+          "port": "1K19",
+          "pin": 148
+        },
+        {
+          "component": "J2",
+          "port": "10",
+          "pin": 10
+        }
+      ]
+    },
+    {
+      "global_pin": 112,
+      "rk_ball": "1K20",
+      "nets": [
+        "PCIE20_REFCLKN"
+      ],
+      "members": [
+        {
+          "component": "U1",
+          "port": "1K20",
+          "pin": 149
+        },
+        {
+          "component": "J2",
+          "port": "12",
+          "pin": 12
+        }
+      ]
+    },
+    {
+      "global_pin": 116,
+      "rk_ball": "AB37",
+      "nets": [
+        "PCIE20_RXP"
+      ],
+      "members": [
+        {
+          "component": "U1",
+          "port": "AB37",
+          "pin": 328
+        },
+        {
+          "component": "J2",
+          "port": "16",
+          "pin": 16
+        }
+      ]
+    },
+    {
+      "global_pin": 118,
+      "rk_ball": "AB38",
+      "nets": [
+        "PCIE20_RXN"
+      ],
+      "members": [
+        {
+          "component": "U1",
+          "port": "AB38",
+          "pin": 329
+        },
+        {
+          "component": "J2",
+          "port": "18",
+          "pin": 18
+        }
+      ]
+    },
+    {
+      "global_pin": 122,
+      "rk_ball": "AA37",
+      "series_capacitor": "C145",
+      "capacitance_f": 1e-07,
+      "nets": [
+        "PCIE20_TXP_C"
+      ],
+      "members": [
+        {
+          "component": "C145",
+          "port": "pin2",
+          "pin": 2
+        },
+        {
+          "component": "J2",
+          "port": "22",
+          "pin": 22
+        }
+      ]
+    },
+    {
+      "global_pin": 124,
+      "rk_ball": "AA38",
+      "series_capacitor": "C146",
+      "capacitance_f": 1e-07,
+      "nets": [
+        "PCIE20_TXN_C"
+      ],
+      "members": [
+        {
+          "component": "C146",
+          "port": "pin2",
+          "pin": 2
+        },
+        {
+          "component": "J2",
+          "port": "24",
+          "pin": 24
+        }
+      ]
+    }
+  ],
+  "control_bank_supply": {
+    "nets": [
+      "VCC_3V3"
+    ],
+    "members": [
+      {
+        "component": "U1",
+        "port": "1D13",
+        "pin": 65
+      },
+      {
+        "component": "U1",
+        "port": "1H18",
+        "pin": 462
+      },
+      {
+        "component": "U1",
+        "port": "1J2",
+        "pin": 467
+      },
+      {
+        "component": "U1",
+        "port": "1N5",
+        "pin": 490
+      },
+      {
+        "component": "U1",
+        "port": "1N6",
+        "pin": 491
+      },
+      {
+        "component": "U1",
+        "port": "1N8",
+        "pin": 493
+      },
+      {
+        "component": "U6",
+        "port": "VCC1",
+        "pin": 54
+      },
+      {
+        "component": "U6",
+        "port": "VCC2",
+        "pin": 65
+      },
+      {
+        "component": "U6",
+        "port": "VCC3",
+        "pin": 90
+      },
+      {
+        "component": "U6",
+        "port": "VCC4",
+        "pin": 101
+      },
+      {
+        "component": "C4",
+        "port": "pin1",
+        "pin": 1
+      },
+      {
+        "component": "C5",
+        "port": "pin1",
+        "pin": 1
+      },
+      {
+        "component": "C6",
+        "port": "pin1",
+        "pin": 1
+      },
+      {
+        "component": "U3",
+        "port": "SWOUT1",
+        "pin": 55
+      },
+      {
+        "component": "C45",
+        "port": "pin1",
+        "pin": 1
+      },
+      {
+        "component": "C121",
+        "port": "pin1",
+        "pin": 1
+      },
+      {
+        "component": "C124",
+        "port": "pin1",
+        "pin": 1
+      },
+      {
+        "component": "C125",
+        "port": "pin1",
+        "pin": 1
+      },
+      {
+        "component": "C129",
+        "port": "pin1",
+        "pin": 1
+      },
+      {
+        "component": "C131",
+        "port": "pin1",
+        "pin": 1
+      },
+      {
+        "component": "C135",
+        "port": "pin1",
+        "pin": 1
+      },
+      {
+        "component": "Q1",
+        "port": "G2",
+        "pin": 2
+      },
+      {
+        "component": "Q1",
+        "port": "G1",
+        "pin": 5
+      },
+      {
+        "component": "R32",
+        "port": "pin2",
+        "pin": 2
+      },
+      {
+        "component": "R33",
+        "port": "pin2",
+        "pin": 2
+      },
+      {
+        "component": "R36",
+        "port": "pin2",
+        "pin": 2
+      },
+      {
+        "component": "R42",
+        "port": "pin2",
+        "pin": 2
+      },
+      {
+        "component": "R45",
+        "port": "pin2",
+        "pin": 2
+      },
+      {
+        "component": "R46",
+        "port": "pin2",
+        "pin": 2
+      },
+      {
+        "component": "J1",
+        "port": "84",
+        "pin": 84
+      },
+      {
+        "component": "J1",
+        "port": "86",
+        "pin": 86
+      }
+    ]
+  },
+  "clkreq_pullup": {
+    "reference": "R42",
+    "ohms": 10000,
+    "rail": "VCC_3V3"
+  },
+  "carrier_data_pin_pairs": [
+    [
+      16,
+      43
+    ],
+    [
+      18,
+      41
+    ],
+    [
+      22,
+      49
+    ],
+    [
+      24,
+      47
+    ]
+  ],
+  "carrier_unfinished_control_and_clock_links": [
+    {
+      "host_global_pin": 102,
+      "ssd_pin": 52,
+      "host": {
+        "nets": [
+          "PCIE_CLKREQ_N"
+        ],
+        "members": [
+          {
+            "component": "J2",
+            "port": "PCIe_CLK_nREQ_102",
+            "pin": 2
+          }
+        ]
+      },
+      "ssd": {
+        "nets": [
+          "NVME_CLKREQ_N"
+        ],
+        "members": [
+          {
+            "component": "J30",
+            "port": "pin52",
+            "pin": 52
+          }
+        ]
+      },
+      "logically_joined": false
+    },
+    {
+      "host_global_pin": 109,
+      "ssd_pin": 50,
+      "host": {
+        "nets": [
+          "PCIE_PERST_N"
+        ],
+        "members": [
+          {
+            "component": "J2",
+            "port": "PCIe_nRST_109",
+            "pin": 9
+          }
+        ]
+      },
+      "ssd": {
+        "nets": [
+          "NVME_PERST_N"
+        ],
+        "members": [
+          {
+            "component": "J30",
+            "port": "pin50",
+            "pin": 50
+          }
+        ]
+      },
+      "logically_joined": false
+    },
+    {
+      "host_global_pin": 110,
+      "ssd_pin": 55,
+      "host": {
+        "nets": [
+          "PCIE_REFCLK_P"
+        ],
+        "members": [
+          {
+            "component": "J2",
+            "port": "PCIe_CLK_P_110",
+            "pin": 10
+          }
+        ]
+      },
+      "ssd": {
+        "nets": [
+          "NVME_REFCLK_P"
+        ],
+        "members": [
+          {
+            "component": "J30",
+            "port": "pin55",
+            "pin": 55
+          }
+        ]
+      },
+      "logically_joined": false
+    },
+    {
+      "host_global_pin": 112,
+      "ssd_pin": 53,
+      "host": {
+        "nets": [
+          "PCIE_REFCLK_N"
+        ],
+        "members": [
+          {
+            "component": "J2",
+            "port": "PCIe_CLK_N_112",
+            "pin": 12
+          }
+        ]
+      },
+      "ssd": {
+        "nets": [
+          "NVME_REFCLK_N"
+        ],
+        "members": [
+          {
+            "component": "J30",
+            "port": "pin53",
+            "pin": 53
+          }
+        ]
+      },
+      "logically_joined": false
+    }
+  ],
+  "hardware_accepted": false,
+  "remaining": [
+    "Complete reset/CLKREQ links after explicit net-change review; configure RK M2 mux and reset direction in firmware",
+    "Qualify one clock coupling/termination architecture for AC-coupled CM4 and direct RK reference clock outputs",
+    "Select and qualify SSD power supply, inrush, sequencing, decoupling and module",
+    "Resolve differential stackup, intra-pair skew and return paths; no default-width high-speed acceptance",
+    "No dedicated PCIe WAKE on CM4 connector: suspend/wake policy requires review",
+    "Connector mating, mounting and module keepouts remain unqualified"
+  ]
+}

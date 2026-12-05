@@ -4,7 +4,7 @@ Four-layer Linux handheld carrier for the official Raspberry Pi CM4 and the abse
 
 [GitHub repository](https://github.com/Abse2001/tscircuit-switch) · [Public tscircuit project](https://tscircuit.com/abse/tscircuit-switch) · [Progress snapshots and source archive](https://abse-handheld-progress.absesoftwaredev.chatgpt.site/#project-checkpoint)
 
-[View the current PNG snapshot](https://raw.githubusercontent.com/Abse2001/tscircuit-switch/main/dist/pcb-review-1.0.9.png) — no interactive viewer required.
+[View the current PNG snapshot](https://raw.githubusercontent.com/Abse2001/tscircuit-switch/main/dist/pcb-review-1.0.10.png) — no interactive viewer required.
 
 ## PCB review
 
@@ -39,13 +39,13 @@ The saved independent checks preserve:
 - All 200 passive types and values: 115 capacitors, 84 resistors and one inductor.
 - All 321 recorded manufacturer/supplier metadata fields.
 
-Twenty-eight default autorouter phases connect 114 selected signal/local-power nets. Three ground pours and eleven stitching vias additionally join all 334 ground pads. Together the checked subset covers 115 nets and 640 PCB ports, with 192 traces and 215 vias. Independent checks on the candidate found no selected-port connectivity errors and no other routing or placement errors. It still reports **938 unconnected-port findings**, and the native output retains the remaining-connectivity preflight error. Two trace-angle warnings, 84 isolated-copper warnings and source/connector metadata warnings remain. Inner1 still carries signals: the ground pour is not an unbroken reference plane. This is a partial routing checkpoint, not a complete-board DRC pass. The canonical replay reports under `dist/index` are the source of truth for acceptance.
+Thirty-eight default autorouter phases connect 124 selected signal/local-power nets. Three ground pours and eleven stitching vias additionally join all 334 ground pads. Together the checked subset covers 125 nets and 664 PCB ports, with 206 traces and 220 vias. Independent checks on the candidate found no selected-port connectivity errors and no other routing or placement errors. It still reports **890 unconnected-port findings**, and the native output retains the remaining-connectivity preflight error. Two trace-angle warnings, 84 isolated-copper warnings and source/connector metadata warnings remain. Inner1 still carries signals: the ground pour is not an unbroken reference plane. This is a partial routing checkpoint, not a complete-board DRC pass. The canonical replay reports under `dist/index` are the source of truth for acceptance.
 
 The original 1,206 conductive pads and their pin/nets and land shapes are preserved; C605 and C609 were deliberately translated/rotated to restore ground access while staying near MCU supply pads. Every other original pad center is unchanged. 40 supplier-imported pads were added for the 20 pull-ups, 64 for the display/touch connectors, and 16 for the SD power circuit. Seven previously empty J1 pins are explicitly connected to the verified SD interface; all other original pin/net assignments are preserved. See `dist/carrier-additions-verification.json` and `dist/index/acceptance.json`.
 
 ## Economy fabrication settings
 
-The routing rules follow the actual `gameboy-advance-dual-rp2350@0.3.19` reference: 0.30 mm through-via drills, 0.45 mm via pads, 0.10 mm minimum trace width, 0.12 mm trace-to-pad clearance, 0.15 mm pad-to-pad/via-to-pad clearance, 0.24 mm via-hole spacing and 0.45 mm plated-hole drill spacing. All 215 vias were checked against these dimensions and span all four layers. The router remains `default`, with explicit phases.
+The routing rules follow the actual `gameboy-advance-dual-rp2350@0.3.19` reference: 0.30 mm through-via drills, 0.45 mm via pads, 0.10 mm minimum trace width, 0.12 mm trace-to-pad clearance, 0.15 mm pad-to-pad/via-to-pad clearance, 0.24 mm via-hole spacing and 0.45 mm plated-hole drill spacing. All 220 vias were checked against these dimensions and span all four layers. The router remains `default`, with explicit phases.
 
 Target fabrication is four-layer 1.6 mm FR-4, 1 oz outer / 0.5 oz inner copper and green solder mask. No blind/buried vias, HDI or via-in-pad processing is requested. Lead-free HASL is a cost target pending fine-pitch assembly review; high-speed impedance and stackup are not yet qualified. These are cost-oriented settings, not a price quote or free-board guarantee. [JLCPCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities) and `evidence/fabrication-profile.json` document the basis.
 
@@ -103,3 +103,7 @@ The native microSD socket is connected to the module SD interface and a JLCPCB-i
 ## Controller route verification
 
 Eight controller nets (boot button, QSPI chip select/clock/data and XIN) have saved default-router paths. C605 and C609 retain exact values, nets, land shapes and supplier models; their two documented placement changes avoid isolating ground after fanout. One extra ground via joins the MCU ground island. `dist/index/controller-verification.json` compares against the losslessly preserved 1.0.8 baseline: 1,322 other pads and all 178 prior traces are unchanged. Clock/flash timing and decoupling performance remain unqualified. The display checker now defaults to the current native build, rather than an older routing candidate.
+
+## PCIe compatibility work
+
+[Exact module PCIe review](evidence/pcie/INTEGRATION-REVIEW.md) confirms the RK control-bank supply, CLKREQ pull-up, on-module transmit coupling and host-to-SSD data pin mapping. Clock electrical compatibility, reset/CLKREQ links, SSD power and physical routing remain unfinished. Run `python3 scripts/audit_pcie_interface.py` to reproduce the graph check.

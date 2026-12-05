@@ -1,5 +1,5 @@
 import React,{Children,cloneElement} from "react";
-import Board from "../index";
+import Board from "./pre-controls1-board";
 export default()=>{const base=Board();return cloneElement(base,{},...Children.toArray(base.props.children),
 <autoroutingphase name="controller-signals-13" phaseIndex={32} connections={[".R151 > .pin1", ".U15 > .pin8"]}/>,
 <autoroutingphase name="controller-signals-14" phaseIndex={33} connections={[".R150 > .pin1", ".U15 > .pin3"]}/>,

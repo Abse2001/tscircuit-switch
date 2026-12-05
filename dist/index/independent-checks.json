@@ -1,5 +1,5 @@
 {
-  "input_sha256": "ff3e46c49000afda5693e57337fbbd0b4aafc6d6b2d27b1d6b6861cd40091afe",
+  "input_sha256": "0314b4239dc5183d804bad2e53571ecf298f0addd4e0317828752eaacc5d270a",
   "scope": "Independent rerun of routing and placement checks with original board tolerances",
   "routing": [
     {
@@ -661,54 +661,6 @@
         "pcb_component_52"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_384"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [SW97.pin1] is not connected to net [POWER_BUTTON_N] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_195"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_24"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_437"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [C939.pin1] is not connected to net [POWER_BUTTON_N] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1023"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_223"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_438"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R931.pin2] is not connected to net [POWER_BUTTON_N] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1056"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_239"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_439"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U97.PA0] is not connected to net [POWER_BUTTON_N] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1163"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_254"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_440"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -3508,30 +3460,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [U50.OE_N] is not connected to net [USB_MUX_OE_N] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_629"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_143"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_863"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R500.pin2] is not connected to net [USB_MUX_OE_N] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_637"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_145"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_864"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [U50.MODULE_DM] is not connected to net [USB_HOST_N] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -3577,30 +3505,6 @@
         "pcb_component_182"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_868"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U50.SELECT_RECOVERY] is not connected to net [USB_MUX_SELECT_RECOVERY] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_632"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_143"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_869"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R501.pin1] is not connected to net [USB_MUX_SELECT_RECOVERY] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_638"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_146"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_870"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -3676,30 +3580,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [U15.EN] is not connected to net [HUB_SUPPLY_EN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_642"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_147"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_877"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R150.pin1] is not connected to net [HUB_SUPPLY_EN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_657"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_152"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_878"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [U15.SW] is not connected to net [HUB_BUCK_SW] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -3721,30 +3601,6 @@
         "pcb_component_148"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_880"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U15.PG] is not connected to net [HUB_POWER_GOOD] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_647"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_147"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_881"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R151.pin1] is not connected to net [HUB_POWER_GOOD] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_659"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_153"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_882"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -4744,78 +4600,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [C938.pin1] is not connected to net [POWER_NTC_ADC] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1021"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_222"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_970"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R932.pin2] is not connected to net [POWER_NTC_ADC] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1058"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_240"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_971"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U97.PA1] is not connected to net [POWER_NTC_ADC] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1164"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_254"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_972"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R2520.pin2] is not connected to net [POWER_USB_VBUS_SENSE] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1030"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_226"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_978"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R2521.pin1] is not connected to net [POWER_USB_VBUS_SENSE] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1031"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_227"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_979"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U97.PA10] is not connected to net [POWER_USB_VBUS_SENSE] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1184"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_254"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_980"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [R610.pin1] is not connected to net [STICK_LEFT_X_RAW] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -4912,30 +4696,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [R930.pin1] is not connected to net [POWER_MCU_BOOT0] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1053"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_238"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_989"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U97.BOOT0] is not connected to net [POWER_MCU_BOOT0] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1197"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_254"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_990"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [R932.pin1] is not connected to net [PACK_NTC_CONDITIONED] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -4945,54 +4705,6 @@
         "pcb_component_240"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_991"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R933.pin2] is not connected to net [PACK_MCU_SCL] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1060"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_241"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_992"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U97.PB10] is not connected to net [PACK_MCU_SCL] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1174"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_254"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_993"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R934.pin2] is not connected to net [PACK_MCU_SDA] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1062"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_242"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_994"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U97.PB11] is not connected to net [PACK_MCU_SDA] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1175"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_254"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_995"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -5761,18 +5473,6 @@
         "pcb_component_5"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1104"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [SW97.pin1] is not connected to net [POWER_BUTTON_N] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_195"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_24"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1173"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -7660,18 +7360,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [U50.OE_N] is not connected to net [USB_MUX_OE_N] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_629"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_143"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1597"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [U50.MODULE_DM] is not connected to net [USB_HOST_N] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -7693,18 +7381,6 @@
         "pcb_component_143"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1599"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U50.SELECT_RECOVERY] is not connected to net [USB_MUX_SELECT_RECOVERY] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_632"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_143"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1600"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -7744,30 +7420,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [R500.pin2] is not connected to net [USB_MUX_OE_N] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_637"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_145"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1605"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R501.pin1] is not connected to net [USB_MUX_SELECT_RECOVERY] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_638"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_146"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1606"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [U15.VIN] is not connected to net [SYS_5V] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -7777,18 +7429,6 @@
         "pcb_component_147"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1609"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U15.EN] is not connected to net [HUB_SUPPLY_EN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_642"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_147"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1610"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -7813,18 +7453,6 @@
         "pcb_component_147"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1614"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U15.PG] is not connected to net [HUB_POWER_GOOD] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_647"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_147"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1615"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -7885,30 +7513,6 @@
         "pcb_component_151"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1623"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R150.pin1] is not connected to net [HUB_SUPPLY_EN] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_657"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_152"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1625"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R151.pin1] is not connected to net [HUB_POWER_GOOD] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_659"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_153"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1627"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -9352,30 +8956,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [C938.pin1] is not connected to net [POWER_NTC_ADC] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1021"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_222"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1885"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [C939.pin1] is not connected to net [POWER_BUTTON_N] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1023"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_223"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1887"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [R1100.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -9400,18 +8980,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [R2520.pin2] is not connected to net [POWER_USB_VBUS_SENSE] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1030"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_226"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1892"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [R2520.pin1] is not connected to net [USB_PORT7_VBUS] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -9421,18 +8989,6 @@
         "pcb_component_226"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1893"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R2521.pin1] is not connected to net [POWER_USB_VBUS_SENSE] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1031"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_227"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1895"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -9544,30 +9100,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [R930.pin1] is not connected to net [POWER_MCU_BOOT0] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1053"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_238"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1917"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R931.pin2] is not connected to net [POWER_BUTTON_N] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1056"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_239"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1918"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [R931.pin1] is not connected to net [AON_3V3] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -9577,18 +9109,6 @@
         "pcb_component_239"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1919"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R932.pin2] is not connected to net [POWER_NTC_ADC] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1058"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_240"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1920"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -9604,18 +9124,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [R933.pin2] is not connected to net [PACK_MCU_SCL] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1060"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_241"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1922"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [R933.pin1] is not connected to net [AON_3V3] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -9625,18 +9133,6 @@
         "pcb_component_241"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1923"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [R934.pin2] is not connected to net [PACK_MCU_SDA] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1062"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_242"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_1924"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -10120,30 +9616,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [U97.PA0] is not connected to net [POWER_BUTTON_N] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1163"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_254"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2013"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U97.PA1] is not connected to net [POWER_NTC_ADC] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1164"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_254"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2014"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [U97.PA2] is not connected to net [MCU_CHARGE_PERMIT] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -10225,30 +9697,6 @@
         "pcb_component_254"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2021"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U97.PB10] is not connected to net [PACK_MCU_SCL] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1174"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_254"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2022"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U97.PB11] is not connected to net [PACK_MCU_SDA] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1175"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_254"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2023"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -10336,18 +9784,6 @@
     },
     {
       "type": "pcb_port_not_connected_error",
-      "message": "Port [U97.PA10] is not connected to net [POWER_USB_VBUS_SENSE] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1184"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_254"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2032"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
       "message": "Port [U97.PA11] is not connected to net [USB_PORT7_N] by a PCB trace.",
       "error_type": "pcb_port_not_connected_error",
       "pcb_port_ids": [
@@ -10429,18 +9865,6 @@
         "pcb_component_254"
       ],
       "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2040"
-    },
-    {
-      "type": "pcb_port_not_connected_error",
-      "message": "Port [U97.BOOT0] is not connected to net [POWER_MCU_BOOT0] by a PCB trace.",
-      "error_type": "pcb_port_not_connected_error",
-      "pcb_port_ids": [
-        "pcb_port_1197"
-      ],
-      "pcb_component_ids": [
-        "pcb_component_254"
-      ],
-      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_trace_source_trace_2041"
     },
     {
       "type": "pcb_port_not_connected_error",
@@ -12510,7 +11934,7 @@
   ],
   "counts": {
     "routing": {
-      "pcb_port_not_connected_error": 938,
+      "pcb_port_not_connected_error": 890,
       "pcb_trace_style_warning": 2,
       "pcb_copper_pour_isolated_warning": 84
     },
