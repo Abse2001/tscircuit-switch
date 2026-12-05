@@ -1,0 +1,1378 @@
+{
+  "status": "PASS_TOPOLOGY_GUARDS_ELECTRICAL_COMPATIBILITY_UNQUALIFIED",
+  "input_sha256": "e77e41647b79cbe31c50716bfba84aad48ca7a3ec3538bb9aa1fb19a025fed19",
+  "module_input_sha256": "6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0",
+  "module_reference_release": "0.1.26; frozen reference, not a latest-release claim",
+  "reserved_pins_clear": [
+    76,
+    104,
+    106
+  ],
+  "pin_93_no_carrier_pullup_or_ground_switch": true,
+  "pin_99_no_carrier_driver_or_pullup": true,
+  "pins": {
+    "78": {
+      "carrier": {
+        "nets": [
+          "MODULE_3V3"
+        ],
+        "members": [
+          {
+            "component": "C1400",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C500",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "J1",
+            "pin": 78,
+            "name": "GPIO_VREF_78"
+          },
+          {
+            "component": "J1",
+            "pin": 84,
+            "name": "CM4_3_3V__Output__84"
+          },
+          {
+            "component": "J1",
+            "pin": 86,
+            "name": "CM4_3_3V__Output__86"
+          },
+          {
+            "component": "R1400",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R500",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "U140",
+            "pin": 1,
+            "name": "IN"
+          },
+          {
+            "component": "U50",
+            "pin": 10,
+            "name": "VCC"
+          }
+        ]
+      },
+      "rk_module": {
+        "nets": [
+          "VCCIO6"
+        ],
+        "members": [
+          {
+            "component": "C130",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C138",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "J1",
+            "pin": 78,
+            "name": "78"
+          },
+          {
+            "component": "R40",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R41",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "U1",
+            "pin": 118,
+            "name": "1L4"
+          },
+          {
+            "component": "U1",
+            "pin": 119,
+            "name": "1L5"
+          }
+        ]
+      }
+    },
+    "84": {
+      "carrier": {
+        "nets": [
+          "MODULE_3V3"
+        ],
+        "members": [
+          {
+            "component": "C1400",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C500",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "J1",
+            "pin": 78,
+            "name": "GPIO_VREF_78"
+          },
+          {
+            "component": "J1",
+            "pin": 84,
+            "name": "CM4_3_3V__Output__84"
+          },
+          {
+            "component": "J1",
+            "pin": 86,
+            "name": "CM4_3_3V__Output__86"
+          },
+          {
+            "component": "R1400",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R500",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "U140",
+            "pin": 1,
+            "name": "IN"
+          },
+          {
+            "component": "U50",
+            "pin": 10,
+            "name": "VCC"
+          }
+        ]
+      },
+      "rk_module": {
+        "nets": [
+          "VCC_3V3"
+        ],
+        "members": [
+          {
+            "component": "C121",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C124",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C125",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C129",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C131",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C135",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C4",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C45",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C5",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C6",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "J1",
+            "pin": 84,
+            "name": "84"
+          },
+          {
+            "component": "J1",
+            "pin": 86,
+            "name": "86"
+          },
+          {
+            "component": "Q1",
+            "pin": 2,
+            "name": "G2"
+          },
+          {
+            "component": "Q1",
+            "pin": 5,
+            "name": "G1"
+          },
+          {
+            "component": "R32",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R33",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R36",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R42",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R45",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R46",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "U1",
+            "pin": 462,
+            "name": "1H18"
+          },
+          {
+            "component": "U1",
+            "pin": 467,
+            "name": "1J2"
+          },
+          {
+            "component": "U1",
+            "pin": 490,
+            "name": "1N5"
+          },
+          {
+            "component": "U1",
+            "pin": 491,
+            "name": "1N6"
+          },
+          {
+            "component": "U1",
+            "pin": 493,
+            "name": "1N8"
+          },
+          {
+            "component": "U1",
+            "pin": 65,
+            "name": "1D13"
+          },
+          {
+            "component": "U3",
+            "pin": 55,
+            "name": "SWOUT1"
+          },
+          {
+            "component": "U6",
+            "pin": 101,
+            "name": "VCC4"
+          },
+          {
+            "component": "U6",
+            "pin": 54,
+            "name": "VCC1"
+          },
+          {
+            "component": "U6",
+            "pin": 65,
+            "name": "VCC2"
+          },
+          {
+            "component": "U6",
+            "pin": 90,
+            "name": "VCC3"
+          }
+        ]
+      }
+    },
+    "86": {
+      "carrier": {
+        "nets": [
+          "MODULE_3V3"
+        ],
+        "members": [
+          {
+            "component": "C1400",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C500",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "J1",
+            "pin": 78,
+            "name": "GPIO_VREF_78"
+          },
+          {
+            "component": "J1",
+            "pin": 84,
+            "name": "CM4_3_3V__Output__84"
+          },
+          {
+            "component": "J1",
+            "pin": 86,
+            "name": "CM4_3_3V__Output__86"
+          },
+          {
+            "component": "R1400",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R500",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "U140",
+            "pin": 1,
+            "name": "IN"
+          },
+          {
+            "component": "U50",
+            "pin": 10,
+            "name": "VCC"
+          }
+        ]
+      },
+      "rk_module": {
+        "nets": [
+          "VCC_3V3"
+        ],
+        "members": [
+          {
+            "component": "C121",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C124",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C125",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C129",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C131",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C135",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C4",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C45",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C5",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C6",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "J1",
+            "pin": 84,
+            "name": "84"
+          },
+          {
+            "component": "J1",
+            "pin": 86,
+            "name": "86"
+          },
+          {
+            "component": "Q1",
+            "pin": 2,
+            "name": "G2"
+          },
+          {
+            "component": "Q1",
+            "pin": 5,
+            "name": "G1"
+          },
+          {
+            "component": "R32",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R33",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R36",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R42",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R45",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R46",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "U1",
+            "pin": 462,
+            "name": "1H18"
+          },
+          {
+            "component": "U1",
+            "pin": 467,
+            "name": "1J2"
+          },
+          {
+            "component": "U1",
+            "pin": 490,
+            "name": "1N5"
+          },
+          {
+            "component": "U1",
+            "pin": 491,
+            "name": "1N6"
+          },
+          {
+            "component": "U1",
+            "pin": 493,
+            "name": "1N8"
+          },
+          {
+            "component": "U1",
+            "pin": 65,
+            "name": "1D13"
+          },
+          {
+            "component": "U3",
+            "pin": 55,
+            "name": "SWOUT1"
+          },
+          {
+            "component": "U6",
+            "pin": 101,
+            "name": "VCC4"
+          },
+          {
+            "component": "U6",
+            "pin": 54,
+            "name": "VCC1"
+          },
+          {
+            "component": "U6",
+            "pin": 65,
+            "name": "VCC2"
+          },
+          {
+            "component": "U6",
+            "pin": 90,
+            "name": "VCC3"
+          }
+        ]
+      }
+    },
+    "88": {
+      "carrier": {
+        "nets": [],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 88,
+            "name": "CM4_1_8V__Output__88"
+          }
+        ]
+      },
+      "rk_module": {
+        "nets": [
+          "VCC_1V8"
+        ],
+        "members": [
+          {
+            "component": "C10",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C126",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C128",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C134",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C147",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C32",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C33",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C34",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C7",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C8",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C9",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "J1",
+            "pin": 88,
+            "name": "88"
+          },
+          {
+            "component": "J1",
+            "pin": 90,
+            "name": "90"
+          },
+          {
+            "component": "L5",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "R6",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R7",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R8",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "U1",
+            "pin": 47,
+            "name": "1C13"
+          },
+          {
+            "component": "U1",
+            "pin": 85,
+            "name": "1E16"
+          },
+          {
+            "component": "U3",
+            "pin": 59,
+            "name": "FB5"
+          },
+          {
+            "component": "U6",
+            "pin": 42,
+            "name": "VCCQ1"
+          },
+          {
+            "component": "U6",
+            "pin": 47,
+            "name": "VCCQ2"
+          },
+          {
+            "component": "U6",
+            "pin": 48,
+            "name": "VCCQ3"
+          },
+          {
+            "component": "U6",
+            "pin": 61,
+            "name": "VCCQ4"
+          },
+          {
+            "component": "U6",
+            "pin": 64,
+            "name": "VCCQ5"
+          },
+          {
+            "component": "U7",
+            "pin": 1,
+            "name": "IN"
+          }
+        ]
+      }
+    },
+    "90": {
+      "carrier": {
+        "nets": [],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 90,
+            "name": "CM4_1_8V__Output__90"
+          }
+        ]
+      },
+      "rk_module": {
+        "nets": [
+          "VCC_1V8"
+        ],
+        "members": [
+          {
+            "component": "C10",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C126",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C128",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C134",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C147",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C32",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C33",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C34",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C7",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C8",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C9",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "J1",
+            "pin": 88,
+            "name": "88"
+          },
+          {
+            "component": "J1",
+            "pin": 90,
+            "name": "90"
+          },
+          {
+            "component": "L5",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "R6",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R7",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R8",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "U1",
+            "pin": 47,
+            "name": "1C13"
+          },
+          {
+            "component": "U1",
+            "pin": 85,
+            "name": "1E16"
+          },
+          {
+            "component": "U3",
+            "pin": 59,
+            "name": "FB5"
+          },
+          {
+            "component": "U6",
+            "pin": 42,
+            "name": "VCCQ1"
+          },
+          {
+            "component": "U6",
+            "pin": 47,
+            "name": "VCCQ2"
+          },
+          {
+            "component": "U6",
+            "pin": 48,
+            "name": "VCCQ3"
+          },
+          {
+            "component": "U6",
+            "pin": 61,
+            "name": "VCCQ4"
+          },
+          {
+            "component": "U6",
+            "pin": 64,
+            "name": "VCCQ5"
+          },
+          {
+            "component": "U7",
+            "pin": 1,
+            "name": "IN"
+          }
+        ]
+      }
+    },
+    "92": {
+      "carrier": {
+        "nets": [],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 92,
+            "name": "RUN_PG_92"
+          }
+        ]
+      },
+      "rk_module": {
+        "nets": [
+          "RESETn"
+        ],
+        "members": [
+          {
+            "component": "C50",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "J1",
+            "pin": 92,
+            "name": "92"
+          },
+          {
+            "component": "R17",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "U1",
+            "pin": 344,
+            "name": "AG38"
+          },
+          {
+            "component": "U1",
+            "pin": 545,
+            "name": "1R20"
+          },
+          {
+            "component": "U3",
+            "pin": 67,
+            "name": "RESETB"
+          }
+        ]
+      }
+    },
+    "93": {
+      "carrier": {
+        "nets": [
+          "RECOVERY_GROUND_ONLY"
+        ],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 93,
+            "name": "nRPIBOOT_93"
+          }
+        ]
+      },
+      "rk_module": {
+        "nets": [
+          "CM4_nRPIBOOT"
+        ],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 93,
+            "name": "93"
+          },
+          {
+            "component": "R37",
+            "pin": 1,
+            "name": "pin1"
+          }
+        ]
+      }
+    },
+    "99": {
+      "carrier": {
+        "nets": [
+          "GLOBAL_EN_OPEN_DRAIN"
+        ],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 99,
+            "name": "GLOBAL_EN_99"
+          }
+        ]
+      },
+      "rk_module": {
+        "nets": [
+          "EN_3V3"
+        ],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 99,
+            "name": "99"
+          },
+          {
+            "component": "R30",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "U5",
+            "pin": 4,
+            "name": "EN"
+          }
+        ]
+      }
+    },
+    "100": {
+      "carrier": {
+        "nets": [],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 100,
+            "name": "nEXTRST_100"
+          }
+        ]
+      },
+      "rk_module": {
+        "nets": [
+          "CM4_nEXTRST"
+        ],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 100,
+            "name": "100"
+          },
+          {
+            "component": "R43",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "U1",
+            "pin": 330,
+            "name": "AC2"
+          }
+        ]
+      }
+    }
+  },
+  "resistor_endpoints": {
+    "R30": {
+      "ohms": 100000,
+      "pin1": {
+        "nets": [
+          "VCC5V0_SYS"
+        ],
+        "members": [
+          {
+            "component": "C48",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C58",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C59",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C60",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C65",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C66",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C67",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "FB1",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "J1",
+            "pin": 77,
+            "name": "77"
+          },
+          {
+            "component": "J1",
+            "pin": 79,
+            "name": "79"
+          },
+          {
+            "component": "J1",
+            "pin": 81,
+            "name": "81"
+          },
+          {
+            "component": "J1",
+            "pin": 83,
+            "name": "83"
+          },
+          {
+            "component": "J1",
+            "pin": 85,
+            "name": "85"
+          },
+          {
+            "component": "J1",
+            "pin": 87,
+            "name": "87"
+          },
+          {
+            "component": "R15",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "R30",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "R34",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R35",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "U4",
+            "pin": 13,
+            "name": "VIN1"
+          },
+          {
+            "component": "U4",
+            "pin": 14,
+            "name": "VIN2"
+          },
+          {
+            "component": "U4",
+            "pin": 17,
+            "name": "VIN3"
+          },
+          {
+            "component": "U4",
+            "pin": 18,
+            "name": "VIN4"
+          },
+          {
+            "component": "U5",
+            "pin": 5,
+            "name": "IN"
+          }
+        ]
+      },
+      "pin2": {
+        "nets": [
+          "EN_3V3"
+        ],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 99,
+            "name": "99"
+          },
+          {
+            "component": "R30",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "U5",
+            "pin": 4,
+            "name": "EN"
+          }
+        ]
+      }
+    },
+    "R37": {
+      "ohms": 1000,
+      "pin1": {
+        "nets": [
+          "CM4_nRPIBOOT"
+        ],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 93,
+            "name": "93"
+          },
+          {
+            "component": "R37",
+            "pin": 1,
+            "name": "pin1"
+          }
+        ]
+      },
+      "pin2": {
+        "nets": [
+          "EMMC_CLK"
+        ],
+        "members": [
+          {
+            "component": "R37",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "U1",
+            "pin": 221,
+            "name": "A29"
+          },
+          {
+            "component": "U6",
+            "pin": 67,
+            "name": "CLK"
+          }
+        ]
+      }
+    },
+    "R40": {
+      "ohms": 1800,
+      "pin1": {
+        "nets": [
+          "CM4_GPIO2"
+        ],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 58,
+            "name": "58"
+          },
+          {
+            "component": "R40",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "U1",
+            "pin": 338,
+            "name": "AF1"
+          }
+        ]
+      },
+      "pin2": {
+        "nets": [
+          "VCCIO6"
+        ],
+        "members": [
+          {
+            "component": "C130",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C138",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "J1",
+            "pin": 78,
+            "name": "78"
+          },
+          {
+            "component": "R40",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R41",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "U1",
+            "pin": 118,
+            "name": "1L4"
+          },
+          {
+            "component": "U1",
+            "pin": 119,
+            "name": "1L5"
+          }
+        ]
+      }
+    },
+    "R41": {
+      "ohms": 1800,
+      "pin1": {
+        "nets": [
+          "CM4_GPIO3"
+        ],
+        "members": [
+          {
+            "component": "J1",
+            "pin": 56,
+            "name": "56"
+          },
+          {
+            "component": "R41",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "U1",
+            "pin": 332,
+            "name": "AD1"
+          }
+        ]
+      },
+      "pin2": {
+        "nets": [
+          "VCCIO6"
+        ],
+        "members": [
+          {
+            "component": "C130",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "C138",
+            "pin": 1,
+            "name": "pin1"
+          },
+          {
+            "component": "J1",
+            "pin": 78,
+            "name": "78"
+          },
+          {
+            "component": "R40",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "R41",
+            "pin": 2,
+            "name": "pin2"
+          },
+          {
+            "component": "U1",
+            "pin": 118,
+            "name": "1L4"
+          },
+          {
+            "component": "U1",
+            "pin": 119,
+            "name": "1L5"
+          }
+        ]
+      }
+    }
+  },
+  "carrier_module_3v3_loads": {
+    "nets": [
+      "MODULE_3V3"
+    ],
+    "members": [
+      {
+        "component": "C1400",
+        "pin": 1,
+        "name": "pin1"
+      },
+      {
+        "component": "C500",
+        "pin": 1,
+        "name": "pin1"
+      },
+      {
+        "component": "J1",
+        "pin": 78,
+        "name": "GPIO_VREF_78"
+      },
+      {
+        "component": "J1",
+        "pin": 84,
+        "name": "CM4_3_3V__Output__84"
+      },
+      {
+        "component": "J1",
+        "pin": 86,
+        "name": "CM4_3_3V__Output__86"
+      },
+      {
+        "component": "R1400",
+        "pin": 2,
+        "name": "pin2"
+      },
+      {
+        "component": "R500",
+        "pin": 1,
+        "name": "pin1"
+      },
+      {
+        "component": "U140",
+        "pin": 1,
+        "name": "IN"
+      },
+      {
+        "component": "U50",
+        "pin": 10,
+        "name": "VCC"
+      }
+    ]
+  },
+  "findings": [
+    "RK pin93 reaches EMMC_CLK through R37 1kohm. A common CM4 recovery ground switch would load the RK clock; preserve isolation until module-specific recovery is qualified.",
+    "RK pin99 reaches SY8113BADC EN, with R30 100kohm to VCC5V0_SYS. The carrier net name alone does not implement open-drain shutdown; presently only its connector pad belongs to this net.",
+    "Carrier pin78 ties to module-output pins84/86. RK VCCIO6 supplies U1 1L4/1L5 and GPIO2/3 pullups; verify actual SoC ball functions, voltage limits and startup sequencing before accepting this tie.",
+    "MODULE_3V3 also supplies U50 USB mux and the native SD power-switch input. Qualify summed GPIO-bank, mux and SD currents against each module rail and connector limits.",
+    "Pin92 and pin100 are unassigned on the carrier. No shared reset or power-good implementation is established.",
+    "Logical topology does not prove routed contact, no-backpower behavior, connector mating, power sequencing or functional Linux support."
+  ],
+  "electrical_compatibility_accepted": false,
+  "manufacturing_ready": false
+}

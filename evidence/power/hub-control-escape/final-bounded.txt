@@ -1,0 +1,28 @@
+{
+  "status": "PASS_BOUNDED_HUB_CONTROL_TWO_STRAP_REWORK",
+  "input_sha256": "e77e41647b79cbe31c50716bfba84aad48ca7a3ec3538bb9aa1fb19a025fed19",
+  "baseline_sha256": "44cb4d75469c1c6207504dbee2d826167122c82fd40b0c46caa7b6a6c51d5e60",
+  "all_other_parts_pads_placements_pinout_CAD_tracks_vias_exact": true,
+  "replaced_parent_tracks": [
+    "saved_phase_null_0_0",
+    "saved_phase_null_0_1"
+  ],
+  "new_tracks": 15,
+  "net_added_tracks": 13,
+  "added_fullstack_vias": 34,
+  "net_added_fullstack_vias": 32,
+  "tracks": 498,
+  "vias": 522,
+  "remaining_findings": 376,
+  "selected_nets": 184,
+  "selected_ports_connected": 975,
+  "new_control_ports_connected": 12,
+  "all_GND_ports_connected": 346,
+  "supplier_meshes_loaded": 295,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "module_voltage_current_sequence_and_PDN_accepted": false,
+  "manufacturing_ready": false
+}

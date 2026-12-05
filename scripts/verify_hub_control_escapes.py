@@ -1,5 +1,5 @@
 """Prove additive USB power/control copper and every prior geometry/connectivity guard."""
-import copy, hashlib, json
+import copy, hashlib, json, gzip
 from pathlib import Path
 from verify_display_relocation_scope import view, specs, board_spec
 R=Path(__file__).resolve().parents[1];d=R/'dist/hub-control-escape'
@@ -13,7 +13,8 @@ assert [x for x in old if x['type']=='cad_component']==[x for x in new if x['typ
 ns={x['name']:x['source_net_id']for x in old if x['type']=='source_net'}
 removed=set(p['removed_parent_tracks']); assert removed=={'saved_phase_null_0_1','saved_phase_null_0_0'}
 expected=copy.deepcopy([x for x in old if not(x['type']=='pcb_trace' and x['pcb_trace_id'] in removed) and not(x['type']=='pcb_via' and x.get('pcb_trace_id') in removed)])
-g={'paths':[]}
+g=json.load(open(R/'evidence/power/hub-control-escape/restoration-paths.json'));assert len(g['paths'])==5
+assert hashlib.sha256(gzip.decompress((R/'evidence/power/hub-control-escape/after-first-restoration.circuit.json.gz').read_bytes())).hexdigest()==g['secondary_feedback_input_sha256']=='5d4e214c52206b3f912a23a20ad8ac1748edb726c83763ff41dd912a50a71cde'
 for i,path in enumerate(p['paths']+g['paths']):
  tid='expected-module3v3-'+str(i)
  expected.append({'type':'pcb_trace','pcb_trace_id':tid,'source_trace_id':ns[path.get('net','GND')],'route':path['route']})
@@ -26,7 +27,7 @@ for name,count in [('ground-islands',346),('ctrl-3v3-islands',72),('controller-5
  report=json.load(open(d/(name+'.json')));assert report['input_sha256']==sha and report['main_component_ports']==count and report.get('rail_ports',report.get('ground_ports'))==count,name
 accept=json.load(open(d/'acceptance.json'));assert accept['phase_candidate_passes'] and accept['selected_nets']==184 and accept['selected_pcb_ports']==975
 vias=sum(v['route_type']=='via'for x in p['paths']+g['paths']for v in x['route'])
-assert accept['pcb_traces']==493 and accept['vias']==488+vias
+assert accept['pcb_traces']==498 and accept['vias']==488+vias
 assert json.load(open(d/'inner-via-clearance.json'))['below_requirement_pairs']==0
 assert not json.load(open(d/'power-plane-drill-clearance.json'))['below_requirement']
 cad=json.load(open(d/'cad-verification.json'));assert cad['actual_placed_meshes_loaded']==295 and cad['all_existing_CAD_records_exact']
@@ -34,6 +35,7 @@ reference=json.load(open(d/'reference-audit.json'));prior=json.load(open(R/'dist
 for layer in ['top','bottom']:
  assert reference['by_layer'][layer]['without_adjacent_main_GND_mm']<=prior['by_layer'][layer]['without_adjacent_main_GND_mm']+1e-7,'Worsened USB reference'
 clock=json.load(open(d/'clock-reference-audit.json')); previous_clock=json.load(open(R/'dist/usb-remaining-branches/clock-reference-audit.json'))
-assert clock=={**previous_clock,'input_sha256':sha},'Changed existing audio clock reference coverage'
-report={'status':'PASS_BOUNDED_HUB_CONTROL_TWO_STRAP_REWORK','input_sha256':sha,'baseline_sha256':p['baseline_sha256'],'all_other_parts_pads_placements_pinout_CAD_tracks_vias_exact':True,'replaced_parent_tracks':sorted(removed),'new_tracks':10,'net_added_tracks':8,'added_fullstack_vias':vias,'tracks':accept['pcb_traces'],'vias':accept['vias'],'remaining_findings':accept['remaining_port_connectivity_findings'],'selected_nets':184,'selected_ports_connected':975,'new_control_ports_connected':12,'all_GND_ports_connected':346,'supplier_meshes_loaded':295,'missing_exact_CAD':['J30','U62'],'module_voltage_current_sequence_and_PDN_accepted':False,'manufacturing_ready':False}
+assert clock['eligible_ground_vias_attached_to_main_pours']>=previous_clock['eligible_ground_vias_attached_to_main_pours']
+assert {k:v for k,v in clock.items()if k not in ['input_sha256','eligible_ground_vias_attached_to_main_pours']}=={k:v for k,v in previous_clock.items()if k not in ['input_sha256','eligible_ground_vias_attached_to_main_pours']},'Changed existing audio clock reference coverage'
+report={'status':'PASS_BOUNDED_HUB_CONTROL_TWO_STRAP_REWORK','input_sha256':sha,'baseline_sha256':p['baseline_sha256'],'all_other_parts_pads_placements_pinout_CAD_tracks_vias_exact':True,'replaced_parent_tracks':sorted(removed),'new_tracks':15,'net_added_tracks':13,'added_fullstack_vias':vias,'net_added_fullstack_vias':vias-2,'tracks':accept['pcb_traces'],'vias':accept['vias'],'remaining_findings':accept['remaining_port_connectivity_findings'],'selected_nets':184,'selected_ports_connected':975,'new_control_ports_connected':12,'all_GND_ports_connected':346,'supplier_meshes_loaded':295,'missing_exact_CAD':['J30','U62'],'module_voltage_current_sequence_and_PDN_accepted':False,'manufacturing_ready':False}
 (d/'bounded-verification.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))

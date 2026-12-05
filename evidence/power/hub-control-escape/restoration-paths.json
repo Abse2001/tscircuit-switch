@@ -1,0 +1,364 @@
+{
+  "status": "RESTORATION_REQUIRES_NATIVE_AND_GRAPH_CHECKS",
+  "feedback_input_sha256": "8c78af7961b57b2ec62ffc9da64edf7acfe3abd417117c3becd5b851b870b847",
+  "paths": [
+    {
+      "net": "GND",
+      "connection": ".C215 > .pin2",
+      "source": [
+        "C215",
+        2
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 52.51,
+          "y": 2,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 53.01,
+          "y": 2.0,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 53.01,
+          "y": 2.0,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 53.01,
+          "y": 2.0,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 53.01,
+          "y": 2.0,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "restored_island_port_count": 1,
+      "restored_island_ports": [
+        "C215.pin2"
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".R205 > .pin2",
+      "source": [
+        "R205",
+        2
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 52.51,
+          "y": 6,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 53.01,
+          "y": 6.0,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 53.01,
+          "y": 6.0,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 53.01,
+          "y": 6.0,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 53.01,
+          "y": 6.0,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "restored_island_port_count": 1,
+      "restored_island_ports": [
+        "R205.pin2"
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U21 > .pin5",
+      "source": [
+        "U21",
+        5
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 66.525,
+          "y": 24.365,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 66.525,
+          "y": 23.815,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 66.525,
+          "y": 23.815,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 66.525,
+          "y": 23.815,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 66.525,
+          "y": 23.815,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "restored_island_port_count": 1,
+      "restored_island_ports": [
+        "U21.pin5"
+      ]
+    },
+    {
+      "net": "CTRL_3V3",
+      "connection": ".U69 > .pin5",
+      "source": [
+        "U69",
+        5
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 36.1,
+          "y": 12,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 38.75,
+          "y": 12.0,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 39.05,
+          "y": 12.3,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 39.05,
+          "y": 13.0,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 39.0,
+          "y": 13.05,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 39.0,
+          "y": 14.4,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 39.0,
+          "y": 14.4,
+          "from_layer": "top",
+          "to_layer": "inner2",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 39.0,
+          "y": 14.4,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 39.05,
+          "y": 14.45,
+          "width": 0.25,
+          "layer": "inner2"
+        }
+      ],
+      "restored_island_port_count": 3,
+      "restored_island_ports": [
+        "C644.pin1",
+        "U69.pin1",
+        "U69.pin5"
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".C210 > .pin2",
+      "source": [
+        "C210",
+        2
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 42.51,
+          "y": 11,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 42.01,
+          "y": 10.6,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.91,
+          "y": 10.45,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.11,
+          "y": 10.3,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 41.11,
+          "y": 10.3,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 41.11,
+          "y": 10.3,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.06,
+          "y": 10.3,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "restored_island_port_count": 15,
+      "restored_island_ports": [
+        "U70.pin1",
+        "C704.pin2",
+        "C705.pin2",
+        "R200.pin2",
+        "C210.pin2",
+        "C211.pin2",
+        "R204.pin2",
+        "C214.pin2",
+        "C630.pin2",
+        "C631.pin2",
+        "R634.pin2",
+        "R635.pin2",
+        "U66.pin3",
+        "U66.pin7",
+        "U69.pin2"
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "net": "CTRL_3V3",
+      "source": [
+        "C644",
+        1
+      ],
+      "width_mm": 0.25,
+      "reason": "No bounded route CTRL_3V3: 10257 nodes, 2.6s"
+    },
+    {
+      "net": "CTRL_3V3",
+      "source": [
+        "C644",
+        1
+      ],
+      "width_mm": 0.15,
+      "reason": "No bounded route CTRL_3V3: 10993 nodes, 3.0s"
+    },
+    {
+      "net": "CTRL_3V3",
+      "source": [
+        "U69",
+        1
+      ],
+      "width_mm": 0.25,
+      "reason": "No bounded route CTRL_3V3: 9812 nodes, 2.6s"
+    },
+    {
+      "net": "CTRL_3V3",
+      "source": [
+        "U69",
+        1
+      ],
+      "width_mm": 0.15,
+      "reason": "No bounded route CTRL_3V3: 10566 nodes, 2.7s"
+    }
+  ],
+  "hardware_accepted": false,
+  "secondary_feedback_input_sha256": "5d4e214c52206b3f912a23a20ad8ac1748edb726c83763ff41dd912a50a71cde"
+}

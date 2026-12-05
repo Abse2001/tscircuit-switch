@@ -1,0 +1,93 @@
+{
+  "status": "GROUND_RESTORATION_REQUIRES_NATIVE_AND_GRAPH_CHECKS",
+  "feedback_input_sha256": "5d4e214c52206b3f912a23a20ad8ac1748edb726c83763ff41dd912a50a71cde",
+  "net": "GND",
+  "trace_id_prefix": "hub_control_ground_second",
+  "connections": [
+    ".C210 > .pin2"
+  ],
+  "paths": [
+    {
+      "net": "GND",
+      "connection": ".C210 > .pin2",
+      "source": [
+        "C210",
+        2
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 42.51,
+          "y": 11,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 42.01,
+          "y": 10.6,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.91,
+          "y": 10.45,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.11,
+          "y": 10.3,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 41.11,
+          "y": 10.3,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 41.11,
+          "y": 10.3,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.06,
+          "y": 10.3,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "restored_island_port_count": 15,
+      "restored_island_ports": [
+        "U70.pin1",
+        "C704.pin2",
+        "C705.pin2",
+        "R200.pin2",
+        "C210.pin2",
+        "C211.pin2",
+        "R204.pin2",
+        "C214.pin2",
+        "C630.pin2",
+        "C631.pin2",
+        "R634.pin2",
+        "R635.pin2",
+        "U66.pin3",
+        "U66.pin7",
+        "U69.pin2"
+      ]
+    }
+  ],
+  "trials": [],
+  "hardware_accepted": false
+}
