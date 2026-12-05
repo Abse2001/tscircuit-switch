@@ -1,3 +1,17 @@
+# Local supply routing milestone — goal ACTIVE
+
+Verified editable `studies/system-local-supplies.tsx`, native `dist/system-local-supplies/circuit.json`, SHA256 **abf6c2bd5aa15ed5be4c8a65a4a74dd99e7b92160c392a65050d1ca345e36865**: **516 tracks / 530 full-stack 0.45 mm pad, 0.30 mm drill vias / 334 unresolved findings**. Parent610d0f1 was498/522/376. Adds14localSYS5Vpaths and4groundstitches, preserving every old track/via, part/pad/pose/value/pin-net/CAD/rule exactly. No source/enable/BOM changes. [Full evidence and reproduction](evidence/power/system-local-supplies/README.md).
+
+Seven local SYS5V trees cover21pads: amplifier7, hub3, controller3, fourUSBswitch pairs2each. Physicalgraph verifiesall14newpairs. GlobalSYS5Vtrunks/source are stillabsent; localtraceconnectivity doesnot qualifythepowerbudget/PDN/bypassloops/thermal/faultbehavior. Amplifier0.45mm clears0.5mmpitch/0.28mmlands withoriginal0.12mm rule; initial0.50mm attempts failed and are recorded. Twelvepaths staytop; twoUSBswitch pathsuse2vias each. Wire-onlythin/hotcomparison max0.02190ohm;1Acomparisonnotloadallocation. Longest interpinampdetour10.875mm remainsPDNreviewitem.
+
+Firstnative512/526 SHA391f01987f5aacca53d0ca2c2c059a604268901062cfb07cdceba6644093da41 had942findings and341/346GND; rejected/frozen. IsolatedregionsC201.2+C645.2,R740.2,U71.4,U71.12 restoredby4explicit0.25mmGNDstitches/oneviaeach. Finalall346GND and72CTRL3V3connect; everyearliercheckedrail/control/clockgraphpasses. All184previousselectednets/975ports pass; zero independentharderrors.44style/281isolatedpour/1courtyardwarnings,334portfindings andnativeunroutedpreflight remain. Innerdrillwireminimum0.200mm,innerpour0.272953509mm; originalUSBreference doesn'tworsen, audioclockcoverageexact, attachedGNDviacountnotdecreased.295actualsuppliermeshesload, exactJ30/U62stillmissing.
+
+Native/typecheck/independentchecks/graphs/exactscope/drill/CAD/displayconnector/dualmodule/reference checks passed in stages. Inspectednative top/bottom plots forfourregions; SVG clippedtoinspectableareas toavoidirrelevantfullboardgeometry. Plotlabel-only failure onmanualvia pseudo-components corrected, no board effect. Reproduce `SWITCH_PYTHON=/workspace/switch-python/bin/python bash scripts/verify_system_local_supplies.sh`; no redundantfullwrapperrunclaimed. Savedread-onlycontext avoidsdiagnosticimportsideeffects; frozenfeedback drivesreproducibleGNDrepair. Parent457pathmanifest unchangedexceptHANDOFF,modulequalificationREADME andintentionalpower-ledgerextensionfromearlierreview; actualcarrier/modelassets unchanged.
+
+Fetchedorigin/mainverified610d0f1 beforecheckpoint. This substantialroutingpush willalso preserve localreviewancestors e9434e2(exactmoduleconnector/CAD/current),602923c(systempower/runtime),1bc7020(actualeightpartdefaultoffbacklightstudy). Root/build/registry remainverified1.0.17; no site/registrypublication. Notorderready. Continueprotectedpower/fullbudget/dualmoduleelectrical+mechanical/USBhighspeed/ribbons/bridge/fabclosure. Board-onlyorderacceptance andlaterhardwareacceptance remainseparate. Nothingneededfromuser; noorder/payment/merge. KeepgoalACTIVE.
+
+---
+
 # Concrete panel backlight study — goal ACTIVE
 
 Accepted carrier remains 610d0f1, 498tracks/522vias/376findings, native e77e41647b79cbe31c50716bfba84aad48ca7a3ec3538bb9aa1fb19a025fed19. Local e9434e2 connector audit and 602923c power/runtime screen remain held for the next substantial push. Restart completed and clean files verified intact. No carrier or upstream module changes.

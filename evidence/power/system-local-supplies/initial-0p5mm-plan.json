@@ -1,0 +1,789 @@
+{
+  "status": "PLAN_ONLY_NATIVE_AND_INDEPENDENT_CHECKS_REQUIRED",
+  "baseline_sha256": "e77e41647b79cbe31c50716bfba84aad48ca7a3ec3538bb9aa1fb19a025fed19",
+  "paths": [
+    {
+      "net": "SYS_5V",
+      "source": [
+        "C747",
+        1
+      ],
+      "destination": [
+        "C746",
+        1
+      ],
+      "connection": ".C747 > .pin1",
+      "width_mm": 0.5,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 45.500002,
+          "y": -33.3,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 42.5,
+          "y": -32.379884,
+          "width": 0.5,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "SYS_5V",
+      "source": [
+        "C150",
+        1
+      ],
+      "destination": [
+        "U15",
+        2
+      ],
+      "connection": ".C150 > .pin1",
+      "width_mm": 0.4,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 17,
+          "y": 30.3375,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 18.75,
+          "y": 31.2375,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 19.05,
+          "y": 31.25,
+          "width": 0.4,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "SYS_5V",
+      "source": [
+        "C151",
+        1
+      ],
+      "destination": [
+        "C150",
+        1
+      ],
+      "connection": ".C151 > .pin1",
+      "width_mm": 0.4,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 16.49,
+          "y": 28.5,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 17,
+          "y": 30.3375,
+          "width": 0.4,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "SYS_5V",
+      "source": [
+        "C200",
+        1
+      ],
+      "destination": [
+        "U20",
+        2
+      ],
+      "connection": ".C200 > .pin1",
+      "width_mm": 0.5,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 40.49,
+          "y": 28,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 40.89,
+          "y": 28.5,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.09,
+          "y": 28.7,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 43.39,
+          "y": 28.7,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 44.525,
+          "y": 28.175,
+          "width": 0.5,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "SYS_5V",
+      "source": [
+        "C201",
+        1
+      ],
+      "destination": [
+        "U20",
+        6
+      ],
+      "connection": ".C201 > .pin1",
+      "width_mm": 0.5,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 40.49,
+          "y": 22,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 40.89,
+          "y": 22.5,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.09,
+          "y": 22.7,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 42.09,
+          "y": 22.95,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 42.09,
+          "y": 22.95,
+          "from_layer": "top",
+          "to_layer": "bottom",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 42.09,
+          "y": 22.95,
+          "width": 0.5,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 43.04,
+          "y": 23.15,
+          "width": 0.5,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 43.29,
+          "y": 23.15,
+          "width": 0.5,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "via",
+          "x": 43.29,
+          "y": 23.15,
+          "from_layer": "bottom",
+          "to_layer": "top",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 43.29,
+          "y": 23.15,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 44.525,
+          "y": 23.095,
+          "width": 0.5,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "SYS_5V",
+      "source": [
+        "C202",
+        1
+      ],
+      "destination": [
+        "U21",
+        2
+      ],
+      "connection": ".C202 > .pin1",
+      "width_mm": 0.5,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 62.49,
+          "y": 28,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 62.89,
+          "y": 28.5,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 63.09,
+          "y": 28.7,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 65.39,
+          "y": 28.7,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 66.525,
+          "y": 28.175,
+          "width": 0.5,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "SYS_5V",
+      "source": [
+        "C203",
+        1
+      ],
+      "destination": [
+        "U21",
+        6
+      ],
+      "connection": ".C203 > .pin1",
+      "width_mm": 0.5,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 62.49,
+          "y": 22,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 62.89,
+          "y": 22.5,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 63.09,
+          "y": 22.7,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 63.49,
+          "y": 23.05,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 63.49,
+          "y": 23.05,
+          "from_layer": "top",
+          "to_layer": "bottom",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 63.49,
+          "y": 23.05,
+          "width": 0.5,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 64.84,
+          "y": 24.4,
+          "width": 0.5,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "via",
+          "x": 64.84,
+          "y": 24.4,
+          "from_layer": "bottom",
+          "to_layer": "top",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 64.84,
+          "y": 24.4,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 65.19,
+          "y": 23.9,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 65.59,
+          "y": 23.5,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 66.525,
+          "y": 23.095,
+          "width": 0.5,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "SYS_5V",
+      "source": [
+        "U110",
+        5
+      ],
+      "destination": [
+        "C1100",
+        1
+      ],
+      "connection": ".U110 > .pin5",
+      "width_mm": 0.4,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 20.3,
+          "y": 0.95,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 22.179884,
+          "y": 0.95,
+          "width": 0.4,
+          "layer": "top"
+        }
+      ]
+    },
+    {
+      "net": "SYS_5V",
+      "source": [
+        "U110",
+        4
+      ],
+      "destination": [
+        "U110",
+        5
+      ],
+      "connection": ".U110 > .pin4",
+      "width_mm": 0.15,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 20.3,
+          "y": -0.95,
+          "width": 0.15,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 20.3,
+          "y": 0.95,
+          "width": 0.15,
+          "layer": "top"
+        }
+      ]
+    }
+  ],
+  "unrouted": [
+    {
+      "source": [
+        "U71",
+        3
+      ],
+      "destination": [
+        "C744",
+        1
+      ]
+    },
+    {
+      "source": [
+        "U71",
+        13
+      ],
+      "destination": [
+        "C745",
+        1
+      ]
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "C746",
+        1
+      ]
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "U71",
+        3
+      ]
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "U71",
+        13
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "source": [
+        "U71",
+        3
+      ],
+      "destination": [
+        "C744",
+        1
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        3
+      ],
+      "destination": [
+        "C744",
+        1
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        3
+      ],
+      "destination": [
+        "C744",
+        1
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        13
+      ],
+      "destination": [
+        "C745",
+        1
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        13
+      ],
+      "destination": [
+        "C745",
+        1
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        13
+      ],
+      "destination": [
+        "C745",
+        1
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "C746",
+        1
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "C746",
+        1
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "C746",
+        1
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "U71",
+        3
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "U71",
+        3
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "U71",
+        3
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "U71",
+        13
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "U71",
+        13
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "U71",
+        13
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ],
+      "reason": "No bounded route SYS_5V: 0 nodes, 0.0s"
+    },
+    {
+      "source": [
+        "C201",
+        1
+      ],
+      "destination": [
+        "U20",
+        6
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top"
+      ],
+      "reason": "No bounded route SYS_5V: 8426 nodes, 2.1s"
+    },
+    {
+      "source": [
+        "C203",
+        1
+      ],
+      "destination": [
+        "U21",
+        6
+      ],
+      "width_mm": 0.5,
+      "layers": [
+        "top"
+      ],
+      "reason": "No bounded route SYS_5V: 11934 nodes, 2.7s"
+    }
+  ],
+  "required_tasks": 14,
+  "global_source_or_trunk_added": false,
+  "hardware_accepted": false
+}

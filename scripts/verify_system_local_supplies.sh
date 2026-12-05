@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+switch_python="${SWITCH_PYTHON:-python3}"
+npm run check
+node --import tsx scripts/build_system_local_supplies.tsx
+node scripts/check_routing_candidate.mjs dist/system-local-supplies
+"$switch_python" scripts/validate_routing_candidate.py dist/system-local-supplies evidence/power/system-local-supplies/routing-plan.json
+"$switch_python" scripts/analyze_ground_islands.py dist/system-local-supplies
+"$switch_python" scripts/analyze_ctrl_3v3_islands.py dist/system-local-supplies
+"$switch_python" scripts/analyze_controller_5v_islands.py dist/system-local-supplies
+"$switch_python" scripts/analyze_haptic_supply_islands.py dist/system-local-supplies
+for hub_rail in MODULE_5V NVME_3V3 HP_3V3 USB_PORT1_VBUS USB_PORT2_VBUS HUB_BUCK_SW HUB_1V8_CORE HUB_1V8_PLL HUB_XTAL1 HUB_XTAL2 HUB_3V3 CTRL_CORE_1V1 CTRL_HAPTIC_ENABLE CTRL_ADC_RIGHT_X MODULE_3V3 USB_PORT3_VBUS USB_PORT7_VBUS AUDIO_XTI AUDIO_XTO USB_PORT4_VBUS USB_PORT5_VBUS USB_PORT6_VBUS USB_PORT6_POWER_EN USB_PORT6_OVERCURRENT_N USB_PORT7_POWER_EN USB_PORT7_OVERCURRENT_N; do
+ "$switch_python" scripts/analyze_haptic_supply_islands.py dist/system-local-supplies "$hub_rail" "$hub_rail-islands.json"
+done
+"$switch_python" scripts/audit_inner_via_clearance.py dist/system-local-supplies/circuit.json dist/system-local-supplies/inner-via-clearance.json
+"$switch_python" scripts/audit_thermal_plane_drills.py dist/system-local-supplies
+node scripts/verify_controller_usb_reference_cad.mjs dist/system-local-supplies
+"$switch_python" scripts/verify_display_connectors.py dist/system-local-supplies/circuit.json --relocated-display
+"$switch_python" scripts/analyze_controller_usb_references.py dist/system-local-supplies
+"$switch_python" scripts/analyze_audio_clock_reference.py dist/system-local-supplies
+"$switch_python" scripts/audit_dual_module_controls.py dist/system-local-supplies
+"$switch_python" scripts/analyze_haptic_supply_islands.py dist/system-local-supplies SYS_5V SYS_5V-islands.json
+"$switch_python" scripts/verify_system_local_supplies.py
+"$switch_python" scripts/analyze_system_local_wire.py
+"$switch_python" scripts/plot_system_local_supplies.py

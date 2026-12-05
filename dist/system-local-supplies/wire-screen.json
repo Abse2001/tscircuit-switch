@@ -1,0 +1,590 @@
+{
+  "input_sha256": "abf6c2bd5aa15ed5be4c8a65a4a74dd99e7b92160c392a65050d1ca345e36865",
+  "status": "CONDITIONAL_PARTIAL_WIRE_SCREEN_ONLY",
+  "branches": [
+    {
+      "source": [
+        "U71",
+        3
+      ],
+      "destination": [
+        "C744",
+        1
+      ],
+      "width_mm": 0.45,
+      "length_by_layer_mm": {
+        "top": 1.5924360000000064,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "length_mm": 1.5924360000000064,
+      "vias": 0,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.0017430855009523875,
+          "drop_V_per_1A_comparison": 0.0017430855009523875,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.0032061970141105244,
+          "drop_V_per_1A_comparison": 0.0032061970141105244,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "U71",
+        13
+      ],
+      "destination": [
+        "C745",
+        1
+      ],
+      "width_mm": 0.45,
+      "length_by_layer_mm": {
+        "top": 1.5924360000000064,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "length_mm": 1.5924360000000064,
+      "vias": 0,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.0017430855009523875,
+          "drop_V_per_1A_comparison": 0.0017430855009523875,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.0032061970141105244,
+          "drop_V_per_1A_comparison": 0.0032061970141105244,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "C746",
+        1
+      ],
+      "width_mm": 0.45,
+      "length_by_layer_mm": {
+        "top": 1.4723440053913992,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "length_mm": 1.4723440053913992,
+      "vias": 0,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.001611632422409379,
+          "drop_V_per_1A_comparison": 0.001611632422409379,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.002964404819929601,
+          "drop_V_per_1A_comparison": 0.002964404819929601,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "C747",
+        1
+      ],
+      "destination": [
+        "C746",
+        1
+      ],
+      "width_mm": 0.5,
+      "length_by_layer_mm": {
+        "top": 3.137933309275392,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "length_mm": 3.137933309275392,
+      "vias": 0,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.0030913125858233,
+          "drop_V_per_1A_comparison": 0.0030913125858233,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.005659774729396465,
+          "drop_V_per_1A_comparison": 0.005659774729396465,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "U71",
+        3
+      ],
+      "width_mm": 0.45,
+      "length_by_layer_mm": {
+        "top": 10.874873550698354,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "length_mm": 10.874873550698354,
+      "vias": 0,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.011903671112002513,
+          "drop_V_per_1A_comparison": 0.011903671112002513,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.021895377338290792,
+          "drop_V_per_1A_comparison": 0.021895377338290792,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "U71",
+        9
+      ],
+      "destination": [
+        "U71",
+        13
+      ],
+      "width_mm": 0.45,
+      "length_by_layer_mm": {
+        "top": 5.045266387248074,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "length_mm": 5.045266387248074,
+      "vias": 0,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.005522564604200431,
+          "drop_V_per_1A_comparison": 0.005522564604200431,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.01015809616599154,
+          "drop_V_per_1A_comparison": 0.01015809616599154,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "C150",
+        1
+      ],
+      "destination": [
+        "U15",
+        2
+      ],
+      "width_mm": 0.4,
+      "length_by_layer_mm": {
+        "top": 2.268127169152052,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "length_mm": 2.268127169152052,
+      "vias": 0,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.002793036599727241,
+          "drop_V_per_1A_comparison": 0.002793036599727241,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.00516749991450378,
+          "drop_V_per_1A_comparison": 0.00516749991450378,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "C151",
+        1
+      ],
+      "destination": [
+        "C150",
+        1
+      ],
+      "width_mm": 0.4,
+      "length_by_layer_mm": {
+        "top": 1.9069625717354801,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "length_mm": 1.9069625717354801,
+      "vias": 0,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.002348288195479977,
+          "drop_V_per_1A_comparison": 0.002348288195479977,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.004344654506338391,
+          "drop_V_per_1A_comparison": 0.004344654506338391,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "C200",
+        1
+      ],
+      "destination": [
+        "U20",
+        2
+      ],
+      "width_mm": 0.5,
+      "length_by_layer_mm": {
+        "top": 4.473695019628261,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "length_mm": 4.473695019628261,
+      "vias": 0,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.004407228693622355,
+          "drop_V_per_1A_comparison": 0.004407228693622355,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.008069038925803605,
+          "drop_V_per_1A_comparison": 0.008069038925803605,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "C201",
+        1
+      ],
+      "destination": [
+        "U20",
+        6
+      ],
+      "width_mm": 0.5,
+      "length_by_layer_mm": {
+        "top": 3.190155632340684,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 1.2208243919473756
+      },
+      "length_mm": 4.41098002428806,
+      "vias": 2,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.004345445463927208,
+          "drop_V_per_1A_comparison": 0.004345445463927208,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.007955922198710812,
+          "drop_V_per_1A_comparison": 0.007955922198710812,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "C202",
+        1
+      ],
+      "destination": [
+        "U21",
+        2
+      ],
+      "width_mm": 0.5,
+      "length_by_layer_mm": {
+        "top": 4.473695019628267,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "length_mm": 4.473695019628267,
+      "vias": 0,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.004407228693622361,
+          "drop_V_per_1A_comparison": 0.004407228693622361,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.008069038925803617,
+          "drop_V_per_1A_comparison": 0.008069038925803617,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "C203",
+        1
+      ],
+      "destination": [
+        "U21",
+        6
+      ],
+      "width_mm": 0.5,
+      "length_by_layer_mm": {
+        "top": 3.64962116597299,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 1.9091883092036779
+      },
+      "length_mm": 5.558809475176668,
+      "vias": 2,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.0054762214486883285,
+          "drop_V_per_1A_comparison": 0.0054762214486883285,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.01002621990089382,
+          "drop_V_per_1A_comparison": 0.01002621990089382,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "U110",
+        5
+      ],
+      "destination": [
+        "C1100",
+        1
+      ],
+      "width_mm": 0.4,
+      "length_by_layer_mm": {
+        "top": 1.8798840000000006,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "length_mm": 1.8798840000000006,
+      "vias": 0,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.002314942868571429,
+          "drop_V_per_1A_comparison": 0.002314942868571429,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.004282961088512843,
+          "drop_V_per_1A_comparison": 0.004282961088512843,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    },
+    {
+      "source": [
+        "U110",
+        4
+      ],
+      "destination": [
+        "U110",
+        5
+      ],
+      "width_mm": 0.15,
+      "length_by_layer_mm": {
+        "top": 1.9,
+        "inner1": 0,
+        "inner2": 0,
+        "bottom": 0
+      },
+      "length_mm": 1.9,
+      "vias": 0,
+      "scenarios": [
+        {
+          "assumption": "nominal",
+          "outer_copper_mm": 0.035,
+          "inner_copper_mm": 0.0152,
+          "etch_width_loss_mm": 0,
+          "temperature_C": 20,
+          "wire_only_R_ohm": 0.0062392380952380954,
+          "drop_V_per_1A_comparison": 0.0062392380952380954,
+          "1A_is_allocated_or_expected_load": false
+        },
+        {
+          "assumption": "thin_hot",
+          "outer_copper_mm": 0.025,
+          "inner_copper_mm": 0.012,
+          "etch_width_loss_mm": 0.02,
+          "temperature_C": 85,
+          "wire_only_R_ohm": 0.01265339083076923,
+          "drop_V_per_1A_comparison": 0.01265339083076923,
+          "1A_is_allocated_or_expected_load": false
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    "via and connector resistance",
+    "source and return impedance",
+    "capacitor impedance and loop inductance",
+    "transient current and ripple",
+    "actual copper thickness and etch tolerance",
+    "heat and regulator stability"
+  ],
+  "global_supply_or_PDN_accepted": false,
+  "hardware_accepted": false
+}

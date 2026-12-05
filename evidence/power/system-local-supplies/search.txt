@@ -1,0 +1,31 @@
+{"net": "SYS_5V", "nodes": 30, "seconds": 0.02, "vias": 0, "points": 2}
+PLANNED ('U71', 3) ('C744', 1) vias 0
+{"net": "SYS_5V", "nodes": 31, "seconds": 0.02, "vias": 0, "points": 2}
+PLANNED ('U71', 13) ('C745', 1) vias 0
+{"net": "SYS_5V", "nodes": 27, "seconds": 0.02, "vias": 0, "points": 2}
+PLANNED ('U71', 9) ('C746', 1) vias 0
+{"net": "SYS_5V", "nodes": 971, "seconds": 0.25, "vias": 0, "points": 2}
+PLANNED ('C747', 1) ('C746', 1) vias 0
+{"net": "SYS_5V", "nodes": 8901, "seconds": 2.37, "vias": 0, "points": 12}
+PLANNED ('U71', 9) ('U71', 3) vias 0
+{"net": "SYS_5V", "nodes": 1299, "seconds": 0.35, "vias": 0, "points": 11}
+PLANNED ('U71', 9) ('U71', 13) vias 0
+{"net": "SYS_5V", "nodes": 460, "seconds": 0.15, "vias": 0, "points": 3}
+PLANNED ('C150', 1) ('U15', 2) vias 0
+{"net": "SYS_5V", "nodes": 358, "seconds": 0.09, "vias": 0, "points": 2}
+PLANNED ('C151', 1) ('C150', 1) vias 0
+{"net": "SYS_5V", "nodes": 1101, "seconds": 0.31, "vias": 0, "points": 5}
+PLANNED ('C200', 1) ('U20', 2) vias 0
+REJECT {'source': ('C201', 1), 'destination': ('U20', 6), 'width_mm': 0.5, 'layers': ['top'], 'reason': 'No bounded route SYS_5V: 8426 nodes, 2.2s'}
+{"net": "SYS_5V", "nodes": 3104, "seconds": 1.15, "vias": 2, "points": 11}
+PLANNED ('C201', 1) ('U20', 6) vias 2
+{"net": "SYS_5V", "nodes": 1100, "seconds": 0.29, "vias": 0, "points": 5}
+PLANNED ('C202', 1) ('U21', 2) vias 0
+REJECT {'source': ('C203', 1), 'destination': ('U21', 6), 'width_mm': 0.5, 'layers': ['top'], 'reason': 'No bounded route SYS_5V: 11934 nodes, 3.3s'}
+{"net": "SYS_5V", "nodes": 8728, "seconds": 2.54, "vias": 2, "points": 12}
+PLANNED ('C203', 1) ('U21', 6) vias 2
+{"net": "SYS_5V", "nodes": 37, "seconds": 0.03, "vias": 0, "points": 2}
+PLANNED ('U110', 5) ('C1100', 1) vias 0
+{"net": "SYS_5V", "nodes": 37, "seconds": 0.03, "vias": 0, "points": 2}
+PLANNED ('U110', 4) ('U110', 5) vias 0
+PLAN SUMMARY 14 of 14 unrouted 0

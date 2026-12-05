@@ -1,0 +1,36 @@
+REJECT {'source': ('U71', 3), 'destination': ('C744', 1), 'width_mm': 0.5, 'layers': ['top'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 3), 'destination': ('C744', 1), 'width_mm': 0.5, 'layers': ['top', 'bottom'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 3), 'destination': ('C744', 1), 'width_mm': 0.5, 'layers': ['top', 'inner1', 'inner2', 'bottom'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 13), 'destination': ('C745', 1), 'width_mm': 0.5, 'layers': ['top'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 13), 'destination': ('C745', 1), 'width_mm': 0.5, 'layers': ['top', 'bottom'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 13), 'destination': ('C745', 1), 'width_mm': 0.5, 'layers': ['top', 'inner1', 'inner2', 'bottom'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 9), 'destination': ('C746', 1), 'width_mm': 0.5, 'layers': ['top'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 9), 'destination': ('C746', 1), 'width_mm': 0.5, 'layers': ['top', 'bottom'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 9), 'destination': ('C746', 1), 'width_mm': 0.5, 'layers': ['top', 'inner1', 'inner2', 'bottom'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+{"net": "SYS_5V", "nodes": 971, "seconds": 0.23, "vias": 0, "points": 2}
+PLANNED ('C747', 1) ('C746', 1) vias 0
+REJECT {'source': ('U71', 9), 'destination': ('U71', 3), 'width_mm': 0.5, 'layers': ['top'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 9), 'destination': ('U71', 3), 'width_mm': 0.5, 'layers': ['top', 'bottom'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 9), 'destination': ('U71', 3), 'width_mm': 0.5, 'layers': ['top', 'inner1', 'inner2', 'bottom'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 9), 'destination': ('U71', 13), 'width_mm': 0.5, 'layers': ['top'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 9), 'destination': ('U71', 13), 'width_mm': 0.5, 'layers': ['top', 'bottom'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+REJECT {'source': ('U71', 9), 'destination': ('U71', 13), 'width_mm': 0.5, 'layers': ['top', 'inner1', 'inner2', 'bottom'], 'reason': 'No bounded route SYS_5V: 0 nodes, 0.0s'}
+{"net": "SYS_5V", "nodes": 460, "seconds": 0.12, "vias": 0, "points": 3}
+PLANNED ('C150', 1) ('U15', 2) vias 0
+{"net": "SYS_5V", "nodes": 358, "seconds": 0.08, "vias": 0, "points": 2}
+PLANNED ('C151', 1) ('C150', 1) vias 0
+{"net": "SYS_5V", "nodes": 1101, "seconds": 0.29, "vias": 0, "points": 5}
+PLANNED ('C200', 1) ('U20', 2) vias 0
+REJECT {'source': ('C201', 1), 'destination': ('U20', 6), 'width_mm': 0.5, 'layers': ['top'], 'reason': 'No bounded route SYS_5V: 8426 nodes, 2.1s'}
+{"net": "SYS_5V", "nodes": 3104, "seconds": 0.84, "vias": 2, "points": 11}
+PLANNED ('C201', 1) ('U20', 6) vias 2
+{"net": "SYS_5V", "nodes": 1100, "seconds": 0.28, "vias": 0, "points": 5}
+PLANNED ('C202', 1) ('U21', 2) vias 0
+REJECT {'source': ('C203', 1), 'destination': ('U21', 6), 'width_mm': 0.5, 'layers': ['top'], 'reason': 'No bounded route SYS_5V: 11934 nodes, 2.7s'}
+{"net": "SYS_5V", "nodes": 8728, "seconds": 2.3, "vias": 2, "points": 12}
+PLANNED ('C203', 1) ('U21', 6) vias 2
+{"net": "SYS_5V", "nodes": 37, "seconds": 0.03, "vias": 0, "points": 2}
+PLANNED ('U110', 5) ('C1100', 1) vias 0
+{"net": "SYS_5V", "nodes": 37, "seconds": 0.02, "vias": 0, "points": 2}
+PLANNED ('U110', 4) ('U110', 5) vias 0
+PLAN SUMMARY 9 of 14 unrouted 5
