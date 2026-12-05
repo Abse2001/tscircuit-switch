@@ -1,0 +1,305 @@
+{
+  "status": "LOCAL_TRIALS_ONLY_NO_COPPER_APPLIED",
+  "baseline_sha256": "3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0",
+  "original_USB_N_trials": [
+    {
+      "width_mm": 0.15,
+      "max_vias": 0,
+      "status": "NO_ROUTE",
+      "reason": "No bounded route CTRL_USB_N: 498 nodes, 0.1s"
+    },
+    {
+      "width_mm": 0.15,
+      "max_vias": 2,
+      "status": "NO_ROUTE",
+      "reason": "No bounded route CTRL_USB_N: 498 nodes, 0.1s"
+    },
+    {
+      "width_mm": 0.1,
+      "max_vias": 0,
+      "status": "NO_ROUTE",
+      "reason": "No bounded route CTRL_USB_N: 574 nodes, 0.1s"
+    },
+    {
+      "width_mm": 0.1,
+      "max_vias": 2,
+      "status": "NO_ROUTE",
+      "reason": "No bounded route CTRL_USB_N: 574 nodes, 0.1s"
+    }
+  ],
+  "haptic_via_relocation_trials": [
+    {
+      "candidate_mm": [
+        1.0,
+        -16.0
+      ],
+      "clearance_blockers": [
+        {
+          "object": "saved_phase_null_13_7:17",
+          "net": "CTRL_IMU_INTERRUPT",
+          "shortfall_mm": 0.02054356928161294
+        },
+        {
+          "object": "saved_phase_null_13_7:13",
+          "net": "CTRL_IMU_INTERRUPT",
+          "shortfall_mm": 0.3230490823451316
+        },
+        {
+          "object": "saved_phase_null_13_7:14",
+          "net": "CTRL_IMU_INTERRUPT",
+          "shortfall_mm": 0.30164936381988156
+        },
+        {
+          "object": "saved_phase_null_13_7:15",
+          "net": "CTRL_IMU_INTERRUPT",
+          "shortfall_mm": 0.21817420489768802
+        },
+        {
+          "object": "saved_phase_null_13_7:16",
+          "net": "CTRL_IMU_INTERRUPT",
+          "shortfall_mm": 0.1210467041530904
+        },
+        {
+          "object": "saved_phase_null_13_7:12",
+          "net": "CTRL_IMU_INTERRUPT",
+          "shortfall_mm": 0.31222463901689435
+        },
+        {
+          "object": "saved_phase_null_13_7:9",
+          "net": "CTRL_IMU_INTERRUPT",
+          "shortfall_mm": 0.08946853682757272
+        },
+        {
+          "object": "saved_phase_null_13_7:10",
+          "net": "CTRL_IMU_INTERRUPT",
+          "shortfall_mm": 0.1315729485355586
+        },
+        {
+          "object": "saved_phase_null_13_7:11",
+          "net": "CTRL_IMU_INTERRUPT",
+          "shortfall_mm": 0.23523828528330468
+        },
+        {
+          "object": "saved_phase_null_4_15:36",
+          "net": "CTRL_BTN_R_N",
+          "shortfall_mm": 0.2550100000000011
+        },
+        {
+          "object": "saved_phase_null_5_14:10",
+          "net": "CTRL_BTN_ZR_N",
+          "shortfall_mm": 0.01746523137807887
+        },
+        {
+          "object": "saved_phase_null_5_12:28",
+          "net": "CTRL_BTN_X_N",
+          "shortfall_mm": 0.34166646416974994
+        }
+      ],
+      "status": "CLEARANCE_REJECTED"
+    },
+    {
+      "candidate_mm": [
+        2.0,
+        -16.6
+      ],
+      "clearance_blockers": [
+        {
+          "object": "saved_phase_null_73_3:8",
+          "net": "CTRL_CORE_1V1",
+          "shortfall_mm": 0.35001
+        },
+        {
+          "object": "saved_phase_null_5_9:9",
+          "net": "CTRL_BTN_Y_N",
+          "shortfall_mm": 0.289549653553047
+        }
+      ],
+      "status": "CLEARANCE_REJECTED"
+    },
+    {
+      "candidate_mm": [
+        2.0,
+        -15.6
+      ],
+      "clearance_blockers": [
+        {
+          "object": "saved_phase_null_73_3:8",
+          "net": "CTRL_CORE_1V1",
+          "shortfall_mm": 0.01402432593428149
+        },
+        {
+          "object": "saved_phase_null_73_3:9",
+          "net": "CTRL_CORE_1V1",
+          "shortfall_mm": 0.0861012703473985
+        },
+        {
+          "object": "saved_phase_null_4_15:36",
+          "net": "CTRL_BTN_R_N",
+          "shortfall_mm": 0.14500999999999992
+        },
+        {
+          "object": "saved_phase_null_5_14:10",
+          "net": "CTRL_BTN_ZR_N",
+          "shortfall_mm": 0.35001
+        }
+      ],
+      "status": "CLEARANCE_REJECTED"
+    },
+    {
+      "candidate_mm": [
+        5.1,
+        -19.8
+      ],
+      "clearance_blockers": [],
+      "status": "NO_TOP_ESCAPE",
+      "reason": "No bounded route CTRL_HAPTIC_ENABLE: 5071 nodes, 0.9s"
+    }
+  ],
+  "sampled_region_mm": [
+    -0.5,
+    -18,
+    4,
+    -14.9
+  ],
+  "sampling_step_mm": 0.025,
+  "sampled_clearance_valid_vias": [
+    {
+      "x": 0.775,
+      "y": -15.45,
+      "extra_margin_mm": 0.0022636795404141763
+    },
+    {
+      "x": 0.8,
+      "y": -15.45,
+      "extra_margin_mm": 0.004989999999998662
+    },
+    {
+      "x": 0.8,
+      "y": -15.425,
+      "extra_margin_mm": 0.019544479321211616
+    },
+    {
+      "x": 0.8,
+      "y": -15.4,
+      "extra_margin_mm": 0.013523929739602536
+    },
+    {
+      "x": 0.8,
+      "y": -15.375,
+      "extra_margin_mm": 0.008625347529858274
+    },
+    {
+      "x": 0.825,
+      "y": -15.45,
+      "extra_margin_mm": 0.004989999999998662
+    },
+    {
+      "x": 0.825,
+      "y": -15.425,
+      "extra_margin_mm": 0.029989999999999017
+    },
+    {
+      "x": 0.825,
+      "y": -15.4,
+      "extra_margin_mm": 0.032016698521719456
+    },
+    {
+      "x": 0.825,
+      "y": -15.375,
+      "extra_margin_mm": 0.007472494121613826
+    },
+    {
+      "x": 0.85,
+      "y": -15.45,
+      "extra_margin_mm": 0.004989999999998662
+    },
+    {
+      "x": 0.85,
+      "y": -15.425,
+      "extra_margin_mm": 0.029989999999999017
+    },
+    {
+      "x": 0.85,
+      "y": -15.4,
+      "extra_margin_mm": 0.02815972022895108
+    },
+    {
+      "x": 0.85,
+      "y": -15.375,
+      "extra_margin_mm": 0.0033654065864883176
+    },
+    {
+      "x": 0.875,
+      "y": -15.45,
+      "extra_margin_mm": 0.004989999999998662
+    },
+    {
+      "x": 0.875,
+      "y": -15.425,
+      "extra_margin_mm": 0.029989999999999017
+    },
+    {
+      "x": 0.875,
+      "y": -15.4,
+      "extra_margin_mm": 0.02582776432553191
+    },
+    {
+      "x": 0.875,
+      "y": -15.375,
+      "extra_margin_mm": 0.0008796624137066278
+    },
+    {
+      "x": 0.9,
+      "y": -15.45,
+      "extra_margin_mm": 0.004989999999998662
+    },
+    {
+      "x": 0.9,
+      "y": -15.425,
+      "extra_margin_mm": 0.028943541470667078
+    },
+    {
+      "x": 0.9,
+      "y": -15.4,
+      "extra_margin_mm": 0.02504750000000089
+    },
+    {
+      "x": 0.9,
+      "y": -15.375,
+      "extra_margin_mm": 4.750000000053323e-05
+    },
+    {
+      "x": 0.925,
+      "y": -15.425,
+      "extra_margin_mm": 0.011265871941003314
+    },
+    {
+      "x": 0.925,
+      "y": -15.4,
+      "extra_margin_mm": 0.02504750000000089
+    },
+    {
+      "x": 0.925,
+      "y": -15.375,
+      "extra_margin_mm": 4.750000000053323e-05
+    },
+    {
+      "x": 0.95,
+      "y": -15.4,
+      "extra_margin_mm": 0.011265871941003536
+    },
+    {
+      "x": 0.95,
+      "y": -15.375,
+      "extra_margin_mm": 4.750000000053323e-05
+    },
+    {
+      "x": 0.975,
+      "y": -15.375,
+      "extra_margin_mm": 4.750000000053323e-05
+    }
+  ],
+  "continuous_global_impossibility_claimed": false,
+  "next": "Review bounded rerouting of interfering button/control inner tracks or wider controller placement before a paired USB route. No clearance relaxation or default enable/pin change.",
+  "hardware_accepted": false
+}

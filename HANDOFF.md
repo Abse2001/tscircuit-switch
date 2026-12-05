@@ -1,3 +1,19 @@
+# Contact / bypass routing advanced — goal ACTIVE
+
+Current development: `studies/contact-rails.tsx`, `dist/contact-rails/circuit.json`, SHA256 `a4dacaec71bc99c8880cb5c3dc24b2eb45093b78909e023d18f252b8652544f8`. **376 tracks / 401 .45/.30 mm full-stack vias / 563 unresolved findings** (42 fewer). Adds 17 tracks / four vias for six MODULE_5V contacts, nine NVME_3V3 contacts, four HP_3V3 ports and two USB_PORT1_VBUS bypass ports. All 161 selected nets / 874 ports pass; new 21 physical ports connect. Every prior part/pad/source port/pin-net/CAD record and track/via is exact. No source, enable, pin assignment or new regulator/feed added.
+
+Independent hard geometry passes; all prior 344 GND / 72 controller 3V3 / seven controller 5V / 18 haptic supply pads remain connected. Drill/wire ≥.200 mm and drill/inner-pour ≥.2729535 mm. Nine style, 159 isolated-pour, one courtyard warning and native unrouted-board preflight remain. All 292 actual carrier meshes load, missing exact J30/U62 unchanged. Full mechanics/STEP/folded-ribbon fit unaccepted.
+
+Conditional thin-hot max-pair drops: MODULE5V 12.79 mV at hypothetical 3 A, NVMe 98.36 mV at 2 A, HP 7.33 mV at 0.2 A, USB 23.57 mV at 0.5 A. These are interconnect hypotheses, not source/load/thermal acceptance. SSD feed position/regulation/actual device demand especially need qualification. HP has existing U73 DBV regulator; thermal/bypass/startup unqualified. USB_PORT2_VBUS to C211 remains pending.
+
+Controller USB trials did not alter copper: both .15/.10 mm zero/two-via escapes fail locally; four proposed haptic-via reworks rejected. Local .025 mm grid has 27 clearance-valid sites in original pocket, not a global-impossibility proof. Reproduce `scripts/review_controller_usb_escapes.py dist/haptic-supply`; see rejected-trial JSON. A broader bounded control/button rework or placement review is needed; retain all good copper and constraints meanwhile.
+
+See [evidence/CONTACT-RAIL-ROUTING.md](evidence/CONTACT-RAIL-ROUTING.md), native/CAD/connectivity/DC proofs and `scripts/verify_contact_rails.sh`. Next: USB/bypass routing and local power review; exact SSD/feed and module compatibility; tighter boost regulation/protection and independent battery/PD/AON startup; panel/mechanical/fabrication acceptance. **Not order-ready**. Canonical source/build and registry stay verified 1.0.17. No publication, order, payment or merge.
+
+The full `scripts/verify_contact_rails.sh` passed, including native replay, independent checks, CAD, display verification and unchanged-default haptic diagnostic regression. Layer-overlay plot inspected.
+
+---
+
 # Tighter divider built and rejected as robust protection — goal ACTIVE
 
 Carrier unchanged: **359 tracks / 397 vias / 605 unresolved findings**, native `3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0`. Original boost unchanged at `5f2df88abafd0412f7d42c06a83d6bf5a406e7264f592e2bdaf247414d10dadf`. New `studies/precision-boost-5v.tsx` is isolated/default-off/unrouted: three divider BOM changes only, nominal 4.9938 V. Actual supplier imports for 5.23 kΩ / 10 kΩ; 68 kΩ C860482 has no importable library entry, so same-family footprint reused pending review and its old different-part CAD removed. 21 actual alternative meshes load, missing U194/R1940; carrier CAD and existing bundle unchanged.

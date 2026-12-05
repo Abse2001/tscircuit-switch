@@ -1,0 +1,691 @@
+{
+  "status": "LOCAL_GEOMETRY_NATIVE_CHECKS_PENDING",
+  "baseline_sha256": "3adfe47d2b0e3f5d88edbfe27642e8a8943f9f43ad0a418e738764c608dd79f0",
+  "clusters": [
+    {
+      "net": "MODULE_5V",
+      "paths": [
+        {
+          "connection": ".J1 > .pin79",
+          "source": [
+            "J1",
+            79
+          ],
+          "destination": [
+            "J1",
+            77
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -58.5,
+              "y": -8.3,
+              "width": 0.3,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -58.5,
+              "y": -7.9,
+              "width": 0.3,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.3
+        },
+        {
+          "connection": ".J1 > .pin81",
+          "source": [
+            "J1",
+            81
+          ],
+          "destination": [
+            "J1",
+            79
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -58.5,
+              "y": -8.7,
+              "width": 0.6,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -58.5,
+              "y": -8.3,
+              "width": 0.6,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.6
+        },
+        {
+          "connection": ".J1 > .pin83",
+          "source": [
+            "J1",
+            83
+          ],
+          "destination": [
+            "J1",
+            81
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -58.5,
+              "y": -9.1,
+              "width": 0.6,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -58.5,
+              "y": -8.7,
+              "width": 0.6,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.6
+        },
+        {
+          "connection": ".J1 > .pin85",
+          "source": [
+            "J1",
+            85
+          ],
+          "destination": [
+            "J1",
+            83
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -58.5,
+              "y": -9.5,
+              "width": 0.6,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -58.5,
+              "y": -9.1,
+              "width": 0.6,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.6
+        },
+        {
+          "connection": ".J1 > .pin87",
+          "source": [
+            "J1",
+            87
+          ],
+          "destination": [
+            "J1",
+            85
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -58.5,
+              "y": -9.9,
+              "width": 0.3,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -58.5,
+              "y": -9.5,
+              "width": 0.3,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.3
+        }
+      ],
+      "pending": [],
+      "trace_id_prefix": "contact_MODULE_5V"
+    },
+    {
+      "net": "NVME_3V3",
+      "paths": [
+        {
+          "connection": ".J30 > .pin4",
+          "source": [
+            "J30",
+            4
+          ],
+          "destination": [
+            "J30",
+            2
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -81.1248494,
+              "y": -21.774948000000002,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -81.6249754,
+              "y": -21.774948000000002,
+              "width": 0.4,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.4
+        },
+        {
+          "connection": ".J30 > .pin12",
+          "source": [
+            "J30",
+            12
+          ],
+          "destination": [
+            "J30",
+            4
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -79.1248534,
+              "y": -21.774948000000002,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -79.1248494,
+              "y": -22.674948,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -79.3248494,
+              "y": -22.874948,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -80.9248494,
+              "y": -22.874948,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -81.1248494,
+              "y": -22.674948,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -81.1248494,
+              "y": -21.774948000000002,
+              "width": 0.4,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.4
+        },
+        {
+          "connection": ".J30 > .pin14",
+          "source": [
+            "J30",
+            14
+          ],
+          "destination": [
+            "J30",
+            12
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -78.6249814,
+              "y": -21.774948000000002,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -79.1248534,
+              "y": -21.774948000000002,
+              "width": 0.4,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.4
+        },
+        {
+          "connection": ".J30 > .pin16",
+          "source": [
+            "J30",
+            16
+          ],
+          "destination": [
+            "J30",
+            14
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -78.1248554,
+              "y": -21.774948000000002,
+              "width": 0.6,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -78.6249814,
+              "y": -21.774948000000002,
+              "width": 0.6,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.6
+        },
+        {
+          "connection": ".J30 > .pin18",
+          "source": [
+            "J30",
+            18
+          ],
+          "destination": [
+            "J30",
+            16
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -77.6249834,
+              "y": -21.774948000000002,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -78.1248554,
+              "y": -21.774948000000002,
+              "width": 0.4,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.4
+        },
+        {
+          "connection": ".J30 > .pin70",
+          "source": [
+            "J30",
+            70
+          ],
+          "destination": [
+            "J30",
+            18
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -64.6250094,
+              "y": -21.774948000000002,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -64.6249834,
+              "y": -20.874948,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -64.8249834,
+              "y": -20.674948,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -77.4249834,
+              "y": -20.674948,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -77.6249834,
+              "y": -20.874948,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -77.6249834,
+              "y": -21.774948000000002,
+              "width": 0.4,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.4
+        },
+        {
+          "connection": ".J30 > .pin72",
+          "source": [
+            "J30",
+            72
+          ],
+          "destination": [
+            "J30",
+            70
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -64.1248834,
+              "y": -21.774948000000002,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -64.6250094,
+              "y": -21.774948000000002,
+              "width": 0.4,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.4
+        },
+        {
+          "connection": ".J30 > .pin74",
+          "source": [
+            "J30",
+            74
+          ],
+          "destination": [
+            "J30",
+            72
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": -63.6250114,
+              "y": -21.774948000000002,
+              "width": 0.6,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -64.1248834,
+              "y": -21.774948000000002,
+              "width": 0.6,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.6
+        }
+      ],
+      "pending": [],
+      "trace_id_prefix": "contact_NVME_3V3"
+    },
+    {
+      "net": "HP_3V3",
+      "paths": [
+        {
+          "connection": ".C752 > .pin1",
+          "source": [
+            "C752",
+            1
+          ],
+          "destination": [
+            "U72",
+            9
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 58.500002,
+              "y": -9,
+              "width": 0.6,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 55.5,
+              "y": -8.9,
+              "width": 0.6,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 55.3,
+              "y": -9.1,
+              "width": 0.6,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 55.3,
+              "y": -10.1,
+              "width": 0.6,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.6
+        },
+        {
+          "connection": ".C754 > .pin1",
+          "source": [
+            "C754",
+            1
+          ],
+          "destination": [
+            "U72",
+            9
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 60.499998,
+              "y": -24.5,
+              "width": 0.6,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 59.1,
+              "y": -18.5,
+              "width": 0.6,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": 59.1,
+              "y": -18.5,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 59.1,
+              "y": -18.5,
+              "width": 0.6,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": 55.3,
+              "y": -11.1,
+              "width": 0.6,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "via",
+              "x": 55.3,
+              "y": -11.1,
+              "from_layer": "bottom",
+              "to_layer": "top",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 55.3,
+              "y": -11.1,
+              "width": 0.6,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 55.3,
+              "y": -10.1,
+              "width": 0.6,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.6
+        },
+        {
+          "connection": ".U73 > .pin5",
+          "source": [
+            "U73",
+            5
+          ],
+          "destination": [
+            "C754",
+            1
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 62.699901,
+              "y": -24.44996,
+              "width": 0.6,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 60.499998,
+              "y": -24.5,
+              "width": 0.6,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.6
+        }
+      ],
+      "pending": [],
+      "trace_id_prefix": "contact_HP_3V3"
+    },
+    {
+      "net": "USB_PORT2_VBUS",
+      "paths": [],
+      "pending": [
+        [
+          "C211",
+          1
+        ]
+      ],
+      "trace_id_prefix": "contact_USB_PORT2_VBUS"
+    },
+    {
+      "net": "USB_PORT1_VBUS",
+      "paths": [
+        {
+          "connection": ".C210 > .pin1",
+          "source": [
+            "C210",
+            1
+          ],
+          "destination": [
+            "U20",
+            15
+          ],
+          "route": [
+            {
+              "route_type": "wire",
+              "x": 41.49,
+              "y": 11,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 42.29,
+              "y": 12.3,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "via",
+              "x": 42.29,
+              "y": 12.3,
+              "from_layer": "top",
+              "to_layer": "bottom",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 42.29,
+              "y": 12.3,
+              "width": 0.4,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": 43.79,
+              "y": 14.5,
+              "width": 0.4,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "wire",
+              "x": 49.19,
+              "y": 27.6,
+              "width": 0.4,
+              "layer": "bottom"
+            },
+            {
+              "route_type": "via",
+              "x": 49.19,
+              "y": 27.6,
+              "from_layer": "bottom",
+              "to_layer": "top",
+              "via_diameter": 0.45,
+              "via_hole_diameter": 0.3
+            },
+            {
+              "route_type": "wire",
+              "x": 49.19,
+              "y": 27.6,
+              "width": 0.4,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": 49.475,
+              "y": 28.175,
+              "width": 0.4,
+              "layer": "top"
+            }
+          ],
+          "width_mm": 0.4
+        }
+      ],
+      "pending": [],
+      "trace_id_prefix": "contact_USB_PORT1_VBUS"
+    }
+  ],
+  "hardware_accepted": false
+}

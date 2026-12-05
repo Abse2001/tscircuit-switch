@@ -1,0 +1,186 @@
+{
+  "status": "HASHED_CHECKED_ADDITIVE_ROUTING_ENGINEERING_CHECKPOINT",
+  "parent_commit": "e80bc062f450fdf33b8617774e5fdf3928bbb136",
+  "full_verification_script": "scripts/verify_contact_rails.sh",
+  "complete_script_passed": true,
+  "native_sha256": "a4dacaec71bc99c8880cb5c3dc24b2eb45093b78909e023d18f252b8652544f8",
+  "tracks": 376,
+  "vias": 401,
+  "unresolved_findings": 563,
+  "new_tracks": 17,
+  "new_fullstack_vias": 4,
+  "selected_nets": 161,
+  "selected_ports": 874,
+  "actual_carrier_meshes": 292,
+  "legacy_default_rail_diagnostic_byte_identical": true,
+  "all_prior_parts_pin_nets_CAD_and_tracks_vias_exact": true,
+  "controller_USB_trials_applied": false,
+  "hardware_accepted": false,
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 33979,
+      "sha256": "fd92869f2285a95c8ef3fce55c4533e2482e8142fe722a8a3f0d0387fd2314fd"
+    },
+    {
+      "path": "dist/contact-rails/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "90b646721060204c3a99a67a5cf506b984cce9cf2745fb503852379b9ed5e4da"
+    },
+    {
+      "path": "dist/contact-rails/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "d26bb801268b62cd763ad1807c861f36bb446f0302eca7a1b42279b50ae0fd96"
+    },
+    {
+      "path": "dist/contact-rails/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "990fdc4410900aa38bb0e68fc743836df972812182cf412bc343d717149cdc8c"
+    },
+    {
+      "path": "dist/contact-rails/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "9c999402c374f43b38ef78ff666709196746acb50cf8e0080cbe83c680d04fda"
+    },
+    {
+      "path": "dist/contact-rails/acceptance.json",
+      "bytes": 307,
+      "sha256": "b67c66020cd5190e0b5ebec7bf35ee18403054e93c70bb89f122a7e3885008aa"
+    },
+    {
+      "path": "dist/contact-rails/bounded-verification.json",
+      "bytes": 943,
+      "sha256": "f650127bcfc23675bb2dde0b9eebd676ee3ce5027d72912973bc3fffc52cdd92"
+    },
+    {
+      "path": "dist/contact-rails/cad-verification.json",
+      "bytes": 450,
+      "sha256": "b4ba490ee6e1572220a97501c6083f0e6ef5a57e6080cef606819a09b2fec6ad"
+    },
+    {
+      "path": "dist/contact-rails/circuit.json",
+      "bytes": 12131230,
+      "sha256": "a4dacaec71bc99c8880cb5c3dc24b2eb45093b78909e023d18f252b8652544f8"
+    },
+    {
+      "path": "dist/contact-rails/contact-rail-dc-screen.json",
+      "bytes": 5250,
+      "sha256": "ffc46cee542e4db6d0c3cf6878b4f01165955e3474d6bbe0d233de3a554813a9"
+    },
+    {
+      "path": "dist/contact-rails/contact-rails.png",
+      "bytes": 203304,
+      "sha256": "99344a9d175728720da01d4e261a96dc9aed74516f0aa57bcc18c7a897d38104"
+    },
+    {
+      "path": "dist/contact-rails/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "74894816467b8ee32bb49a1373ae766ffaaa7907a0fd41aebb1d0e12e886647a"
+    },
+    {
+      "path": "dist/contact-rails/ctrl-3v3-islands.json",
+      "bytes": 19748,
+      "sha256": "61830f42bbe4f7b2483f1d7f376b522b7d3133446bec8911f395fb3ff73a85ff"
+    },
+    {
+      "path": "dist/contact-rails/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "68ae80db9dcd2de7018d008cb0e6e5b07672e7b5d06bb33aac8e427ca6c34e06"
+    },
+    {
+      "path": "dist/contact-rails/ground-islands.json",
+      "bytes": 100353,
+      "sha256": "e1a9c33f03ca532807ae2b840e091522950a2693118611f8730ac4be0a4c3aa4"
+    },
+    {
+      "path": "dist/contact-rails/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "198e8fa60e9ecaec2f7550fc24f9d589c601f39809eaa0b36d3db837dabb7530"
+    },
+    {
+      "path": "dist/contact-rails/independent-checks.json",
+      "bytes": 348029,
+      "sha256": "a62a994335a6d9e7807a749c808caa4f44b5ced38b6a0c8e093f7b10ebe23465"
+    },
+    {
+      "path": "dist/contact-rails/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "99da2b5b5125eb9d14cde8902f0601f2e9d707fdf5c69a715bf526e9fa1f0eed"
+    },
+    {
+      "path": "dist/contact-rails/pcb.svg",
+      "bytes": 5976311,
+      "sha256": "218a2a6a7d452cfb3ea90ea1d96c0d47ee1f686d3d5a33548dbb8992763e5182"
+    },
+    {
+      "path": "dist/contact-rails/power-plane-drill-clearance.json",
+      "bytes": 338,
+      "sha256": "0dfecc39e731969faf0383b3825d0b96ca411b1a734848ba831020184bb7bc9b"
+    },
+    {
+      "path": "evidence/CONTACT-RAIL-ROUTING.md",
+      "bytes": 6685,
+      "sha256": "103c391b2f56d94ef343e5a657d2676db6ee7bd9f22b9c248444db5a378b61ff"
+    },
+    {
+      "path": "evidence/controller/usb-pair/rejected-local-trials.json",
+      "bytes": 7139,
+      "sha256": "a2fe565777cee0541c7e0d4ec8de137a01666e5e0850c20ced2970c9288ade0d"
+    },
+    {
+      "path": "evidence/power/contact-rails/paths.json",
+      "bytes": 16052,
+      "sha256": "1451f4e07b5c34a6231a64c2fab01bd8b2033841edbab92154d857700726f5d5"
+    },
+    {
+      "path": "evidence/power/contact-rails/routing-plan.json",
+      "bytes": 25684,
+      "sha256": "d526bc5346b212ffd0d9d31051a83af9e19cc59848be3e7cc8375613c7da703a"
+    },
+    {
+      "path": "scripts/analyze_contact_rail_dc.py",
+      "bytes": 3284,
+      "sha256": "965d86e0d492b6b9ab1d353b107e55b8023e4086c2a294b3f04bb3921abf5c9e"
+    },
+    {
+      "path": "scripts/analyze_haptic_supply_islands.py",
+      "bytes": 6185,
+      "sha256": "eabb4dbe32ae220d09b01c1783225630f5123591bb5e0cfaec192cd8b7dc7c22"
+    },
+    {
+      "path": "scripts/build_contact_rails.tsx",
+      "bytes": 1009,
+      "sha256": "1333a1cbc7adbf417e68c6c19c58fb95150b1cad76ae41bc4310299678e9ea7f"
+    },
+    {
+      "path": "scripts/plan_contact_rails.py",
+      "bytes": 3978,
+      "sha256": "8a6ddf371db05b2bd70a10b3371ccd0e4971a7b99344fe49e049b6fa63f07f94"
+    },
+    {
+      "path": "scripts/plot_contact_rails.py",
+      "bytes": 3266,
+      "sha256": "5e779494e077d8bdfad7bfcb7461167709f0053557afebe98729b3e1313652ed"
+    },
+    {
+      "path": "scripts/review_controller_usb_escapes.py",
+      "bytes": 4973,
+      "sha256": "ac58ff46726cbf5182e28d5d871816b375e0d54a79791fe90b556dd460d8a098"
+    },
+    {
+      "path": "scripts/verify_contact_rails.py",
+      "bytes": 4069,
+      "sha256": "dcd001aca5f5d217daff087d675583822362b6cf967d7360af7f1c83e2d6c17d"
+    },
+    {
+      "path": "scripts/verify_contact_rails.sh",
+      "bytes": 1498,
+      "sha256": "47918a1912371b2fe747e78b8608d04aa1d10d58a83f4af1259017d39963749f"
+    },
+    {
+      "path": "studies/contact-rails.tsx",
+      "bytes": 1064,
+      "sha256": "b492636a4b20c6e31a0aacab0ba30fd89fc605a75d6274d6d504131a6923f501"
+    }
+  ]
+}
