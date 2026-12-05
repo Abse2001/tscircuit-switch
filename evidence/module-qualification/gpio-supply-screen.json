@@ -1,0 +1,69 @@
+{
+  "status": "STATIC_3V3_MODE_COMPATIBLE_COMPLETE_SUPPLY_UNQUALIFIED",
+  "input_sha256": "1e9947d9813900e95ed9e5e440e2094ec45a5bc1676fc1f0d1f6957e5038a429",
+  "module_input_sha256": "6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0",
+  "sources": [
+    {
+      "path": "evidence/cm4/cm4-datasheet.pdf",
+      "sha256": "d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97"
+    },
+    {
+      "path": "evidence/sd/RK3566-datasheet-V1.5.pdf",
+      "sha256": "5609a11b7cb320a56da6cbe59d16c0beb77788e9a12b866a341d28f92ea66b24"
+    },
+    {
+      "path": "evidence/sd/TPS2553.pdf",
+      "sha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e"
+    }
+  ],
+  "CM4_documented_module_3v3_range_V": [
+    3.2175,
+    3.3824999999999994
+  ],
+  "RK_VCCIO6_documented_3v3_mode_range_V": [
+    2.97,
+    3.63
+  ],
+  "CM4_documented_range_inside_RK_3v3_mode_range": true,
+  "RK_module_actual_output_tolerance_and_sequence_qualified": false,
+  "RK_connector_58": {
+    "soc_ball": "AF1",
+    "gpio": "GPIO4_B4",
+    "function": "I2C2_SDA_M1"
+  },
+  "RK_connector_56": {
+    "soc_ball": "AD1",
+    "gpio": "GPIO4_B5",
+    "function": "I2C2_SCL_M1"
+  },
+  "SD_limit_conditional_screen": {
+    "nominal_resistance_kohm": 59.0,
+    "assumed_resistor_tolerance_fraction": 0.01,
+    "minimum_resistance_kohm": 58.41,
+    "maximum_resistance_kohm": 59.59,
+    "estimated_limit_min_mA": 396.58938966194336,
+    "estimated_limit_nom_mA": 445.8441806086235,
+    "estimated_limit_max_mA": 502.1714874553656,
+    "600mA_minus_estimated_SD_limit_max_mA": 97.8285125446344,
+    "remaining_value_is_not_a_qualified_budget": true
+  },
+  "Linux_binding_source": {
+    "source_url": "https://raw.githubusercontent.com/torvalds/linux/master/Documentation/devicetree/bindings/power/rockchip-io-domain.yaml",
+    "retrieved_UTC": "2026-12-05",
+    "sha256": "b60afe0b9995372200b9bb1a993b13301e0b5436f5ae9e199fa53eea8a47ad0e",
+    "bytes": 12467,
+    "compatible": "rockchip,rk3568-pmu-io-voltage-domain",
+    "property": "vccio6-supply",
+    "exact_module_BSP_supplied_or_validated": false
+  },
+  "requirements_remaining": [
+    "Configure physical VCCIO6 as3.3V before enabling its IOs; verify bootloader and kernel, not only a DTS label",
+    "Use the real3.3V supply phandle for vccio6-supply in the exact module BSP; no placeholder overlay is accepted",
+    "Qualify RK regulator output tolerance/sequence, bank load, GPIO switching and all rail loads",
+    "Verify resistor tolerance over temperature and the data-sheet formula scope before treating the SD screen as a protection bound",
+    "Per-pin300mA CM4 output limits and current sharing require connector/internal-source/copper bounds;600mA aggregate alone is insufficient",
+    "Load/inrush/short-circuit overshoot, mux backpower, SD startup, bypass/return/PDN and dynamic voltage margins remain unaccepted"
+  ],
+  "manufacturing_ready": false,
+  "electrical_module_compatibility_accepted": false
+}

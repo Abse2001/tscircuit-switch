@@ -1,0 +1,817 @@
+{
+  "status": "PLAN_REQUIRES_NATIVE_AND_ELECTRICAL_CHECKS",
+  "baseline_sha256": "1e9947d9813900e95ed9e5e440e2094ec45a5bc1676fc1f0d1f6957e5038a429",
+  "paths": [
+    {
+      "net": "USB_PORT3_VBUS",
+      "connection": ".C212 > .pin1",
+      "source": [
+        "C212",
+        1
+      ],
+      "destination": [
+        "U20",
+        11
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 61.49,
+          "y": 11,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 60.675,
+          "y": 11.8,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 60.675,
+          "y": 11.8,
+          "from_layer": "top",
+          "to_layer": "inner2",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 60.675,
+          "y": 11.8,
+          "width": 0.4,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 50.775,
+          "y": 20.8,
+          "width": 0.4,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 50.775,
+          "y": 21.3,
+          "width": 0.4,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "via",
+          "x": 50.775,
+          "y": 21.3,
+          "from_layer": "inner2",
+          "to_layer": "top",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 50.775,
+          "y": 21.3,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 50.775,
+          "y": 22.3,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 49.775,
+          "y": 23.0,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 49.475,
+          "y": 23.095,
+          "width": 0.4,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.4
+    },
+    {
+      "net": "USB_PORT3_VBUS",
+      "connection": ".C705 > .pin1",
+      "source": [
+        "C705",
+        1
+      ],
+      "destination": [
+        "U20",
+        11
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 28.700024,
+          "y": -7.8,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 29.400024,
+          "y": -7.1,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 29.400024,
+          "y": -7.1,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 29.400024,
+          "y": -7.1,
+          "width": 0.4,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.700024,
+          "y": 6.0,
+          "width": 0.4,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.700024,
+          "y": 12.5,
+          "width": 0.4,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 42.200024,
+          "y": 15.9,
+          "width": 0.4,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 48.000024,
+          "y": 23.1,
+          "width": 0.4,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "via",
+          "x": 48.000024,
+          "y": 23.1,
+          "from_layer": "inner1",
+          "to_layer": "top",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 48.000024,
+          "y": 23.1,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 49.475,
+          "y": 23.095,
+          "width": 0.4,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.4
+    },
+    {
+      "net": "USB_PORT3_VBUS",
+      "connection": ".U70 > .pin2",
+      "source": [
+        "U70",
+        2
+      ],
+      "destination": [
+        "C705",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 30.6312,
+          "y": -8.000004,
+          "width": 0.3,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 28.700024,
+          "y": -7.8,
+          "width": 0.3,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.3
+    },
+    {
+      "net": "USB_PORT3_VBUS",
+      "connection": ".U73 > .pin1",
+      "source": [
+        "U73",
+        1
+      ],
+      "destination": [
+        "U20",
+        11
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 65.300099,
+          "y": -24.44996,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 65.975,
+          "y": -24.14996,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 66.175,
+          "y": -23.94996,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 68.075,
+          "y": -20.74996,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 68.075,
+          "y": -6.04996,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 68.075,
+          "y": -6.04996,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 68.075,
+          "y": -6.04996,
+          "width": 0.4,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 68.075,
+          "y": 16.95004,
+          "width": 0.4,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 67.975,
+          "y": 17.15004,
+          "width": 0.4,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 63.375,
+          "y": 21.45004,
+          "width": 0.4,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 51.175,
+          "y": 22.35004,
+          "width": 0.4,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "via",
+          "x": 51.175,
+          "y": 22.35004,
+          "from_layer": "inner1",
+          "to_layer": "top",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 51.175,
+          "y": 22.35004,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 49.475,
+          "y": 23.095,
+          "width": 0.4,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.4
+    },
+    {
+      "net": "USB_PORT3_VBUS",
+      "connection": ".C753 > .pin1",
+      "source": [
+        "C753",
+        1
+      ],
+      "destination": [
+        "U73",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 67.500002,
+          "y": -24.5,
+          "width": 0.3,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 65.300099,
+          "y": -24.44996,
+          "width": 0.3,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.3
+    },
+    {
+      "net": "USB_PORT7_VBUS",
+      "connection": ".C216 > .pin1",
+      "source": [
+        "C216",
+        1
+      ],
+      "destination": [
+        "U21",
+        11
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 61.49,
+          "y": 2,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 62.19,
+          "y": 3.3,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 62.19,
+          "y": 3.3,
+          "from_layer": "top",
+          "to_layer": "bottom",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 62.19,
+          "y": 3.3,
+          "width": 0.4,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 70.09,
+          "y": 21.2,
+          "width": 0.4,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "via",
+          "x": 70.09,
+          "y": 21.2,
+          "from_layer": "bottom",
+          "to_layer": "top",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 70.09,
+          "y": 21.2,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 70.09,
+          "y": 22.2,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 70.79,
+          "y": 22.8,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 71.475,
+          "y": 23.095,
+          "width": 0.4,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.4
+    },
+    {
+      "net": "USB_PORT7_VBUS",
+      "connection": ".R2520 > .pin1",
+      "source": [
+        "R2520",
+        1
+      ],
+      "destination": [
+        "C216",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": -10.3,
+          "y": -28.832815999999998,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -8.3,
+          "y": -29.432816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 22.7,
+          "y": -27.532816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 30.1,
+          "y": -20.132816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 30.1,
+          "y": -15.732816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 31.7,
+          "y": -13.632816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 32.4,
+          "y": -12.932816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 31.7,
+          "y": -6.332816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 31.7,
+          "y": -4.832816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 32.8,
+          "y": -2.132816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 33.0,
+          "y": -1.932816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 35.9,
+          "y": -1.932816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 36.4,
+          "y": -2.432816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 39.8,
+          "y": -2.432816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.0,
+          "y": -3.632816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.0,
+          "y": -3.932816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 39.3,
+          "y": -5.432816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 39.3,
+          "y": -5.832816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 39.6,
+          "y": -6.132816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 41.5,
+          "y": -6.132816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 43.9,
+          "y": -3.732816,
+          "width": 0.2,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 61.49,
+          "y": 2,
+          "width": 0.2,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.2
+    },
+    {
+      "net": "AUDIO_XTI",
+      "connection": ".C711 > .pin1",
+      "source": [
+        "C711",
+        1
+      ],
+      "destination": [
+        "Y70",
+        2
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 19.800024,
+          "y": -17.15,
+          "width": 0.15,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 23.5,
+          "y": -17.15,
+          "width": 0.15,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.15
+    },
+    {
+      "net": "AUDIO_XTI",
+      "connection": ".R703 > .pin2",
+      "source": [
+        "R703",
+        2
+      ],
+      "destination": [
+        "Y70",
+        2
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 28,
+          "y": -13.032816,
+          "width": 0.15,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 23.5,
+          "y": -17.15,
+          "width": 0.15,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.15
+    },
+    {
+      "net": "AUDIO_XTI",
+      "connection": ".U70 > .pin8",
+      "source": [
+        "U70",
+        8
+      ],
+      "destination": [
+        "R703",
+        2
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 30.6312,
+          "y": -12.7999944,
+          "width": 0.15,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 28,
+          "y": -13.032816,
+          "width": 0.15,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.15
+    },
+    {
+      "net": "AUDIO_XTO",
+      "connection": ".C710 > .pin1",
+      "source": [
+        "C710",
+        1
+      ],
+      "destination": [
+        "Y70",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 19.800024,
+          "y": -7.65,
+          "width": 0.15,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 23.5,
+          "y": -7.65,
+          "width": 0.15,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.15
+    },
+    {
+      "net": "AUDIO_XTO",
+      "connection": ".R703 > .pin1",
+      "source": [
+        "R703",
+        1
+      ],
+      "destination": [
+        "Y70",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 28,
+          "y": -12.167183999999999,
+          "width": 0.15,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 26.8,
+          "y": -11.067184,
+          "width": 0.15,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 23.5,
+          "y": -7.65,
+          "width": 0.15,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.15
+    },
+    {
+      "net": "AUDIO_XTO",
+      "connection": ".U70 > .pin7",
+      "source": [
+        "U70",
+        7
+      ],
+      "destination": [
+        "R703",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 30.6312,
+          "y": -11.999996,
+          "width": 0.15,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 28,
+          "y": -12.167183999999999,
+          "width": 0.15,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.15
+    }
+  ],
+  "unrouted": [],
+  "failures": [],
+  "supply_seed_sha256": "3142d64b41ec80e8e8eebd68343934973cb361932fe6fc73ccf631a3cf6e43c2",
+  "USB_reference_shadow_extra_mm": 0.15,
+  "hardware_accepted": false
+}

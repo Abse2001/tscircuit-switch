@@ -1,0 +1,27 @@
+{'net': 'USB_PORT3_VBUS', 'source': ('C212', 1), 'destination': ('U20', 11), 'width': 0.4, 'layers': ['top'], 'reason': 'No bounded route USB_PORT3_VBUS: 2940 nodes, 0.6s'}
+{'net': 'USB_PORT3_VBUS', 'source': ('C212', 1), 'destination': ('U20', 11), 'width': 0.4, 'layers': ['top', 'bottom'], 'reason': 'No bounded route USB_PORT3_VBUS: 39811 nodes, 8.5s'}
+{"net": "USB_PORT3_VBUS", "nodes": 14625, "seconds": 2.86, "vias": 2, "points": 11}
+CONNECTED 1 OF 15
+{'net': 'USB_PORT3_VBUS', 'source': ('C705', 1), 'destination': ('U20', 11), 'width': 0.4, 'layers': ['top'], 'reason': 'No bounded route USB_PORT3_VBUS: 18924 nodes, 4.0s'}
+{'net': 'USB_PORT3_VBUS', 'source': ('C705', 1), 'destination': ('U20', 11), 'width': 0.4, 'layers': ['top', 'bottom'], 'reason': 'No bounded route USB_PORT3_VBUS: 146757 nodes, 32.0s'}
+{'net': 'USB_PORT3_VBUS', 'source': ('C705', 1), 'destination': ('U20', 11), 'width': 0.4, 'layers': ['top', 'inner2', 'bottom'], 'reason': 'No bounded route USB_PORT3_VBUS: 348178 nodes, 55.6s'}
+{"net": "USB_PORT3_VBUS", "nodes": 151197, "seconds": 24.26, "vias": 2, "points": 11}
+CONNECTED 2 OF 15
+{"net": "USB_PORT3_VBUS", "nodes": 220, "seconds": 0.05, "vias": 0, "points": 2}
+CONNECTED 3 OF 15
+{'net': 'USB_PORT3_VBUS', 'source': ('U73', 1), 'destination': ('U20', 11), 'width': 0.4, 'layers': ['top'], 'reason': 'No bounded route USB_PORT3_VBUS: 26620 nodes, 4.5s'}
+{'net': 'USB_PORT3_VBUS', 'source': ('U73', 1), 'destination': ('U20', 11), 'width': 0.4, 'layers': ['top', 'bottom'], 'reason': 'No bounded route USB_PORT3_VBUS: 148305 nodes, 27.0s'}
+{'net': 'USB_PORT3_VBUS', 'source': ('U73', 1), 'destination': ('U20', 11), 'width': 0.4, 'layers': ['top', 'inner2', 'bottom'], 'reason': 'No bounded route USB_PORT3_VBUS: 402380 nodes, 56.7s'}
+{"net": "USB_PORT3_VBUS", "nodes": 402211, "seconds": 61.4, "vias": 2, "points": 14}
+CONNECTED 4 OF 15
+{"net": "USB_PORT3_VBUS", "nodes": 84, "seconds": 0.02, "vias": 0, "points": 2}
+CONNECTED 5 OF 15
+{'net': 'USB_PORT7_VBUS', 'source': ('C216', 1), 'destination': ('U21', 11), 'width': 0.4, 'layers': ['top'], 'reason': 'No bounded route USB_PORT7_VBUS: 19223 nodes, 3.4s'}
+{"net": "USB_PORT7_VBUS", "nodes": 36570, "seconds": 7.21, "vias": 2, "points": 10}
+CONNECTED 6 OF 15
+{"net": "USB_PORT7_VBUS", "nodes": 91086, "seconds": 17.0, "vias": 0, "points": 22}
+CONNECTED 7 OF 15
+{'net': 'USB_PORT6_POWER_EN', 'source': ('R205', 1), 'destination': ('U10', 39), 'width': 0.15, 'layers': ['top'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 1856 nodes, 0.3s'}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('R205', 1), 'destination': ('U10', 39), 'width': 0.15, 'layers': ['top', 'bottom'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 46599 nodes, 9.0s'}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('R205', 1), 'destination': ('U10', 39), 'width': 0.15, 'layers': ['top', 'inner2', 'bottom'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 147416 nodes, 25.5s'}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('R205', 1), 'destination': ('U10', 39), 'width': 0.15, 'layers': ['top', 'inner1', 'bottom'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 170955 nodes, 32.2s'}

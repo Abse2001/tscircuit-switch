@@ -1,0 +1,62 @@
+{
+  "status": "TOPOLOGY_CONFIRMED_HARDWARE_AND_FIRMWARE_UNQUALIFIED",
+  "input_sha256": "ce519b6fb57a7d844fc315e541d5659c3950225c8a68b8992f36a57876ab766e",
+  "clock": {
+    "mpn": "ABLS2-6.000MHZ-D4Y-T",
+    "nominal_Hz": 6000000,
+    "codec_required_clock_tolerance_ppm": 500,
+    "manufacturer_crystal_CL_pF": 18,
+    "manufacturer_series_ESR_max_ohms_at6MHz": 100,
+    "feedback_resistor_ohms": 1000000,
+    "C710_C711_nominal_pF": [
+      22.0,
+      22.0
+    ],
+    "simple_series_load_pF": 10.999999999999998,
+    "assumed_capacitor_tolerance_fraction": 0.05,
+    "series_load_range_pF": [
+      10.449999999999998,
+      11.549999999999999
+    ],
+    "additional_effective_parasitic_load_needed_for18pF_range_pF": [
+      6.450000000000001,
+      7.5500000000000025
+    ],
+    "interpretation": "A simple two-capacitor comparison only; pin/board stray is not measured, crystal shunt capacitance is not automatically an extra load term",
+    "startup_drive_ESR_load_pulling_aging_and_frequency_accepted": false
+  },
+  "codec_straps": {
+    "POWER_pin24": "HIGH from internal VCCP;500mA declaration",
+    "TEST1_pin27": "HIGH from internal VCCP",
+    "TEST0_pin28": "GND",
+    "USB_enumeration_audio_operation_and_total_port_budget_accepted": false
+  },
+  "VBUS_sense": {
+    "receiver": "U97 STM32L072CBT6 PA10/pin31,FTf",
+    "upper_resistor_ohms": 33000,
+    "lower_resistor_ohms": 82000,
+    "assumed_resistor_tolerance_fraction": 0.01,
+    "assumed_VBUS_window_V": [
+      4.75,
+      5.25
+    ],
+    "conditional_node_window_V": [
+      3.367435158501441,
+      3.7648714174387394
+    ],
+    "normal_powered_FTf_input_max_V": 5.5,
+    "normal_powered_condition_VDD_V": [
+      2,
+      3.6
+    ],
+    "requires_internal_pullup_and_pulldown_disabled_above_VDD_plus0p3": true,
+    "unpowered_operation_brownout_transients_injection_leakage_and_firmware_accepted": false
+  },
+  "sources": {
+    "codec": "https://www.ti.com/lit/ds/symlink/pcm2912a.pdf",
+    "crystal": "https://abracon.com/Resonators/ABLS2.pdf",
+    "exact_crystal": "https://abracon.com/parametric/crystals/ABLS2-6.000MHZ-D4Y-T",
+    "MCU": "https://www.st.com/resource/en/datasheet/stm32l072cb.pdf"
+  },
+  "manufacturing_ready": false
+}

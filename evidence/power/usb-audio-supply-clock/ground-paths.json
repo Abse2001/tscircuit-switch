@@ -1,0 +1,233 @@
+{
+  "status": "GROUND_RESTORATION_REQUIRES_NATIVE_AND_GRAPH_CHECKS",
+  "feedback_input_sha256": "b0697ce0aeb2f706a45cd41baad79bfa3f981591081373842230ec8686cff125",
+  "net": "GND",
+  "trace_id_prefix": "usb_audio_ground",
+  "connections": [
+    ".U70 > .pin6",
+    ".C212 > .pin2",
+    ".U70 > .pin28",
+    ".U70 > .pin25"
+  ],
+  "paths": [
+    {
+      "net": "GND",
+      "connection": ".U70 > .pin6",
+      "source": [
+        "U70",
+        6
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 30.6312,
+          "y": -11.1999976,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 29.5812,
+          "y": -11.1499976,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 29.5812,
+          "y": -11.1499976,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 29.5812,
+          "y": -11.1499976,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 29.5812,
+          "y": -11.1499976,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "restored_island_port_count": 6,
+      "restored_island_ports": [
+        "C615.pin2",
+        "U70.pin6",
+        "C700.pin2",
+        "C710.pin2",
+        "C711.pin2",
+        "C1103.pin2"
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".C212 > .pin2",
+      "source": [
+        "C212",
+        2
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 62.51,
+          "y": 11,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 62.51,
+          "y": 10.45,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 62.51,
+          "y": 10.45,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 62.51,
+          "y": 10.45,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 62.51,
+          "y": 10.45,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "restored_island_port_count": 4,
+      "restored_island_ports": [
+        "C212.pin2",
+        "R205.pin2",
+        "C215.pin2",
+        "R206.pin2"
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U70 > .pin28",
+      "source": [
+        "U70",
+        28
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 35.3999992,
+          "y": -5.6185,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 35.8499992,
+          "y": -4.4685,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 35.8499992,
+          "y": -4.4685,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 35.8499992,
+          "y": -4.4685,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 35.8499992,
+          "y": -4.4685,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "restored_island_port_count": 2,
+      "restored_island_ports": [
+        "U70.pin28",
+        "R704.pin2"
+      ]
+    },
+    {
+      "net": "GND",
+      "connection": ".U70 > .pin25",
+      "source": [
+        "U70",
+        25
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 37.7999944,
+          "y": -5.6185,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 38.2999944,
+          "y": -5.6185,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 38.2999944,
+          "y": -5.6185,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 38.2999944,
+          "y": -5.6185,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 38.2999944,
+          "y": -5.6185,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "restored_island_port_count": 1,
+      "restored_island_ports": [
+        "U70.pin25"
+      ]
+    }
+  ],
+  "trials": [],
+  "hardware_accepted": false
+}

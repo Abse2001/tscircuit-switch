@@ -1,0 +1,22 @@
+{
+  "status": "PASS_BOUNDED_ADDITIVE_USB_AUDIO_SUPPLY_CLOCK_GEOMETRY",
+  "input_sha256": "ce519b6fb57a7d844fc315e541d5659c3950225c8a68b8992f36a57876ab766e",
+  "baseline_sha256": "1e9947d9813900e95ed9e5e440e2094ec45a5bc1676fc1f0d1f6957e5038a429",
+  "all_prior_parts_pads_placements_pinout_CAD_tracks_vias_exact": true,
+  "added_tracks": 17,
+  "added_fullstack_vias": 12,
+  "tracks": 482,
+  "vias": 484,
+  "remaining_findings": 412,
+  "selected_nets": 177,
+  "selected_ports_connected": 957,
+  "new_cluster_ports_connected": 17,
+  "all_GND_ports_connected": 346,
+  "supplier_meshes_loaded": 295,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "module_voltage_current_sequence_and_PDN_accepted": false,
+  "manufacturing_ready": false
+}

@@ -1,0 +1,11 @@
+{'net': 'USB_PORT6_POWER_EN', 'source': ('R205', 1), 'destination': ('U10', 39), 'width': 0.15, 'layers': ['top'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 1856 nodes, 0.4s'}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('R205', 1), 'destination': ('U10', 39), 'width': 0.15, 'layers': ['top', 'bottom'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 46599 nodes, 9.8s'}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('R205', 1), 'destination': ('U10', 39), 'width': 0.15, 'layers': ['top', 'bottom'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 183585 nodes, 32.7s'}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('R205', 1), 'destination': ('U10', 39), 'width': 0.15, 'layers': ['top', 'inner2', 'bottom'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 147416 nodes, 27.6s'}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('R205', 1), 'destination': ('U10', 39), 'width': 0.15, 'layers': ['top', 'inner1', 'bottom'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 170955 nodes, 33.5s'}
+{'net': 'USB_PORT6_POWER_EN', 'source': ('R205', 1), 'destination': ('U10', 39), 'width': 0.15, 'layers': ['top', 'inner1', 'inner2', 'bottom'], 'reason': 'No bounded route USB_PORT6_POWER_EN: 571742 nodes, 70.0s'}
+Traceback (most recent call last):
+  File "/workspace/tscircuit-switch/scripts/plan_usb_switch_cluster.py", line 70, in <module>
+    (folder/'paths.json').write_text(json.dumps(out,indent=2)+'\n')
+                                                ^^^
+NameError: name 'out' is not defined. Did you mean: 'oct'?

@@ -1,0 +1,45 @@
+{
+  "retrieval_date_UTC": "2026-12-05",
+  "sources": [
+    {
+      "device": "STM32L072",
+      "url": "https://www.st.com/resource/en/datasheet/stm32l072cb.pdf",
+      "bytes": 2306587,
+      "sha256": "13ea53054244ac9d225812ac8494f841e958547c75d295074e515a24ffd85788",
+      "payload_type": "PDF",
+      "verified_via_primary_web": true
+    },
+    {
+      "device": "PCM2912A",
+      "url": "https://www.ti.com/lit/ds/symlink/pcm2912a.pdf",
+      "bytes": 936723,
+      "sha256": "61d048c255190975933032c6ff712c6b780d8390cbc40821a54fd29b62adbf32",
+      "payload_type": "PDF",
+      "verified_via_primary_web": true
+    },
+    {
+      "device": "TLV755P",
+      "url": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+      "bytes": 3071538,
+      "sha256": "45404def9a9117803716726ee36e84a4d53d93bc1e430b5c26859c97bc323438",
+      "payload_type": "PDF",
+      "verified_via_primary_web": true
+    },
+    {
+      "device": "TPS2054B",
+      "url": "https://www.ti.com/product/TPS2054B",
+      "bytes": 293804,
+      "sha256": "6ee85828e6f47c4e7ed8a21386d3e3c48752683b974cdd4f996d8b2a266200b0",
+      "payload_type": "HTML",
+      "verified_via_primary_web": true
+    },
+    {
+      "device": "ABLS26MHz",
+      "url": "https://abracon.com/Resonators/ABLS2.pdf",
+      "direct_download_error": "HTTP403; no local PDF hash claimed",
+      "verified_via_primary_web": true,
+      "exact_part_url": "https://abracon.com/parametric/crystals/ABLS2-6.000MHZ-D4Y-T"
+    }
+  ],
+  "source_documents_not_electrical_acceptance": true
+}
