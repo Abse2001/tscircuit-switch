@@ -243,6 +243,26 @@
         ".SW611 > .pin3",
         ".U60 > .pin14"
       ]
+    },
+    {
+      "name": "display-connector-local-ties",
+      "phaseIndex": 6,
+      "nets": [
+        "LCD_LED_A",
+        "LCD_LED_K",
+        "LCD_VCOM",
+        "CTP_VDD"
+      ],
+      "connections": [
+        ".J120 > .pin1",
+        ".J120 > .pin2",
+        ".J120 > .pin3",
+        ".J120 > .pin4",
+        ".J120 > .pin6",
+        ".J120 > .pin46",
+        ".J121 > .pin7",
+        ".J121 > .pin8"
+      ]
     }
   ],
   "remaining": "Unselected connections remain explicitly unrouted; no all-board readiness claim"
