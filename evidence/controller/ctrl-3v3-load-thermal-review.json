@@ -1,0 +1,67 @@
+{
+  "status": "ANALYSIS_ONLY_NOT_FULL_LOAD_OR_THERMAL_QUALIFICATION",
+  "part": "TLV75533PDBVR",
+  "package": "DBV SOT-23-5 without thermal pad; do not substitute headline DYD exposed-pad thermal figures",
+  "primary_source": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+  "datasheet_revision": "SBVS320D, September2024; inspected current manufacturer file December2026",
+  "ratings": {
+    "normal_output_current_max_A": 0.5,
+    "Vin_operating_max_V": 5.5,
+    "Tj_recommended_max_C": 125,
+    "minimum_effective_input_output_capacitance_uF": 0.47,
+    "nominal_recommended_input_output_capacitance_uF": 1
+  },
+  "thermal_reference": {
+    "DBV_JEDEC_RthetaJA_C_per_W": 231.1,
+    "DBV_EVM_RthetaJA_C_per_W": 100.8,
+    "headline_60_3_C_per_W_is_other_package": true,
+    "actual_board_thermal_resistance_measured": false
+  },
+  "scenarios": [
+    {
+      "load_A": 0.05,
+      "loss_at_5_25V_low_output_W": 0.10018500000000002,
+      "Tj_at_50C_ambient_JEDEC_231_1_C_per_W": 73.1527535,
+      "Tj_at_50C_ambient_EVM_100_8_C_per_W": 60.098648000000004
+    },
+    {
+      "load_A": 0.1,
+      "loss_at_5_25V_low_output_W": 0.20016000000000003,
+      "Tj_at_50C_ambient_JEDEC_231_1_C_per_W": 96.25697600000001,
+      "Tj_at_50C_ambient_EVM_100_8_C_per_W": 70.176128
+    },
+    {
+      "load_A": 0.15,
+      "loss_at_5_25V_low_output_W": 0.30013500000000004,
+      "Tj_at_50C_ambient_JEDEC_231_1_C_per_W": 119.36119850000001,
+      "Tj_at_50C_ambient_EVM_100_8_C_per_W": 80.253608
+    },
+    {
+      "load_A": 0.2,
+      "loss_at_5_25V_low_output_W": 0.4001100000000001,
+      "Tj_at_50C_ambient_JEDEC_231_1_C_per_W": 142.46542100000002,
+      "Tj_at_50C_ambient_EVM_100_8_C_per_W": 90.33108800000001
+    },
+    {
+      "load_A": 0.5,
+      "loss_at_5_25V_low_output_W": 0.9999600000000002,
+      "Tj_at_50C_ambient_JEDEC_231_1_C_per_W": 281.09075600000006,
+      "Tj_at_50C_ambient_EVM_100_8_C_per_W": 150.79596800000002
+    }
+  ],
+  "provisional_controller_average_budget_A": 0.15,
+  "budget_is_not_verified_full_corner_load_sum": true,
+  "source_domain_notes": [
+    "RP2040 core regulator supplies up to100mA; this is an allocation, not a measured current",
+    "U67/U68 VCCA and EN use CTRL_3V3; their VCCB/internal B-side pull-up currents use separate HAPTIC_3V3",
+    "U69 VCCA and DIR use CTRL_3V3; VCCB uses separate HAPTIC_3V3",
+    "STM32L072 AON MCU is on its independent AON domain; do not add RP2040 current to the AON study20mA assumption"
+  ],
+  "remaining": [
+    "Bound actual RP2040 IO/USB, flash, sensors, logic and all pull-up currents over allowed firmware states",
+    "Confirm SYS5V tolerances/transients and effective bypass capacitance",
+    "Qualify actual copper heat spreading and temperatures near display/battery, not just the regulator junction",
+    "All unqualified upstream power/charging circuits remain disabled until checked"
+  ],
+  "hardware_accepted": false
+}

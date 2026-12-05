@@ -1,0 +1,746 @@
+{
+  "baseline_sha256": "d0e347dc5ff9a3f5e771a960fc3fad3e5e39208c46a35c33803ed1560f77d5bf",
+  "net": "CTRL_3V3",
+  "ports": [
+    {
+      "component": "U60",
+      "pin": 1,
+      "xy": [
+        -3.424936,
+        -15.399929
+      ],
+      "mpn": "RP2040",
+      "connection": ".U60 > .pin1"
+    },
+    {
+      "component": "U60",
+      "pin": 10,
+      "xy": [
+        -3.424936,
+        -18.999871
+      ],
+      "mpn": "RP2040",
+      "connection": ".U60 > .pin10"
+    },
+    {
+      "component": "U60",
+      "pin": 22,
+      "xy": [
+        0.199898,
+        -21.425063
+      ],
+      "mpn": "RP2040",
+      "connection": ".U60 > .pin22"
+    },
+    {
+      "component": "U60",
+      "pin": 33,
+      "xy": [
+        3.424936,
+        -18.999871
+      ],
+      "mpn": "RP2040",
+      "connection": ".U60 > .pin33"
+    },
+    {
+      "component": "U60",
+      "pin": 42,
+      "xy": [
+        3.424936,
+        -15.399929
+      ],
+      "mpn": "RP2040",
+      "connection": ".U60 > .pin42"
+    },
+    {
+      "component": "U60",
+      "pin": 43,
+      "xy": [
+        2.599944,
+        -14.574937
+      ],
+      "mpn": "RP2040",
+      "connection": ".U60 > .pin43"
+    },
+    {
+      "component": "U60",
+      "pin": 44,
+      "xy": [
+        2.199894,
+        -14.574937
+      ],
+      "mpn": "RP2040",
+      "connection": ".U60 > .pin44"
+    },
+    {
+      "component": "U60",
+      "pin": 48,
+      "xy": [
+        0.599948,
+        -14.574937
+      ],
+      "mpn": "RP2040",
+      "connection": ".U60 > .pin48"
+    },
+    {
+      "component": "U60",
+      "pin": 49,
+      "xy": [
+        0.199898,
+        -14.574937
+      ],
+      "mpn": "RP2040",
+      "connection": ".U60 > .pin49"
+    },
+    {
+      "component": "C600",
+      "pin": 1,
+      "xy": [
+        -4.879884,
+        -15.4
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C600 > .pin1"
+    },
+    {
+      "component": "C601",
+      "pin": 1,
+      "xy": [
+        -4.879884,
+        -19
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C601 > .pin1"
+    },
+    {
+      "component": "C602",
+      "pin": 1,
+      "xy": [
+        -0.8798840000000001,
+        -23
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C602 > .pin1"
+    },
+    {
+      "component": "C603",
+      "pin": 1,
+      "xy": [
+        5.079884,
+        -19
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C603 > .pin1"
+    },
+    {
+      "component": "C604",
+      "pin": 1,
+      "xy": [
+        5.079884,
+        -16.3
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C604 > .pin1"
+    },
+    {
+      "component": "C605",
+      "pin": 1,
+      "xy": [
+        -4.60482,
+        -14.299929
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C605 > .pin1"
+    },
+    {
+      "component": "C606",
+      "pin": 1,
+      "xy": [
+        5.079884,
+        -14.5
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C606 > .pin1"
+    },
+    {
+      "component": "C607",
+      "pin": 1,
+      "xy": [
+        0.8,
+        -13.120116
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C607 > .pin1"
+    },
+    {
+      "component": "C610",
+      "pin": 1,
+      "xy": [
+        4,
+        -12.500024
+      ],
+      "mpn": "CL10A105KB8NNNC",
+      "connection": ".C610 > .pin1"
+    },
+    {
+      "component": "U62",
+      "pin": 5,
+      "xy": [
+        12.699901,
+        -18.94996
+      ],
+      "mpn": "TLV75533PDBVR",
+      "connection": ".U62 > .pin5"
+    },
+    {
+      "component": "R603",
+      "pin": 1,
+      "xy": [
+        -3.432816,
+        -25.6
+      ],
+      "mpn": "0402WGF1002TCE",
+      "connection": ".R603 > .pin1"
+    },
+    {
+      "component": "R604",
+      "pin": 1,
+      "xy": [
+        -7.432816,
+        -11
+      ],
+      "mpn": "0402WGF1002TCE",
+      "connection": ".R604 > .pin1"
+    },
+    {
+      "component": "R606",
+      "pin": 1,
+      "xy": [
+        -7.432816,
+        -8.8
+      ],
+      "mpn": "0402WGF1002TCE",
+      "connection": ".R606 > .pin1"
+    },
+    {
+      "component": "R607",
+      "pin": 1,
+      "xy": [
+        -5.432816,
+        -8.8
+      ],
+      "mpn": "0402WGF1002TCE",
+      "connection": ".R607 > .pin1"
+    },
+    {
+      "component": "C616",
+      "pin": 1,
+      "xy": [
+        11.200023999999999,
+        -19
+      ],
+      "mpn": "CL10A225KO8NNNC",
+      "connection": ".C616 > .pin1"
+    },
+    {
+      "component": "C1103",
+      "pin": 1,
+      "xy": [
+        18.079884,
+        -12.05
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C1103 > .pin1"
+    },
+    {
+      "component": "C1104",
+      "pin": 1,
+      "xy": [
+        7.720116,
+        -12.4
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C1104 > .pin1"
+    },
+    {
+      "component": "C612",
+      "pin": 1,
+      "xy": [
+        -9.579884,
+        -6.9
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C612 > .pin1"
+    },
+    {
+      "component": "C624",
+      "pin": 1,
+      "xy": [
+        4.5,
+        29.720116
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C624 > .pin1"
+    },
+    {
+      "component": "C625",
+      "pin": 1,
+      "xy": [
+        7.579884,
+        31.25
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C625 > .pin1"
+    },
+    {
+      "component": "C636",
+      "pin": 1,
+      "xy": [
+        12.420116,
+        18.8
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C636 > .pin1"
+    },
+    {
+      "component": "C637",
+      "pin": 1,
+      "xy": [
+        14,
+        17.100023999999998
+      ],
+      "mpn": "CL10A105KB8NNNC",
+      "connection": ".C637 > .pin1"
+    },
+    {
+      "component": "C640",
+      "pin": 1,
+      "xy": [
+        24.420116,
+        18.8
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C640 > .pin1"
+    },
+    {
+      "component": "C641",
+      "pin": 1,
+      "xy": [
+        26,
+        17.100023999999998
+      ],
+      "mpn": "CL10A105KB8NNNC",
+      "connection": ".C641 > .pin1"
+    },
+    {
+      "component": "C644",
+      "pin": 1,
+      "xy": [
+        32.320116,
+        12.65
+      ],
+      "mpn": "CL05B104KO5NNNC",
+      "connection": ".C644 > .pin1"
+    },
+    {
+      "component": "R1100",
+      "pin": 1,
+      "xy": [
+        17.567184,
+        -3.2
+      ],
+      "mpn": "0402WGF1002TCE",
+      "connection": ".R1100 > .pin1"
+    },
+    {
+      "component": "R1103",
+      "pin": 1,
+      "xy": [
+        18.067184,
+        -14.3
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R1103 > .pin1"
+    },
+    {
+      "component": "R630",
+      "pin": 1,
+      "xy": [
+        2.567184,
+        34.8
+      ],
+      "mpn": "0402WGF4701TCE",
+      "connection": ".R630 > .pin1"
+    },
+    {
+      "component": "R631",
+      "pin": 1,
+      "xy": [
+        5.567184,
+        34.8
+      ],
+      "mpn": "0402WGF4701TCE",
+      "connection": ".R631 > .pin1"
+    },
+    {
+      "component": "R632",
+      "pin": 1,
+      "xy": [
+        31.567184,
+        18.5
+      ],
+      "mpn": "0402WGF4701TCE",
+      "connection": ".R632 > .pin1"
+    },
+    {
+      "component": "R633",
+      "pin": 1,
+      "xy": [
+        31.567184,
+        21.5
+      ],
+      "mpn": "0402WGF4701TCE",
+      "connection": ".R633 > .pin1"
+    },
+    {
+      "component": "U112",
+      "pin": 5,
+      "xy": [
+        16.3,
+        -12.05
+      ],
+      "mpn": "SN74LVC1G14DBVR",
+      "connection": ".U112 > .pin5"
+    },
+    {
+      "component": "U113",
+      "pin": 10,
+      "xy": [
+        9.5,
+        -14.5
+      ],
+      "mpn": "TS3USB221ERSER",
+      "connection": ".U113 > .pin10"
+    },
+    {
+      "component": "U61",
+      "pin": 8,
+      "xy": [
+        -7.542284,
+        -6.905
+      ],
+      "mpn": "GD25Q16ESIGR",
+      "connection": ".U61 > .pin8"
+    },
+    {
+      "component": "U63",
+      "pin": 5,
+      "xy": [
+        4.5,
+        31.0875
+      ],
+      "mpn": "LSM6DSOXTR",
+      "connection": ".U63 > .pin5"
+    },
+    {
+      "component": "U63",
+      "pin": 8,
+      "xy": [
+        6.1625,
+        31.25
+      ],
+      "mpn": "LSM6DSOXTR",
+      "connection": ".U63 > .pin8"
+    },
+    {
+      "component": "U63",
+      "pin": 12,
+      "xy": [
+        5.5,
+        32.9125
+      ],
+      "mpn": "LSM6DSOXTR",
+      "connection": ".U63 > .pin12"
+    },
+    {
+      "component": "U67",
+      "pin": 1,
+      "xy": [
+        14.025,
+        18.8
+      ],
+      "mpn": "TCA9800DGKR",
+      "connection": ".U67 > .pin1"
+    },
+    {
+      "component": "U67",
+      "pin": 5,
+      "xy": [
+        15.975,
+        23.2
+      ],
+      "mpn": "TCA9800DGKR",
+      "connection": ".U67 > .pin5"
+    },
+    {
+      "component": "U68",
+      "pin": 1,
+      "xy": [
+        26.025,
+        18.8
+      ],
+      "mpn": "TCA9800DGKR",
+      "connection": ".U68 > .pin1"
+    },
+    {
+      "component": "U68",
+      "pin": 5,
+      "xy": [
+        27.975,
+        23.2
+      ],
+      "mpn": "TCA9800DGKR",
+      "connection": ".U68 > .pin5"
+    },
+    {
+      "component": "U69",
+      "pin": 1,
+      "xy": [
+        33.9,
+        12.65
+      ],
+      "mpn": "SN74LVC1T45DCKR",
+      "connection": ".U69 > .pin1"
+    },
+    {
+      "component": "U69",
+      "pin": 5,
+      "xy": [
+        36.1,
+        12
+      ],
+      "mpn": "SN74LVC1T45DCKR",
+      "connection": ".U69 > .pin5"
+    },
+    {
+      "component": "R650",
+      "pin": 1,
+      "xy": [
+        -94.432816,
+        -5.5
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R650 > .pin1"
+    },
+    {
+      "component": "R651",
+      "pin": 1,
+      "xy": [
+        -94.432816,
+        -24.5
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R651 > .pin1"
+    },
+    {
+      "component": "R652",
+      "pin": 1,
+      "xy": [
+        -109.932816,
+        -9
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R652 > .pin1"
+    },
+    {
+      "component": "R653",
+      "pin": 1,
+      "xy": [
+        -90.932816,
+        -21
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R653 > .pin1"
+    },
+    {
+      "component": "R654",
+      "pin": 1,
+      "xy": [
+        109.067184,
+        25
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R654 > .pin1"
+    },
+    {
+      "component": "R655",
+      "pin": 1,
+      "xy": [
+        93.567184,
+        9.5
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R655 > .pin1"
+    },
+    {
+      "component": "R656",
+      "pin": 1,
+      "xy": [
+        93.567184,
+        28.5
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R656 > .pin1"
+    },
+    {
+      "component": "R657",
+      "pin": 1,
+      "xy": [
+        84.067184,
+        19
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R657 > .pin1"
+    },
+    {
+      "component": "R658",
+      "pin": 1,
+      "xy": [
+        -106.432816,
+        36
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R658 > .pin1"
+    },
+    {
+      "component": "R659",
+      "pin": 1,
+      "xy": [
+        105.567184,
+        36
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R659 > .pin1"
+    },
+    {
+      "component": "R660",
+      "pin": 1,
+      "xy": [
+        -94.432816,
+        36
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R660 > .pin1"
+    },
+    {
+      "component": "R661",
+      "pin": 1,
+      "xy": [
+        93.567184,
+        36
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R661 > .pin1"
+    },
+    {
+      "component": "R662",
+      "pin": 1,
+      "xy": [
+        -94.432816,
+        19
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R662 > .pin1"
+    },
+    {
+      "component": "R663",
+      "pin": 1,
+      "xy": [
+        93.567184,
+        -15
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R663 > .pin1"
+    },
+    {
+      "component": "R664",
+      "pin": 1,
+      "xy": [
+        81.567184,
+        34
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R664 > .pin1"
+    },
+    {
+      "component": "R665",
+      "pin": 1,
+      "xy": [
+        -88.432816,
+        28
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R665 > .pin1"
+    },
+    {
+      "component": "R666",
+      "pin": 1,
+      "xy": [
+        97.567184,
+        -36
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R666 > .pin1"
+    },
+    {
+      "component": "R667",
+      "pin": 1,
+      "xy": [
+        -98.432816,
+        -36
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R667 > .pin1"
+    },
+    {
+      "component": "R668",
+      "pin": 1,
+      "xy": [
+        45.567184,
+        40.5
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R668 > .pin1"
+    },
+    {
+      "component": "R669",
+      "pin": 1,
+      "xy": [
+        57.567184,
+        40.5
+      ],
+      "mpn": "0402WGF4702TCE",
+      "connection": ".R669 > .pin1"
+    }
+  ],
+  "plane_outline": [
+    {
+      "x": -112.4,
+      "y": -40
+    },
+    {
+      "x": 112.4,
+      "y": -40
+    },
+    {
+      "x": 112.4,
+      "y": 43
+    },
+    {
+      "x": -112.4,
+      "y": 43
+    }
+  ],
+  "qualification": "Connectivity study only; exact stackup/RF keepouts/load/thermal and PDN qualification still open",
+  "hardware_accepted": false
+}

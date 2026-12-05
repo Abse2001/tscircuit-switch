@@ -89,4 +89,3 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
  result=smooth
  print(json.dumps({'net':n,'nodes':expanded,'seconds':round(time.monotonic()-begin,2),'vias':sum(x['route_type']=='via' for x in result),'points':len(result)}),flush=True)
  return result
-

@@ -1,0 +1,25 @@
+{
+  "status": "NATIVE_FANOUT_FAILED_NOT_PROMOTED",
+  "core_version": "0.0.2502",
+  "attempt_sha256": "c698a47e8689f908b41a28ee96b3ea851e3b6bdf4a979ef54cb02460383d86dc",
+  "source_only_logical_records": 124,
+  "unique_physical_ports": 72,
+  "duplicate_logical_records": 52,
+  "errors": [
+    {
+      "type": "pcb_autorouting_error",
+      "pcb_autorouting_error_id": "pcb_autorouting_error_0",
+      "pcb_error_id": "pcb_autorouter_error_subcircuit_subcircuit_source_group_0",
+      "error_type": "pcb_autorouting_error",
+      "message": "Fanout failed for C1103, C1104, C600, C601, C602, C603, C604, C605, C606, C607, C610, C612, C616, C624, C625, C636, C637, C640, C641, C644, R1100, R1103, R603, R604, R606, R607, R630, R631, R632, R633, R650, R651, R652, R653, R654, R655, R656, R657, R658, R659, R660, R661, R662, R663, R664, R665, R666, R667, R668, R669, U112, U113, U60, U61, U62, U63, U67, U68, U69: only 84 of 124 connections could escape to the breakout boundary. The breakout boundary is 1mm from the pads at its narrowest point, which all 124 escapes have to share. Give the fanout more room by increasing the breakout's padding, or by extending the breakout to include the parts crowding it (decoupling capacitors, series resistors) so their pads sit inside the boundary instead of against it."
+    }
+  ],
+  "previous_copper_present": 259,
+  "notes": [
+    "Explicit fanoutPourNetMap fixes ambiguity from three ground-pour layers",
+    "Solver failed to escape all selected connections at 1mm padding; 84 of124 reported",
+    "Duplicate records observed; not proven to be the sole failure cause",
+    "Local routing candidate uses public algorithmFn rather than changing the source netlist"
+  ],
+  "hardware_accepted": false
+}

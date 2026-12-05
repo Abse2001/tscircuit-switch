@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "input_sha256": "5db054a71e9c48f2a8580431c330cac02c44b1cbdc73fdbf1a4fd1a32604de61",
+  "connectors": 2,
+  "conductive_pads": 64,
+  "checked": "Exact supplier pin table, explicit NC pins, MPN, JLC part, layer-aware mirrored pads and dimensions",
+  "limits": [
+    "Does not qualify FPC mating orientation or cable reach",
+    "Does not qualify video bridge, bias rails, backlight or Linux touch operation",
+    "Supplier Parasolid is now locally tessellated; fold and insertion fit remain unqualified"
+  ],
+  "hardware_accepted": false
+}

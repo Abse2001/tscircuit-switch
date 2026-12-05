@@ -1,0 +1,181 @@
+{
+  "status": "BOUNDED_PARTIAL_DEVELOPMENT_CHECKPOINT_NOT_ORDER_READY",
+  "circuit_sha256": "5db054a71e9c48f2a8580431c330cac02c44b1cbdc73fdbf1a4fd1a32604de61",
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 17570,
+      "sha256": "18922eefaa8c4864baac08f8768faa4e649db600ac2945467eb812e2a855dccb"
+    },
+    {
+      "path": "dist/ctrl-3v3-local/3v3-local-review.png",
+      "bytes": 302654,
+      "sha256": "ac12361fa96f4c6feef50f209a94d4c83aa41131a547d5482650f424c36a301c"
+    },
+    {
+      "path": "dist/ctrl-3v3-local/acceptance.json",
+      "bytes": 307,
+      "sha256": "b46df7c3324836925fa601ae2f7492ee21d1c7e681136017ce616986e8742314"
+    },
+    {
+      "path": "dist/ctrl-3v3-local/bounded-3v3-verification.json",
+      "bytes": 1325,
+      "sha256": "be91b02a1d07b4a254560c9888cddefea52f5f2cf498aaec708f82b9cc5d1704"
+    },
+    {
+      "path": "dist/ctrl-3v3-local/circuit.json",
+      "bytes": 11779011,
+      "sha256": "5db054a71e9c48f2a8580431c330cac02c44b1cbdc73fdbf1a4fd1a32604de61"
+    },
+    {
+      "path": "dist/ctrl-3v3-local/ctrl-3v3-islands.json",
+      "bytes": 21412,
+      "sha256": "048956f3198efb519bde0d987a5b0a652e5c2b4e532c87961f9d0764e19fedbd"
+    },
+    {
+      "path": "dist/ctrl-3v3-local/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "36882f87b290333a0fe396a2f827b159b1da946e72872905658604b22a801607"
+    },
+    {
+      "path": "dist/ctrl-3v3-local/ground-islands.json",
+      "bytes": 97847,
+      "sha256": "267e56b91dab54abd6f448960a0913a917756f1775116f9881f9758b66d23b4c"
+    },
+    {
+      "path": "dist/ctrl-3v3-local/independent-checks.json",
+      "bytes": 381354,
+      "sha256": "52581392e3cb78447e1a820a7fa1fac2ab754ef6c6bfa23f9cc3ace3d4509411"
+    },
+    {
+      "path": "dist/ctrl-3v3-local/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "e9155cfbfd6745ed828b8535f0df9fe021ac6698ad25d4354e749d44e4c7c768"
+    },
+    {
+      "path": "dist/ctrl-3v3-local/local-escape-dc.json",
+      "bytes": 15964,
+      "sha256": "651320d434d14e40e7f1befeec00db9b489cc985042ca3c39ae45c7a6abebe87"
+    },
+    {
+      "path": "dist/ctrl-3v3-local/pcb.svg",
+      "bytes": 5739266,
+      "sha256": "0c2307add510b130ac2ed35a3f51f68091bb42d8ffcaf7c6f8d42058bf5c1c57"
+    },
+    {
+      "path": "dist/ctrl-3v3-local/power-plane-drill-clearance.json",
+      "bytes": 354,
+      "sha256": "207718042269591722f663235844be15d5741bcdabbb644e414ca0516d1669e1"
+    },
+    {
+      "path": "evidence/CTRL-3V3-CANDIDATE.md",
+      "bytes": 5804,
+      "sha256": "5167e004b2ba0e78d59afd73c15b79254daff25f67eb0735824172b68151fe55"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-endpoints.json",
+      "bytes": 13253,
+      "sha256": "2ab89740e022b6a948d877be67a49c9e799aaa9d8534c1646c7eef9b8ad6c8ca"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-ground-rejected.circuit.json.gz",
+      "bytes": 883891,
+      "sha256": "d07cbe63eeca7610a7a3185f22b5a56970ba06ddf83bc71a8e7b132d29253f45"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-ground-rejected.json",
+      "bytes": 341,
+      "sha256": "5a6c78cbad1a47ec91dbb159fadaf741c749b279b167985c202dfd52aef5cd3c"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-load-thermal-review.json",
+      "bytes": 2903,
+      "sha256": "bd35e64608843e6763856755598f2503a224645cd2a474cf6518450263ff530b"
+    },
+    {
+      "path": "evidence/controller/ctrl-3v3-local-paths.json",
+      "bytes": 63642,
+      "sha256": "350b0d056346d320f55d430f2891ba0e437c744bb43c7a96eedc9b977cf8c41c"
+    },
+    {
+      "path": "evidence/fanout-review/carrier-fanout-rejected.circuit.json.gz",
+      "bytes": 832918,
+      "sha256": "b8ad1d245559cdb9761bba70c76393f5588a8e93febcbecfb9f09414245b67f0"
+    },
+    {
+      "path": "evidence/fanout-review/carrier-fanout-rejected.json",
+      "bytes": 1740,
+      "sha256": "ec531deee021a9e05e93bcdaa335378553b3bf19f490bdc5dca440d13530d864"
+    },
+    {
+      "path": "evidence/fanout-review/carrier-plane-map-error.json",
+      "bytes": 366,
+      "sha256": "1526b11d824982054bc4f773ef1664cff2973c4a9d53b15aed9f4e0428f41d85"
+    },
+    {
+      "path": "scripts/analyze_3v3_escape_dc.py",
+      "bytes": 1750,
+      "sha256": "ad68d5bfe659543897b18c5a91641541638a2216d433ab545e7fa60891deb1fe"
+    },
+    {
+      "path": "scripts/analyze_ctrl_3v3_islands.py",
+      "bytes": 6105,
+      "sha256": "5f8bb405acd1e32e579f1421f872a45029075329898ac1eddaf70b16157d9703"
+    },
+    {
+      "path": "scripts/audit_power_plane_drills.py",
+      "bytes": 1965,
+      "sha256": "09b5db46653ca51275ee575c46ec7c92c2ecba048245e2600661cdd1d124ff09"
+    },
+    {
+      "path": "scripts/build_ctrl_3v3_fanout.tsx",
+      "bytes": 799,
+      "sha256": "a2b6d1d986d73ae3963fc72a6555bf49908587043f444c5bfe00d267ae82d9ad"
+    },
+    {
+      "path": "scripts/build_ctrl_3v3_local.tsx",
+      "bytes": 797,
+      "sha256": "c0ef1d9024799513d6df894e1d40c9e31f1edee5e670f61062fb9ab192f377a0"
+    },
+    {
+      "path": "scripts/local_copper_router.py",
+      "bytes": 5200,
+      "sha256": "b13267146984ca6bee99a0e31eb637c9c34cba217e1f431223a299009f283ee8"
+    },
+    {
+      "path": "scripts/plot_ctrl_3v3_local.py",
+      "bytes": 3818,
+      "sha256": "ea507c33abb7915d6ea71023b46c3552fb1deba17aecaf7bbe4e193f48ad4cdd"
+    },
+    {
+      "path": "scripts/route_ctrl_3v3_local.py",
+      "bytes": 8491,
+      "sha256": "8bc8f9014855fc1173a2961fcae5ee217c8a71c613aa08a8b4e04e7980947b5c"
+    },
+    {
+      "path": "scripts/saved_local_fanout.ts",
+      "bytes": 1446,
+      "sha256": "d7f4fb91dee35f6ad78363365f4b6fa7555b9cb32f1cfbab7f1e449e1a288c1c"
+    },
+    {
+      "path": "scripts/verify_ctrl_3v3_candidate.sh",
+      "bytes": 981,
+      "sha256": "2e78499949c81626437fd3869be76db204ac806ca655bca29d3c612016db4529"
+    },
+    {
+      "path": "scripts/verify_ctrl_3v3_local.py",
+      "bytes": 4526,
+      "sha256": "22c281a841e4eace4e67ca310dd2a05217ac97777295eca344d0fa73e4f4f0ee"
+    },
+    {
+      "path": "studies/ctrl-3v3-fanout.tsx",
+      "bytes": 1002,
+      "sha256": "63637bde35c4d77a2ac6b34d9d1dfb96cf4037b3492ee9662f87fcda80eae3a1"
+    },
+    {
+      "path": "studies/ctrl-3v3-local.tsx",
+      "bytes": 1183,
+      "sha256": "5697992f64ab3dbfef2c4a5683ab9faa632b9acf427f3e96d68e153b12471a86"
+    }
+  ]
+}

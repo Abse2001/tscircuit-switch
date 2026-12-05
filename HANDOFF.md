@@ -1,3 +1,13 @@
+# Partial controller 3.3 V candidate — goal ACTIVE
+
+Current development source: `studies/ctrl-3v3-local.tsx`; output: `dist/ctrl-3v3-local/circuit.json`, SHA256 `5db054a71e9c48f2a8580431c330cac02c44b1cbdc73fdbf1a4fd1a32604de61`. **322 traces / 364 .45/.30 mm full-stack vias / 673 unresolved port findings**. Adds 63 power routes and 53 vias, preserves every earlier track/via/pad/part/pin net and CAD record. All 154 prior selected nets / 755 ports and all 343 GND pads pass. Supplemental inner-wire and new-plane drill gates pass.
+
+The 3.3 V rail is partial: 64/72 physical pads are in the U62 output component; eight remain disconnected. The native fanout attempt failed and is retained as rejected evidence; a local planner uses the supported custom-router API without altering duplicated logical source records. Regulator DBV-package thermal/load qualification, bypass loops, whole-plane PDN and RF checks remain open. CAD stays at 293 verified actual meshes; exact J30 and folded panel/touch fit remain missing/unqualified. **Not order-ready.**
+
+See [evidence/CTRL-3V3-CANDIDATE.md](evidence/CTRL-3V3-CANDIDATE.md) for source, evidence, rejected attempts, actual copper image and reproduction. Canonical source/build and registry remain verified 1.0.17. No new registry/site publication, order, payment or merge.
+
+---
+
 # Checked MCU core power candidate — goal ACTIVE
 
 Current development source: `studies/mcu-core-power.tsx`; output: `dist/mcu-core-power/circuit.json`. **259 traces / 311 .45/.30 mm full-stack vias / 779 unresolved port findings**. All 154 selected nets / 755 ports, 343 physical GND pads and the 0.20 mm drill-to-inner-wire gate pass. Exactly five 0.25 mm power tracks and three vias complete the RP2040 1.1 V core net; all earlier copper, parts, pin nets and CAD records stay exact.

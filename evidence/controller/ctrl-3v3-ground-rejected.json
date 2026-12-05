@@ -1,0 +1,11 @@
+{
+  "status": "REJECTED_GROUND_REGRESSION",
+  "input_sha256": "6e88a24b2f5b5f69647a6a4fd07e0335e6981b30f099d6993232ec5715a9a53f",
+  "disconnected_ground_ports": 2,
+  "ports": [
+    "U69.pin2",
+    "C607.pin2"
+  ],
+  "remedy": "Reserve top-layer ground exits and replan; do not accept lost ground connections",
+  "hardware_accepted": false
+}

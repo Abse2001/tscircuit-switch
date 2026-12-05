@@ -1,0 +1,714 @@
+{
+  "input_sha256": "5db054a71e9c48f2a8580431c330cac02c44b1cbdc73fdbf1a4fd1a32604de61",
+  "status": "LOCAL_ESCAPE_ONLY_NOT_COMPLETE_RAIL_QUALIFICATION",
+  "assumptions": {
+    "temperature_C": 85,
+    "outer_copper_um": 25,
+    "width_reduction_um": 20,
+    "barrel_copper_um": 18,
+    "per_path_screen_current_A": 0.1,
+    "allocated_local_drop_budget_mV": 33
+  },
+  "maximum_screen_drop_mV": 1.6355297639128616,
+  "paths": [
+    {
+      "source": [
+        "U62",
+        5
+      ],
+      "width_mm": 0.25,
+      "length_mm": 1.5007115034972591,
+      "via_count": 0,
+      "resistance_ohm": 0.005648928130749832,
+      "drop_at_100mA_mV": 0.5648928130749832
+    },
+    {
+      "source": [
+        "U60",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 1.4585773626883842,
+      "via_count": 0,
+      "resistance_ohm": 0.005490328204830984,
+      "drop_at_100mA_mV": 0.5490328204830984
+    },
+    {
+      "source": [
+        "U61",
+        8
+      ],
+      "width_mm": 0.25,
+      "length_mm": 2.0376061346590015,
+      "via_count": 0,
+      "resistance_ohm": 0.00766988897375683,
+      "drop_at_100mA_mV": 0.766988897375683
+    },
+    {
+      "source": [
+        "U112",
+        5
+      ],
+      "width_mm": 0.25,
+      "length_mm": 1.7798839999999991,
+      "via_count": 0,
+      "resistance_ohm": 0.006699779920151649,
+      "drop_at_100mA_mV": 0.6699779920151648
+    },
+    {
+      "source": [
+        "U63",
+        5
+      ],
+      "width_mm": 0.25,
+      "length_mm": 1.3673839999999977,
+      "via_count": 0,
+      "resistance_ohm": 0.005147061194064688,
+      "drop_at_100mA_mV": 0.5147061194064687
+    },
+    {
+      "source": [
+        "U63",
+        8
+      ],
+      "width_mm": 0.25,
+      "length_mm": 1.4173840000000002,
+      "via_count": 0,
+      "resistance_ohm": 0.0053352695244994796,
+      "drop_at_100mA_mV": 0.533526952449948
+    },
+    {
+      "source": [
+        "U60",
+        33
+      ],
+      "width_mm": 0.25,
+      "length_mm": 3.0894288419245477,
+      "via_count": 1,
+      "resistance_ohm": 0.013670454014875662,
+      "drop_at_100mA_mV": 1.3670454014875661
+    },
+    {
+      "source": [
+        "U60",
+        42
+      ],
+      "width_mm": 0.25,
+      "length_mm": 2.062491532034056,
+      "via_count": 1,
+      "resistance_ohm": 0.009804890883762133,
+      "drop_at_100mA_mV": 0.9804890883762133
+    },
+    {
+      "source": [
+        "U60",
+        44
+      ],
+      "width_mm": 0.25,
+      "length_mm": 1.4769359166287481,
+      "via_count": 0,
+      "resistance_ohm": 0.0055594328605572405,
+      "drop_at_100mA_mV": 0.5559432860557241
+    },
+    {
+      "source": [
+        "U60",
+        48
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.8000013183320394,
+      "via_count": 1,
+      "resistance_ohm": 0.005052667377539963,
+      "drop_at_100mA_mV": 0.5052667377539963
+    },
+    {
+      "source": [
+        "U60",
+        49
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.40005,
+      "via_count": 0,
+      "resistance_ohm": 0.0015058548518086957,
+      "drop_at_100mA_mV": 0.15058548518086956
+    },
+    {
+      "source": [
+        "C600",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500015217028338,
+      "via_count": 1,
+      "resistance_ohm": 0.004488043151757168,
+      "drop_at_100mA_mV": 0.44880431517571684
+    },
+    {
+      "source": [
+        "C601",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6499992109195198,
+      "via_count": 1,
+      "resistance_ohm": 0.004488034453583778,
+      "drop_at_100mA_mV": 0.44880344535837785
+    },
+    {
+      "source": [
+        "C603",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6499978241471271,
+      "via_count": 1,
+      "resistance_ohm": 0.004488029233541444,
+      "drop_at_100mA_mV": 0.4488029233541444
+    },
+    {
+      "source": [
+        "C605",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500000000007696,
+      "via_count": 1,
+      "resistance_ohm": 0.00448803742381707,
+      "drop_at_100mA_mV": 0.448803742381707
+    },
+    {
+      "source": [
+        "C610",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 1.500000553058564,
+      "via_count": 1,
+      "resistance_ohm": 0.007687581123010058,
+      "drop_at_100mA_mV": 0.7687581123010058
+    },
+    {
+      "source": [
+        "R603",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500010203192008,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465639,
+      "drop_at_100mA_mV": 0.4488041264465639
+    },
+    {
+      "source": [
+        "R604",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319199,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880412644656325,
+      "drop_at_100mA_mV": 0.44880412644656326
+    },
+    {
+      "source": [
+        "R606",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319199,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880412644656325,
+      "drop_at_100mA_mV": 0.44880412644656326
+    },
+    {
+      "source": [
+        "R607",
+        1
+      ],
+      "width_mm": 0.15,
+      "length_mm": 2.149347991741691,
+      "via_count": 1,
+      "resistance_ohm": 0.016355297639128616,
+      "drop_at_100mA_mV": 1.6355297639128616
+    },
+    {
+      "source": [
+        "C616",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.800001720258151,
+      "via_count": 1,
+      "resistance_ohm": 0.005052668890456811,
+      "drop_at_100mA_mV": 0.5052668890456812
+    },
+    {
+      "source": [
+        "C1103",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500010203191986,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465632,
+      "drop_at_100mA_mV": 0.44880412644656315
+    },
+    {
+      "source": [
+        "C1104",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500036659712017,
+      "via_count": 1,
+      "resistance_ohm": 0.00448805122314056,
+      "drop_at_100mA_mV": 0.44880512231405595
+    },
+    {
+      "source": [
+        "C612",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500039999999991,
+      "via_count": 1,
+      "resistance_ohm": 0.004488052480480605,
+      "drop_at_100mA_mV": 0.4488052480480605
+    },
+    {
+      "source": [
+        "C624",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500000000123081,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880374238605025,
+      "drop_at_100mA_mV": 0.44880374238605025
+    },
+    {
+      "source": [
+        "C625",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500010203191979,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465628,
+      "drop_at_100mA_mV": 0.4488041264465628
+    },
+    {
+      "source": [
+        "C636",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500050203006112,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880563210620995,
+      "drop_at_100mA_mV": 0.44880563210620994
+    },
+    {
+      "source": [
+        "C637",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 1.7999984212370876,
+      "via_count": 1,
+      "resistance_ohm": 0.008816823081087536,
+      "drop_at_100mA_mV": 0.8816823081087536
+    },
+    {
+      "source": [
+        "C640",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500050203006112,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880563210620995,
+      "drop_at_100mA_mV": 0.44880563210620994
+    },
+    {
+      "source": [
+        "C641",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6499960000000016,
+      "via_count": 1,
+      "resistance_ohm": 0.004488022367147745,
+      "drop_at_100mA_mV": 0.4488022367147745
+    },
+    {
+      "source": [
+        "C644",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500010203191986,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465632,
+      "drop_at_100mA_mV": 0.44880412644656315
+    },
+    {
+      "source": [
+        "R1100",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500050203006128,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880563210621055,
+      "drop_at_100mA_mV": 0.44880563210621055
+    },
+    {
+      "source": [
+        "R1103",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500040000000027,
+      "via_count": 1,
+      "resistance_ohm": 0.004488052480480618,
+      "drop_at_100mA_mV": 0.4488052480480618
+    },
+    {
+      "source": [
+        "R630",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500050203006176,
+      "via_count": 1,
+      "resistance_ohm": 0.004488056321062124,
+      "drop_at_100mA_mV": 0.4488056321062124
+    },
+    {
+      "source": [
+        "R631",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500010203192037,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465651,
+      "drop_at_100mA_mV": 0.4488041264465651
+    },
+    {
+      "source": [
+        "R632",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500050203006112,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880563210620995,
+      "drop_at_100mA_mV": 0.44880563210620994
+    },
+    {
+      "source": [
+        "R633",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500036659712024,
+      "via_count": 1,
+      "resistance_ohm": 0.004488051223140562,
+      "drop_at_100mA_mV": 0.4488051223140562
+    },
+    {
+      "source": [
+        "U63",
+        12
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.8444833555481408,
+      "via_count": 1,
+      "resistance_ohm": 0.005220105176715569,
+      "drop_at_100mA_mV": 0.5220105176715569
+    },
+    {
+      "source": [
+        "U67",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 1.7001598161867049,
+      "via_count": 0,
+      "resistance_ohm": 0.006399684809536132,
+      "drop_at_100mA_mV": 0.6399684809536131
+    },
+    {
+      "source": [
+        "U67",
+        5
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6499976579957816,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880286081200975,
+      "drop_at_100mA_mV": 0.44880286081200976
+    },
+    {
+      "source": [
+        "U68",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 1.7001598161867049,
+      "via_count": 0,
+      "resistance_ohm": 0.006399684809536132,
+      "drop_at_100mA_mV": 0.6399684809536131
+    },
+    {
+      "source": [
+        "U68",
+        5
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500030203006734,
+      "via_count": 1,
+      "resistance_ohm": 0.004488048792729116,
+      "drop_at_100mA_mV": 0.4488048792729116
+    },
+    {
+      "source": [
+        "U69",
+        5
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.7999999999999972,
+      "via_count": 1,
+      "resistance_ohm": 0.005052662415118511,
+      "drop_at_100mA_mV": 0.5052662415118511
+    },
+    {
+      "source": [
+        "R650",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500050203006092,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880563210620925,
+      "drop_at_100mA_mV": 0.4488056321062093
+    },
+    {
+      "source": [
+        "R651",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500050203006077,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880563210620865,
+      "drop_at_100mA_mV": 0.44880563210620866
+    },
+    {
+      "source": [
+        "R652",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500010203191986,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465632,
+      "drop_at_100mA_mV": 0.44880412644656315
+    },
+    {
+      "source": [
+        "R653",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319197,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465625,
+      "drop_at_100mA_mV": 0.4488041264465625
+    },
+    {
+      "source": [
+        "R654",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319197,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465625,
+      "drop_at_100mA_mV": 0.4488041264465625
+    },
+    {
+      "source": [
+        "R655",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500010203191986,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465632,
+      "drop_at_100mA_mV": 0.44880412644656315
+    },
+    {
+      "source": [
+        "R656",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319197,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465625,
+      "drop_at_100mA_mV": 0.4488041264465625
+    },
+    {
+      "source": [
+        "R657",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319197,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465625,
+      "drop_at_100mA_mV": 0.4488041264465625
+    },
+    {
+      "source": [
+        "R658",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319197,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465625,
+      "drop_at_100mA_mV": 0.4488041264465625
+    },
+    {
+      "source": [
+        "R659",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319197,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465625,
+      "drop_at_100mA_mV": 0.4488041264465625
+    },
+    {
+      "source": [
+        "R660",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319197,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465625,
+      "drop_at_100mA_mV": 0.4488041264465625
+    },
+    {
+      "source": [
+        "R661",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319197,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465625,
+      "drop_at_100mA_mV": 0.4488041264465625
+    },
+    {
+      "source": [
+        "R662",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319197,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465625,
+      "drop_at_100mA_mV": 0.4488041264465625
+    },
+    {
+      "source": [
+        "R663",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500010203191986,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465632,
+      "drop_at_100mA_mV": 0.44880412644656315
+    },
+    {
+      "source": [
+        "R664",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319197,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465625,
+      "drop_at_100mA_mV": 0.4488041264465625
+    },
+    {
+      "source": [
+        "R665",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319197,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465625,
+      "drop_at_100mA_mV": 0.4488041264465625
+    },
+    {
+      "source": [
+        "R666",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.650001020319197,
+      "via_count": 1,
+      "resistance_ohm": 0.004488041264465625,
+      "drop_at_100mA_mV": 0.4488041264465625
+    },
+    {
+      "source": [
+        "R667",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500050203006077,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880563210620865,
+      "drop_at_100mA_mV": 0.44880563210620866
+    },
+    {
+      "source": [
+        "R668",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500050203006112,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880563210620995,
+      "drop_at_100mA_mV": 0.44880563210620994
+    },
+    {
+      "source": [
+        "R669",
+        1
+      ],
+      "width_mm": 0.25,
+      "length_mm": 0.6500050203006112,
+      "via_count": 1,
+      "resistance_ohm": 0.0044880563210620995,
+      "drop_at_100mA_mV": 0.44880563210620994
+    }
+  ],
+  "passes_local_budget": true,
+  "limitations": [
+    "Plane current spreading, root shared current, load transients and regulator regulation excluded",
+    "Assumed copper thicknesses are not guaranteed fabrication minima",
+    "No per-pin current or regulator thermal qualification"
+  ]
+}

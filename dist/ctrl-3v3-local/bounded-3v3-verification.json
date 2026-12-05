@@ -1,0 +1,63 @@
+{
+  "status": "PASS_BOUNDED_PARTIAL_RAIL_ONLY",
+  "input_sha256": "5db054a71e9c48f2a8580431c330cac02c44b1cbdc73fdbf1a4fd1a32604de61",
+  "baseline_sha256": "d0e347dc5ff9a3f5e771a960fc3fad3e5e39208c46a35c33803ed1560f77d5bf",
+  "added_net": "CTRL_3V3",
+  "added_traces": 63,
+  "added_full_stack_vias": 53,
+  "track_widths_mm": [
+    0.15,
+    0.25
+  ],
+  "all_previous_wire_via_pad_part_geometry_exact": true,
+  "source_pin_net_graph_part_values_unchanged": true,
+  "all_343_ground_pads_connected": true,
+  "CAD_records_exactly_unchanged": true,
+  "inherited_verified_actual_mesh_count": 293,
+  "CAD_verification_baseline_sha256": "e95ea64e50bc36ae0312b52e47fcd82e722783ea47768640ef4182c883279182",
+  "remaining_port_findings": 673,
+  "formerly_unconnected_ports_now_connected": 63,
+  "pending_escape_ports": [
+    [
+      "U60",
+      10
+    ],
+    [
+      "U60",
+      22
+    ],
+    [
+      "U60",
+      43
+    ],
+    [
+      "C602",
+      1
+    ],
+    [
+      "C604",
+      1
+    ],
+    [
+      "C606",
+      1
+    ],
+    [
+      "C607",
+      1
+    ],
+    [
+      "U113",
+      10
+    ],
+    [
+      "U69",
+      1
+    ]
+  ],
+  "upstream_power_or_charging_enable_changed": false,
+  "main_3v3_component_ports": 64,
+  "supply_ports_outside_main_component": 8,
+  "full_3v3_rail_accepted": false,
+  "hardware_accepted": false
+}
