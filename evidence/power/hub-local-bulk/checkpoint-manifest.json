@@ -1,0 +1,238 @@
+{
+  "status": "HASHED_CHECKED_TWO_NOMINAL_BULK_CAPACITORS",
+  "parent_commit": "7ed84cd9f1ac883584323ba56d21ca57b50b42ae",
+  "verification_script": "scripts/verify_hub_local_bulk.sh",
+  "complete_script_passed": true,
+  "native_sha256": "2e0fb978371ec4b5036c7ad42bed61c22e3eb9df1b1bcb3a8dc2cb2da6dd2374",
+  "tracks": 443,
+  "vias": 449,
+  "unresolved_findings": 477,
+  "added_tracks": 4,
+  "added_vias": 4,
+  "selected_nets": 168,
+  "selected_ports_connected": 923,
+  "ground_pads_connected": 346,
+  "actual_placed_supplier_meshes_loaded": 295,
+  "failed_mesh_loads": 0,
+  "exact_models_missing": [
+    "J30",
+    "U62"
+  ],
+  "all_existing_copper_logic_parts_placements_CAD_preserved": true,
+  "nominal_one_uF_added": 2,
+  "effective_C_PDN_startup_stability_accepted": false,
+  "hardware_accepted": false,
+  "order_ready": false,
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 48590,
+      "sha256": "1fe5351d2264021907a74270080c9838dffe25a6fd4109b0f298152598727089"
+    },
+    {
+      "path": "dist/hub-local-bulk/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "e5b2064ce191f1b7a02b8f5e23f5ed6f265bd3fb5b1f47d5535d8fd98e81516e"
+    },
+    {
+      "path": "dist/hub-local-bulk/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "2e84d33a20f1c76eb4bc08bcc40342e5594444dd56a17f52029adfafa6066c22"
+    },
+    {
+      "path": "dist/hub-local-bulk/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "16ffb89e3e7ea4a123a3b2972c7efc44e989bf81ec19325d10d323423d7f2543"
+    },
+    {
+      "path": "dist/hub-local-bulk/HUB_3V3-islands.json",
+      "bytes": 7313,
+      "sha256": "569c11cb1a901ff725b67b5a49d684a55f687a3ecb11ee13e5efe42ceb8354f3"
+    },
+    {
+      "path": "dist/hub-local-bulk/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "070d47d49d3d6c3199b3897ecc34eecb557f210aaa2238fad2b73f6f7abd8134"
+    },
+    {
+      "path": "dist/hub-local-bulk/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "2936a6880235366b456044ff95e62914a5628a84b84b15333bbfd6b6f6c63d01"
+    },
+    {
+      "path": "dist/hub-local-bulk/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "12364b39a7f2fbd18f6b6924e83ac6e2b6ee5e4febd12ab979370eeb5c27cbd5"
+    },
+    {
+      "path": "dist/hub-local-bulk/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "918ac00df9c48d69375a5f20e1d8209146faec617fcbfff2fd4a28dc1683e7b0"
+    },
+    {
+      "path": "dist/hub-local-bulk/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "d0d5ea7ab190aee49b25e9f3298114afcbd82334828cbb96860b47ed2e7a470c"
+    },
+    {
+      "path": "dist/hub-local-bulk/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "9e14389a5b3e306ca0e56d02f8578c3714ff6cff7fc236bff70ff6b3a1c611f4"
+    },
+    {
+      "path": "dist/hub-local-bulk/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "125e183659871058b1c7050d6368be31efe57f6e4712e2e238426f2c3c9f6e15"
+    },
+    {
+      "path": "dist/hub-local-bulk/acceptance.json",
+      "bytes": 307,
+      "sha256": "9344351015f9b79f064f870da3491dbe5468cc26b78db51dec186d72dcb6d5a3"
+    },
+    {
+      "path": "dist/hub-local-bulk/bounded-verification.json",
+      "bytes": 830,
+      "sha256": "6261c19b69084ed2d7dd0f3e7a0c21ae5972343859264a8387a3aef78ab2c38c"
+    },
+    {
+      "path": "dist/hub-local-bulk/bulk-electrical-screen.json",
+      "bytes": 5600,
+      "sha256": "a1deb822015edbc016835be375961047de92c35d93c2939fee91771c4c7f490a"
+    },
+    {
+      "path": "dist/hub-local-bulk/cad-verification.json",
+      "bytes": 873,
+      "sha256": "893e9dfd12812dc3bb98f2a434fae9fa313000c3df0da13d5dbe4dccfe177775"
+    },
+    {
+      "path": "dist/hub-local-bulk/circuit.json",
+      "bytes": 12624686,
+      "sha256": "2e0fb978371ec4b5036c7ad42bed61c22e3eb9df1b1bcb3a8dc2cb2da6dd2374"
+    },
+    {
+      "path": "dist/hub-local-bulk/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "af7d5e14b56521a73c1a7a5f407a765a2f171e687f3adb0bd8b9d5a0fdeb175b"
+    },
+    {
+      "path": "dist/hub-local-bulk/ctrl-3v3-islands.json",
+      "bytes": 19746,
+      "sha256": "0f3ceff0fd4e2b9ad4b9c9bd513d43b3a4c3bed15a526c5053009fd3a05f762f"
+    },
+    {
+      "path": "dist/hub-local-bulk/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "f38159dda42b614eeabcf26e8c068b4e46197b64cefc6658168e8701c28470e0"
+    },
+    {
+      "path": "dist/hub-local-bulk/ground-islands.json",
+      "bytes": 105095,
+      "sha256": "bba2704315c8607b589cea2a7e34240a50c37fa3b7c58526b85aab18999ec738"
+    },
+    {
+      "path": "dist/hub-local-bulk/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "2823911182126260e0429376a0b1f22d0471bd89df26c436389cd41499ca0a67"
+    },
+    {
+      "path": "dist/hub-local-bulk/hub-bulk-layers.png",
+      "bytes": 437467,
+      "sha256": "6a74cea0b05fef7903a54e35f7d5e82d3be0b7beee4dbc6594707ce32274d4a4"
+    },
+    {
+      "path": "dist/hub-local-bulk/independent-checks.json",
+      "bytes": 329890,
+      "sha256": "50dbbe8896c499a955281c4f2a7ecac7a1dd7ecf0cd9b8cea6415de551899164"
+    },
+    {
+      "path": "dist/hub-local-bulk/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "2e7c9597945d8ab6a0b985fa71ca319a75ee38595af479cb161c811340cbab75"
+    },
+    {
+      "path": "dist/hub-local-bulk/pcb.svg",
+      "bytes": 6283872,
+      "sha256": "296788953902037d95f5adf17db6a8854b8a8481b069babd4524133ea6ba9aa7"
+    },
+    {
+      "path": "dist/hub-local-bulk/power-plane-drill-clearance.json",
+      "bytes": 338,
+      "sha256": "e49b869abf3dbb4ef06d19b91e3e6b21360f909a40918cd56afa7e0e601fa816"
+    },
+    {
+      "path": "evidence/HUB-LOCAL-BULK.md",
+      "bytes": 6037,
+      "sha256": "507c9f1cec9e7b8b5ea6b07c548e3ea170987dd45be795fa9a778ea946dcf783"
+    },
+    {
+      "path": "evidence/power/hub-local-bulk/paths.json",
+      "bytes": 6234,
+      "sha256": "c3be92f2946e8f34464a56e315d7d7a5accb7caaa202f9937b30acbfe61ccf03"
+    },
+    {
+      "path": "evidence/power/hub-local-bulk/placement-plan.json",
+      "bytes": 2652,
+      "sha256": "6afdbd13fa9183eceddc38740813146e7c6a512c86b6755dedda5a2c9f4be5a8"
+    },
+    {
+      "path": "evidence/power/hub-local-bulk/placement-stage.circuit.json.gz",
+      "bytes": 943974,
+      "sha256": "d28b9421efa81fcbe257de0f69effc401c3dda45bd8efec5e188b133fd173a1f"
+    },
+    {
+      "path": "evidence/power/hub-local-bulk/supplier-review.json",
+      "bytes": 627,
+      "sha256": "e1f28d8c994cc785186a1d6d0c33aed7912f70cbe11cf910afe7255e8862fe2b"
+    },
+    {
+      "path": "evidence/power/hub-local-bulk/verification.txt",
+      "bytes": 13555,
+      "sha256": "71b3286f3696109c728464886e88414876bf20fa08223e41008733a55106a723"
+    },
+    {
+      "path": "scripts/analyze_hub_bulk.py",
+      "bytes": 2796,
+      "sha256": "c7d920d14da64a8934fefe11a0dfa2eb652010eb0fb149f2f2c4214509a4f419"
+    },
+    {
+      "path": "scripts/build_hub_local_bulk.tsx",
+      "bytes": 1778,
+      "sha256": "148f5d507f109fc1d99aaef7a9c6b9f18714d067f5121be8f1f7cb0c33861b5c"
+    },
+    {
+      "path": "scripts/plan_hub_bulk_paths.py",
+      "bytes": 4291,
+      "sha256": "8f07371076158083fcf5560d5bf54d09be94f1a4933e14e1b54909b7822096f1"
+    },
+    {
+      "path": "scripts/plan_hub_bulk_placement.py",
+      "bytes": 5509,
+      "sha256": "cf9bf016ddc74016e22a1899d745a4ad7b8180d7aa1d2157572543356e571a00"
+    },
+    {
+      "path": "scripts/plot_hub_bulk.py",
+      "bytes": 4308,
+      "sha256": "d299b4eda8ce4ba6a4a6b8bf71d4323a304f018693553e8bfd9f545bb5b2fd4b"
+    },
+    {
+      "path": "scripts/verify_hub_bulk_cad.mjs",
+      "bytes": 4392,
+      "sha256": "08152e549b75da6faa6d000e1a42062b5deb34d7d83d367f2654cda89de5b476"
+    },
+    {
+      "path": "scripts/verify_hub_local_bulk.py",
+      "bytes": 4760,
+      "sha256": "c1d5f58dac225a384fd40b862f1e5bff2d4d5950051924ae315f0324a1290570"
+    },
+    {
+      "path": "scripts/verify_hub_local_bulk.sh",
+      "bytes": 1412,
+      "sha256": "298cbcf5404ef74cf83bff5c4950bc146f8b68801a0170cbbc183f1a6d42e41b"
+    },
+    {
+      "path": "studies/hub-local-bulk.tsx",
+      "bytes": 4195,
+      "sha256": "cf458ddfb48ec5a859918877182cd6f46e07d9c815bd2e0e664fc3a29351bd5f"
+    }
+  ]
+}

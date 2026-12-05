@@ -1,0 +1,186 @@
+{
+  "status": "NOMINAL_CAPACITANCE_AND_CONDITIONAL_DC_ONLY",
+  "input_sha256": "2e0fb978371ec4b5036c7ad42bed61c22e3eb9df1b1bcb3a8dc2cb2da6dd2374",
+  "supplier_part": "CL10A105KB8NNNC C15849 1uF50V X5R0603 +/-10%",
+  "core_target": "C112 directly routed to U10pin24, in parallel with existing100nF C102 through HUB3V3",
+  "analog_shared_bulk": "C113 on HUB3V3 near left VDDA33 bypass group",
+  "nominal_one_uF_parts_added": 2,
+  "effective_C_over_DC_bias_temperature_aging_frequency_verified": false,
+  "core_power_branch_two_vias_unqualified": true,
+  "scenarios": [
+    {
+      "name": "nominal",
+      "outer_copper_um": 35,
+      "barrel_plating_um": 25,
+      "etch_loss_mm": 0,
+      "temperature_C": 20,
+      "capacitors": [
+        {
+          "part": "C112",
+          "nominal_F": 1e-06,
+          "legs": [
+            {
+              "source": [
+                "C112",
+                1
+              ],
+              "destination": [
+                "U10",
+                24
+              ],
+              "wire_length_mm": 6.842927465625559,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 2,
+              "R_ohm": 0.0133967299359164
+            },
+            {
+              "source": [
+                "C112",
+                2
+              ],
+              "destination": [
+                "PLANE",
+                "inner1"
+              ],
+              "wire_length_mm": 0.6670832032063188,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.002175934460299591
+            }
+          ],
+          "partial_series_R_ohm": 0.01557266439621599,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.0015572664396215992
+        },
+        {
+          "part": "C113",
+          "nominal_F": 1e-06,
+          "legs": [
+            {
+              "source": [
+                "C113",
+                1
+              ],
+              "destination": [
+                "C100",
+                1
+              ],
+              "wire_length_mm": 1.8466292321310216,
+              "width_mm": 0.4,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.002273991997281344
+            },
+            {
+              "source": [
+                "C113",
+                2
+              ],
+              "destination": [
+                "PLANE",
+                "inner1"
+              ],
+              "wire_length_mm": 0.7000000000000028,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.002229980705701792
+            }
+          ],
+          "partial_series_R_ohm": 0.004503972702983135,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.0004503972702983136
+        }
+      ]
+    },
+    {
+      "name": "thin_hot",
+      "outer_copper_um": 25,
+      "barrel_plating_um": 18,
+      "etch_loss_mm": 0.02,
+      "temperature_C": 85,
+      "capacitors": [
+        {
+          "part": "C112",
+          "nominal_F": 1e-06,
+          "legs": [
+            {
+              "source": [
+                "C112",
+                1
+              ],
+              "destination": [
+                "U10",
+                24
+              ],
+              "wire_length_mm": 6.842927465625559,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 2,
+              "R_ohm": 0.025009855058907925
+            },
+            {
+              "source": [
+                "C112",
+                2
+              ],
+              "destination": [
+                "PLANE",
+                "inner1"
+              ],
+              "wire_length_mm": 0.6670832032063188,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.003988399458193963
+            }
+          ],
+          "partial_series_R_ohm": 0.028998254517101887,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.0028998254517101888
+        },
+        {
+          "part": "C113",
+          "nominal_F": 1e-06,
+          "legs": [
+            {
+              "source": [
+                "C113",
+                1
+              ],
+              "destination": [
+                "C100",
+                1
+              ],
+              "wire_length_mm": 1.8466292321310216,
+              "width_mm": 0.4,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.0042071963728227465
+            },
+            {
+              "source": [
+                "C113",
+                2
+              ],
+              "destination": [
+                "PLANE",
+                "inner1"
+              ],
+              "wire_length_mm": 0.7000000000000028,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.004090177996379253
+            }
+          ],
+          "partial_series_R_ohm": 0.008297374369201999,
+          "hypothetical_comparison_current_A": 0.1,
+          "comparison_drop_V": 0.0008297374369201999
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Arbitrary100mA comparison is not a capacitor DC load or accepted transient allocation",
+    "Ground-plane/hub return, source impedance, existing parallel copper and capacitor ESR/ESL excluded",
+    "Full1.6mm barrel charge is conservative; fabricated stack/plating unaccepted",
+    "Local part placement and nominal1uF do not prove PDN impedance, regulator stability, startup or hardware operation",
+    "Supplier stock/assembly availability and final BOM acceptance remain open"
+  ],
+  "hardware_accepted": false
+}

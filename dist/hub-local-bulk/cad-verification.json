@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "input_sha256": "2e0fb978371ec4b5036c7ad42bed61c22e3eb9df1b1bcb3a8dc2cb2da6dd2374",
+  "actual_placed_meshes_loaded": 295,
+  "failed_mesh_loads": 0,
+  "new_exact_supplier_meshes": [
+    {
+      "name": "C112",
+      "actual_supplier_mesh_UUID": "ac9b32e974bc448eab36b1293f859dcb",
+      "vertices": 878,
+      "triangles": 1720,
+      "all_vertices_match_same_MPN_template_rigid_transform": true
+    },
+    {
+      "name": "C113",
+      "actual_supplier_mesh_UUID": "ac9b32e974bc448eab36b1293f859dcb",
+      "vertices": 878,
+      "triangles": 1720,
+      "all_vertices_match_same_MPN_template_rigid_transform": true
+    }
+  ],
+  "all_existing_CAD_records_exact": true,
+  "new_model_AABB_overlaps_above20um": [],
+  "missing_exact_models": [
+    "J30",
+    "U62"
+  ],
+  "full_panel_cable_enclosure_fit_accepted": false,
+  "hardware_accepted": false
+}
