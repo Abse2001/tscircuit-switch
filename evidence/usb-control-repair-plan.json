@@ -1,0 +1,633 @@
+{
+  "autorouter": "default; no override",
+  "phases": [
+    {
+      "name": "hub-straps",
+      "phaseIndex": 0,
+      "nets": [
+        "HUB_STRAP_13",
+        "HUB_STRAP_15",
+        "HUB_STRAP_17",
+        "HUB_STRAP_31",
+        "HUB_STRAP_33",
+        "HUB_STRAP_34",
+        "HUB_STRAP_40",
+        "HUB_STRAP_41",
+        "HUB_STRAP_42",
+        "HUB_STRAP_45",
+        "HUB_STRAP_47",
+        "HUB_STRAP_48",
+        "HUB_STRAP_49",
+        "HUB_STRAP_50",
+        "HUB_STRAP_51",
+        "HUB_RBIAS",
+        "HUB_RESET_N"
+      ],
+      "connections": [
+        ".R110 > .pin1",
+        ".U10 > .pin13",
+        ".R119 > .pin1",
+        ".U10 > .pin15",
+        ".R118 > .pin1",
+        ".U10 > .pin17",
+        ".R117 > .pin1",
+        ".U10 > .pin31",
+        ".R116 > .pin1",
+        ".U10 > .pin33",
+        ".R122 > .pin1",
+        ".U10 > .pin34",
+        ".R123 > .pin1",
+        ".U10 > .pin40",
+        ".R111 > .pin1",
+        ".U10 > .pin41",
+        ".R112 > .pin1",
+        ".U10 > .pin42",
+        ".R124 > .pin1",
+        ".U10 > .pin45",
+        ".R115 > .pin1",
+        ".U10 > .pin47",
+        ".R121 > .pin1",
+        ".U10 > .pin48",
+        ".R114 > .pin1",
+        ".U10 > .pin49",
+        ".R120 > .pin1",
+        ".U10 > .pin50",
+        ".R113 > .pin1",
+        ".U10 > .pin51",
+        ".R100 > .pin1",
+        ".U10 > .pin63",
+        ".R101 > .pin2",
+        ".U10 > .pin43"
+      ]
+    },
+    {
+      "name": "local-haptic-control",
+      "phaseIndex": 1,
+      "nets": [
+        "HAPTIC_LEFT_REG",
+        "HAPTIC_RIGHT_REG",
+        "HAPTIC_LEFT_SCL",
+        "HAPTIC_LEFT_SDA",
+        "HAPTIC_RIGHT_SCL",
+        "HAPTIC_RIGHT_SDA"
+      ],
+      "connections": [
+        ".C632 > .pin1",
+        ".U64 > .pin1",
+        ".C634 > .pin1",
+        ".U65 > .pin1",
+        ".U64 > .pin2",
+        ".U67 > .pin7",
+        ".U64 > .pin3",
+        ".U67 > .pin6",
+        ".U65 > .pin2",
+        ".U68 > .pin7",
+        ".U65 > .pin3",
+        ".U68 > .pin6"
+      ]
+    },
+    {
+      "name": "headphone-local-feedback",
+      "phaseIndex": 2,
+      "nets": [
+        "HP_CN",
+        "HP_CP",
+        "HP_L_AC",
+        "HP_L_NEG",
+        "HP_L_OUT",
+        "HP_R_AC",
+        "HP_R_NEG",
+        "HP_R_OUT",
+        "HP_UNMUTE",
+        "HP_VSS",
+        "HP_LDO_EN"
+      ],
+      "connections": [
+        ".C750 > .pin2",
+        ".U72 > .pin7",
+        ".C750 > .pin1",
+        ".U72 > .pin8",
+        ".C720 > .pin2",
+        ".R750 > .pin1",
+        ".R750 > .pin2",
+        ".R752 > .pin2",
+        ".U72 > .pin13",
+        ".R752 > .pin1",
+        ".R754 > .pin1",
+        ".U72 > .pin12",
+        ".C721 > .pin2",
+        ".R751 > .pin1",
+        ".R751 > .pin2",
+        ".R753 > .pin2",
+        ".U72 > .pin2",
+        ".R753 > .pin1",
+        ".R755 > .pin1",
+        ".U72 > .pin3",
+        ".R756 > .pin1",
+        ".U72 > .pin5",
+        ".C751 > .pin1",
+        ".U72 > .pin6",
+        ".R757 > .pin2",
+        ".R758 > .pin1",
+        ".U73 > .pin3"
+      ]
+    },
+    {
+      "name": "control-buttons-1",
+      "phaseIndex": 3,
+      "nets": [
+        "CTRL_BTN_A_N",
+        "CTRL_BTN_B_N",
+        "CTRL_BTN_CAPTURE_N",
+        "CTRL_BTN_DPAD_DOWN_N",
+        "CTRL_BTN_DPAD_LEFT_N",
+        "CTRL_BTN_DPAD_RIGHT_N"
+      ],
+      "connections": [
+        ".R654 > .pin2",
+        ".SW604 > .pin1",
+        ".SW604 > .pin3",
+        ".U60 > .pin6",
+        ".R655 > .pin2",
+        ".SW605 > .pin1",
+        ".SW605 > .pin3",
+        ".U60 > .pin7",
+        ".R667 > .pin2",
+        ".SW617 > .pin1",
+        ".SW617 > .pin3",
+        ".U60 > .pin28",
+        ".R651 > .pin2",
+        ".SW601 > .pin1",
+        ".SW601 > .pin3",
+        ".U60 > .pin3",
+        ".R652 > .pin2",
+        ".SW602 > .pin1",
+        ".SW602 > .pin3",
+        ".U60 > .pin4",
+        ".R653 > .pin2",
+        ".SW603 > .pin1",
+        ".SW603 > .pin3",
+        ".U60 > .pin5"
+      ]
+    },
+    {
+      "name": "control-buttons-2",
+      "phaseIndex": 4,
+      "nets": [
+        "CTRL_BTN_DPAD_UP_N",
+        "CTRL_BTN_HOME_N",
+        "CTRL_BTN_L_N",
+        "CTRL_BTN_MINUS_N",
+        "CTRL_BTN_PLUS_N",
+        "CTRL_BTN_R_N"
+      ],
+      "connections": [
+        ".R650 > .pin2",
+        ".SW600 > .pin1",
+        ".SW600 > .pin3",
+        ".U60 > .pin2",
+        ".R666 > .pin2",
+        ".SW616 > .pin1",
+        ".SW616 > .pin3",
+        ".U60 > .pin27",
+        ".R658 > .pin2",
+        ".SW608 > .pin1",
+        ".SW608 > .pin3",
+        ".U60 > .pin11",
+        ".R665 > .pin2",
+        ".SW615 > .pin1",
+        ".SW615 > .pin3",
+        ".U60 > .pin18",
+        ".R664 > .pin2",
+        ".SW614 > .pin1",
+        ".SW614 > .pin3",
+        ".U60 > .pin17",
+        ".R659 > .pin2",
+        ".SW609 > .pin1",
+        ".SW609 > .pin3",
+        ".U60 > .pin12"
+      ]
+    },
+    {
+      "name": "control-buttons-3",
+      "phaseIndex": 5,
+      "nets": [
+        "CTRL_BTN_VOLUME_DOWN_N",
+        "CTRL_BTN_VOLUME_UP_N",
+        "CTRL_BTN_X_N",
+        "CTRL_BTN_Y_N",
+        "CTRL_BTN_ZL_N",
+        "CTRL_BTN_ZR_N"
+      ],
+      "connections": [
+        ".R669 > .pin2",
+        ".SW619 > .pin1",
+        ".U60 > .pin30",
+        ".R668 > .pin2",
+        ".SW618 > .pin1",
+        ".U60 > .pin29",
+        ".R656 > .pin2",
+        ".SW606 > .pin1",
+        ".SW606 > .pin3",
+        ".U60 > .pin8",
+        ".R657 > .pin2",
+        ".SW607 > .pin1",
+        ".SW607 > .pin3",
+        ".U60 > .pin9",
+        ".R660 > .pin2",
+        ".SW610 > .pin1",
+        ".SW610 > .pin3",
+        ".U60 > .pin13",
+        ".R661 > .pin2",
+        ".SW611 > .pin1",
+        ".SW611 > .pin3",
+        ".U60 > .pin14"
+      ]
+    },
+    {
+      "name": "display-connector-local-ties",
+      "phaseIndex": 6,
+      "nets": [
+        "LCD_LED_A",
+        "LCD_LED_K",
+        "LCD_VCOM",
+        "CTP_VDD"
+      ],
+      "connections": [
+        ".J120 > .pin1",
+        ".J120 > .pin2",
+        ".J120 > .pin3",
+        ".J120 > .pin4",
+        ".J120 > .pin6",
+        ".J120 > .pin46",
+        ".J121 > .pin7",
+        ".J121 > .pin8"
+      ]
+    },
+    {
+      "name": "local-signals-1",
+      "phaseIndex": 7,
+      "nets": [
+        "AUDIO_ACTIVE",
+        "AUDIO_AMP_ENABLE",
+        "AUDIO_AMP_L_N",
+        "AUDIO_AMP_L_P"
+      ],
+      "connections": [
+        ".R757 > .pin1",
+        ".U70 > .pin29",
+        ".R740 > .pin1",
+        ".U71 > .pin7",
+        ".U71 > .pin8",
+        ".C740 > .pin2",
+        ".U71 > .pin19",
+        ".C741 > .pin2",
+        ".U71 > .pin20"
+      ]
+    },
+    {
+      "name": "local-signals-2",
+      "phaseIndex": 8,
+      "nets": [
+        "AUDIO_AMP_R_N",
+        "AUDIO_AMP_R_P",
+        "AUDIO_DAC_L",
+        "AUDIO_DAC_R"
+      ],
+      "connections": [
+        ".C742 > .pin2",
+        ".U71 > .pin17",
+        ".C743 > .pin2",
+        ".U71 > .pin16",
+        ".C720 > .pin1",
+        ".C722 > .pin1",
+        ".C740 > .pin1",
+        ".R720 > .pin1",
+        ".U70 > .pin18",
+        ".C721 > .pin1",
+        ".C723 > .pin1",
+        ".C742 > .pin1",
+        ".R721 > .pin1",
+        ".U70 > .pin22"
+      ]
+    },
+    {
+      "name": "local-signals-3",
+      "phaseIndex": 9,
+      "nets": [
+        "AUDIO_DAMP_L",
+        "AUDIO_DAMP_R",
+        "AUDIO_FL",
+        "AUDIO_FR"
+      ],
+      "connections": [
+        ".C722 > .pin2",
+        ".R724 > .pin1",
+        ".C723 > .pin2",
+        ".R725 > .pin1",
+        ".C708 > .pin1",
+        ".U70 > .pin9",
+        ".C709 > .pin1",
+        ".U70 > .pin10"
+      ]
+    },
+    {
+      "name": "local-signals-4",
+      "phaseIndex": 10,
+      "nets": [
+        "AUDIO_MBIAS",
+        "AUDIO_MIC_AC",
+        "AUDIO_MIC_MUTE",
+        "AUDIO_VCOM1"
+      ],
+      "connections": [
+        ".C731 > .pin1",
+        ".R730 > .pin1",
+        ".U70 > .pin17",
+        ".C730 > .pin2",
+        ".U70 > .pin16",
+        ".R704 > .pin1",
+        ".U70 > .pin30",
+        ".C706 > .pin1",
+        ".U70 > .pin11"
+      ]
+    },
+    {
+      "name": "local-signals-5",
+      "phaseIndex": 11,
+      "nets": [
+        "AUDIO_VCOM2",
+        "CTRL_ADC_LEFT_X",
+        "CTRL_ADC_LEFT_Y",
+        "CTRL_ADC_RIGHT_X"
+      ],
+      "connections": [
+        ".C707 > .pin1",
+        ".U70 > .pin12",
+        ".C620 > .pin1",
+        ".R610 > .pin2",
+        ".U60 > .pin38",
+        ".C621 > .pin1",
+        ".R611 > .pin2",
+        ".U60 > .pin39",
+        ".C622 > .pin1",
+        ".R612 > .pin2",
+        ".U60 > .pin40"
+      ]
+    },
+    {
+      "name": "local-signals-6",
+      "phaseIndex": 12,
+      "nets": [
+        "CTRL_ADC_RIGHT_Y",
+        "CTRL_HAPTIC_ENABLE",
+        "CTRL_HAPTIC_RIGHT_SCL",
+        "CTRL_HAPTIC_RIGHT_SDA"
+      ],
+      "connections": [
+        ".C623 > .pin1",
+        ".R613 > .pin2",
+        ".U60 > .pin41",
+        ".R634 > .pin1",
+        ".U60 > .pin36",
+        ".U66 > .pin4",
+        ".U69 > .pin3",
+        ".R633 > .pin2",
+        ".U60 > .pin35",
+        ".U68 > .pin2",
+        ".R632 > .pin2",
+        ".U60 > .pin34",
+        ".U68 > .pin3"
+      ]
+    },
+    {
+      "name": "local-signals-7",
+      "phaseIndex": 13,
+      "nets": [
+        "CTRL_IMU_INTERRUPT",
+        "CTRL_IMU_SCL",
+        "CTRL_IMU_SDA",
+        "CTRL_SYS_FAULT_N"
+      ],
+      "connections": [
+        ".U60 > .pin37",
+        ".U63 > .pin4",
+        ".R631 > .pin2",
+        ".U60 > .pin32",
+        ".U63 > .pin13",
+        ".U67 > .pin2",
+        ".R630 > .pin2",
+        ".U60 > .pin31",
+        ".U63 > .pin14",
+        ".U67 > .pin3",
+        ".R1100 > .pin2",
+        ".U110 > .pin3"
+      ]
+    },
+    {
+      "name": "local-signals-8",
+      "phaseIndex": 14,
+      "nets": [
+        "CTRL_USB_DISABLE",
+        "HEADPHONE_L",
+        "HEADPHONE_R",
+        "MIC_BIASED_INPUT"
+      ],
+      "connections": [
+        ".R1103 > .pin2",
+        ".U112 > .pin4",
+        ".U113 > .pin6",
+        ".C755 > .pin1",
+        ".R722 > .pin1",
+        ".R754 > .pin2",
+        ".C756 > .pin1",
+        ".R723 > .pin1",
+        ".R755 > .pin2",
+        ".C730 > .pin1",
+        ".R730 > .pin2"
+      ]
+    },
+    {
+      "name": "local-signals-9",
+      "phaseIndex": 15,
+      "nets": [
+        "USB_PORT1_OVERCURRENT_N",
+        "USB_PORT1_POWER_EN",
+        "USB_PORT2_OVERCURRENT_N",
+        "USB_PORT2_POWER_EN"
+      ],
+      "connections": [
+        ".R210 > .pin1",
+        ".U10 > .pin28",
+        ".U20 > .pin16",
+        ".R200 > .pin1",
+        ".U10 > .pin29",
+        ".U20 > .pin3",
+        ".R211 > .pin1",
+        ".U10 > .pin27",
+        ".U20 > .pin13",
+        ".R201 > .pin1",
+        ".U10 > .pin26",
+        ".U20 > .pin4"
+      ]
+    },
+    {
+      "name": "local-signals-10",
+      "phaseIndex": 16,
+      "nets": [
+        "USB_PORT3_OVERCURRENT_N",
+        "USB_PORT3_POWER_EN",
+        "USB_PORT4_OVERCURRENT_N",
+        "USB_PORT4_POWER_EN"
+      ],
+      "connections": [
+        ".R212 > .pin1",
+        ".U10 > .pin22",
+        ".U20 > .pin12",
+        ".R202 > .pin1",
+        ".U10 > .pin23",
+        ".U20 > .pin7",
+        ".R213 > .pin1",
+        ".U10 > .pin21",
+        ".U20 > .pin9",
+        ".R203 > .pin1",
+        ".U10 > .pin20",
+        ".U20 > .pin8"
+      ]
+    },
+    {
+      "name": "sd-local-power",
+      "nets": [
+        "MICROSD_ILIM",
+        "MICROSD_ILIM_MID",
+        "MICROSD_VDD",
+        "MICROSD_PWR_ON"
+      ],
+      "phaseIndex": 17,
+      "connections": [
+        ".C1401 > .pin2",
+        ".J1 > .pin75",
+        ".J140 > .pin4",
+        ".R1400 > .pin1",
+        ".R1401 > .pin1",
+        ".R1401 > .pin2",
+        ".R1402 > .pin2",
+        ".U140 > .pin3",
+        ".U140 > .pin5",
+        ".U140 > .pin6"
+      ]
+    },
+    {
+      "name": "sd-data-lower",
+      "nets": [
+        "MICROSD_DAT0",
+        "MICROSD_DAT1",
+        "MICROSD_DAT2"
+      ],
+      "phaseIndex": 18,
+      "connections": [
+        ".J1 > .pin63",
+        ".J1 > .pin67",
+        ".J1 > .pin69",
+        ".J140 > .pin1",
+        ".J140 > .pin7",
+        ".J140 > .pin8"
+      ]
+    },
+    {
+      "name": "sd-data-upper",
+      "nets": [
+        "MICROSD_DAT3",
+        "MICROSD_CMD",
+        "MICROSD_CLK"
+      ],
+      "phaseIndex": 19,
+      "connections": [
+        ".J1 > .pin57",
+        ".J1 > .pin61",
+        ".J1 > .pin62",
+        ".J140 > .pin2",
+        ".J140 > .pin3",
+        ".J140 > .pin5"
+      ]
+    },
+    {
+      "name": "usb-control-repair-1",
+      "nets": [
+        "USB_PORT5_OVERCURRENT_N"
+      ],
+      "phaseIndex": 20,
+      "connections": [
+        ".R214 > .pin1",
+        ".U10 > .pin35",
+        ".U21 > .pin16"
+      ]
+    },
+    {
+      "name": "usb-control-repair-2",
+      "nets": [
+        "USB_PORT5_POWER_EN"
+      ],
+      "phaseIndex": 21,
+      "connections": [
+        ".R204 > .pin1",
+        ".U10 > .pin30",
+        ".U21 > .pin3"
+      ]
+    },
+    {
+      "name": "usb-control-repair-3",
+      "nets": [
+        "USB_PORT6_OVERCURRENT_N"
+      ],
+      "phaseIndex": 22,
+      "connections": [
+        ".R215 > .pin1",
+        ".U10 > .pin38",
+        ".U21 > .pin13"
+      ]
+    },
+    {
+      "name": "usb-control-repair-4",
+      "nets": [
+        "USB_PORT6_POWER_EN"
+      ],
+      "phaseIndex": 23,
+      "connections": [
+        ".R205 > .pin1",
+        ".U10 > .pin39",
+        ".U21 > .pin4"
+      ]
+    },
+    {
+      "name": "usb-control-repair-5",
+      "nets": [
+        "USB_PORT7_OVERCURRENT_N"
+      ],
+      "phaseIndex": 24,
+      "connections": [
+        ".R216 > .pin1",
+        ".U10 > .pin37",
+        ".U21 > .pin12"
+      ]
+    },
+    {
+      "name": "usb-control-repair-6",
+      "nets": [
+        "USB_PORT7_POWER_EN"
+      ],
+      "phaseIndex": 25,
+      "connections": [
+        ".R206 > .pin1",
+        ".U10 > .pin36",
+        ".U21 > .pin7"
+      ]
+    }
+  ],
+  "remaining": "Unselected connections remain explicitly unrouted; no all-board readiness claim",
+  "status": "Isolated USB routing study; not accepted",
+  "excluded_study_phases": {
+    "local-signals-11": "New USB5/6 vias violate original hub trace clearances",
+    "local-signals-12": "Default router failed to complete USB7 enable/overcurrent"
+  }
+}
