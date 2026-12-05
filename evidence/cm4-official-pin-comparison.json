@@ -1,0 +1,1914 @@
+{
+  "manufacturer_source": "https://datasheets.raspberrypi.com/cm4/cm4-datasheet.pdf",
+  "manufacturer_pdf_sha256": "d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97",
+  "module_input_sha256": "6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0",
+  "carrier_input_sha256": "675727aa6aba48b168d14e65c395aaecfb094be3558832e79ae274e06ed15007",
+  "pin_count": 200,
+  "reserved_pins": [
+    76,
+    104,
+    106
+  ],
+  "reserved_pins_unconnected": true,
+  "gpio_vref_connected_to_module_3v3": true,
+  "electrical_compatibility_accepted": false,
+  "pins": [
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 1,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 2,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "Ethernet_Pair3_P",
+      "first_line_description": "Ethernet pair 3 positive (connect to transformer or MagJack)",
+      "pin": 3,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Ethernet_Pair1_P",
+      "first_line_description": "Ethernet pair 1 positive (connect to transformer or MagJack)",
+      "pin": 4,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Ethernet_Pair3_N",
+      "first_line_description": "Ethernet pair 3 negative (connect to transformer or MagJack)",
+      "pin": 5,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Ethernet_Pair1_N",
+      "first_line_description": "Ethernet pair 1 negative (connect to transformer or MagJack)",
+      "pin": 6,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 7,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 8,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "Ethernet_Pair2_N",
+      "first_line_description": "Ethernet pair 2 negative (connect to transformer or MagJack)",
+      "pin": 9,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Ethernet_Pair0_N",
+      "first_line_description": "Ethernet pair 0 negative (connect to transformer or MagJack)",
+      "pin": 10,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Ethernet_Pair2_P",
+      "first_line_description": "Ethernet pair 2 positive (connect to transformer or MagJack)",
+      "pin": 11,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Ethernet_Pair0_P",
+      "first_line_description": "Ethernet pair 0 positive (connect to transformer or MagJack)",
+      "pin": 12,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 13,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 14,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "Ethernet_nLED3",
+      "first_line_description": "Active-low Ethernet activity indicator ( CM4_3.3V signal): typically a green LED is",
+      "pin": 15,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Ethernet_SYNC_IN",
+      "first_line_description": "IEEE1588 SYNC Input pin ( CM4_3.3V signal: IOL = 8mA @ VOL < 0.4V)",
+      "pin": 16,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Ethernet_nLED2",
+      "first_line_description": "Active-low Ethernet speed indicator ( CM4_3.3V signal): typically a yellow LED is",
+      "pin": 17,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Ethernet_SYNC_OUT",
+      "first_line_description": "IEEE1588 SYNC Output pin ( CM4_3.3V signal: IOL = 8mA @ VOL < 0.4V)",
+      "pin": 18,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Ethernet_nLED1",
+      "first_line_description": "Active-low Ethernet speed indicator ( CM4_3.3V signal): typically a yellow LED is",
+      "pin": 19,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "EEPROM_nWP",
+      "first_line_description": "Leave floating NB internally pulled up to CM4_3.3V via 100k\u03a9 (V IL < 0.8V), but",
+      "pin": 20,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Pi_nLED_Activity",
+      "first_line_description": "Active-low Pi activity LED. 20mA Max, 5V tolerant (VOL < 0.4V). (this is the signal",
+      "pin": 21,
+      "rk_module_nets": [
+        "CM4_Pi_nLED_Activity"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 22,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 23,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GPIO26",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 24,
+      "rk_module_nets": [
+        "CM4_GPIO26"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO21",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 25,
+      "rk_module_nets": [
+        "CM4_GPIO21"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO19",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 26,
+      "rk_module_nets": [
+        "CM4_GPIO19"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO20",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 27,
+      "rk_module_nets": [
+        "CM4_GPIO20"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO13",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 28,
+      "rk_module_nets": [
+        "CM4_GPIO13"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO16",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 29,
+      "rk_module_nets": [
+        "CM4_GPIO16"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO6",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 30,
+      "rk_module_nets": [
+        "CM4_GPIO6"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO12",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 31,
+      "rk_module_nets": [
+        "CM4_GPIO12"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 32,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 33,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GPIO5",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 34,
+      "rk_module_nets": [
+        "CM4_GPIO5"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "ID_SC",
+      "first_line_description": "(BCM2711 GPIO 1) GPIO: typically a 3.3V signal, but can be a 1.8V signal by",
+      "pin": 35,
+      "rk_module_nets": [
+        "CM4_ID_SC"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "ID_SD",
+      "first_line_description": "(BCM2711 GPIO 0) GPIO: typically a 3.3V signal, but can be a 1.8V signal by",
+      "pin": 36,
+      "rk_module_nets": [
+        "CM4_ID_SD"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO7",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 37,
+      "rk_module_nets": [
+        "CM4_GPIO7"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO11",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 38,
+      "rk_module_nets": [
+        "CM4_GPIO11"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO8",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 39,
+      "rk_module_nets": [
+        "CM4_GPIO8"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO9",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 40,
+      "rk_module_nets": [
+        "CM4_GPIO9"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO25",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 41,
+      "rk_module_nets": [
+        "CM4_GPIO25"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 42,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 43,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GPIO10",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 44,
+      "rk_module_nets": [
+        "CM4_GPIO10"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO24",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 45,
+      "rk_module_nets": [
+        "CM4_GPIO24"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO22",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 46,
+      "rk_module_nets": [
+        "CM4_GPIO22"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO23",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 47,
+      "rk_module_nets": [
+        "CM4_GPIO23"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO27",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 48,
+      "rk_module_nets": [
+        "CM4_GPIO27"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO18",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 49,
+      "rk_module_nets": [
+        "CM4_GPIO18"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO17",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 50,
+      "rk_module_nets": [
+        "CM4_GPIO17"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO15",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 51,
+      "rk_module_nets": [
+        "CM4_GPIO15"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 52,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 53,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GPIO4",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 54,
+      "rk_module_nets": [
+        "CM4_GPIO4"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO14",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 55,
+      "rk_module_nets": [
+        "CM4_GPIO14"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO3",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 56,
+      "rk_module_nets": [
+        "CM4_GPIO3"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "SD_CLK",
+      "first_line_description": "SD card clock signal (only available on CM4Lite)",
+      "pin": 57,
+      "rk_module_nets": [
+        "CM4_SD_CLK"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GPIO2",
+      "first_line_description": "GPIO: typically a 3.3V signal, but can be a 1.8V signal by connecting GPIO_VREF",
+      "pin": 58,
+      "rk_module_nets": [
+        "CM4_GPIO2"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 59,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 60,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "SD_DAT3",
+      "first_line_description": "SD card/eMMC Data3 signal (only available on CM4Lite)",
+      "pin": 61,
+      "rk_module_nets": [
+        "CM4_SD_DAT3"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "SD_CMD",
+      "first_line_description": "SD card/eMMC Command signal (only available on CM4Lite)",
+      "pin": 62,
+      "rk_module_nets": [
+        "CM4_SD_CMD"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "SD_DAT0",
+      "first_line_description": "SD card/eMMC Data0 signal (only available on CM4Lite)",
+      "pin": 63,
+      "rk_module_nets": [
+        "CM4_SD_DAT0"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "SD_DAT5",
+      "first_line_description": "SD card/eMMC Data5 signal (only available on CM4Lite)",
+      "pin": 64,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 65,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 66,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "SD_DAT1",
+      "first_line_description": "SD card/eMMC Data1 signal (only available on CM4Lite)",
+      "pin": 67,
+      "rk_module_nets": [
+        "CM4_SD_DAT1"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "SD_DAT4",
+      "first_line_description": "SD card/eMMC Data4 signal (only available on CM4Lite)",
+      "pin": 68,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "SD_DAT2",
+      "first_line_description": "SD card/eMMC Data2 signal (only available on CM4Lite)",
+      "pin": 69,
+      "rk_module_nets": [
+        "CM4_SD_DAT2"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "SD_DAT7",
+      "first_line_description": "SD card/eMMC Data7 signal (only available on CM4Lite)",
+      "pin": 70,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 71,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "SD_DAT6",
+      "first_line_description": "SD card/eMMC Data6 signal (only available on CM4Lite)",
+      "pin": 72,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "SD_VDD_OVERRIDE",
+      "first_line_description": "Connect to CM4_3.3V to force SD card/eMMC interface to 1.8V signalling instead",
+      "pin": 73,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 74,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "SD_PWR_ON",
+      "first_line_description": "Output to power-switch for the SD card. The CM4 sets this pin high (3.3V) to",
+      "pin": 75,
+      "rk_module_nets": [
+        "SD_PWR_ON"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Reserved",
+      "first_line_description": "Do not connect anything to this pin.",
+      "pin": 76,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "+5V",
+      "first_line_description": "4.75V-5.25V. Main power input",
+      "pin": 77,
+      "rk_module_nets": [
+        "VCC5V0_SYS"
+      ],
+      "carrier_nets": [
+        "MODULE_5V"
+      ]
+    },
+    {
+      "signal": "GPIO_VREF",
+      "first_line_description": "Must be connected to CM4_3.3V (pins 84 and 86) for 3.3V GPIO or CM4_1.8V (pins",
+      "pin": 78,
+      "rk_module_nets": [
+        "VCCIO6"
+      ],
+      "carrier_nets": [
+        "MODULE_3V3"
+      ]
+    },
+    {
+      "signal": "+5V",
+      "first_line_description": "4.75V-5.25V. Main power input",
+      "pin": 79,
+      "rk_module_nets": [
+        "VCC5V0_SYS"
+      ],
+      "carrier_nets": [
+        "MODULE_5V"
+      ]
+    },
+    {
+      "signal": "SCL0",
+      "first_line_description": "I2C clock pin (BCM2711 GPIO45): typically used for Camera and Display. Internal",
+      "pin": 80,
+      "rk_module_nets": [
+        "CM4_SCL0"
+      ],
+      "carrier_nets": [
+        "DISPLAY_I2C_SCL"
+      ]
+    },
+    {
+      "signal": "+5V",
+      "first_line_description": "4.75V-5.25V. Main power input",
+      "pin": 81,
+      "rk_module_nets": [
+        "VCC5V0_SYS"
+      ],
+      "carrier_nets": [
+        "MODULE_5V"
+      ]
+    },
+    {
+      "signal": "SDA0",
+      "first_line_description": "I2C Data pin (BCM2711 GPIO44): typically used for Camera and Display. Internal",
+      "pin": 82,
+      "rk_module_nets": [
+        "CM4_SDA0"
+      ],
+      "carrier_nets": [
+        "DISPLAY_I2C_SDA"
+      ]
+    },
+    {
+      "signal": "+5V",
+      "first_line_description": "4.75V-5.25V. Main power input",
+      "pin": 83,
+      "rk_module_nets": [
+        "VCC5V0_SYS"
+      ],
+      "carrier_nets": [
+        "MODULE_5V"
+      ]
+    },
+    {
+      "signal": "CM4_3.3V",
+      "first_line_description": "3.3V \u00b1 2.5%. Power Output max 300mA per pin for a total of 600mA. This will be",
+      "pin": 84,
+      "rk_module_nets": [
+        "VCC_3V3"
+      ],
+      "carrier_nets": [
+        "MODULE_3V3"
+      ]
+    },
+    {
+      "signal": "+5V",
+      "first_line_description": "4.75V-5.25V. Main power input",
+      "pin": 85,
+      "rk_module_nets": [
+        "VCC5V0_SYS"
+      ],
+      "carrier_nets": [
+        "MODULE_5V"
+      ]
+    },
+    {
+      "signal": "CM4_3.3V",
+      "first_line_description": "3.3V \u00b1 2.5%. Power Output max 300mA per pin for a total of 600mA. This will be",
+      "pin": 86,
+      "rk_module_nets": [
+        "VCC_3V3"
+      ],
+      "carrier_nets": [
+        "MODULE_3V3"
+      ]
+    },
+    {
+      "signal": "+5V",
+      "first_line_description": "4.75V-5.25V. Main power input",
+      "pin": 87,
+      "rk_module_nets": [
+        "VCC5V0_SYS"
+      ],
+      "carrier_nets": [
+        "MODULE_5V"
+      ]
+    },
+    {
+      "signal": "CM4_1.8V",
+      "first_line_description": "1.8V \u00b1 2.5%. Power Output max 300mA per pin for a total of 600mA. This will be",
+      "pin": 88,
+      "rk_module_nets": [
+        "VCC_1V8"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "WL_nDisable",
+      "first_line_description": "Can be left floating; if driven low the wireless interface will be disabled. Internally",
+      "pin": 89,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "CM4_1.8V",
+      "first_line_description": "1.8V \u00b1 2.5%. Power Output max 300mA per pin for a total of 600mA. This will be",
+      "pin": 90,
+      "rk_module_nets": [
+        "VCC_1V8"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "BT_nDisable",
+      "first_line_description": "Can be left floating; if driven low the Bluetooth interface will be disabled.",
+      "pin": 91,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "RUN_PG",
+      "first_line_description": "Bidirectional pin. Can be driven low (via a 220\u03a9 resistor) to reset the CM4 CPU.",
+      "pin": 92,
+      "rk_module_nets": [
+        "RESETn"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "nRPIBOOT",
+      "first_line_description": "A low on this pin forces booting from an RPI server (e.g. PC or a Raspberry Pi); if",
+      "pin": 93,
+      "rk_module_nets": [
+        "CM4_nRPIBOOT"
+      ],
+      "carrier_nets": [
+        "RECOVERY_GROUND_ONLY"
+      ]
+    },
+    {
+      "signal": "AnalogIP1",
+      "first_line_description": "Analogue input of the MXL7704: typically connected to CC pin of Type C power",
+      "pin": 94,
+      "rk_module_nets": [
+        "SARADC_VIN3"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "PI_LED_nPWR",
+      "first_line_description": "Active-low output to drive Power On LED. This signal needs to be buffered.",
+      "pin": 95,
+      "rk_module_nets": [
+        "CM4_PI_LED_nPWR"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "AnalogIP0",
+      "first_line_description": "Analogue input of the MXL7704: typically connected to CC pin of Type C power",
+      "pin": 96,
+      "rk_module_nets": [
+        "SARADC_VIN2"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "Camera_GPIO",
+      "first_line_description": "Typically used to shut down the camera to reduce power. Reassigning this pin to",
+      "pin": 97,
+      "rk_module_nets": [
+        "CM4_Camera_GPIO"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 98,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GLOBAL_EN",
+      "first_line_description": "Input. Drive low to power off CM4. Internally pulled up with a 100k\u03a9 to +5V",
+      "pin": 99,
+      "rk_module_nets": [
+        "EN_3V3"
+      ],
+      "carrier_nets": [
+        "GLOBAL_EN_OPEN_DRAIN"
+      ]
+    },
+    {
+      "signal": "nEXTRST",
+      "first_line_description": "Output. Driven low during reset; Driven high ( CM4_3.3V ) once CM4 CPU has",
+      "pin": 100,
+      "rk_module_nets": [
+        "CM4_nEXTRST"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "USB_OTG_ID",
+      "first_line_description": "Input (3.3V signal) USB OTG Pin. Internally pulled up. When grounded the CM4",
+      "pin": 101,
+      "rk_module_nets": [
+        "USB_OTG0_ID"
+      ],
+      "carrier_nets": [
+        "USB_HOST_ID"
+      ]
+    },
+    {
+      "signal": "PCIe_CLK_nREQ",
+      "first_line_description": "Input (3.3V signal) PCIe clock request pin (low to request PCI clock). Internally",
+      "pin": 102,
+      "rk_module_nets": [
+        "CM4_PCIe_CLK_nREQ"
+      ],
+      "carrier_nets": [
+        "PCIE_CLKREQ_N"
+      ]
+    },
+    {
+      "signal": "USB_N",
+      "first_line_description": "USB D-",
+      "pin": 103,
+      "rk_module_nets": [
+        "USB_OTG0_DM"
+      ],
+      "carrier_nets": [
+        "USB_HOST_N"
+      ]
+    },
+    {
+      "signal": "Reserved",
+      "first_line_description": "Do not connect anything to this pin.",
+      "pin": 104,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "USB_P",
+      "first_line_description": "USB",
+      "pin": 105,
+      "rk_module_nets": [
+        "USB_OTG0_DP"
+      ],
+      "carrier_nets": [
+        "USB_HOST_P"
+      ]
+    },
+    {
+      "signal": "Reserved",
+      "first_line_description": "Do not connect anything to this pin.",
+      "pin": 106,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 107,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 108,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "PCIe_nRST",
+      "first_line_description": "Output (+3.3V signal) PCIe reset active-low",
+      "pin": 109,
+      "rk_module_nets": [
+        "CM4_PCIe_nRST"
+      ],
+      "carrier_nets": [
+        "PCIE_PERST_N"
+      ]
+    },
+    {
+      "signal": "PCIe_CLK_P",
+      "first_line_description": "PCIe clock Out positive (100MHz) NB AC coupling capacitor included on CM4",
+      "pin": 110,
+      "rk_module_nets": [
+        "PCIE20_REFCLKP"
+      ],
+      "carrier_nets": [
+        "PCIE_REFCLK_P"
+      ]
+    },
+    {
+      "signal": "VDAC_COMP",
+      "first_line_description": "Video DAC output (TV OUT)",
+      "pin": 111,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "PCIe_CLK_N",
+      "first_line_description": "PCIe clock Out negative (100MHz) NB AC coupling capacitor included on CM4",
+      "pin": 112,
+      "rk_module_nets": [
+        "PCIE20_REFCLKN"
+      ],
+      "carrier_nets": [
+        "PCIE_REFCLK_N"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 113,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 114,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "CAM1_D0_N",
+      "first_line_description": "Input Camera1 D0 negative",
+      "pin": 115,
+      "rk_module_nets": [
+        "MIPI_CSI_RX_D2N"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "PCIe_RX_P",
+      "first_line_description": "Input PCIe GEN 2 RX positive NB external AC coupling capacitor required",
+      "pin": 116,
+      "rk_module_nets": [
+        "PCIE20_RXP"
+      ],
+      "carrier_nets": [
+        "PCIE_HOST_RX_P"
+      ]
+    },
+    {
+      "signal": "CAM1_D0_P",
+      "first_line_description": "Input Camera1 D0 positive",
+      "pin": 117,
+      "rk_module_nets": [
+        "MIPI_CSI_RX_D2P"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "PCIe_RX_N",
+      "first_line_description": "Input PCIe GEN 2 RX negative NB external AC coupling capacitor required",
+      "pin": 118,
+      "rk_module_nets": [
+        "PCIE20_RXN"
+      ],
+      "carrier_nets": [
+        "PCIE_HOST_RX_N"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 119,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 120,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "CAM1_D1_N",
+      "first_line_description": "Input Camera1 D1 negative",
+      "pin": 121,
+      "rk_module_nets": [
+        "MIPI_CSI_RX_D3N"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "PCIe_TX_P",
+      "first_line_description": "Output PCIe GEN 2 TX positive NB AC coupling capacitor included on CM4",
+      "pin": 122,
+      "rk_module_nets": [
+        "PCIE20_TXP_C"
+      ],
+      "carrier_nets": [
+        "PCIE_HOST_TX_P"
+      ]
+    },
+    {
+      "signal": "CAM1_D1_P",
+      "first_line_description": "Input Camera1 D1 positive",
+      "pin": 123,
+      "rk_module_nets": [
+        "MIPI_CSI_RX_D3P"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "PCIe_TX_N",
+      "first_line_description": "Output PCIe GEN 2 TX positive NB AC coupling capacitor included on CM4",
+      "pin": 124,
+      "rk_module_nets": [
+        "PCIE20_TXN_C"
+      ],
+      "carrier_nets": [
+        "PCIE_HOST_TX_N"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 125,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 126,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "CAM1_C_N",
+      "first_line_description": "Input Camera1 clock negative",
+      "pin": 127,
+      "rk_module_nets": [
+        "MIPI_CSI_RX_CLK1N"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "CAM0_D0_N",
+      "first_line_description": "Input Camera0 D0 negative",
+      "pin": 128,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "CAM1_C_P",
+      "first_line_description": "Input Camera1 clock positive",
+      "pin": 129,
+      "rk_module_nets": [
+        "MIPI_CSI_RX_CLK1P"
+      ],
+      "carrier_nets": []
+    },
+    {
+      "signal": "CAM0_D0_P",
+      "first_line_description": "Input Camera0 D0 positive",
+      "pin": 130,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 131,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 132,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "CAM1_D2_N",
+      "first_line_description": "Input Camera1 D2 negative",
+      "pin": 133,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "CAM0_D1_N",
+      "first_line_description": "Input Camera0 D1 negative",
+      "pin": 134,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "CAM1_D2_P",
+      "first_line_description": "Input Camera1 D2 positive",
+      "pin": 135,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "CAM0_D1_P",
+      "first_line_description": "Input Camera0 D1 positive",
+      "pin": 136,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 137,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 138,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "CAM1_D3_N",
+      "first_line_description": "Input Camera1 D3 negative",
+      "pin": 139,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "CAM0_C_N",
+      "first_line_description": "Input Camera0 clock negative",
+      "pin": 140,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "CAM1_D3_P",
+      "first_line_description": "Input Camera1 D3 positive",
+      "pin": 141,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "CAM0_C_P",
+      "first_line_description": "Input Camera0 clock positive",
+      "pin": 142,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "HDMI1_HOTPLUG",
+      "first_line_description": "Input HDMI1 hotplug. Internally pulled down with a 100k\u03a9. 5V tolerant. (It can",
+      "pin": 143,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 144,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "HDMI1_SDA",
+      "first_line_description": "Bidirectional HDMI1 SDA. Internally pulled up with a 1.8k\u03a9. 5V tolerant. (It can",
+      "pin": 145,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "HDMI1_TX2_P",
+      "first_line_description": "Output HDMI1 TX2 positive",
+      "pin": 146,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "HDMI1_SCL",
+      "first_line_description": "Bidirectional HDMI1 SCL. Internally pulled up with a 1.8k\u03a9. 5V tolerant. (It can",
+      "pin": 147,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "HDMI1_TX2_N",
+      "first_line_description": "Output HDMI1 TX2 negative",
+      "pin": 148,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "HDMI1_CEC",
+      "first_line_description": "Input HDMI1 CEC. Internally pulled up with a 27k\u03a9. 5V tolerant. (It can be",
+      "pin": 149,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 150,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "HDMI0_CEC",
+      "first_line_description": "Input HDMI0 CEC. Internally pulled up with a 27k\u03a9. 5V tolerant (It can be",
+      "pin": 151,
+      "rk_module_nets": [
+        "HDMI_CEC"
+      ],
+      "carrier_nets": [
+        "HDMI_CEC"
+      ]
+    },
+    {
+      "signal": "HDMI1_TX1_P",
+      "first_line_description": "Output HDMI1 TX1 positive",
+      "pin": 152,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "HDMI0_HOTPLUG",
+      "first_line_description": "Input HDMI0 hotplug. Internally pulled down 100k\u03a9. 5V tolerant. (It can be",
+      "pin": 153,
+      "rk_module_nets": [
+        "HDMI_HPD_PORT"
+      ],
+      "carrier_nets": [
+        "HDMI_HPD"
+      ]
+    },
+    {
+      "signal": "HDMI1_TX1_N",
+      "first_line_description": "Output HDMI1 TX1 negative",
+      "pin": 154,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 155,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 156,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "DSI0_D0_N",
+      "first_line_description": "Output Display0 D0 negative",
+      "pin": 157,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "HDMI1_TX0_P",
+      "first_line_description": "Output HDMI1 TX0 positive",
+      "pin": 158,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "DSI0_D0_P",
+      "first_line_description": "Output Display0 D0 positive",
+      "pin": 159,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "HDMI1_TX0_N",
+      "first_line_description": "Output HDMI1 TX0 negative",
+      "pin": 160,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 161,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 162,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "DSI0_D1_N",
+      "first_line_description": "Output Display0 D1 negative",
+      "pin": 163,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "HDMI1_CLK_P",
+      "first_line_description": "Output HDMI1 clock positive",
+      "pin": 164,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "DSI0_D1_P",
+      "first_line_description": "Output Display0 D1 positive",
+      "pin": 165,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "HDMI1_CLK_N",
+      "first_line_description": "Output HDMI1 clock negative",
+      "pin": 166,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 167,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 168,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "DSI0_C_N",
+      "first_line_description": "Output Display0 clock negative",
+      "pin": 169,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "HDMI0_TX2_P",
+      "first_line_description": "Output HDMI0 TX2 positive",
+      "pin": 170,
+      "rk_module_nets": [
+        "HDMI_TX_D2P"
+      ],
+      "carrier_nets": [
+        "HDMI_D2_P"
+      ]
+    },
+    {
+      "signal": "DSI0_C_P",
+      "first_line_description": "Output Display0 clock positive",
+      "pin": 171,
+      "rk_module_nets": [],
+      "carrier_nets": []
+    },
+    {
+      "signal": "HDMI0_TX2_N",
+      "first_line_description": "Output HDMI0 TX2 negative",
+      "pin": 172,
+      "rk_module_nets": [
+        "HDMI_TX_D2N"
+      ],
+      "carrier_nets": [
+        "HDMI_D2_N"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 173,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 174,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "DSI1_D0_N",
+      "first_line_description": "Output Display1 D0 negative",
+      "pin": 175,
+      "rk_module_nets": [
+        "MIPI_DSI_TX1_D0N"
+      ],
+      "carrier_nets": [
+        "DSI1_D0_N"
+      ]
+    },
+    {
+      "signal": "HDMI0_TX1_P",
+      "first_line_description": "Output HDMI0 TX1 positive",
+      "pin": 176,
+      "rk_module_nets": [
+        "HDMI_TX_D1P"
+      ],
+      "carrier_nets": [
+        "HDMI_D1_P"
+      ]
+    },
+    {
+      "signal": "DSI1_D0_P",
+      "first_line_description": "Output Display1 D0 positive",
+      "pin": 177,
+      "rk_module_nets": [
+        "MIPI_DSI_TX1_D0P"
+      ],
+      "carrier_nets": [
+        "DSI1_D0_P"
+      ]
+    },
+    {
+      "signal": "HDMI0_TX1_N",
+      "first_line_description": "Output HDMI0 TX1 negative",
+      "pin": 178,
+      "rk_module_nets": [
+        "HDMI_TX_D1N"
+      ],
+      "carrier_nets": [
+        "HDMI_D1_N"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 179,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 180,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "DSI1_D1_N",
+      "first_line_description": "Output Display1 D1 negative",
+      "pin": 181,
+      "rk_module_nets": [
+        "MIPI_DSI_TX1_D1N"
+      ],
+      "carrier_nets": [
+        "DSI1_D1_N"
+      ]
+    },
+    {
+      "signal": "HDMI0_TX0_P",
+      "first_line_description": "Output HDMI0 TX0 positive",
+      "pin": 182,
+      "rk_module_nets": [
+        "HDMI_TX_D0P"
+      ],
+      "carrier_nets": [
+        "HDMI_D0_P"
+      ]
+    },
+    {
+      "signal": "DSI1_D1_P",
+      "first_line_description": "Output Display1 D1 positive",
+      "pin": 183,
+      "rk_module_nets": [
+        "MIPI_DSI_TX1_D1P"
+      ],
+      "carrier_nets": [
+        "DSI1_D1_P"
+      ]
+    },
+    {
+      "signal": "HDMI0_TX0_N",
+      "first_line_description": "Output HDMI0 TX0 negative",
+      "pin": 184,
+      "rk_module_nets": [
+        "HDMI_TX_D0N"
+      ],
+      "carrier_nets": [
+        "HDMI_D0_N"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 185,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 186,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "DSI1_C_N",
+      "first_line_description": "Output Display1 clock negative",
+      "pin": 187,
+      "rk_module_nets": [
+        "MIPI_DSI_TX1_CLKN"
+      ],
+      "carrier_nets": [
+        "DSI1_CLK_N"
+      ]
+    },
+    {
+      "signal": "HDMI0_CLK_P",
+      "first_line_description": "Output HDMI0 clock positive",
+      "pin": 188,
+      "rk_module_nets": [
+        "HDMI_TX_CLKP"
+      ],
+      "carrier_nets": [
+        "HDMI_CLK_P"
+      ]
+    },
+    {
+      "signal": "DSI1_C_P",
+      "first_line_description": "Output Display1 clock positive",
+      "pin": 189,
+      "rk_module_nets": [
+        "MIPI_DSI_TX1_CLKP"
+      ],
+      "carrier_nets": [
+        "DSI1_CLK_P"
+      ]
+    },
+    {
+      "signal": "HDMI0_CLK_N",
+      "first_line_description": "Output HDMI0 clock negative",
+      "pin": 190,
+      "rk_module_nets": [
+        "HDMI_TX_CLKN"
+      ],
+      "carrier_nets": [
+        "HDMI_CLK_N"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 191,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 192,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "DSI1_D2_N",
+      "first_line_description": "Output Display1 D2 negative",
+      "pin": 193,
+      "rk_module_nets": [
+        "MIPI_DSI_TX1_D2N"
+      ],
+      "carrier_nets": [
+        "DSI1_D2_N"
+      ]
+    },
+    {
+      "signal": "DSI1_D3_N",
+      "first_line_description": "Output Display1 D3 negative",
+      "pin": 194,
+      "rk_module_nets": [
+        "MIPI_DSI_TX1_D3N"
+      ],
+      "carrier_nets": [
+        "DSI1_D3_N"
+      ]
+    },
+    {
+      "signal": "DSI1_D2_P",
+      "first_line_description": "Output Display1 D2 positive",
+      "pin": 195,
+      "rk_module_nets": [
+        "MIPI_DSI_TX1_D2P"
+      ],
+      "carrier_nets": [
+        "DSI1_D2_P"
+      ]
+    },
+    {
+      "signal": "DSI1_D3_P",
+      "first_line_description": "Output Display1 D3 positive",
+      "pin": 196,
+      "rk_module_nets": [
+        "MIPI_DSI_TX1_D3P"
+      ],
+      "carrier_nets": [
+        "DSI1_D3_P"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 197,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "GND",
+      "first_line_description": "Ground (0V)",
+      "pin": 198,
+      "rk_module_nets": [
+        "GND"
+      ],
+      "carrier_nets": [
+        "GND"
+      ]
+    },
+    {
+      "signal": "HDMI0_SDA",
+      "first_line_description": "Bidirectional HDMI0 SDA. Internally pulled up with a 1.8k\u03a9. 5V tolerant. (It can",
+      "pin": 199,
+      "rk_module_nets": [
+        "HDMI_SDA_PORT"
+      ],
+      "carrier_nets": [
+        "HDMI_DDC_SDA"
+      ]
+    },
+    {
+      "signal": "HDMI0_SCL",
+      "first_line_description": "Bidirectional HDMI0 SCL. Internally pulled up with a 1.8k\u03a9. 5V tolerant. (It can",
+      "pin": 200,
+      "rk_module_nets": [
+        "HDMI_SCL_PORT"
+      ],
+      "carrier_nets": [
+        "HDMI_DDC_SCL"
+      ]
+    }
+  ],
+  "remaining_findings": [
+    "CM4 SD pins are available only on Lite variants. An eMMC CM4 cannot use this native microSD connection as an additional storage bus.",
+    "Carrier pin 75 SD_PWR_ON is currently unconnected. Review SD power switching, default-on pull-up and power cycling for both modules.",
+    "CM4 PCIe clock and host TX have onboard AC coupling. RK module clock architecture and coupling still require separate verification; do not add blanket series capacitors.",
+    "CM4 GLOBAL_EN has an internal 100 kohm pull-up to 5 V. Carrier control must tolerate it and only pull low; RK EN_3V3 thresholds and sequencing remain to be qualified.",
+    "CM4 RUN_PG requires a 220 ohm series resistor when externally driven low. Verify carrier reset control implementation.",
+    "CM4 3.3 V and 1.8 V outputs are limited to 300 mA per pin / 600 mA per rail; audit carrier load and back-power paths.",
+    "Logical pin comparison does not qualify cross-manufacturer connector mating, physical pin mapping or Linux drivers."
+  ]
+}

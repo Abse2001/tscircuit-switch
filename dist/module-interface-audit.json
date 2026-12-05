@@ -35,7 +35,7 @@
   },
   "status": "UNQUALIFIED",
   "unresolved": [
-    "Official CM4 full pin table requires fresh manufacturer-source verification; carrier labels alone are not authoritative.",
+    "Official CM4 full pin table now extracted and compared in cm4-official-pin-comparison.json; electrical qualification remains open.",
     "Pin 78 VCCIO6 voltage and sequencing need verification against CM4 GPIO_VREF.",
     "Pin 93 recovery path uses a 1 kohm resistor on RK module; verify voltage and grounding behavior.",
     "Pin 99 EN_3V3 behavior and 5 V power budget need qualification.",

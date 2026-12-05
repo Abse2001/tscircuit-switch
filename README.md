@@ -53,7 +53,7 @@ To reproduce routing, run `npm run route`, `npm run verify:routing` and `python3
 
 The board includes JLCPCB-imported **J120 C19273957**, HC-FPC-0.5-50P-CSH20 (50-pin display), and **J121 C49166976**, HC-FPC-0.5-10P-FHH10 (10-pin capacitive touch). Both use their actual library OBJ/STEP model references and supplier pin tables. J120 signal land width is adjusted to the manufacturer’s 0.35 mm nominal recommendation; the untouched library imports are retained for comparison.
 
-The four new routed nets only join duplicated connector contacts. Video, touch control and display power remain unfinished; the screen is not yet operational. The supplier’s original [display CAD](evidence/display/supplier-cad/ER-TFT070-6.x_t), drawings and user-uploaded EK79001 datasheet are preserved. The original display model has not yet been imported or used for an accepted 3D assembly fit. See [display integration](DISPLAY-INTEGRATION.md) and [connector verification](dist/display-connector-verification.json).
+The four new routed nets only join duplicated connector contacts. Video, touch control and display power remain unfinished; the screen is not yet operational. The supplier’s original [display CAD](evidence/display/supplier-cad/ER-TFT070-6.x_t), drawings and user-uploaded EK79001 datasheet are preserved. The original display model has been imported locally as a 34-body, 581-face mesh with no missing faces. The flat supplier pose is available in mechanical/ER-TFT070-6-supplier.obj and circuits/supplier-display-review.tsx; folded cable insertion and capacitive-overlay fit remain unqualified. See [display integration](DISPLAY-INTEGRATION.md) and [connector verification](dist/display-connector-verification.json).
 
 ## Module connector audit
 
@@ -82,3 +82,9 @@ The top USB-C, two-pin rechargeable battery connector and bottom cable notch are
 Release 1.0.4 was uploaded with prebuilt `dist` files. The registry confirmed `build_source: local` and no cloud build; all 73 uploaded files matched their local SHA-256 hashes. See `PUBLICATION.json`. Source and prebuilt outputs are backed up in the public GitHub repository. Release 1.0.5 adds the selected display/touch connectors and is prepared with current native board output; see the publication receipts for confirmed releases.
 
 `npm run prepare:registry` creates `dist/index.js` and `dist/index/circuit.json` and verifies them against the editable component and saved native output. See `PUBLISHING.md` for the checkpoint process. No project license has been selected.
+
+## Recovered model checkpoint (1.0.6, publishing pending)
+
+After the cloud workspace reset, the verified 1.0.5 source was restored from GitHub. Reproducible imports now restore 164 JLCPCB model assignments, bringing electrical-model coverage to 276 of 278 components. J30 (C841645) and L15 (C2041716) have no 3D model in the retrieved supplier library entries; no substitute geometry is claimed for them. CAD assignment preserves all lands, nets and the validated 95 traces / 76 vias. Connector mating and full electrical readiness remain unqualified.
+
+The [official 200-pin CM4 comparison](dist/cm4-official-pin-comparison.csv) now uses the manufacturer PDF and records its hash. Reserved pins remain empty and GPIO_VREF uses the module 3.3 V output. Native microSD support requires a CM4 Lite; eMMC variants do not expose that native SD bus. Pin 75 SD power control, PCIe coupling/clock architecture, and power sequencing remain open.

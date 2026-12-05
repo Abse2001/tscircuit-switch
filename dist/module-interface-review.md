@@ -20,7 +20,7 @@ Status: **UNQUALIFIED**. This increment adds an auditable logical pin map; it do
 | 110/112 | PCIE20_REFCLKP/N directly associated with U1 and connector | Resolve reference clock electrical architecture and AC-coupling requirements before SSD routing. |
 | 116/118, 122/124 | PCIE20_RXP/N and PCIE20_TXP_C/N_C | Verify host/device direction, coupling placement and differential layout requirements. |
 
-An exact, fresh full CM4 manufacturer pin-table verification remains open because the official PDF could not be retrieved in this environment. The carrier's CM4-style pin labels are not a substitute for that reference. Display, HDMI, SD boot and all remaining pins require the same electrical review.
+The official manufacturer PDF has now been retrieved and all 200 pin names extracted with completeness checks. See cm4-official-pin-comparison.csv and evidence/cm4-official-pin-comparison.json for source hashes, reserved-pin checks and unresolved electrical findings. CM4 Lite alone exposes the native SD interface; eMMC versions cannot use it for an additional SD card. Signal names alone do not establish functional electrical compatibility.
 
 ## Mechanical boundary
 
@@ -28,4 +28,4 @@ The module connector centers align with the carrier centers under a nominal (-40
 
 ## Reproduction
 
-Run `scripts/audit_module_interface.py` with the two original module Circuit JSON files. The script records their SHA-256 hashes, extracts connector evidence, walks logical trace connectivity and emits the complete 200-row CSV. Neither the module's routing claims nor the carrier's successful data conversion are treated as acceptance evidence. The carrier remains unrouted with 2,049 native errors retained.
+Run `scripts/audit_module_interface.py` with the two original module Circuit JSON files. The script records their SHA-256 hashes, extracts connector evidence, walks logical trace connectivity and emits the complete 200-row CSV. Neither the module's routing claims nor the carrier's successful data conversion are treated as acceptance evidence. The recovered routed checkpoint contains 95 traces and 76 vias; 1,868 unconnected-port findings and one native autorouting guard remain.
