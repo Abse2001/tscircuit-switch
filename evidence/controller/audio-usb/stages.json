@@ -1,0 +1,22 @@
+{
+  "status": "PASS_STAGES_RUN_SEPARATELY",
+  "input_sha256": "6087fb2334b9a8676f9646f2f052072fcf49bba213ceffc22bcb38a9f0edbd8b",
+  "completed": [
+    "joint paired routing geometry search",
+    "native build with bounded CTRL pour carve and two GND vias",
+    "TypeScript check",
+    "independent routing and placement",
+    "all old physical partitions and both new two-pad USB nets",
+    "exact old routed copper and source scope",
+    "inner drill and plane drill audits",
+    "actual 295 carrier meshes",
+    "display connectors and dual module guards",
+    "prior USB and audio clock references",
+    "actual pair/pad-exit lengths, self-overlap and GND projection",
+    "planning reference reservation extension with old shadows preserved",
+    "visual top/inner2/bottom native plot"
+  ],
+  "full_wrapper_repeated": false,
+  "remote_push_held_for_larger_routing_milestone": true,
+  "impedance_or_hardware_accepted": false
+}

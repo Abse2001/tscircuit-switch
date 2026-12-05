@@ -1,0 +1,247 @@
+{
+  "status": "JOINT_PLAN_REQUIRES_NATIVE_REFERENCE_AND_IMPEDANCE_CHECKS",
+  "baseline_sha256": "5ac86f0aaf0bb6359606f9d15ecfeac743eb0eac6d4b883ab9d1d13662540aec",
+  "candidate": {
+    "paths": [
+      {
+        "net": "AUDIO_USB_N",
+        "source": [
+          "R700",
+          2
+        ],
+        "destination": [
+          "U70",
+          3
+        ],
+        "connection": ".R700 > .pin2",
+        "width_mm": 0.3,
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 28.232816,
+            "y": -4.5,
+            "width": 0.3,
+            "layer": "top"
+          },
+          {
+            "route_type": "wire",
+            "x": 29.05,
+            "y": -4.5,
+            "width": 0.3,
+            "layer": "top"
+          },
+          {
+            "route_type": "wire",
+            "x": 29.05,
+            "y": -5.4,
+            "width": 0.3,
+            "layer": "top"
+          },
+          {
+            "route_type": "via",
+            "x": 29.05,
+            "y": -5.4,
+            "from_layer": "top",
+            "to_layer": "bottom",
+            "via_diameter": 0.45,
+            "via_hole_diameter": 0.3
+          },
+          {
+            "route_type": "wire",
+            "x": 29.05,
+            "y": -5.4,
+            "width": 0.3,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 28.625000000000004,
+            "y": -6.050000000000001,
+            "width": 0.3,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 28.625000000000004,
+            "y": -8.15,
+            "width": 0.3,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 29.05,
+            "y": -8.8,
+            "width": 0.3,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "via",
+            "x": 29.05,
+            "y": -8.8,
+            "from_layer": "bottom",
+            "to_layer": "top",
+            "via_diameter": 0.45,
+            "via_hole_diameter": 0.3
+          },
+          {
+            "route_type": "wire",
+            "x": 29.05,
+            "y": -8.8,
+            "width": 0.3,
+            "layer": "top"
+          },
+          {
+            "route_type": "wire",
+            "x": 30.6312,
+            "y": -8.8000024,
+            "width": 0.3,
+            "layer": "top"
+          }
+        ],
+        "wire_length_mm": 6.951606456702725
+      },
+      {
+        "net": "AUDIO_USB_P",
+        "source": [
+          "R701",
+          2
+        ],
+        "destination": [
+          "U70",
+          4
+        ],
+        "connection": ".R701 > .pin2",
+        "width_mm": 0.3,
+        "route": [
+          {
+            "route_type": "wire",
+            "x": 28.232816,
+            "y": -6,
+            "width": 0.3,
+            "layer": "top"
+          },
+          {
+            "route_type": "wire",
+            "x": 28.05,
+            "y": -5.4,
+            "width": 0.3,
+            "layer": "top"
+          },
+          {
+            "route_type": "via",
+            "x": 28.05,
+            "y": -5.4,
+            "from_layer": "top",
+            "to_layer": "bottom",
+            "via_diameter": 0.45,
+            "via_hole_diameter": 0.3
+          },
+          {
+            "route_type": "wire",
+            "x": 28.05,
+            "y": -5.4,
+            "width": 0.3,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 28.175,
+            "y": -6.050000000000001,
+            "width": 0.3,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 28.175,
+            "y": -8.15,
+            "width": 0.3,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "wire",
+            "x": 28.05,
+            "y": -8.8,
+            "width": 0.3,
+            "layer": "bottom"
+          },
+          {
+            "route_type": "via",
+            "x": 28.05,
+            "y": -8.8,
+            "from_layer": "bottom",
+            "to_layer": "top",
+            "via_diameter": 0.45,
+            "via_hole_diameter": 0.3
+          },
+          {
+            "route_type": "wire",
+            "x": 28.05,
+            "y": -8.8,
+            "width": 0.3,
+            "layer": "top"
+          },
+          {
+            "route_type": "wire",
+            "x": 28.45,
+            "y": -8.8,
+            "width": 0.3,
+            "layer": "top"
+          },
+          {
+            "route_type": "wire",
+            "x": 28.45,
+            "y": -9.6000008,
+            "width": 0.3,
+            "layer": "top"
+          },
+          {
+            "route_type": "wire",
+            "x": 30.6312,
+            "y": -9.6000008,
+            "width": 0.3,
+            "layer": "top"
+          }
+        ],
+        "wire_length_mm": 7.432254391049079
+      }
+    ],
+    "ground_vias": [
+      {
+        "x": 27.3,
+        "y": -5.2
+      },
+      {
+        "x": 27.6,
+        "y": -7.1
+      }
+    ],
+    "pair_width_mm": 0.3,
+    "coupled_gap_mm": 0.15,
+    "coupled_center_pitch_mm": 0.44999999999999996,
+    "via_field_pitch_mm": 1.0,
+    "core_center_x_mm": 28.400000000000002,
+    "coupled_core_y_mm": [
+      -8.15,
+      -6.050000000000001
+    ],
+    "wire_skew_mm": 0.48064793434635344,
+    "N_source_detour_mm": 0.0,
+    "skew_limit_is_engineering_trial_not_USB_spec": true,
+    "matched_signal_via_count_per_leg": 2,
+    "reference_layer": "inner2",
+    "proposed_GND_patch_bounds_mm": [
+      26.9,
+      -10.2,
+      30.0,
+      -4.1
+    ],
+    "CTRL_pour_cutout_gap_mm": 0.2,
+    "baseline_reference_is_CTRL_3V3_not_GND": true,
+    "native_GND_and_power_partition_proof_required": true,
+    "baseline_main_GND_missing_coupled_margin_area_mm2": 2.204999999999994
+  },
+  "rejected_candidates": [],
+  "all_old_copper_preserved": true,
+  "impedance_or_USB_compliance_accepted": false,
+  "hardware_accepted": false
+}

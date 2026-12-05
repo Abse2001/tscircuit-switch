@@ -1,0 +1,105 @@
+{
+  "status": "PASS_ACTUAL_PAIR_AND_MAIN_GND_PROJECTION_ONLY",
+  "input_sha256": "6087fb2334b9a8676f9646f2f052072fcf49bba213ceffc22bcb38a9f0edbd8b",
+  "legs": [
+    {
+      "net": "AUDIO_USB_N",
+      "wire_length_mm": 6.951606456702725,
+      "wire_outside_endpoint_pads_mm": 5.843772764385399,
+      "via_count": 2,
+      "layer_sequence": [
+        "top",
+        "bottom",
+        "top"
+      ]
+    },
+    {
+      "net": "AUDIO_USB_P",
+      "wire_length_mm": 7.432254391049078,
+      "wire_outside_endpoint_pads_mm": 6.324992587568437,
+      "via_count": 2,
+      "layer_sequence": [
+        "top",
+        "bottom",
+        "top"
+      ]
+    }
+  ],
+  "wire_skew_mm": 0.48064793434635256,
+  "outside_pad_wire_skew_mm": 0.48121982318303846,
+  "provisional_skew_bound_mm": 1.0,
+  "bound_is_USB_specification": false,
+  "nonadjacent_same_leg_copper_overlap": false,
+  "coupled_width_mm": 0.3,
+  "coupled_gap_mm": 0.15,
+  "straight_coupled_length_mm": 2.0999999999999996,
+  "coupled_GND_lateral_margin_mm": 0.15,
+  "coupled_strip_missing_main_GND_area_mm2": 0.0,
+  "all_wire_reference_diagnostics": [
+    {
+      "net": "AUDIO_USB_N",
+      "top": {
+        "wire_mm": 3.298384000001822,
+        "without_adjacent_main_GND_mm": 0.8499999364656958,
+        "wire_outside_0p6mm_via_zones_mm": 2.098384044740986,
+        "outside_via_zones_without_main_GND_mm": 0.0,
+        "via_zone_radius_is_engineering_diagnostic_not_USB_spec": true
+      },
+      "bottom": {
+        "wire_mm": 3.653222456700904,
+        "without_adjacent_main_GND_mm": 0.8492080045782107,
+        "wire_outside_0p6mm_via_zones_mm": 2.453750532584248,
+        "outside_via_zones_without_main_GND_mm": 0.0,
+        "via_zone_radius_is_engineering_diagnostic_not_USB_spec": true
+      }
+    },
+    {
+      "net": "AUDIO_USB_P",
+      "top": {
+        "wire_mm": 4.008434161561706,
+        "without_adjacent_main_GND_mm": 0.9613606345838026,
+        "wire_outside_0p6mm_via_zones_mm": 2.5622143003976428,
+        "outside_via_zones_without_main_GND_mm": 0.0,
+        "via_zone_radius_is_engineering_diagnostic_not_USB_spec": true
+      },
+      "bottom": {
+        "wire_mm": 3.423820229487373,
+        "without_adjacent_main_GND_mm": 0.8494849642306138,
+        "wire_outside_0p6mm_via_zones_mm": 2.2241708552186505,
+        "outside_via_zones_without_main_GND_mm": 0.0,
+        "via_zone_radius_is_engineering_diagnostic_not_USB_spec": true
+      }
+    }
+  ],
+  "new_ground_return_vias": [
+    {
+      "xy_mm": [
+        27.3,
+        -5.2
+      ],
+      "main_GND_contact_area_mm2_by_layer": {
+        "top": 0.08821542629660403,
+        "inner1": 0.08821542629660403,
+        "inner2": 0.05996785246479372,
+        "bottom": 0.08821542629660403
+      }
+    },
+    {
+      "xy_mm": [
+        27.6,
+        -7.1
+      ],
+      "main_GND_contact_area_mm2_by_layer": {
+        "top": 0.05672513138372827,
+        "inner1": 0.08821542629660412,
+        "inner2": 0.08821542629660412,
+        "bottom": 0.08821542629660406
+      }
+    }
+  ],
+  "complete_upstream_USB_port3_connection_accepted": false,
+  "prior_routing_reference_reservations_preserved": true,
+  "new_audio_reference_reservations_present": true,
+  "actual_impedance_delay_return_inductance_eye_and_USB_compliance_accepted": false,
+  "hardware_accepted": false
+}

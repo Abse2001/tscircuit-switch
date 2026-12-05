@@ -1,0 +1,2170 @@
+{
+  "status": "NO_PAIR_PLAN_NO_COPPER_APPLIED",
+  "baseline_sha256": "5ac86f0aaf0bb6359606f9d15ecfeac743eb0eac6d4b883ab9d1d13662540aec",
+  "candidate": null,
+  "rejected_candidates": [
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_P:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_P:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.3,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_P:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_P:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.55,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_P:saved_phase_null_57_1:0"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.65,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_P:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_P:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "projected_GND_patch_cannot_cover_coupled_section_plus_0p15mm"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.75,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "via:AUDIO_USB_N:pcb_smtpad_368"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 28.95,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 1.0,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.9,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.8,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.4,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.8,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    },
+    {
+      "width_mm": 0.2,
+      "gap_mm": 0.15,
+      "center_x_mm": 29.15,
+      "via_pitch_mm": 0.7,
+      "source_y_mm": -5.25,
+      "end_y_mm": -8.6,
+      "reason": "wire:AUDIO_USB_N:usb_switch_USB_PORT3_VBUS_1:via3"
+    }
+  ],
+  "all_old_copper_preserved": true,
+  "impedance_or_USB_compliance_accepted": false,
+  "hardware_accepted": false
+}

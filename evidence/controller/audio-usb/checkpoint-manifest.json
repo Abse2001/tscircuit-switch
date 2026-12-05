@@ -1,0 +1,3395 @@
+{
+  "status": "PASS_LOCAL_CODEC_USB_AND_BOUNDED_GND_REFERENCE_GEOMETRY",
+  "input_sha256": "6087fb2334b9a8676f9646f2f052072fcf49bba213ceffc22bcb38a9f0edbd8b",
+  "baseline_sha256": "5ac86f0aaf0bb6359606f9d15ecfeac743eb0eac6d4b883ab9d1d13662540aec",
+  "tracks": 541,
+  "vias": 552,
+  "added_signal_tracks": 2,
+  "added_signal_vias": 4,
+  "added_GND_reference_vias": 2,
+  "all_old_parts_pads_positions_pinout_CAD_routed_tracks_and_vias_exact": true,
+  "intentional_pour_changes": {
+    "CTRL_3V3": {
+      "removed_mm2": 28.546188969373414,
+      "added_mm2": 4.253745757027573e-13,
+      "outside_scope_removed_mm2": 5.4004023475329204e-14,
+      "outside_scope_added_mm2": 4.238144701054587e-13
+    },
+    "GND": {
+      "removed_mm2": 0.0,
+      "added_mm2": 10.98191254350897,
+      "outside_scope_removed_mm2": 0.0,
+      "outside_scope_added_mm2": 0.0
+    }
+  },
+  "pour_scope_bounds_mm": [
+    26.389999999999997,
+    -10.709999999999999,
+    30.51,
+    -3.59
+  ],
+  "remaining_findings": 290,
+  "selected_nets": 186,
+  "selected_ports_connected": 979,
+  "GND_ports_connected": 346,
+  "CTRL3V3_ports_connected": 72,
+  "all_prior_physical_tree_partitions_exact": true,
+  "wire_skew_mm": 0.48064793434635256,
+  "outside_pad_wire_skew_mm": 0.48121982318303846,
+  "controlled_impedance_complete_port3_USB_or_hardware_accepted": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE",
+  "parent_carrier_commit": "3177068963d68c097c7a2d756c7713ae4ba48f9e",
+  "inspected_plots": [
+    "dist/audio-usb-pair/audio-usb-reference-layers.png"
+  ],
+  "remote_push_held": true,
+  "full_wrapper_repeated": false,
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 93344,
+      "sha256": "9c13841c4b2d5611d546867139ae53d157efa8cb7865ddbbc78372fb98e2587c"
+    },
+    {
+      "path": "dist/aon-local-supplies/AON_3V3-islands.json",
+      "bytes": 5386,
+      "sha256": "1549065d2ec3c4de1b87083d4739d3c05e3a30b0201513f1eccd6c94c0129a66"
+    },
+    {
+      "path": "dist/aon-local-supplies/AUDIO_XTI-islands.json",
+      "bytes": 1628,
+      "sha256": "2aa51a458709bbf0e0b8a2daff04652d99d58850610303b82c0316ff783a545b"
+    },
+    {
+      "path": "dist/aon-local-supplies/AUDIO_XTO-islands.json",
+      "bytes": 1634,
+      "sha256": "0edf778bdf5962061f9cfcaa6aedffbc14819e26e965a40026500ff522dbf74e"
+    },
+    {
+      "path": "dist/aon-local-supplies/CTRL_ADC_RIGHT_X-islands.json",
+      "bytes": 1437,
+      "sha256": "551cab690455c4c8631960a17c77a0c4565d55baacbe370b0a01d14960ec03a2"
+    },
+    {
+      "path": "dist/aon-local-supplies/CTRL_CORE_1V1-islands.json",
+      "bytes": 2090,
+      "sha256": "03fa6613df28007f2bdf9aaf3458e94029d72780408f41d2cd2af62bcdfb0118"
+    },
+    {
+      "path": "dist/aon-local-supplies/CTRL_HAPTIC_ENABLE-islands.json",
+      "bytes": 1635,
+      "sha256": "7159424bb74a269efd961ae57c6f873922e86b7c619b5b186707eb8d8d0464a6"
+    },
+    {
+      "path": "dist/aon-local-supplies/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "654c1aeac1453285940da7b9def9c5f4378d5db691514080f98fca1975b714f2"
+    },
+    {
+      "path": "dist/aon-local-supplies/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "4401af10e1ea59c3093b95eb10ce9019bfb1c9825a0be1b9856247bfd353ae51"
+    },
+    {
+      "path": "dist/aon-local-supplies/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "26b78d75458b7c751326e68ef34d014e929a74062c1f8c575265bec7370a3437"
+    },
+    {
+      "path": "dist/aon-local-supplies/HUB_3V3-islands.json",
+      "bytes": 7313,
+      "sha256": "a3d9b4f5a012843d7f3fa71322bcdd37fb750088718e8e0d1760fb02833f0d19"
+    },
+    {
+      "path": "dist/aon-local-supplies/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "c7014ea5a49e00a129683babd388230437a5e12652c0238b44cbda8790671b91"
+    },
+    {
+      "path": "dist/aon-local-supplies/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "11e9dbe5d5a3591b0ecc68f786aa465e452724a0c175910678bbecf88a732354"
+    },
+    {
+      "path": "dist/aon-local-supplies/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "ffb521c14c3099fbd2dd22c3a580ba46343239a03b99038d11f26df2682855aa"
+    },
+    {
+      "path": "dist/aon-local-supplies/MODULE_3V3-islands.json",
+      "bytes": 2664,
+      "sha256": "0d651cc5136024dce4f79a1cd09b54ded3f9fb5d15f5dee35f78c2ed39ad7787"
+    },
+    {
+      "path": "dist/aon-local-supplies/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "0fc4ebdc517b85c6f779163cfcdd4ee953159d137a1546b608e6f91c3dcfd3bb"
+    },
+    {
+      "path": "dist/aon-local-supplies/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "6da94cd84148fbafa542cfe30bd742ceed1b4b020f01a4dc74a80ff9cb8df3f0"
+    },
+    {
+      "path": "dist/aon-local-supplies/SYS_5V-islands.json",
+      "bytes": 5988,
+      "sha256": "369d95f056c914bd1421a556c0010249f189edc41eb8a290cfaa1888faf8c06f"
+    },
+    {
+      "path": "dist/aon-local-supplies/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "982b4c44957c29d28c75d65790535a5eedd7124b360da32df55f1118becc5ead"
+    },
+    {
+      "path": "dist/aon-local-supplies/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "789b6a1bd58240e0bde14eb22d21b19945fb3ae13c819cb5f60844d43fd3287f"
+    },
+    {
+      "path": "dist/aon-local-supplies/USB_PORT3_VBUS-islands.json",
+      "bytes": 2053,
+      "sha256": "9ceb30fda0e4365fb8c606c9cd5c31aa537e4e550e0909dfcd478423f6f44f9c"
+    },
+    {
+      "path": "dist/aon-local-supplies/USB_PORT4_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "a770da25d8e9c0ca1ea989ae58dd55458e49ec10a279625017a3682c739567c8"
+    },
+    {
+      "path": "dist/aon-local-supplies/USB_PORT5_VBUS-islands.json",
+      "bytes": 1205,
+      "sha256": "3b0f55d813b747fc53d7fbbb7d65c85acb1afff37c53c1bb9dbfe0c3323a275b"
+    },
+    {
+      "path": "dist/aon-local-supplies/USB_PORT6_OVERCURRENT_N-islands.json",
+      "bytes": 1422,
+      "sha256": "40fe5d7118e0cf670da188283eb5d79a72dee69ea58dd4f8da6ccffadf60b460"
+    },
+    {
+      "path": "dist/aon-local-supplies/USB_PORT6_POWER_EN-islands.json",
+      "bytes": 1416,
+      "sha256": "aafc2eed879eead536a29a2f13253c44642b05e10b3d598d8c058887896161cd"
+    },
+    {
+      "path": "dist/aon-local-supplies/USB_PORT6_VBUS-islands.json",
+      "bytes": 1205,
+      "sha256": "919f79277e5d7afa2832bfa66508bb26e0dc3d5a707fdda586c92c9b2b11bfc5"
+    },
+    {
+      "path": "dist/aon-local-supplies/USB_PORT7_OVERCURRENT_N-islands.json",
+      "bytes": 1422,
+      "sha256": "089bda39c7d7645c6a68b418c12e5329c159df939e13914f55246aa23365a316"
+    },
+    {
+      "path": "dist/aon-local-supplies/USB_PORT7_POWER_EN-islands.json",
+      "bytes": 1416,
+      "sha256": "8663130702b3aadde55291fb951a65c8e3d99f5c779e959b838043d7dbaadd54"
+    },
+    {
+      "path": "dist/aon-local-supplies/USB_PORT7_VBUS-islands.json",
+      "bytes": 1428,
+      "sha256": "adaab5afd9c8bd3d00163847dd214ac752fbd53949398a6f57095f4b8dfbdace"
+    },
+    {
+      "path": "dist/aon-local-supplies/acceptance.json",
+      "bytes": 307,
+      "sha256": "432e06f40fc45bc765a9835abe9e15aa25cdad02f5c898b0837980b4eea314dd"
+    },
+    {
+      "path": "dist/aon-local-supplies/bounded-verification.json",
+      "bytes": 817,
+      "sha256": "e3459200cd900e32a4787e48fad36c51f07150d9ad3c27ffbf7bdf6c4395ae9d"
+    },
+    {
+      "path": "dist/aon-local-supplies/cad-verification.json",
+      "bytes": 501,
+      "sha256": "fa21f222353ab52ed2d90bce05bc9f63fb6fe6b388ecdab9e46537b3519dc76f"
+    },
+    {
+      "path": "dist/aon-local-supplies/circuit.json",
+      "bytes": 14528283,
+      "sha256": "5ac86f0aaf0bb6359606f9d15ecfeac743eb0eac6d4b883ab9d1d13662540aec"
+    },
+    {
+      "path": "dist/aon-local-supplies/clock-reference-audit.json",
+      "bytes": 5650,
+      "sha256": "e227a32b8357690b0df4e30602520d9c265faeb56bb8e505cb017e662fe562c5"
+    },
+    {
+      "path": "dist/aon-local-supplies/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "9a524500687d556cc15823f29a2bebdbdb82a0d0108181b599d114bd84454da8"
+    },
+    {
+      "path": "dist/aon-local-supplies/ctrl-3v3-islands.json",
+      "bytes": 22771,
+      "sha256": "95efa4cab8f072e6dad0c721e88d45f30e9e7f876c5832c38f642f4c0d70986d"
+    },
+    {
+      "path": "dist/aon-local-supplies/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "e225e8dee25f188185b79335837356d9ec599efc25c9b676aab9f034ac2f0a24"
+    },
+    {
+      "path": "dist/aon-local-supplies/dual-module-controls.json",
+      "bytes": 28956,
+      "sha256": "08552788ea307cd12ee3eb3fade4f3989b6df91b8767617c0ff504c91acd6a88"
+    },
+    {
+      "path": "dist/aon-local-supplies/ground-islands.json",
+      "bytes": 120267,
+      "sha256": "9fc7410073b1a15df340f2852dbf2c694c22969ec9f8f530f3ea0a768c7b9842"
+    },
+    {
+      "path": "dist/aon-local-supplies/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "e2c445e414bf01903751dcdc2bc8f762c02f670f54167a96b401404312534fc1"
+    },
+    {
+      "path": "dist/aon-local-supplies/independent-checks.json",
+      "bytes": 361891,
+      "sha256": "3b4a43cb55e1c51bba20d092fe2d864dfd4cbc1ad2094ca42eaecb3698ca2d13"
+    },
+    {
+      "path": "dist/aon-local-supplies/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "67e010f6ffb8835c74d861ee93fadf0bbf45ea0fc08d9683828486bc6836673c"
+    },
+    {
+      "path": "dist/aon-local-supplies/local-supply-trees.png",
+      "bytes": 372308,
+      "sha256": "2e65e0736397203aa63b1c8775e03575863747ef9c8fa0ef27cd9bd6890c1e84"
+    },
+    {
+      "path": "dist/aon-local-supplies/local-supply-trees.svg",
+      "bytes": 1015230,
+      "sha256": "5ebbc7e05a436bf1500485159af2a9ea8bce52e87d2e9ffa5a079140882c39eb"
+    },
+    {
+      "path": "dist/aon-local-supplies/native-build.json",
+      "bytes": 196,
+      "sha256": "fc9fdab3c7cc0c736b1667926309a32ee5667d039e548cb8d3168da55b2b6466"
+    },
+    {
+      "path": "dist/aon-local-supplies/pcb.svg",
+      "bytes": 7664113,
+      "sha256": "ff71a788a0c9b6e7aef6a4e3d74c8dc4488c57f57dfdecbeb0dc45ff2dc08199"
+    },
+    {
+      "path": "dist/aon-local-supplies/power-plane-drill-clearance.json",
+      "bytes": 339,
+      "sha256": "d2d4aee8ccd156b2e2753693691a3c7573d8b636c70f08da688c0db1315a5403"
+    },
+    {
+      "path": "dist/aon-local-supplies/reference-audit.json",
+      "bytes": 14656,
+      "sha256": "6ddff3f0c2a75d420251b0b97dd0de52746a1af4b326509a3e08dcbae808314b"
+    },
+    {
+      "path": "dist/aon-local-supplies/wire-screen.json",
+      "bytes": 21182,
+      "sha256": "4cd0f2bbdf228394e6064fa8c76b31a202c29ba0f9a646ea5a7b72fc97fba5ac"
+    },
+    {
+      "path": "dist/audio-usb-pair/AON_3V3-islands.json",
+      "bytes": 5386,
+      "sha256": "b2f5190d08d0f8ae54bb14f126ab4f701406830fce909f32ce65eb2d1307070a"
+    },
+    {
+      "path": "dist/audio-usb-pair/AUDIO_USB_N-islands.json",
+      "bytes": 1213,
+      "sha256": "654216ae3aa7c0faea0f7ec5f54c9782bee5ecddc7880faefced57d590eaad97"
+    },
+    {
+      "path": "dist/audio-usb-pair/AUDIO_USB_P-islands.json",
+      "bytes": 1211,
+      "sha256": "bc205aa507f29f0a121da30019a56f717567536f61c4e81e5b7dd7adf382bb92"
+    },
+    {
+      "path": "dist/audio-usb-pair/AUDIO_XTI-islands.json",
+      "bytes": 1628,
+      "sha256": "dbcaf975a7c7d2a91388485055436e11c86b8487d064aaf639aee271ef7ffb7b"
+    },
+    {
+      "path": "dist/audio-usb-pair/AUDIO_XTO-islands.json",
+      "bytes": 1634,
+      "sha256": "6198b7ba5bfd0fa49278a8c62d5e1c7f0dd3d83387dac6746b07d7bef3f6aa88"
+    },
+    {
+      "path": "dist/audio-usb-pair/CTRL_ADC_RIGHT_X-islands.json",
+      "bytes": 1437,
+      "sha256": "18d8575d3cbc8fc93b826e956d5edc69b15d99e0cb581c246cb9b83bf56ab7cd"
+    },
+    {
+      "path": "dist/audio-usb-pair/CTRL_CORE_1V1-islands.json",
+      "bytes": 2090,
+      "sha256": "540274f7bd135c2846cbb452439700aef6ff262d903289a9dd3ca4f243b6f52f"
+    },
+    {
+      "path": "dist/audio-usb-pair/CTRL_HAPTIC_ENABLE-islands.json",
+      "bytes": 1635,
+      "sha256": "6676919c2014f767d764a5fb2788027ceb235dff2614cad13474d573bff7a472"
+    },
+    {
+      "path": "dist/audio-usb-pair/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "a0f24ef5289764ee13bc73d9b0f89d3ad034330beb14861cd2758c276e4e5428"
+    },
+    {
+      "path": "dist/audio-usb-pair/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "208668c7cb7025782e64d2664b19d0d325bf6e5b1d80267d5a1c98e0cd741667"
+    },
+    {
+      "path": "dist/audio-usb-pair/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "dca7d32316a848539c5833953289754c81a89e28bc571edcec521a5242e29b06"
+    },
+    {
+      "path": "dist/audio-usb-pair/HUB_3V3-islands.json",
+      "bytes": 7313,
+      "sha256": "ead2b8448fb1e09a908b2613b8ee8b2c36d2c8f5a63ef4158eb34b8bb9993042"
+    },
+    {
+      "path": "dist/audio-usb-pair/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "d0af739386f5732c51e1a3888b14ef96dacf0ad3750063f0025e771945ae90d9"
+    },
+    {
+      "path": "dist/audio-usb-pair/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "449f8542f0d0aafb00830ea6d89b106587036d3b47d4640692a06efc5544975d"
+    },
+    {
+      "path": "dist/audio-usb-pair/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "8631324efc3f03e53f73b7db3893406230623a2032184a860f6827a40fc2d318"
+    },
+    {
+      "path": "dist/audio-usb-pair/MODULE_3V3-islands.json",
+      "bytes": 2664,
+      "sha256": "429516535d74848ec0e86ceaba745a7dc35de3e34063b87200d666937d51321d"
+    },
+    {
+      "path": "dist/audio-usb-pair/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "4a18039cc9aaf9f64b6db6e279d7cf54af6b4ebc5851291faa25f8f044c2d5d1"
+    },
+    {
+      "path": "dist/audio-usb-pair/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "7e3a92067c92d5f6f2de2d1cde72ad8c24a790867c9b8ad37ac0e6f706837e4d"
+    },
+    {
+      "path": "dist/audio-usb-pair/SYS_5V-islands.json",
+      "bytes": 5988,
+      "sha256": "fc13cc3458d33883cf1615351b9cc340a2d20f4aa345822c19acb1e4434a2e22"
+    },
+    {
+      "path": "dist/audio-usb-pair/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "21672e3660c290226c1af24e22375061b38f5c94cfe398f49a6a7b34ba868a15"
+    },
+    {
+      "path": "dist/audio-usb-pair/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "afd043f80957925bcedc9eadbcd3f88670d938dac5762f88855c2acb8183577e"
+    },
+    {
+      "path": "dist/audio-usb-pair/USB_PORT3_VBUS-islands.json",
+      "bytes": 2053,
+      "sha256": "98d4b2f48bb7d7b70bd3f3e169708949381eafb9c10b5dd067d064d89ced9d72"
+    },
+    {
+      "path": "dist/audio-usb-pair/USB_PORT4_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "e7bbf864383145bea069703ad835de6e199b24f3198f68ce9415c51a6bb281b7"
+    },
+    {
+      "path": "dist/audio-usb-pair/USB_PORT5_VBUS-islands.json",
+      "bytes": 1205,
+      "sha256": "087c54cac2608080926701222e8a9d4106f8dbf4d2c4349d304b92007000af90"
+    },
+    {
+      "path": "dist/audio-usb-pair/USB_PORT6_OVERCURRENT_N-islands.json",
+      "bytes": 1422,
+      "sha256": "bb83bd450901347211b7c5ea669ae8dff88b4cc12434cf3f155369fc1669a946"
+    },
+    {
+      "path": "dist/audio-usb-pair/USB_PORT6_POWER_EN-islands.json",
+      "bytes": 1416,
+      "sha256": "1cf79c4fbc262e4003f94686a476142d2f3db380fb18ec8500e28184c3bf0a40"
+    },
+    {
+      "path": "dist/audio-usb-pair/USB_PORT6_VBUS-islands.json",
+      "bytes": 1205,
+      "sha256": "31eafb42a445a4cdcd10e4ab8dd8699fea8c17f97493207239565e9f77facedf"
+    },
+    {
+      "path": "dist/audio-usb-pair/USB_PORT7_OVERCURRENT_N-islands.json",
+      "bytes": 1422,
+      "sha256": "1acfded05270b6b8f65bd4fb18753d6d1733c1bf3a9b09e03779cf96a20ef20a"
+    },
+    {
+      "path": "dist/audio-usb-pair/USB_PORT7_POWER_EN-islands.json",
+      "bytes": 1416,
+      "sha256": "18ad54ba7a37866bf669ad6175244c29d93ec1d1b35d8d6efdce0fb4ea22d194"
+    },
+    {
+      "path": "dist/audio-usb-pair/USB_PORT7_VBUS-islands.json",
+      "bytes": 1428,
+      "sha256": "a6b3f0901a19e37d8985381f29ef90acff311d134cfd5fc0faa09ecc6ca6fce6"
+    },
+    {
+      "path": "dist/audio-usb-pair/acceptance.json",
+      "bytes": 307,
+      "sha256": "1e491bd1c471c8413e7cf20f8499b000864b107196ef367751797a372083a2b3"
+    },
+    {
+      "path": "dist/audio-usb-pair/audio-usb-reference-layers.png",
+      "bytes": 211068,
+      "sha256": "88a752a1281cd0145dcf357ccf705dbe84dd2feb3549c506286846e63d992a4d"
+    },
+    {
+      "path": "dist/audio-usb-pair/audio-usb-reference-layers.svg",
+      "bytes": 241475,
+      "sha256": "00773ee72aeac497c8d452e9e2491fd5bb9a769bacad9872ccc940c1b1306271"
+    },
+    {
+      "path": "dist/audio-usb-pair/bounded-verification.json",
+      "bytes": 1360,
+      "sha256": "73573fca2f1e78347d228dae9a203925e214d8ca2077b668a6a015b4d071292c"
+    },
+    {
+      "path": "dist/audio-usb-pair/cad-verification.json",
+      "bytes": 501,
+      "sha256": "71e0ee93552978cc6bc210e565e945b3696da1c5624e56b5d35e19bce7aa6b52"
+    },
+    {
+      "path": "dist/audio-usb-pair/circuit.json",
+      "bytes": 16072791,
+      "sha256": "6087fb2334b9a8676f9646f2f052072fcf49bba213ceffc22bcb38a9f0edbd8b"
+    },
+    {
+      "path": "dist/audio-usb-pair/clock-reference-audit.json",
+      "bytes": 5650,
+      "sha256": "740ce1c73a77983fd21b7fc06869e901246076ff0ea394fd768c9c4405c8b63a"
+    },
+    {
+      "path": "dist/audio-usb-pair/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "33ffe486282789ab4ebf61e7922a0efc872850cbb2e8da1d29bd5b3510ad8180"
+    },
+    {
+      "path": "dist/audio-usb-pair/ctrl-3v3-islands.json",
+      "bytes": 24940,
+      "sha256": "b13120e39a867523ab3bd6b41db28d422248ccf1ebcca408f0c91c47f847012b"
+    },
+    {
+      "path": "dist/audio-usb-pair/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "1bdb66fbb5f3f2f750367b9b76c6f0a967ec7f66375abfc4e5cd16ec4f0cfdba"
+    },
+    {
+      "path": "dist/audio-usb-pair/dual-module-controls.json",
+      "bytes": 28956,
+      "sha256": "c766920c537d653705fdc2c6ffa91e05eecfacd126ddd336f38c41c90ef52e38"
+    },
+    {
+      "path": "dist/audio-usb-pair/ground-islands.json",
+      "bytes": 121262,
+      "sha256": "3420ffabe908095dc514c0be8ee942cd3d45c188b9d242cd61a03da367bba6dc"
+    },
+    {
+      "path": "dist/audio-usb-pair/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "f28cf080d240ef9f3af62660ae9f9202c23ce849863b3b2b54b220acec7338d8"
+    },
+    {
+      "path": "dist/audio-usb-pair/independent-checks.json",
+      "bytes": 393491,
+      "sha256": "f7e2207398e139d7a3a5ac97f1b98af6b13ecade6c5e8740891fdaefda5e4186"
+    },
+    {
+      "path": "dist/audio-usb-pair/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "3994920fa83743b5995bb61e623efefde238ccc01b8c6747d5afb540be485918"
+    },
+    {
+      "path": "dist/audio-usb-pair/native-build.json",
+      "bytes": 214,
+      "sha256": "b90c5eb3a62cf8376ccbc6d2fb02eeeb2f504d10d05e3d0ce37ef23d76b43660"
+    },
+    {
+      "path": "dist/audio-usb-pair/pair-reference-review.json",
+      "bytes": 3294,
+      "sha256": "a24c9409d031a26f36ef53ad536bd2517a826e9c3291c231bf24c2d6cbbce5e7"
+    },
+    {
+      "path": "dist/audio-usb-pair/pcb.svg",
+      "bytes": 8855134,
+      "sha256": "544606b05cc8396e9506d8eacf0d60be952b055f32201d378dd64d92f6d33160"
+    },
+    {
+      "path": "dist/audio-usb-pair/power-plane-drill-clearance.json",
+      "bytes": 339,
+      "sha256": "15ca083568306412bf813f1bce1c57cd2cee8387c12c2242704dcc8144f211c3"
+    },
+    {
+      "path": "dist/audio-usb-pair/reference-audit.json",
+      "bytes": 14656,
+      "sha256": "074e538df6c68f22b77e48cc7d0d4acc7e8d10432e2afb63255f90f57a8fa5e9"
+    },
+    {
+      "path": "dist/controller-usb-joint/reference-audit.json",
+      "bytes": 14835,
+      "sha256": "519301329f0da3761b17bbe2653d6509401656544c43785749fd5bf329db0399"
+    },
+    {
+      "path": "dist/controller-usb-placement/cad-verification.json",
+      "bytes": 1195,
+      "sha256": "60d5409543b0321be76b98209e9e51fa931ee8313e1d11aa7ef25d1dd2ee2857"
+    },
+    {
+      "path": "dist/controller-usb-placement/ground-islands.json",
+      "bytes": 101891,
+      "sha256": "8f1b9080fbde0320cea33c3d972575062081598b42eea95abe08a70742d7579e"
+    },
+    {
+      "path": "dist/controller-usb-placement/placement-stage-proof.json",
+      "bytes": 760,
+      "sha256": "86a20e718f03b8e62d119fa9f02ad4dab731b804520460e7b2bf7bd93a134db7"
+    },
+    {
+      "path": "dist/controller-usb-reference/CTRL_ADC_RIGHT_X-islands.json",
+      "bytes": 1437,
+      "sha256": "09ee1ad783fb9ee8b64f90681b807ae73c3bf351555661cc8f257f857864628f"
+    },
+    {
+      "path": "dist/controller-usb-reference/CTRL_CORE_1V1-islands.json",
+      "bytes": 2090,
+      "sha256": "885eb5b2780308f55eb19ee6838ce0ab858ee1bf1c74559b24b0eb9a9e328963"
+    },
+    {
+      "path": "dist/controller-usb-reference/CTRL_HAPTIC_ENABLE-islands.json",
+      "bytes": 1635,
+      "sha256": "8a80d6dae7ec1b69eb16b905caf47e9fbf8f8eeb74a66b9572d63c7e00d846ff"
+    },
+    {
+      "path": "dist/controller-usb-reference/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "7eab0853c3d7f4293e1a6f3eca0e426965e21377839d4f8c5f756d4839dfcad4"
+    },
+    {
+      "path": "dist/controller-usb-reference/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "38e652c4831074e16f6ea9e415a94ae36f1dd0a416b3645d86a4f7048e41ccbb"
+    },
+    {
+      "path": "dist/controller-usb-reference/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "61fd422b07a1d6f6df91cc6ed6d27ec2231e39bec6e42cee1630ec83bd38f187"
+    },
+    {
+      "path": "dist/controller-usb-reference/HUB_3V3-islands.json",
+      "bytes": 7313,
+      "sha256": "0bef0d40171a32e6ad2276b33d0808a062d2165c9745830f8e757d8a85972fce"
+    },
+    {
+      "path": "dist/controller-usb-reference/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "9222e808f608615dcce74182cee58f5ace5e2dc58fb0bdd865e94403e73c53e9"
+    },
+    {
+      "path": "dist/controller-usb-reference/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "3fbc4d9d20d26727244d018f6faad9979a0f586d27d2c5a4125f39e5036de352"
+    },
+    {
+      "path": "dist/controller-usb-reference/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "992ab2e94ab0d62a89ab10866833dea6ec656553421ec84c2166dddd5a38a82b"
+    },
+    {
+      "path": "dist/controller-usb-reference/MODULE_3V3-islands.json",
+      "bytes": 3759,
+      "sha256": "8cde03746dd428787d3632b9629adeb440cac4271a917c4a600bb2d2fe788127"
+    },
+    {
+      "path": "dist/controller-usb-reference/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "072caa5275aed51e692918bf5ca6f03a4f1c19b1713fb9c90571a066fc5268c1"
+    },
+    {
+      "path": "dist/controller-usb-reference/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "fc0504aa38ba6d92bace10592938c9177f97ba4aa3a1a64b3450955b003c928a"
+    },
+    {
+      "path": "dist/controller-usb-reference/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "23d69f086488ec0cef0249164902b37309debf172867813386c5a71c5d08bc01"
+    },
+    {
+      "path": "dist/controller-usb-reference/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "52d700ec42c559896a5bbb284a49370455b942a955b254f9ec02885fdcef2128"
+    },
+    {
+      "path": "dist/controller-usb-reference/acceptance.json",
+      "bytes": 307,
+      "sha256": "8363d2baa5d5f1695b6e730aafb0f5224cdbb9c4920c38cefbc718b8372ffbef"
+    },
+    {
+      "path": "dist/controller-usb-reference/bounded-verification.json",
+      "bytes": 916,
+      "sha256": "7efb5db4373ce3ee01f734a507f3aa4d8cf12c88c4177cbd73eb6d2b17391851"
+    },
+    {
+      "path": "dist/controller-usb-reference/cad-verification.json",
+      "bytes": 501,
+      "sha256": "ee6f5f29d57e97d9de6cdd9fff81c8067f83b3d1fa4f5f714d776e756df43b32"
+    },
+    {
+      "path": "dist/controller-usb-reference/circuit.json",
+      "bytes": 13534385,
+      "sha256": "7d25b1ebf70f165b0aaaa5502bc8563d55743e75a61ec3d91839f93959164a0d"
+    },
+    {
+      "path": "dist/controller-usb-reference/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "9a4fead48781409a4a1b6b517e8e669718a4116eeec56a33293f58339bbae464"
+    },
+    {
+      "path": "dist/controller-usb-reference/ctrl-3v3-islands.json",
+      "bytes": 19713,
+      "sha256": "a415ee77bd9c7b619f22522bc29320d56b4cdbd039cbd1b3f615fda76cad117a"
+    },
+    {
+      "path": "dist/controller-usb-reference/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "15bfae1278cc246c48896a4ce842c2ce818ef4317114516c4b10f45db1f619cf"
+    },
+    {
+      "path": "dist/controller-usb-reference/dual-module-controls.json",
+      "bytes": 28956,
+      "sha256": "e473971169ecfb2d9c64718594991f60aaeec664acb71f0fbcf1e9f0e05da646"
+    },
+    {
+      "path": "dist/controller-usb-reference/ground-islands.json",
+      "bytes": 109556,
+      "sha256": "84bbd806bdeeaee6aadac139b20ea9eb6f988abedd045cc4d2ddb030a9e83874"
+    },
+    {
+      "path": "dist/controller-usb-reference/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "6d780a0269efbe2027c09ae64d4095c07041b92f6fca7b986791f28e7dd9dc01"
+    },
+    {
+      "path": "dist/controller-usb-reference/independent-checks.json",
+      "bytes": 341983,
+      "sha256": "37ed73ba159ea6ba42ccae958f00e44082c029f26fab2aa3ef2dba7e0877b76f"
+    },
+    {
+      "path": "dist/controller-usb-reference/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "0c8c9a6c4ef6ef985cd0de5c5498da803d0192eb9efa2d12e0f70fa8ce8be3bf"
+    },
+    {
+      "path": "dist/controller-usb-reference/pcb.svg",
+      "bytes": 6987689,
+      "sha256": "9051b00a918cab858482acff3774f0a579bd995339543cfb360bbfe48cfb04d8"
+    },
+    {
+      "path": "dist/controller-usb-reference/power-plane-drill-clearance.json",
+      "bytes": 339,
+      "sha256": "7f2f12bff8036d8ccae2ba7cb839048043ef61fb7fbd14645e718c243df571fc"
+    },
+    {
+      "path": "dist/controller-usb-reference/reference-audit.json",
+      "bytes": 14656,
+      "sha256": "e21c19e33f34b2fa427a9659e146bf27d168a3aa5b8e2ae61a2e815ab27d2ca8"
+    },
+    {
+      "path": "dist/controller-usb-reference/reference-power-screen.json",
+      "bytes": 8665,
+      "sha256": "6b559affa18c011ecb11e03aa2c9fd681def47c3f9aad1518383f264a1586b08"
+    },
+    {
+      "path": "dist/controller-usb-reference/usb-reference-layers.png",
+      "bytes": 584568,
+      "sha256": "3aef73cd524470e8603926af00c3d15efde97f2aebbc998d55b29e46d5790619"
+    },
+    {
+      "path": "dist/display-envelope-audit/audit.json",
+      "bytes": 13018,
+      "sha256": "e2f3f6fb1dc041765b30d8356219837a689b40706d4fe3024844228979ca7914"
+    },
+    {
+      "path": "dist/display-envelope-audit/envelope.png",
+      "bytes": 106485,
+      "sha256": "dba3c20a6f3af7da3dd5a75fa8c54f9a3d5193b4231f33e1b3b0d662115ee393"
+    },
+    {
+      "path": "dist/fault-separated-boost/bounded-verification.json",
+      "bytes": 1120,
+      "sha256": "1875a9fd9229a44f1150efc05b1a56049cca3348513326bf14644316b4747515"
+    },
+    {
+      "path": "dist/fault-separated-boost/independent-placement.json",
+      "bytes": 151,
+      "sha256": "9590ca1661e817a2a8dffe419887f37917ded1896fa53a50f6bd4947e1236a59"
+    },
+    {
+      "path": "dist/fault-separated-boost/pcb.circuit.json",
+      "bytes": 262496,
+      "sha256": "bdf3a34aa02b0578b32471b931da23cc4ee894fe7773cbf21507829c11488625"
+    },
+    {
+      "path": "dist/fault-separated-boost/pcb.png",
+      "bytes": 55354,
+      "sha256": "5f34d67473bc9d035b8b9917b63ff756c8a0b0f9e8749e4f6e06eb4ce02e14dc"
+    },
+    {
+      "path": "dist/fault-separated-boost/pcb.svg",
+      "bytes": 126055,
+      "sha256": "5fe89eb1c6d9c71f43b203c8b518176cb2e4d4f36538a50da8b782c117291b96"
+    },
+    {
+      "path": "dist/fault-separated-boost/provenance.json",
+      "bytes": 177,
+      "sha256": "4208ff2133e296badfe5d4331ad9d8e50237c396770559bf1253b2d37cde6b50"
+    },
+    {
+      "path": "dist/fault-separated-boost/schematic.circuit.json",
+      "bytes": 145279,
+      "sha256": "a2a9ff8780a87d2c9a12045c8d8c8f2cbb5fcb8e376ce09ca7ce37a566b332dd"
+    },
+    {
+      "path": "dist/fault-separated-boost/schematic.png",
+      "bytes": 120763,
+      "sha256": "24aa566aad66ca4ace3441a7e1866aa4002b5e87a99969d4a8018e596007c2c4"
+    },
+    {
+      "path": "dist/fault-separated-boost/schematic.svg",
+      "bytes": 194035,
+      "sha256": "534c7c5265550c8eb0e58e1eabdc00165ed8a2805ac7053c0138e073df4f8d27"
+    },
+    {
+      "path": "dist/fault-separated-boost/separated-criteria.png",
+      "bytes": 244984,
+      "sha256": "418f23709c3aec0ae129e6531e053237a78cc4d4839bee13e7f257cf0d4c7865"
+    },
+    {
+      "path": "dist/hub-control-escape/AUDIO_XTI-islands.json",
+      "bytes": 1628,
+      "sha256": "c5b49eee43a76ff3958cc92e15a58f586653a426a331912fe220a4ddba93211d"
+    },
+    {
+      "path": "dist/hub-control-escape/AUDIO_XTO-islands.json",
+      "bytes": 1634,
+      "sha256": "71ba980cc42cf3f47319a114cf56cd8f213e0dcb2f10beada24abe464eb970f3"
+    },
+    {
+      "path": "dist/hub-control-escape/CTRL_ADC_RIGHT_X-islands.json",
+      "bytes": 1437,
+      "sha256": "12fab88acf7e8130726d5e49ef3888e18319c2f823dc2df00681639f61761420"
+    },
+    {
+      "path": "dist/hub-control-escape/CTRL_CORE_1V1-islands.json",
+      "bytes": 2090,
+      "sha256": "c2636bd2487b6c3ae51598d860e1101af4adf09cde2e3a1b5833a446aa35f991"
+    },
+    {
+      "path": "dist/hub-control-escape/CTRL_HAPTIC_ENABLE-islands.json",
+      "bytes": 1635,
+      "sha256": "be260aa963c025cdaf4f3dc4967f9c8590a3ac236488a7e0337f482ddc0d061b"
+    },
+    {
+      "path": "dist/hub-control-escape/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "22fee81bcf4573397732ed9079f2cc2f3296816a311c5ec6a6f2da69aea6c1aa"
+    },
+    {
+      "path": "dist/hub-control-escape/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "e9385c220ef5f8ba58aadd5e9a441311299501ddbc5e9fac21941a584e705ca8"
+    },
+    {
+      "path": "dist/hub-control-escape/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "202fdf667cf385a19caefc84f82f89a2299f4475c6622a61fe2ea5b65acf7fda"
+    },
+    {
+      "path": "dist/hub-control-escape/HUB_3V3-islands.json",
+      "bytes": 7313,
+      "sha256": "7e639bc16807402cbc2215a52d7468604635fe157965a534d10bf2b835efb620"
+    },
+    {
+      "path": "dist/hub-control-escape/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "ecd10122691c8309d1c1f051f5278e289f39a08d5156aabb672f15bee2d8af3b"
+    },
+    {
+      "path": "dist/hub-control-escape/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "4555c9783f518e17cf54ee631a241127e1f90e93c6df8cf92d407b36189457d5"
+    },
+    {
+      "path": "dist/hub-control-escape/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "42dfe8ff714a7a936a2d7cc430a9420bd44c20200c590c2e302c902a4e3c12a4"
+    },
+    {
+      "path": "dist/hub-control-escape/MODULE_3V3-islands.json",
+      "bytes": 2664,
+      "sha256": "95797ae4c87997b1e88166125610034453a0beb91023c3febc439e6c641b052b"
+    },
+    {
+      "path": "dist/hub-control-escape/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "18d1305f952954860d994742861c22c1216327eae6d0fd093f26468334c55237"
+    },
+    {
+      "path": "dist/hub-control-escape/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "1edbf97b5ea4b24cc7bbb54a44d7e4f052cc47c7b686627c13ef23f5785ef66b"
+    },
+    {
+      "path": "dist/hub-control-escape/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "a476231ec2fe1c239c3eb692b453e0c2f28f61c4941ec7c30266bd234304f3f0"
+    },
+    {
+      "path": "dist/hub-control-escape/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "2d919c607abc7e67e5fe1c79597ec80c6f7a35b761db2d068dfb83cd6ae00a7a"
+    },
+    {
+      "path": "dist/hub-control-escape/USB_PORT3_VBUS-islands.json",
+      "bytes": 2053,
+      "sha256": "a7f951504d662048375162a01f137f3105058d77247e5de162553268abf7ce46"
+    },
+    {
+      "path": "dist/hub-control-escape/USB_PORT4_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "5ccb7645fea224765c33fa4ead226933ff9a9bf7397087b570bd0431db159c4b"
+    },
+    {
+      "path": "dist/hub-control-escape/USB_PORT5_VBUS-islands.json",
+      "bytes": 1205,
+      "sha256": "cc7e58d9e48207fa4ea5454e16e47bbef452af0334153e7185d8a800b99da713"
+    },
+    {
+      "path": "dist/hub-control-escape/USB_PORT6_OVERCURRENT_N-islands.json",
+      "bytes": 1422,
+      "sha256": "bcbb239158557d9ad14b0923b8d8707d8f8eb4474023e606d8cfc10fb0618776"
+    },
+    {
+      "path": "dist/hub-control-escape/USB_PORT6_POWER_EN-islands.json",
+      "bytes": 1416,
+      "sha256": "d147cb77c724ac6e3a03542ad2a0e2d752e0e08c3944327235948739a9be83ec"
+    },
+    {
+      "path": "dist/hub-control-escape/USB_PORT6_VBUS-islands.json",
+      "bytes": 1205,
+      "sha256": "8a22c83e30c264d0efc2088b7edd4812f50fd55f9c77dbb4ef49f1f5bd2dd7f0"
+    },
+    {
+      "path": "dist/hub-control-escape/USB_PORT7_OVERCURRENT_N-islands.json",
+      "bytes": 1422,
+      "sha256": "db706bee1f44a1c02e6d07dbec62b862b97631c16e52992c8435bab4c8d79374"
+    },
+    {
+      "path": "dist/hub-control-escape/USB_PORT7_POWER_EN-islands.json",
+      "bytes": 1416,
+      "sha256": "650b3859b426e542f2455d4f5cd2a7363089c072a1631aef9b2c225220a7634c"
+    },
+    {
+      "path": "dist/hub-control-escape/USB_PORT7_VBUS-islands.json",
+      "bytes": 1428,
+      "sha256": "1919105add8c75e4a41b5723011607154e42cdb19aaf7bac2ee1813d3745f05e"
+    },
+    {
+      "path": "dist/hub-control-escape/acceptance.json",
+      "bytes": 307,
+      "sha256": "0add7120f74b05b99b3202bf8e47b49d5056a7109b6b921459ae84756c6b95ef"
+    },
+    {
+      "path": "dist/hub-control-escape/bounded-verification.json",
+      "bytes": 875,
+      "sha256": "5f511729daa23b7c7c47f701bc0a709267e3dfe968b56128bf1442497d10096a"
+    },
+    {
+      "path": "dist/hub-control-escape/cad-verification.json",
+      "bytes": 501,
+      "sha256": "4d580027f5e4de57106e9fe7ce34ec4f4cb5627fe53e359e66f5ef4effdd94e9"
+    },
+    {
+      "path": "dist/hub-control-escape/circuit.json",
+      "bytes": 14251476,
+      "sha256": "e77e41647b79cbe31c50716bfba84aad48ca7a3ec3538bb9aa1fb19a025fed19"
+    },
+    {
+      "path": "dist/hub-control-escape/clock-reference-audit.json",
+      "bytes": 5650,
+      "sha256": "43955bd84739bba09187b01316ab6e1dc6e827333e0638e7830ed47924268687"
+    },
+    {
+      "path": "dist/hub-control-escape/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "45cfa5b97f6234594161e515ae9d4c7390e33ccedb4f91300f798fc0ab2d8511"
+    },
+    {
+      "path": "dist/hub-control-escape/ctrl-3v3-islands.json",
+      "bytes": 22774,
+      "sha256": "b258f43b71a5cf588dd53c83929d4d9b506296bfca08fd4da1a8eb4c202ef905"
+    },
+    {
+      "path": "dist/hub-control-escape/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "134f83f665bc9677040e27346162b71b3baf86c8b73121ae908726448457f297"
+    },
+    {
+      "path": "dist/hub-control-escape/dual-module-controls.json",
+      "bytes": 28956,
+      "sha256": "38033bf47a1f04a77359530bcfc73d13547e8d97d0189c15fdb527019e0e281c"
+    },
+    {
+      "path": "dist/hub-control-escape/ground-islands.json",
+      "bytes": 117972,
+      "sha256": "ae37e43a91c21ed0a380aec24e4fdc527046a7d149c5afff0467fa5272b41d7d"
+    },
+    {
+      "path": "dist/hub-control-escape/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "4a2a7a265667b929781afc340512b92250a2d11ce32c2bc131e25396210f2894"
+    },
+    {
+      "path": "dist/hub-control-escape/hub-control-layers.png",
+      "bytes": 754425,
+      "sha256": "4f1a33ae56451f4248474666da6880f94f85e134367eaeda7115d373bf94899e"
+    },
+    {
+      "path": "dist/hub-control-escape/independent-checks.json",
+      "bytes": 386234,
+      "sha256": "120302300eaa825d21664bed97992f6ab1b54a3b375831687a3380f71dbdc20d"
+    },
+    {
+      "path": "dist/hub-control-escape/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "455a59c0ef614467b06e2aca14a41a5b49b12e15da03b485539151a6e1748567"
+    },
+    {
+      "path": "dist/hub-control-escape/pcb.svg",
+      "bytes": 7479291,
+      "sha256": "65f50649a27df0333ae418ab143e43ff9860c375e2cac2066ce72c65222e77aa"
+    },
+    {
+      "path": "dist/hub-control-escape/power-plane-drill-clearance.json",
+      "bytes": 339,
+      "sha256": "7fff0f5abb4698a2c55ce5807db2040ab0c2d4ae99e790273b6e825696468dd9"
+    },
+    {
+      "path": "dist/hub-control-escape/reference-audit.json",
+      "bytes": 14656,
+      "sha256": "fe3e9f859e4f9d72109bcbdb16cf4927f5765aa6b297374827af622f8f14c87a"
+    },
+    {
+      "path": "dist/hub-control-escape-study/local-escapes.png",
+      "bytes": 143131,
+      "sha256": "11b4d0e263da5a1f46869276e3e17044763f8d7cbf8d7e4b473d996a757b9369"
+    },
+    {
+      "path": "dist/module-3v3/CTRL_ADC_RIGHT_X-islands.json",
+      "bytes": 1437,
+      "sha256": "3efba9bccea76c54bad038a56d89f176fc40564b7d6bfc2fb7660b0823e0f228"
+    },
+    {
+      "path": "dist/module-3v3/CTRL_CORE_1V1-islands.json",
+      "bytes": 2090,
+      "sha256": "339362b70a465f56d0826c7f8374dd6654f11f69a25c4c591b493cdbc261bc7f"
+    },
+    {
+      "path": "dist/module-3v3/CTRL_HAPTIC_ENABLE-islands.json",
+      "bytes": 1635,
+      "sha256": "de830800675ed584320df2296694c7005de6bbd73848c88c47e045bcd73efc96"
+    },
+    {
+      "path": "dist/module-3v3/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "51a0145380e5a19fe016841f6b84c8938b515f8667a5bbea6ac1fe98b8e248cf"
+    },
+    {
+      "path": "dist/module-3v3/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "e477c96f0a0d79e043b176d0bb55360440ab9713ae064565e69b09cbda005e27"
+    },
+    {
+      "path": "dist/module-3v3/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "c41a74f21257d6336b3e940f8f0c3a0275ca151bba6c4ad6c2f440f6376ae325"
+    },
+    {
+      "path": "dist/module-3v3/HUB_3V3-islands.json",
+      "bytes": 7313,
+      "sha256": "e65f93d8bc29df2057b892f99cb1e69c9d8bf74ecc4d9e5e6866ebd1ff0269c6"
+    },
+    {
+      "path": "dist/module-3v3/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "d6e167e11368748a11e477d0bd26134656d8deb9107e8b458467f889071c6a9b"
+    },
+    {
+      "path": "dist/module-3v3/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "545fa26198eed7f06aae2595d579a3fc8871b99673e466cf24ac1160622518fe"
+    },
+    {
+      "path": "dist/module-3v3/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "03ef21f9bea280cee3a24628b33ae3e05477a34c5ff66fbc7e4e72e195623982"
+    },
+    {
+      "path": "dist/module-3v3/MICROSD_ILIM-islands.json",
+      "bytes": 1212,
+      "sha256": "f5a7c7485923e4466ee56a32cb01d660cb41bd66de2767621e590b94245ed10d"
+    },
+    {
+      "path": "dist/module-3v3/MICROSD_ILIM_MID-islands.json",
+      "bytes": 1220,
+      "sha256": "50044ec4d3bb32d7181dcf848d64b6cf8e195b4f12a6e746b13cbadd4fac5a9d"
+    },
+    {
+      "path": "dist/module-3v3/MICROSD_PWR_ON-islands.json",
+      "bytes": 1426,
+      "sha256": "987028d7c33ba9f127b0ef5fc86cdd5cd50da58378bf11938da8b7d4940561af"
+    },
+    {
+      "path": "dist/module-3v3/MICROSD_VDD-islands.json",
+      "bytes": 1435,
+      "sha256": "0932455d3be7bdb4e2693cda50de309d2ff66489913710403ff296f91ad6afb7"
+    },
+    {
+      "path": "dist/module-3v3/MODULE_3V3-islands.json",
+      "bytes": 2664,
+      "sha256": "77e63a5d33f67a1eaa1798ffff250dced92fbadeb413784a144a16be43759178"
+    },
+    {
+      "path": "dist/module-3v3/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "199c0cc6f5f2c0cf25b998fcca78f931af23c252a5fb82a14a128fd53caea46a"
+    },
+    {
+      "path": "dist/module-3v3/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "2a237bf4e9a6242e08bef808abc2fac068b84838e96a576c9719f27b093ef345"
+    },
+    {
+      "path": "dist/module-3v3/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "4a61212cc6c0ca36b1c0c0bf336f516aa044e7c6eba2a6ff5cdbffa817c4e965"
+    },
+    {
+      "path": "dist/module-3v3/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "3efee959a0c33c02cf0dd39ab3ede5f4a1f4be132215188ed1aaf104b8816f2a"
+    },
+    {
+      "path": "dist/module-3v3/acceptance.json",
+      "bytes": 307,
+      "sha256": "91da08daf1ceb2264a4267cad7ef9f259f1b5d8de9729d970be1a4e911d2445b"
+    },
+    {
+      "path": "dist/module-3v3/bounded-verification.json",
+      "bytes": 724,
+      "sha256": "489b25b84cb6b0dd318da751c6ace6947343c03d38bd709c3dff9e8fde07efb5"
+    },
+    {
+      "path": "dist/module-3v3/cad-verification.json",
+      "bytes": 501,
+      "sha256": "cf317869c9cd9ec70669833ac273ff39f0e4f095bfe9159f0960403a2522d639"
+    },
+    {
+      "path": "dist/module-3v3/circuit.json",
+      "bytes": 13640821,
+      "sha256": "1e9947d9813900e95ed9e5e440e2094ec45a5bc1676fc1f0d1f6957e5038a429"
+    },
+    {
+      "path": "dist/module-3v3/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "23c3f4a28608c515c9e7bd0d0e7f475555b1212f8107cf7ffebf790c99498edc"
+    },
+    {
+      "path": "dist/module-3v3/ctrl-3v3-islands.json",
+      "bytes": 19712,
+      "sha256": "955e558066dd90124ffe01d53d41f8605da518b50e031f77eadd61955594b3b8"
+    },
+    {
+      "path": "dist/module-3v3/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "91e786e6c8d7489b558e48cc4a1ac0ba8b2716b38a7e27e1d6664579d591c913"
+    },
+    {
+      "path": "dist/module-3v3/dual-module-controls.json",
+      "bytes": 28956,
+      "sha256": "980e18279d56adacbed1f09ad4883d5ca61ba0b52062f95584888528a1f56c94"
+    },
+    {
+      "path": "dist/module-3v3/ground-islands.json",
+      "bytes": 110699,
+      "sha256": "6e2a6d4749c037e6221ed6d9488b8460179ed8bd840ee972cc7bdd4a1f2a6609"
+    },
+    {
+      "path": "dist/module-3v3/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "c5f18c76f13df44f0b0232720559f1900a57d93742e1e1260fe5816ff52f5746"
+    },
+    {
+      "path": "dist/module-3v3/independent-checks.json",
+      "bytes": 345220,
+      "sha256": "cfbb7100bf164f60f784e8f2a19f7a4b984ebc70d9b72facb1bb8acfe7a29bde"
+    },
+    {
+      "path": "dist/module-3v3/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "11b34795b257da63fef347625bde67bed2b8f8fada2b25e629546586f5e5e06a"
+    },
+    {
+      "path": "dist/module-3v3/module-3v3-layers.png",
+      "bytes": 245022,
+      "sha256": "bf5b964a3b37712ced301401f884be23dfbce59eaf78e4cc43fb97798ae213b0"
+    },
+    {
+      "path": "dist/module-3v3/module-3v3-wire-screen.json",
+      "bytes": 11684,
+      "sha256": "ec17a62d09c20273918251b988de69f0d4b9135a89a05019216ea56a64f65869"
+    },
+    {
+      "path": "dist/module-3v3/pcb.svg",
+      "bytes": 7056198,
+      "sha256": "b11fed46dca36279b6dc0da9bb9b9cb0543760bb75cfcfe09a949ab7071f6891"
+    },
+    {
+      "path": "dist/module-3v3/power-plane-drill-clearance.json",
+      "bytes": 339,
+      "sha256": "096968adccf81a30812fb702592809932ee351a7f12e9bccdd23425775829cce"
+    },
+    {
+      "path": "dist/module-3v3/reference-audit.json",
+      "bytes": 14656,
+      "sha256": "b943693b5920f6b8b711445ca17df68c316383a5853c0ae69871f2c5369e4f6d"
+    },
+    {
+      "path": "dist/system-local-supplies/AUDIO_XTI-islands.json",
+      "bytes": 1628,
+      "sha256": "f8c1a7bc8b40fc2d9317164735a080a4d03ac7c36620f7bb26b733282203bcd2"
+    },
+    {
+      "path": "dist/system-local-supplies/AUDIO_XTO-islands.json",
+      "bytes": 1634,
+      "sha256": "bc2af5e9e774df99108768704d91603a522c88cdb65ff925ac95a625ad7e9762"
+    },
+    {
+      "path": "dist/system-local-supplies/CTRL_ADC_RIGHT_X-islands.json",
+      "bytes": 1437,
+      "sha256": "a1948956521b171502380f0801785db8b498d2d42981ca3e03788ac2823d9edf"
+    },
+    {
+      "path": "dist/system-local-supplies/CTRL_CORE_1V1-islands.json",
+      "bytes": 2090,
+      "sha256": "7c9e93ac02c7563d107e6a1268cf2affa92225786c703da74cae0ab29944d177"
+    },
+    {
+      "path": "dist/system-local-supplies/CTRL_HAPTIC_ENABLE-islands.json",
+      "bytes": 1635,
+      "sha256": "5688a8e4f6bdc1abda36eb4b2f07bd76d44397ce7ffd859103e79aad60196226"
+    },
+    {
+      "path": "dist/system-local-supplies/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "ae60993f652d7f4df5250f42c379255be48ced14d4927427ee99049497b3399b"
+    },
+    {
+      "path": "dist/system-local-supplies/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "478c3b71347c13181c905a46867beb8ae6418cb728d80315b5fbab82621138b1"
+    },
+    {
+      "path": "dist/system-local-supplies/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "5322b9004252cd4cc54f7f35ad231b6f457ea42a49dc218d13ff5d5c353ca290"
+    },
+    {
+      "path": "dist/system-local-supplies/HUB_3V3-islands.json",
+      "bytes": 7313,
+      "sha256": "2aed39d716efa663652703c5cd8689b83d5e48e1a1d5fb955cf97b91dcc2e9d9"
+    },
+    {
+      "path": "dist/system-local-supplies/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "27b2ce25210bfe7f9a19f3e0b74db951efcdeb56bec1a723b2218ffd82f2cf85"
+    },
+    {
+      "path": "dist/system-local-supplies/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "7a091a4508a9aabf740b86fc6c6acfa661b6e947fbbb33e1389058cbc993569c"
+    },
+    {
+      "path": "dist/system-local-supplies/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "ebdd64afa73c543947a95eedad607e193797f79c69d5af5be7bc8507884c291e"
+    },
+    {
+      "path": "dist/system-local-supplies/MODULE_3V3-islands.json",
+      "bytes": 2664,
+      "sha256": "1ec425548db582c259c5564b8c11c358be797d9310343c7a978af04f1f6ebc8d"
+    },
+    {
+      "path": "dist/system-local-supplies/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "acd5d64695c875d7925e0e200e0a70ca7d1b5bb12248c315829c86bfbaf5efb6"
+    },
+    {
+      "path": "dist/system-local-supplies/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "92e3f2f108e9373132ab14547542d3169e075db9f0bfea39ef4d4d0b54449b41"
+    },
+    {
+      "path": "dist/system-local-supplies/SYS_5V-islands.json",
+      "bytes": 5988,
+      "sha256": "fd58a519a594a1d0009e06ac1995d22366a2b2f917eaf79dbb390c8a61181da0"
+    },
+    {
+      "path": "dist/system-local-supplies/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "78115eaf1157e10d59de7fa0dd65e706783883c3c863cf63e5a4859e0926ebbb"
+    },
+    {
+      "path": "dist/system-local-supplies/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "beef1d6bf090100972c1d45cc6162e295e39cf231e6bf37bab46cb14b92edf2f"
+    },
+    {
+      "path": "dist/system-local-supplies/USB_PORT3_VBUS-islands.json",
+      "bytes": 2053,
+      "sha256": "2b23e3b12bc3b6d7d7e78a888fb31ee519b49cd81d1f731b2113f15bfd08484e"
+    },
+    {
+      "path": "dist/system-local-supplies/USB_PORT4_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "d22fb21670f306ffecc4c458850ab18c8cce589fd6e85cae93d3c532965ba0e4"
+    },
+    {
+      "path": "dist/system-local-supplies/USB_PORT5_VBUS-islands.json",
+      "bytes": 1205,
+      "sha256": "eb270fbf3fcfadb9ee895006d1e8c45a6c77da78da78000e2b042cbebe44d53e"
+    },
+    {
+      "path": "dist/system-local-supplies/USB_PORT6_OVERCURRENT_N-islands.json",
+      "bytes": 1422,
+      "sha256": "674698c1ab22d0e8f7548d4d1697d8331be0dc797e465f6aeed63b45196f0ad0"
+    },
+    {
+      "path": "dist/system-local-supplies/USB_PORT6_POWER_EN-islands.json",
+      "bytes": 1416,
+      "sha256": "f5d7bdf9b33bee81bc399e5bcca84d5541b3f8c795769a9c9fda28477842756f"
+    },
+    {
+      "path": "dist/system-local-supplies/USB_PORT6_VBUS-islands.json",
+      "bytes": 1205,
+      "sha256": "d2be1f84b194741fe5f9e86aa3d7d1534a7cf0138553de6469ccae7da4baa7ff"
+    },
+    {
+      "path": "dist/system-local-supplies/USB_PORT7_OVERCURRENT_N-islands.json",
+      "bytes": 1422,
+      "sha256": "96ad1aa824ea9e72828235bbe668182871f91befc1f24cf123bd6d86a7cc8825"
+    },
+    {
+      "path": "dist/system-local-supplies/USB_PORT7_POWER_EN-islands.json",
+      "bytes": 1416,
+      "sha256": "463f792c251734c3a2b1b784cb65999e5d875882b32d9e65da740e47bac4049a"
+    },
+    {
+      "path": "dist/system-local-supplies/USB_PORT7_VBUS-islands.json",
+      "bytes": 1428,
+      "sha256": "4049993a0bac342e451aeb2e9f2d2a160eb81d7ab70e73e308841754835d3c8b"
+    },
+    {
+      "path": "dist/system-local-supplies/acceptance.json",
+      "bytes": 307,
+      "sha256": "ebf2f38473bd6cb4114fdc353996397085d2de2345e29418858a85ee74641933"
+    },
+    {
+      "path": "dist/system-local-supplies/bounded-verification.json",
+      "bytes": 771,
+      "sha256": "fc785dd4c94de0a7a14aecaa0730d8aca75fe88be8c009d5ebcfcf3b61c71eba"
+    },
+    {
+      "path": "dist/system-local-supplies/cad-verification.json",
+      "bytes": 501,
+      "sha256": "09b7885716868ffba1987cbf473798a0664202b573dfcce2b2670bb1267b057b"
+    },
+    {
+      "path": "dist/system-local-supplies/circuit.json",
+      "bytes": 14346212,
+      "sha256": "abf6c2bd5aa15ed5be4c8a65a4a74dd99e7b92160c392a65050d1ca345e36865"
+    },
+    {
+      "path": "dist/system-local-supplies/clock-reference-audit.json",
+      "bytes": 5650,
+      "sha256": "fae614dff93f9e9e002ac8f640d23df7ea21c881f2d097a94bc5a76a1cb4ee62"
+    },
+    {
+      "path": "dist/system-local-supplies/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "f80415fd5106ab4163c13cc9076a6576a1921a520112821385ca4bb1d2bb0fd9"
+    },
+    {
+      "path": "dist/system-local-supplies/ctrl-3v3-islands.json",
+      "bytes": 22772,
+      "sha256": "031d17b56a3bb62e148ac20d6eda98df9bb1a2e452a1793bc5587640254695de"
+    },
+    {
+      "path": "dist/system-local-supplies/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "29c47994cd58d08b5b88b34983a1f6b1a0fa82311ec6557be2e8835b01162c54"
+    },
+    {
+      "path": "dist/system-local-supplies/dual-module-controls.json",
+      "bytes": 28956,
+      "sha256": "0b27679d8e871a756c36024815aa224a73a64163800e12eaa7dc2b879376a22d"
+    },
+    {
+      "path": "dist/system-local-supplies/ground-islands.json",
+      "bytes": 118683,
+      "sha256": "870e95c73dbf6eda101ceaba538c2c37e570c88340c494022de1882c7b920c6b"
+    },
+    {
+      "path": "dist/system-local-supplies/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "919240ed040e9a46ae1115ba0c4485a25265c956847cf2460c8b744ec5819a33"
+    },
+    {
+      "path": "dist/system-local-supplies/independent-checks.json",
+      "bytes": 370750,
+      "sha256": "8604c64510268b56d6716f2c49d61c0cabe87e46717adfa2c047a27f6fb88d5f"
+    },
+    {
+      "path": "dist/system-local-supplies/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "50cc426bbde3fdf836398003db7836d0505a19f635a5d3652190694b95859273"
+    },
+    {
+      "path": "dist/system-local-supplies/local-supply-trees.png",
+      "bytes": 440629,
+      "sha256": "92f885215f2c9ab5a1bbbef4e7f6a1a3b9086d42b401b96e4455e0d69bb5322e"
+    },
+    {
+      "path": "dist/system-local-supplies/local-supply-trees.svg",
+      "bytes": 838067,
+      "sha256": "d5c9c554b441654489bfa07a28e0598e7d66c3c320407513807f869232397a0b"
+    },
+    {
+      "path": "dist/system-local-supplies/native-build.json",
+      "bytes": 196,
+      "sha256": "94b06f2806832a21a9c9fba23b1f2a21d84fffe053fe60aff0da5121c4a0e260"
+    },
+    {
+      "path": "dist/system-local-supplies/pcb.svg",
+      "bytes": 7545318,
+      "sha256": "6d26a7efdbca430926e3e271f05f9e861e53e16ae81e41c145841a596773448c"
+    },
+    {
+      "path": "dist/system-local-supplies/power-plane-drill-clearance.json",
+      "bytes": 339,
+      "sha256": "8c30e6cbacecfffa5a9c35f24270e6f2b91f2d7b40fd076ea7e15eac701563d0"
+    },
+    {
+      "path": "dist/system-local-supplies/reference-audit.json",
+      "bytes": 14656,
+      "sha256": "b8509fef255374cce1b793a82898ddb8d934f1e5105df5f86c3908eaf9627a15"
+    },
+    {
+      "path": "dist/system-local-supplies/wire-screen.json",
+      "bytes": 15682,
+      "sha256": "2213b6406724860852f2975b8a04003f62e2b6e36ed99ae0c82f4ebf72ab114a"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/AUDIO_XTI-islands.json",
+      "bytes": 1628,
+      "sha256": "1ee1f7f15392404598d42f8c9e850f0b0dcda88a219dc519eb9e97179f1fe939"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/AUDIO_XTO-islands.json",
+      "bytes": 1634,
+      "sha256": "f769e616318daec03b8ed91de32a81b9232794e45f4ed2cf02bf4ff15df29289"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/CTRL_ADC_RIGHT_X-islands.json",
+      "bytes": 1437,
+      "sha256": "9aa5be84dece38851b67616f1163013592255c9ce49f302e4bdda76069ac73a7"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/CTRL_CORE_1V1-islands.json",
+      "bytes": 2090,
+      "sha256": "274b1d439cb9ee0fdefc6f2a18c06948095d5d20cf51c587d17ef0b38965feaa"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/CTRL_HAPTIC_ENABLE-islands.json",
+      "bytes": 1635,
+      "sha256": "71e27786ca2ff9198384a534f8e0669be2f0454de4b6d1702b032fe9dd73daf0"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "986e76f2248e886255796b20473e49ed99e1c0eb7e583fc3ff1fd248b27f2e56"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "47d8f9eca507516680bfaaadb48ad7f7b1d100f9359152ecfcfbcc949e910abf"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "e125cafc362097234fa0b897f5227e2a6326d5e34fe90c310b29596fd92070dd"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/HUB_3V3-islands.json",
+      "bytes": 7313,
+      "sha256": "dcfbe4d97062b8e8715c08378f9b47b11eb1a21648f4d33cc6a9fcb88b450546"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "5ca5acffacc5c07435c254caf75527af3eb3145788f0cfd191a956c609cb7115"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "9d19365c5c14f6840b4b186e398848c078afe53ed96f746a6848ebe971390ced"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "6d38d36fd594ddad0665d1e8e8e9fe71a1bf0fcfd1c36afc3356861c8817871b"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/MODULE_3V3-islands.json",
+      "bytes": 2664,
+      "sha256": "996d8e9029e1197c178de62aff56c8fe34636290b340ad8f2f2103fd34a1e9ba"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "d15d2e4fd7890e8079446bf09e6177dc3370e06cf7987343396f316bb990196f"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "93047c54a445ada365e7dbf30042890fe7cb9d9191ac14e7a68eaa0725f9d752"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "3e63bb613b992e38b46ce4e5dbccfaa73767b084aae43a7db0cac1485cefb357"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "3a5ba890746ce3dc16d0f16cdd71bdc69867946da2976ca8a68191326dc67509"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/USB_PORT3_VBUS-islands.json",
+      "bytes": 2053,
+      "sha256": "fb96c5815f03d497057ca5507323e737f1823d5581e4cc26390ad7de9ef020e9"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/USB_PORT7_VBUS-islands.json",
+      "bytes": 1428,
+      "sha256": "db1db5140a9311c1f794e0311a4553f8dd90fad8d9076c01ea021caa5f0d9e63"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/acceptance.json",
+      "bytes": 307,
+      "sha256": "63f8dca582281e27aa9d5f18c6233f369dd28552a2d4cc635c2a329dde64e2e3"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/audio-clock-layers.png",
+      "bytes": 231632,
+      "sha256": "ae89b02d40f7e9bfdb8f1f0c10e2680f116cc2b337fd59fffcb453bb30a2bb65"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/bounded-verification.json",
+      "bytes": 739,
+      "sha256": "0061f8854de5a1bfa5dfaf5daf207040ed952bf77b1bb4469046b5f4b5aa0b15"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/cad-verification.json",
+      "bytes": 501,
+      "sha256": "c086c2fa7b8270255e49c498862b3b834bb90b02280dbe31ad13c67eb5c830b3"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/circuit.json",
+      "bytes": 13781622,
+      "sha256": "ce519b6fb57a7d844fc315e541d5659c3950225c8a68b8992f36a57876ab766e"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/clock-reference-audit.json",
+      "bytes": 5650,
+      "sha256": "bad4e60ea246f5ce7ea3c1269f74a1bbaff47d84c160267438d39457b113b3ac"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "d9c9289b6d6aea64082d8dad0a69d217855c68b4077d97a425ccad28bcf47dc3"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/ctrl-3v3-islands.json",
+      "bytes": 19714,
+      "sha256": "0046c45775ba28f617e904edcca1a4ddbf11b82416b652c01e17b0e99fa5a568"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "6e5c0585647bc550ca9b82882394e07535956823246fb811571bdf6257718a57"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/dual-module-controls.json",
+      "bytes": 28956,
+      "sha256": "b5e04cba5bae8698c511b6f1a8e7fa3692ca794161c2184ebb0b31b4dccd1033"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/ground-islands.json",
+      "bytes": 113268,
+      "sha256": "b1678302dc64e7369d2e31e1631a13b3b23a8b8f4818a981a1b9a4d83d5be8b2"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "4a7ec86522c86ea1b3ac4fe0eaf7569b2f3d91108b173546818f62e45c5dd902"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/independent-checks.json",
+      "bytes": 345131,
+      "sha256": "1a9e0c5b3aea68d1fc595e211be8482ca267d1b6157fbc6fa3789f8c3fc8bf01"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "a24ac5137721abe249f09d86fffa14723cdabc1d060e9a1b904fdc5cd1e17a18"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/interface-review.json",
+      "bytes": 2214,
+      "sha256": "c0f3c3c035772987de2d80c8e45753878d0b17e47c36c7ab64f97af670f51f59"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/pcb.svg",
+      "bytes": 7156097,
+      "sha256": "727c8e812b60ff7c15aeb1ae8b7e3aaffd9f42612248b128ee7795b8c85a6cca"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/power-plane-drill-clearance.json",
+      "bytes": 339,
+      "sha256": "6ef4a2af2f9549a265405cf44394d502179e2188f3ec366fd8644c8fc7f3bd8b"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/reference-audit.json",
+      "bytes": 14656,
+      "sha256": "3e1d311d8e93c4199828eaa4b554c9ae26a2fcceffd97d55a4d3b43ea9953b19"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/usb-switch-layers.png",
+      "bytes": 680003,
+      "sha256": "1ec4e283cd141b3ba1269e68fd912fc60598e109d935381304350a1892558a98"
+    },
+    {
+      "path": "dist/usb-audio-supply-clock/usb-switch-wire-screen.json",
+      "bytes": 18715,
+      "sha256": "d1f8b04d60254b3f416c6478b7458cbb3e1b6907bf3aec2bdc0fc61c210742d1"
+    },
+    {
+      "path": "dist/usb-remaining-branches/AUDIO_XTI-islands.json",
+      "bytes": 1628,
+      "sha256": "b5a42dad3b18a12bcba7053fb8fa524843b74928a7edef32ebdfe61892d9e7aa"
+    },
+    {
+      "path": "dist/usb-remaining-branches/AUDIO_XTO-islands.json",
+      "bytes": 1634,
+      "sha256": "d5560cecbff71eae2a89af66550d12b93d9b9e934dcb1e7477abb889161af687"
+    },
+    {
+      "path": "dist/usb-remaining-branches/CTRL_ADC_RIGHT_X-islands.json",
+      "bytes": 1437,
+      "sha256": "871c0b484a96c41d0c53eb6789c6ac0352f8e0f2591e191e18cea53752ad7825"
+    },
+    {
+      "path": "dist/usb-remaining-branches/CTRL_CORE_1V1-islands.json",
+      "bytes": 2090,
+      "sha256": "60449c6ce325837286bf3007351b01eeeb20b88fe03b2271d24170baeca55f02"
+    },
+    {
+      "path": "dist/usb-remaining-branches/CTRL_HAPTIC_ENABLE-islands.json",
+      "bytes": 1635,
+      "sha256": "177ae472c3fe32a79366b384102ebc6698884c356fa7f89d68cfbc2edbec7e33"
+    },
+    {
+      "path": "dist/usb-remaining-branches/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "4ce4218dff4057b98792198919a68fe11d47cbd89235247ef28022833c60eaa1"
+    },
+    {
+      "path": "dist/usb-remaining-branches/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "d5b1a47099dd0034c0b4e681e55998a5f0b95d0aa19a9e6ff970c911bab42620"
+    },
+    {
+      "path": "dist/usb-remaining-branches/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "7c40720662072e8c1c88bdfef004930a43fff30cd944bc6d33866a2b8f6e603e"
+    },
+    {
+      "path": "dist/usb-remaining-branches/HUB_3V3-islands.json",
+      "bytes": 7313,
+      "sha256": "d99cc3423acbf0bd049b929d0fbda1728bec847c860906e9274b1cc4fc90af26"
+    },
+    {
+      "path": "dist/usb-remaining-branches/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "08e8a3529ca3980585ef30fbc93745879e9fcd9e83e86374c5dc3d883212bac5"
+    },
+    {
+      "path": "dist/usb-remaining-branches/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "3dbfd9588c3f8c0877166a0df496a17a5dba0f563c06b610e1403a47522ec6e3"
+    },
+    {
+      "path": "dist/usb-remaining-branches/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "0559c993fd63ace8a01c63c45cf67a29c9297b0f97379f31a550d855afac7378"
+    },
+    {
+      "path": "dist/usb-remaining-branches/MODULE_3V3-islands.json",
+      "bytes": 2664,
+      "sha256": "aaaf5dc78328d376844f0280b89add1aa50706396c42b259c964055e60bc105e"
+    },
+    {
+      "path": "dist/usb-remaining-branches/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "0c37a97c8fddf6867d71e09fb1f88650bbdbd92e6e1c0b9482f79674217110e4"
+    },
+    {
+      "path": "dist/usb-remaining-branches/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "90b0c6ece449e7af6440c97e53ce66f59782fa61d5c4c408bbdf1256356a340b"
+    },
+    {
+      "path": "dist/usb-remaining-branches/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "7ec4779ce366768532e674e2e74cbd4976bae1d90a82dfcfe854b27d9cc86afb"
+    },
+    {
+      "path": "dist/usb-remaining-branches/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "b087853f726118ee7a0aae3c5e4a51a308388fae345d8d37315d03a87da7bad9"
+    },
+    {
+      "path": "dist/usb-remaining-branches/USB_PORT3_VBUS-islands.json",
+      "bytes": 2053,
+      "sha256": "237d95f19b53d8866161d389a66a1c55c9928a58846eafad98b05b8acc35df37"
+    },
+    {
+      "path": "dist/usb-remaining-branches/USB_PORT4_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "a3699c172e3f77a3d43000ddca8d233941e95000fd84c17868a3cfb6798c6477"
+    },
+    {
+      "path": "dist/usb-remaining-branches/USB_PORT5_VBUS-islands.json",
+      "bytes": 1205,
+      "sha256": "8b54dd321c7b9d5cd791d9174119d4bcb82bc2dff1fe9a43e4fd46bde1e94d40"
+    },
+    {
+      "path": "dist/usb-remaining-branches/USB_PORT6_VBUS-islands.json",
+      "bytes": 1205,
+      "sha256": "246168b4a590525f951894ff503a7a75e3a0c201919b187330e85bcaa50186f3"
+    },
+    {
+      "path": "dist/usb-remaining-branches/USB_PORT7_VBUS-islands.json",
+      "bytes": 1428,
+      "sha256": "f91ca3d5f135c88fab6feeaab544009a5829e1e2f94140cbf430ddbbe0eb3d5c"
+    },
+    {
+      "path": "dist/usb-remaining-branches/acceptance.json",
+      "bytes": 307,
+      "sha256": "09793b5f9836271952b0ecb5b81390ff0bc0a72a39f5b6eb6dfc8439f5612b88"
+    },
+    {
+      "path": "dist/usb-remaining-branches/bounded-verification.json",
+      "bytes": 736,
+      "sha256": "2586d2ce41ccf7bffaf3f8208a32184186b8a69069d36d037a3b41278b4d5c4d"
+    },
+    {
+      "path": "dist/usb-remaining-branches/cad-verification.json",
+      "bytes": 501,
+      "sha256": "a008e719e7a3c28d50bdc5459452290424329028cf69de702347bab25bd86f0a"
+    },
+    {
+      "path": "dist/usb-remaining-branches/circuit.json",
+      "bytes": 13869492,
+      "sha256": "44cb4d75469c1c6207504dbee2d826167122c82fd40b0c46caa7b6a6c51d5e60"
+    },
+    {
+      "path": "dist/usb-remaining-branches/clock-reference-audit.json",
+      "bytes": 5650,
+      "sha256": "eaa5da0828e23891109a9a978b53dfc8ed7959d61ef557392e1d8846dc27a1c1"
+    },
+    {
+      "path": "dist/usb-remaining-branches/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "81c24e0e75dc1561af837953b117600b0104fd414efaffa79fa0cef14ef301d7"
+    },
+    {
+      "path": "dist/usb-remaining-branches/ctrl-3v3-islands.json",
+      "bytes": 20578,
+      "sha256": "a7f69c9de571bbe9e10bc936ebb029ff2bf60ba8604b09764ae123633549ca77"
+    },
+    {
+      "path": "dist/usb-remaining-branches/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "3ddcf77e45c9dca34bcfb570e53294e33127612e381a31cc1fc9820f1c345a03"
+    },
+    {
+      "path": "dist/usb-remaining-branches/dual-module-controls.json",
+      "bytes": 28956,
+      "sha256": "38cb77ff1162a8860868f62fc30ce9e54659b576b258abf4c83b7655f956bcd5"
+    },
+    {
+      "path": "dist/usb-remaining-branches/ground-islands.json",
+      "bytes": 115305,
+      "sha256": "13ae914513680ebd313562832497891fa04252263cee6f8ef38d21c2a35f0615"
+    },
+    {
+      "path": "dist/usb-remaining-branches/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "6ba29fcc440db45d198f0f923fd7aa589211c38b0483ff2d343720855a5339a3"
+    },
+    {
+      "path": "dist/usb-remaining-branches/independent-checks.json",
+      "bytes": 359277,
+      "sha256": "bfa4693a4b7461ac9df2d9e0b59e192128e6377ee43fdf214a83b3bd575a46d5"
+    },
+    {
+      "path": "dist/usb-remaining-branches/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "b1b13accb4c68d8e11ffdd9b335e7b0c6e3a4d1e94769a947809a570f534a7c7"
+    },
+    {
+      "path": "dist/usb-remaining-branches/pcb.svg",
+      "bytes": 7212378,
+      "sha256": "54e6274db32ae65a06543071660ca65401db17903f3ae16d2846e890612517de"
+    },
+    {
+      "path": "dist/usb-remaining-branches/power-plane-drill-clearance.json",
+      "bytes": 339,
+      "sha256": "263154a788e1fd169be11c76372a8d508eefd0116086ebc7f8b7e4233d81769c"
+    },
+    {
+      "path": "dist/usb-remaining-branches/reference-audit.json",
+      "bytes": 14656,
+      "sha256": "a12f9c26cd0b876915915aac8d676722859beb462b070e650a0288495519b5f6"
+    },
+    {
+      "path": "dist/usb-remaining-branches/usb-remaining-layers.png",
+      "bytes": 693196,
+      "sha256": "c5f1bb92a073144ed773a0f1b614141b4c383aff27960bb4442e73bdc5360035"
+    },
+    {
+      "path": "dist/usb-remaining-branches/wire-screen.json",
+      "bytes": 4207,
+      "sha256": "4fb217f5726a8a0fc71057f67fc4d04b8b901fc7ceee12cf2f73905213b5bde2"
+    },
+    {
+      "path": "evidence/AON-LOCAL-SUPPLIES.md",
+      "bytes": 841,
+      "sha256": "a68b80b1228cb5c3fab3d5d1219689d0cab0b34f9187dc841c7a4e2b80dd5a4e"
+    },
+    {
+      "path": "evidence/AUDIO-USB-PAIR.md",
+      "bytes": 759,
+      "sha256": "56e86be9084b3ebf830f172626b6432eacfc04e0d0564a82f28281d833d118c4"
+    },
+    {
+      "path": "evidence/CONTROLLER-USB-REFERENCE.md",
+      "bytes": 6744,
+      "sha256": "d181828bda368b26fc0dc2065051bd092772339c5ea2807aeab69140ec1d251b"
+    },
+    {
+      "path": "evidence/HUB-CONTROL-ESCAPES.md",
+      "bytes": 8323,
+      "sha256": "1049a06cb90abdab31ac1b3a10e50d1365e739fbe7e809b926465feb2603f8dd"
+    },
+    {
+      "path": "evidence/MODULE-3V3-DISTRIBUTION.md",
+      "bytes": 5544,
+      "sha256": "f5cfd1d9bccf69cabc27666913a51926b5c8b385f909e7147aade08bc62ae95c"
+    },
+    {
+      "path": "evidence/SEPARATED-POWER-CRITERIA.md",
+      "bytes": 7153,
+      "sha256": "eee235d57191bf9ef69ae24f4b2dbb2cd0172de3d63e21f748eae821fb8fd87f"
+    },
+    {
+      "path": "evidence/SYSTEM-LOCAL-SUPPLIES.md",
+      "bytes": 943,
+      "sha256": "08788cbe1e8c84908eb26785b6ecdd259a7f2e140454c34850aff44e262db0f0"
+    },
+    {
+      "path": "evidence/USB-AUDIO-SUPPLY-CLOCK.md",
+      "bytes": 6206,
+      "sha256": "86bf52896d639facb7ee08f9cd2b887dc3e7c11d708be7da7e204e1d7808e2b7"
+    },
+    {
+      "path": "evidence/USB-REMAINING-BRANCHES.md",
+      "bytes": 5850,
+      "sha256": "6faef292d07e7b8ba5bc970ff66fcd938b7547281f634887272ac177e39b4360"
+    },
+    {
+      "path": "evidence/controller/audio-usb/README.md",
+      "bytes": 7177,
+      "sha256": "718daac672f7ab4f0c9375f4fe4627f5b6d201463386d97bdbd886b837247f33"
+    },
+    {
+      "path": "evidence/controller/audio-usb/centerline-only-tuning-not-applied.json",
+      "bytes": 6116,
+      "sha256": "5a22238ea414c7b0a40bed8842c0f6b496044ab310ac1b348aff8a1874a693d4"
+    },
+    {
+      "path": "evidence/controller/audio-usb/expanded-pair-trials.json",
+      "bytes": 53671,
+      "sha256": "0a1ab758940e84db793bf7c94b8391ed01d15fbf52becc810251938095fb268f"
+    },
+    {
+      "path": "evidence/controller/audio-usb/first-pair-trials.json",
+      "bytes": 16129,
+      "sha256": "82cf8e50c85bae2994ab7d53003ae2024f3ec536f65cfae6e69d3c495dc3e700"
+    },
+    {
+      "path": "evidence/controller/audio-usb/length-matched-no-GND-trials.json",
+      "bytes": 55097,
+      "sha256": "6e69cda0087b1a9565770f891f7b008702e000dee957ace3bb9925099a770a03"
+    },
+    {
+      "path": "evidence/controller/audio-usb/pair-plan.json",
+      "bytes": 5984,
+      "sha256": "61c1a7cb3f95dd59f0122dda43915d689338bacfc49362ed7273334a2d08e1e4"
+    },
+    {
+      "path": "evidence/controller/audio-usb/primary-review.json",
+      "bytes": 1088,
+      "sha256": "885cd4e684333de64f812ac662c9b7e07848715f9f74a2517d89898a2ff697be"
+    },
+    {
+      "path": "evidence/controller/audio-usb/projected-reference-trials.json",
+      "bytes": 55449,
+      "sha256": "1d713da8543a2bed6e3baa17075375cecbb67837ac847339e5342cb4b83a70fc"
+    },
+    {
+      "path": "evidence/controller/audio-usb/routing-plan.json",
+      "bytes": 29631,
+      "sha256": "c27842ec64dabed513b351f54e5c68c5a5f0b122631cfeb8c277dbd7ed7ecadf"
+    },
+    {
+      "path": "evidence/controller/audio-usb/stages.json",
+      "bytes": 930,
+      "sha256": "7d494fbb3af3f606f3801b90186e00557af8dc68dc1b96070bd17c7404c3e36f"
+    },
+    {
+      "path": "evidence/controller/usb-placement/STATUS.md",
+      "bytes": 3458,
+      "sha256": "2265b193371058cab1c1d67471c559785028b5d9156e5b7c406762041ea6f7bd"
+    },
+    {
+      "path": "evidence/controller/usb-placement/bypass-return-screen-input.circuit.json.gz",
+      "bytes": 939231,
+      "sha256": "61246dcfcf6b0b2477a689e7eb19196dd67e34986021ebc617d108ac9333741b"
+    },
+    {
+      "path": "evidence/controller/usb-placement/bypass-return-screen.json",
+      "bytes": 3776,
+      "sha256": "c678029eb198dde3cb29fe3777196a5db250887742297fe7e76dc10ece24ea93"
+    },
+    {
+      "path": "evidence/controller/usb-placement/final-stage-cad-verification.json",
+      "bytes": 1195,
+      "sha256": "60d5409543b0321be76b98209e9e51fa931ee8313e1d11aa7ef25d1dd2ee2857"
+    },
+    {
+      "path": "evidence/controller/usb-placement/final-stage-proof.json",
+      "bytes": 760,
+      "sha256": "86a20e718f03b8e62d119fa9f02ad4dab731b804520460e7b2bf7bd93a134db7"
+    },
+    {
+      "path": "evidence/controller/usb-placement/five-escape-stage-proof.json",
+      "bytes": 731,
+      "sha256": "20701db22b86c89d3166ba8d0a6055027ee148e52c1379abc9ca41883e3a58a2"
+    },
+    {
+      "path": "evidence/controller/usb-placement/five-escape-stage.circuit.json.gz",
+      "bytes": 928463,
+      "sha256": "ffe722bbb98747286a7dadeac0b0332d1f147c2714ce4ea0c52ea8f9c1b140f9"
+    },
+    {
+      "path": "evidence/controller/usb-placement/four-escape-cad-verification.json",
+      "bytes": 1195,
+      "sha256": "4d20e3c79327596f42aeb8236069beb14678ca7c7c9703c25cb3622acd40e530"
+    },
+    {
+      "path": "evidence/controller/usb-placement/four-escape-stage-proof.json",
+      "bytes": 702,
+      "sha256": "1691a688728c3e19cd0b732aa10c194080dd5c606ecebf95b0e0f7675eeb40fc"
+    },
+    {
+      "path": "evidence/controller/usb-placement/four-escape-stage.circuit.json.gz",
+      "bytes": 931639,
+      "sha256": "43b420c2e4cbe96ab15373b2e7eb290ed7bb053ebf19bebb5bded291d85acdb1"
+    },
+    {
+      "path": "evidence/controller/usb-placement/paths.json",
+      "bytes": 3100,
+      "sha256": "48df74632f01ea00fb8508fd0412e34c0dcb4205201ba152b29266aaa715810f"
+    },
+    {
+      "path": "evidence/controller/usb-placement/placement-search.json",
+      "bytes": 149813,
+      "sha256": "d2842c03808fabbaf29f8e23f200991af9faae40ed4d480f7619d07b4525cac6"
+    },
+    {
+      "path": "evidence/controller/usb-placement/placement-stage.circuit.json.gz",
+      "bytes": 922566,
+      "sha256": "0d0a4908d6543cb0093da23f91c4f336385717e5fbe1e5c0db100e328e52d634"
+    },
+    {
+      "path": "evidence/controller/usb-placement/placement.json",
+      "bytes": 855,
+      "sha256": "47826b8c76b4b57e97d9ed9acc98228d6a053749a1f81b23b83e2b0a0475c267"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-300014a8fbb3.circuit.json.gz",
+      "bytes": 350722,
+      "sha256": "72417cd1d7d9f73643fe38227990d1a764dca3fd7eb4219044f7c0ac09ed7111"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-300014a8fbb3.json",
+      "bytes": 565,
+      "sha256": "07d68840b300249d8b8cdf0de5bbc5e1864b3071dfe28177f3acdc9a0b440472"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-65219a4dcf4c.circuit.json.gz",
+      "bytes": 999716,
+      "sha256": "9e76dbcca76157ce62f1c341acf25c3f6f00add32990ff8a740c637c27513b04"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-65219a4dcf4c.json",
+      "bytes": 4220,
+      "sha256": "25beabfa3617e0d778c7cc0ed58e5b51dcb2cb2f984225b7c9f324ca70fb6533"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-core-closure-four-via-trial.json",
+      "bytes": 15761,
+      "sha256": "4e187f524d23acc372634965e5a2f7d84a1fbfe9b0efd40592b92c4a2fbe6dde"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-four-escape-paths.json",
+      "bytes": 6342,
+      "sha256": "56306863360c18d0f0b2ca7f2afb389dc6f4d863b555fff197188d9188482927"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-switch-N-first-two-via-trial.json",
+      "bytes": 11464,
+      "sha256": "f33837b80c6fa1a8a8480dd3a14d37dfacb895be6b2e0571f0277db26b860786"
+    },
+    {
+      "path": "evidence/controller/usb-placement/rejected-switch-P-first-trial.json",
+      "bytes": 23338,
+      "sha256": "66fca37e5adf2387d96ea986694f7b0589c9c8c0693f1b8b0df106eb4efdd2aa"
+    },
+    {
+      "path": "evidence/controller/usb-reference/checkpoint-manifest.json",
+      "bytes": 17279,
+      "sha256": "a16499b33d7f2a4f79e6ea554aacfede0518ebe96a80afed02643d7297f1fc6b"
+    },
+    {
+      "path": "evidence/controller/usb-reference/feedback-ctrl-3v3-islands.json",
+      "bytes": 20032,
+      "sha256": "74c7145c800eded73c8e6e7be486c6ebf05c05d5832de4dd351b736f2c1f33f3"
+    },
+    {
+      "path": "evidence/controller/usb-reference/feedback.circuit.json.gz",
+      "bytes": 1033745,
+      "sha256": "383ca2a8f82541d94ec8a014c2f9e93f95d9f35ba35afc5d4a44a6b26e07fe3e"
+    },
+    {
+      "path": "evidence/controller/usb-reference/paths.json",
+      "bytes": 8462,
+      "sha256": "cfd004e8bfe359101620f361d61a8d328f957436f6c9a904e164ed11bce66327"
+    },
+    {
+      "path": "evidence/controller/usb-reference/plan.json",
+      "bytes": 594,
+      "sha256": "0b6730c69e70e8b0119b3be42bf982ea29f14842661dd4e70546c648c8e6a073"
+    },
+    {
+      "path": "evidence/controller/usb-reference/planner-reproduction.txt",
+      "bytes": 1071,
+      "sha256": "4f910ef68d0f666ad83da9c8453162e1232af934f1a4b70d878a495e04dae9b1"
+    },
+    {
+      "path": "evidence/controller/usb-reference/verification.txt",
+      "bytes": 15863,
+      "sha256": "0361d7dd3de88e77cf821d4a99624bebff1376a38375b75a0e3073ffd6ce9160"
+    },
+    {
+      "path": "evidence/mechanical/display-envelope/REVIEW.md",
+      "bytes": 6349,
+      "sha256": "fc11a754ac5a88930466c74d7b3e1d7512647a4dfd5e6c1510bb06fbef19c209"
+    },
+    {
+      "path": "evidence/mechanical/display-envelope/checkpoint-manifest.json",
+      "bytes": 730,
+      "sha256": "dc74557aa12bf264cb822524162610ec976ee204d7e29075f642f82878671a00"
+    },
+    {
+      "path": "evidence/module-qualification/README.md",
+      "bytes": 2674,
+      "sha256": "9b16809ed4589a93e3bcda631ec9f9c374fce3960dec52d0f809e0a91602528b"
+    },
+    {
+      "path": "evidence/module-qualification/gpio-supply-screen.json",
+      "bytes": 2977,
+      "sha256": "788a0514ff81326ca1e506c5b3bf2899fc251966da50501533df18f7117dbfa7"
+    },
+    {
+      "path": "evidence/module-qualification/linux-io-domain-source.json",
+      "bytes": 412,
+      "sha256": "37f300bf7ba1e163dfd0361c1a2cb5501cf3fe157ca91224dfce2f7f229a6c0d"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/README.md",
+      "bytes": 5709,
+      "sha256": "5f7fb458a025d74b6d4c6a93f9377083ff33e8a54d4c0c124d9a3370a5c10b60"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/before-ctrl-islands.json",
+      "bytes": 22773,
+      "sha256": "ab4e720b1d762b72b0aae9db7f7a535bf36d2a8df5c744783c7f4710cf26b1ec"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/before-ground-islands.json",
+      "bytes": 120750,
+      "sha256": "dc4bd1859496f4fe1a780bc132ada0622d93be43580841e1caab49980d2648de"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/before-restoration.circuit.json.gz",
+      "bytes": 1132289,
+      "sha256": "bec472980493f429dfdf5566f8af74590d683f2c8a179f174b58d80ae9303a49"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/before-restoration.json",
+      "bytes": 160,
+      "sha256": "ccd33b9ce3f0a7c0c8279911fd7fede23fb5d36f2668deffd273d767baabf57c"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/blocked-ground-search.txt",
+      "bytes": 1114,
+      "sha256": "0f79d91ca7498d2af7283a9749432818252ff6f44aae3abad37ae7d7c8c65763"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/checkpoint-manifest.json",
+      "bytes": 111291,
+      "sha256": "18698b340584b423734fe31934591fab43753297ff61e62d011b700e7dbe988a"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/ground-paths.json",
+      "bytes": 4409,
+      "sha256": "84dba0afde9ea7d8bc52a70492b4671118ed564a37e67b94ade0214a885e3efc"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/initial-paths.json",
+      "bytes": 22114,
+      "sha256": "bfe650f9f4eb73c40af70f940c9b99d81b854dfd135e76dc4ce68403a03f6a19"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/joint-search.json",
+      "bytes": 1047,
+      "sha256": "567293a49ca588a920869a5c79292963d0c49496a81d21f5e6992a2ad7482691"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/mcu-primary-source.json",
+      "bytes": 760,
+      "sha256": "a61b71a6611ce57e74d53f98823547654d7dab85986af2c022f90f8d083c9a80"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/partial-ground-paths.json",
+      "bytes": 4114,
+      "sha256": "29c14ba1a43680c777da532478d709428d1998b8fdbf84ec39c2bd9ceae97538"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/paths.json",
+      "bytes": 22453,
+      "sha256": "ed5f43e031fa814148755a81e81da24966bbad0aa63f6fc1dc2a3b2a23ed902d"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/routing-plan.json",
+      "bytes": 29441,
+      "sha256": "60aa1d96a1680448dfb06759d82c2bb8b5080a9df489807d30e8f20047ba3568"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/search.txt",
+      "bytes": 3105,
+      "sha256": "a83a3480dcc0276296539e251fb954a0158d9b4115122a464ae14f77a7f6fe7b"
+    },
+    {
+      "path": "evidence/power/aon-local-supplies/stages.json",
+      "bytes": 799,
+      "sha256": "c35c96a3d0241c994fa355a313e71575822d26db701bc81c8805e6468436d603"
+    },
+    {
+      "path": "evidence/power/audio-local/STATUS.md",
+      "bytes": 764,
+      "sha256": "6ebbb00a9a52200983bc62eb9d868f322b601d8c8eb73293a67a6ce91d439c1b"
+    },
+    {
+      "path": "evidence/power/audio-local/planner.txt",
+      "bytes": 1209,
+      "sha256": "10fa2e378a9ad0fa6692f5525efdc6aa088fec796eb0af212e1d28480dfed720"
+    },
+    {
+      "path": "evidence/power/audio-local/rejected-7beb590cf29b.circuit.json.gz",
+      "bytes": 358677,
+      "sha256": "85a9eb551d9d5ead20cc31dfc7d57e7aa638f59fa4a9e22f65ef232e4c3d68e9"
+    },
+    {
+      "path": "evidence/power/audio-local/rejected-7beb590cf29b.json",
+      "bytes": 565,
+      "sha256": "b7a9dc37ebc7ba43927d8021b0a5b46d92fa7f01e18bbdb1e7886eb1c8881baf"
+    },
+    {
+      "path": "evidence/power/audio-local/rejected-native-build.txt",
+      "bytes": 4137,
+      "sha256": "6e6b6caad5cc3e3ea6601bf38160324f675470c9deb82c73360886ec5cf371f8"
+    },
+    {
+      "path": "evidence/power/carrier-ledger/POWER-TREE.md",
+      "bytes": 3263,
+      "sha256": "3a2d2cc0f21e86bdf867c4fd02207345c9c24d55f67e210575345b5212956be3"
+    },
+    {
+      "path": "evidence/power/carrier-ledger/topology.json",
+      "bytes": 58896,
+      "sha256": "1c528aa41b9b77c8ede4b3436ffda828f60e7677ae5c81c3853a052e0d76de1c"
+    },
+    {
+      "path": "evidence/power/fault-separated-boost/checkpoint-manifest.json",
+      "bytes": 48846,
+      "sha256": "09c9c3a34e30db0da9507988c200618c69e316be71431ecd5dd2a7953bd0546a"
+    },
+    {
+      "path": "evidence/power/fault-separated-boost/divider-assumptions.json",
+      "bytes": 77,
+      "sha256": "403f739ebaa16e9c06f4ba2f84e9021a3377de13331e804a4348033a560980de"
+    },
+    {
+      "path": "evidence/power/fault-separated-boost/electrical-screen.json",
+      "bytes": 17084,
+      "sha256": "dfb1dce9d58450508f4270fa7e4c8eb62166b831876acfd1e625237b8418833e"
+    },
+    {
+      "path": "evidence/power/fault-separated-boost/native-build.txt",
+      "bytes": 90,
+      "sha256": "5991a4345adef35c2c74403667dd2780daa339f9ac2a4458d13437f6f549ca1e"
+    },
+    {
+      "path": "evidence/power/fault-separated-boost/placed-meshes.json",
+      "bytes": 6701,
+      "sha256": "ba20524219aa7ffdc08cb32250709683348603c8ea938a9f7ea82159d3b506da"
+    },
+    {
+      "path": "evidence/power/fault-separated-boost/primary-sources.json",
+      "bytes": 1386,
+      "sha256": "bf701746f81a76b6a8b49e7c4486cfef3eb6f6d0202470a9115e83354a1a69ca"
+    },
+    {
+      "path": "evidence/power/fault-separated-boost/separated-limits.json",
+      "bytes": 37327,
+      "sha256": "616016859c2b697721362b06fc5c51ad5132a94c2b78e2cf1540b65615b5eeae"
+    },
+    {
+      "path": "evidence/power/fault-separated-boost/supplier-geometry.json",
+      "bytes": 5916,
+      "sha256": "c2321ee496d10f6fa2dc5c32da45a7ff5bdf339e0ffcf1ca49303f72e1aab637"
+    },
+    {
+      "path": "evidence/power/fault-separated-boost/supplier-import.json",
+      "bytes": 467,
+      "sha256": "32c700003940b6455b1ac8599b743a03af5e401b813e254373854ac04cb9c12d"
+    },
+    {
+      "path": "evidence/power/fault-separated-boost/typecheck.txt",
+      "bytes": 258,
+      "sha256": "676f2a99de49d4778956fd9744f02cb100bc3fc8d7722bb2e1db1a24bd05c6a6"
+    },
+    {
+      "path": "evidence/power/fault-separated-boost/verification.txt",
+      "bytes": 1120,
+      "sha256": "1875a9fd9229a44f1150efc05b1a56049cca3348513326bf14644316b4747515"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/STATUS.md",
+      "bytes": 1225,
+      "sha256": "94b50e907393f2729a7128fb54a7d9d20676c6e8dd3fbe1f395b5a0e3a300846"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/after-first-ground-islands.json",
+      "bytes": 118288,
+      "sha256": "7edb776c5a1727d448c590d80a76048779ba67a37dd7cd9e6799d9e3212b31e1"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/after-first-restoration.circuit.json.gz",
+      "bytes": 1109297,
+      "sha256": "8e070a79bed6ab6eda7af18569876ef7bb95f4960cd24a4c3d5da6cdd9582fd1"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/before-acceptance.json",
+      "bytes": 6727,
+      "sha256": "79fb1407beda7fecac717ad0eacbf1f7f7afc16a11928db1f6a29cd914ce6778"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/before-ctrl-3v3-islands.json",
+      "bytes": 22933,
+      "sha256": "3f5cc56cd0a90bab706cdb9c52bfb3299c74d884953623c78356ed6e5061236e"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/before-ground-islands.json",
+      "bytes": 118727,
+      "sha256": "5dcb525d130bdd5987be074e862ab7f68d43f65d0d6c8df395f40077f7a69919"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/before-restoration.circuit.json.gz",
+      "bytes": 1106292,
+      "sha256": "c6e1809374169c157b435ac5a9323e8aaba38360d07a4d80dd5bc6769abb22a5"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/catalog-joint-escapes.json",
+      "bytes": 84585,
+      "sha256": "2186174dd0ecf947c0f4fcc141d918cfc766fe90529c9158b1294542e885652d"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/catalog-narrow-escapes.json",
+      "bytes": 149002,
+      "sha256": "0e3f6815fc91f5aa54b04ab367c91469c2f6c6a54b3236296186ef81ebdd132d"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/catalog-three-track-escapes.json",
+      "bytes": 120079,
+      "sha256": "208b389545610e5c3f5a459720198df66fb9bf8116adbfbea545847477839ea1"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/catalog.txt",
+      "bytes": 5265,
+      "sha256": "7c689193e76640abe5525698f9dcdfb5fefb8e1618ae8226ea89aa3a7cd174f6"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/complete-inner-paths.json",
+      "bytes": 5791,
+      "sha256": "2a5c9975b371f6be81a7ff48a00613ff81a2cde7dade75a44c1ee06a6dc48a03"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/complete-layer-choice-paths.json",
+      "bytes": 38150,
+      "sha256": "f635a6f34e28dc8299038adb163eae2520793e616da1cac0cd3ae65c94d25494"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/complete-paths.json",
+      "bytes": 41503,
+      "sha256": "20892aa36a23484f9c8a097f49d1d3d1727620d8e3df1012250a5366d9496314"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/complete-tree-paths.json",
+      "bytes": 41503,
+      "sha256": "20892aa36a23484f9c8a097f49d1d3d1727620d8e3df1012250a5366d9496314"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/endpoint-completion.txt",
+      "bytes": 1499,
+      "sha256": "cc7b516bbcd47452d1136d1016efa7ae3a93f661d08cbbcd497f8ca93c4ce1d0"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/final-bounded.txt",
+      "bytes": 875,
+      "sha256": "5f511729daa23b7c7c47f701bc0a709267e3dfe968b56128bf1442497d10096a"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/final-graphs.txt",
+      "bytes": 23155,
+      "sha256": "421a5e88619cec3781587808cdba2550f67c75f87927de677350a08f78fe452d"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/final-independent.txt",
+      "bytes": 420,
+      "sha256": "c5071b35aa547e30bbe64acc4ec76d250d5106c560851de5785e5f528437179c"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/final-native-build.txt",
+      "bytes": 39,
+      "sha256": "c6d36ed1b92bdf94888afae19aed804273c2f49007aaf2110034e69ea15342d9"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/final-plotting.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/final-typecheck.txt",
+      "bytes": 258,
+      "sha256": "676f2a99de49d4778956fd9744f02cb100bc3fc8d7722bb2e1db1a24bd05c6a6"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/first-completion-plan.json",
+      "bytes": 10174,
+      "sha256": "2b7bebb97fe492f1b1c6217efb617738a6fb8dda4f9573b29c9cb657aaa427a4"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/first-completion.txt",
+      "bytes": 737,
+      "sha256": "6a9dae8b3800d24e0e5ef6d1b20d89700092335e0453597d7f78b4596463e827"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/first-restoration-paths.json",
+      "bytes": 5900,
+      "sha256": "027b4ccac0db1b383ef5f9e60ed89f0bdf006be7889f82eef4f279f7e0b11c40"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/inner-only-completion.txt",
+      "bytes": 1074,
+      "sha256": "8c58ef4df8837ed203ea7dd2270d146e386d7370dc6631adddea06329cd31e71"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/joint-escapes.json",
+      "bytes": 2858,
+      "sha256": "f02594f9f0e5260f33cec6db2ee54f0ddce0edca98a4d2d2c584baf43a1ec651"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/layer-choice-completion.txt",
+      "bytes": 3822,
+      "sha256": "b2e24645b01f8b7e7e1fa2ce309585a6315a55af8060ec6bc8d2717aa4050fd5"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/local-diagnostic.json",
+      "bytes": 5553,
+      "sha256": "807f1c40312e318058abd32cef8c3ac6c00448576c1767779dd74bb3c83f7e12"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/narrow-catalog.txt",
+      "bytes": 8385,
+      "sha256": "ebde082c09c2ee6fbf3eda3e4992b038c4d1cb5a1dc2145f5f4804ca739f5165"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/native-fanout/build.txt",
+      "bytes": 52744,
+      "sha256": "d751d7f93673ef9a02f681da6090d78e8506a4c2f674074f33830a9067ccaa20"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/native-fanout/diagnostic.circuit.json.gz",
+      "bytes": 1111977,
+      "sha256": "005f170721aef184203aa34ff5026ac41dd7f107d06d9d5528a110bca5776d2f"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/native-fanout/report.json",
+      "bytes": 164887,
+      "sha256": "0953007bea43190af73c296fb2d4e92a5361d9270bba83738a6c75d4ea30c5f8"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/one-strap-plan.json",
+      "bytes": 5446,
+      "sha256": "d2cb2258fae8d6cd698fb43a7ba9f8832219f910d84f3f035f8d11a8d8505818"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/one-strap-planner.txt",
+      "bytes": 728,
+      "sha256": "23176be55290072493468c1e4ea9c710fd2cae33e383a38dd4fd4e866b15c121"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/paths.json",
+      "bytes": 5446,
+      "sha256": "d2cb2258fae8d6cd698fb43a7ba9f8832219f910d84f3f035f8d11a8d8505818"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/plotting.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/primary-source-review.json",
+      "bytes": 922,
+      "sha256": "41315e8ac5e99f8410979faf3206f30c3b81782ff4e9b387d4c48226e4c3062c"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/removal-diagnostic.json",
+      "bytes": 14571,
+      "sha256": "22830621955af87642129208d76300dbf506828cdf7fdc0c509f53190fba7c75"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/research-manifest.json",
+      "bytes": 11447,
+      "sha256": "8e1f6d8a849e85e1710a048938390844a59c34384612ee4be93d8f13de87de1f"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/restoration-paths.json",
+      "bytes": 7674,
+      "sha256": "de3c75311291a99eef36f8fbede9353ba3c0e76396f6870d79f1caca0df3cd72"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/restoration-planner.txt",
+      "bytes": 398,
+      "sha256": "104d9378825508d68b5d4f21e9f698262badc9b542e877e2013e3bf40e337efb"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/routing-plan.json",
+      "bytes": 29308,
+      "sha256": "3ef485f96ab3eef5f9e73b885960c128c4904e031298f33a276976a1e9620af5"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/second-ground-paths.json",
+      "bytes": 2007,
+      "sha256": "a3945d8fb79f043bd4efae64f942cb53389839f31b1609100cf85aee1333fb9d"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/second-ground-planner.txt",
+      "bytes": 96,
+      "sha256": "1135a16ef4cb643dc2afd2ad611d532763503944e4bc937550d9c8cff8780859"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/stages.json",
+      "bytes": 464,
+      "sha256": "eb028355dd176fc9d0a18f35d6d7e9b7921a3bd124522fc08090f2a9d7f2c8f2"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/switch-source-diagnostic.txt",
+      "bytes": 650,
+      "sha256": "70c1fd46a223324ca558b1e1f5d3fbdc48ab8096179a745c943ed3e9cb146940"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/switch-source-escapes.json",
+      "bytes": 3978,
+      "sha256": "f98ba63358220b13590ebc849e959f95431694b3fbeee5398d1af99e4c00bf48"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/three-track-catalog.txt",
+      "bytes": 7331,
+      "sha256": "ecd8a323de2bf3de1c162dac20dce96ea0f346c7e3855dd5a621c6beeb015868"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/tree-completion.txt",
+      "bytes": 512,
+      "sha256": "ffa9e38f4a970f1c47fb49e8ad9e559f11172dfbf074b4a8faade80c633d812b"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/two-strap-greedy.txt",
+      "bytes": 4230,
+      "sha256": "35dfc3fbd362abe4ff08f7cf6a2f33c2578bb5cdc524bb06d2252e107691138c"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/two-strap-joint-escapes.json",
+      "bytes": 3242,
+      "sha256": "8d1056bc7828c1528cbc6427ce5df65109b4b4a71d6c28c76948912d33ee27a6"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/typecheck.txt",
+      "bytes": 258,
+      "sha256": "676f2a99de49d4778956fd9744f02cb100bc3fc8d7722bb2e1db1a24bd05c6a6"
+    },
+    {
+      "path": "evidence/power/hub-control-escape/via-endpoint-test.txt",
+      "bytes": 157,
+      "sha256": "4545d513b447b51f86802184ca8daa375211052f09f0d3a6adb45d7ae857af06"
+    },
+    {
+      "path": "evidence/power/module-3v3/before-ground-islands.json",
+      "bytes": 110859,
+      "sha256": "4c14970daf017487bd234dbf29d43e6a7ae2366b6c6f235917c98e59f57e3f62"
+    },
+    {
+      "path": "evidence/power/module-3v3/before-ground-verification.txt",
+      "bytes": 7252,
+      "sha256": "d2132b268609b9669c1ead7d662511316b4834dc4e1e349aa20e47311aba3cad"
+    },
+    {
+      "path": "evidence/power/module-3v3/before-ground.circuit.json.gz",
+      "bytes": 1050709,
+      "sha256": "e803594ff42963a806bd8cd02cd04ee369243ef9b48f40d7f07ace11c239713d"
+    },
+    {
+      "path": "evidence/power/module-3v3/checkpoint-manifest.json",
+      "bytes": 26986,
+      "sha256": "20dd3337e4c78ed82a35dd6598cbe3090f884cd2c78a83f7ae2338a4e67859bd"
+    },
+    {
+      "path": "evidence/power/module-3v3/ground-paths.json",
+      "bytes": 1287,
+      "sha256": "048082094f26602fac4f8e1c95e1e10464c2ad91c962cb270d16972661ea7e10"
+    },
+    {
+      "path": "evidence/power/module-3v3/initial-two-via-bypass-plan.json",
+      "bytes": 11410,
+      "sha256": "e981de5a76c0c8e6654cc8d34924e9437729dbb6a71f217abffbc8baf6d7973f"
+    },
+    {
+      "path": "evidence/power/module-3v3/native-build.txt",
+      "bytes": 39,
+      "sha256": "c7417403dbd3f6d158a35f383b946813ffcce04312420edceb36402fac8ead5f"
+    },
+    {
+      "path": "evidence/power/module-3v3/paths.json",
+      "bytes": 11419,
+      "sha256": "8a99efabd799cce737b615c027b4dab348df13a3b39af965ab9a8c92bde4e6f1"
+    },
+    {
+      "path": "evidence/power/module-3v3/planner-reproduction.json",
+      "bytes": 219,
+      "sha256": "bf01e2ef1a2a9719ecbb9ffe5a534bf9bba0f3fe9d5eead6f365ec999262eab4"
+    },
+    {
+      "path": "evidence/power/module-3v3/routing-plan.json",
+      "bytes": 27230,
+      "sha256": "e9519de8f8d0708f39be5f38d523eb18c24556c40f9a66024651c9e51e14c949"
+    },
+    {
+      "path": "evidence/power/module-3v3/typecheck.txt",
+      "bytes": 258,
+      "sha256": "676f2a99de49d4778956fd9744f02cb100bc3fc8d7722bb2e1db1a24bd05c6a6"
+    },
+    {
+      "path": "evidence/power/module-3v3/verification.txt",
+      "bytes": 16681,
+      "sha256": "5253e9ee6802e8f700749f8249d43b4d53ee7dfe3cd5e17a7be2a485a3e36a8a"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/README.md",
+      "bytes": 4764,
+      "sha256": "4568ce2e4b2c96ef23fbefe50354edad8c29ef3370905861e01604e1264cb397"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/before-ctrl-islands.json",
+      "bytes": 22773,
+      "sha256": "e6f520528545646a708029eef7330e332144d13ec690761f9044b10861b5f5b3"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/before-ground-islands.json",
+      "bytes": 119477,
+      "sha256": "e1d0617fa414bb2b436e40a77647c2f5eef5c602bc4cf3091d9201bcbf54b196"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/before-restoration.circuit.json.gz",
+      "bytes": 1115944,
+      "sha256": "e113e383f734ef213be30004f30dfedc87c776ffeed65e3f800beb970957ddc0"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/before-restoration.json",
+      "bytes": 175,
+      "sha256": "787001d8281bc930c829a0548a9378ac203004053e6d11c2abf383f3d8d8752e"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/checkpoint-manifest.json",
+      "bytes": 97742,
+      "sha256": "feb75e777b17560bbac31367730c8eedc322d6054a3cabc07e12e2194a7a83d2"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/ground-paths.json",
+      "bytes": 5365,
+      "sha256": "a42812ed0bdc5a2993e78ef7ca67422bcd213bdcc7fec0d0d0ad69f625b7ff07"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/initial-0p5mm-plan.json",
+      "bytes": 14256,
+      "sha256": "71ff0700aa16042678c1cc0701c2d8e8f431e79cc3c9643c11af07e7a2ac3de6"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/initial-search.txt",
+      "bytes": 3728,
+      "sha256": "3b1e7514ffa8f389aa47115d2bec7e5fe3cefe3ceeef649e5536a0da12ea60c5"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/paths.json",
+      "bytes": 15234,
+      "sha256": "a6424b5eb28efb56da15f54089a8b442fa27b51b18ad628de834f12d89341376"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/routing-plan.json",
+      "bytes": 29421,
+      "sha256": "d3ffa28288763230e010f9e6e127ef95463f1158b858408b52d8afc8a62bd032"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/search.txt",
+      "bytes": 1896,
+      "sha256": "5f9273c84e9f0b0e0306a95a76bfea8d7f778f82144f7c6c760e000032d078dc"
+    },
+    {
+      "path": "evidence/power/system-local-supplies/stages.json",
+      "bytes": 880,
+      "sha256": "022c4afb06a6a145f0c5a27881a586e6038dff39f10c89b7818aba61d81d4e55"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/before-ground-islands.json",
+      "bytes": 113906,
+      "sha256": "42c1e60990e6edf9bc88d9b52ec74371aadebea7267f74d10eed57bed821e5a1"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/before-ground.circuit.json.gz",
+      "bytes": 1063479,
+      "sha256": "c27d7e4ae62a71cf3ebf933aa01fc01f683480c16bcde46f7c7615b1a7b49f6b"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/checkpoint-manifest.json",
+      "bytes": 42152,
+      "sha256": "c0775947617d3598cb2de021590a9163d88e1c129b276e11a7ca7d60e580da67"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/final-plotting.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/ground-paths.json",
+      "bytes": 5053,
+      "sha256": "7651e8fef0f83dbe8b3110febc8e6eba6b51c34d758acf95d4f5511945c8cf1f"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/native-build.txt",
+      "bytes": 39,
+      "sha256": "181adeed1be9d888b5cb1dba67fbf1472eca0d9ba8fe9e75b98208a93467abaa"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/paths.json",
+      "bytes": 16773,
+      "sha256": "5b5cff88c09da0d1184e47c6d7b2efcef7e3b92b17542027b373e687b1588037"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/planner-reproduction.txt",
+      "bytes": 1015,
+      "sha256": "24b6e0253419d3755cb448ff6ed67dac558500699981c1d6d1fed93faf34d2be"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/primary-sources.json",
+      "bytes": 1526,
+      "sha256": "5996cbff6caefd9c670dcfdb2e026495817e4fce029bab5ec71ec5b47ad00d9d"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/routing-plan.json",
+      "bytes": 27400,
+      "sha256": "5164fa273121509c965914cbe8152279cef27acaa223ea3f37adcb3ca8f3d3a7"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/stages.json",
+      "bytes": 442,
+      "sha256": "876fbabe4485a3dcec7a52f49b7c6b205e9ff183c79b940da5cd4801bd3b79d3"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/supply-seed.json",
+      "bytes": 17283,
+      "sha256": "3142d64b41ec80e8e8eebd68343934973cb361932fe6fc73ccf631a3cf6e43c2"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/typecheck.txt",
+      "bytes": 258,
+      "sha256": "676f2a99de49d4778956fd9744f02cb100bc3fc8d7722bb2e1db1a24bd05c6a6"
+    },
+    {
+      "path": "evidence/power/usb-audio-supply-clock/verification.txt",
+      "bytes": 20604,
+      "sha256": "4b4e91d5112d87f1c12edae6590d1deb3d77c694ba1be163b752dd225d125456"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/bounded.txt",
+      "bytes": 736,
+      "sha256": "2586d2ce41ccf7bffaf3f8208a32184186b8a69069d36d037a3b41278b4d5c4d"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/checkpoint-manifest.json",
+      "bytes": 61948,
+      "sha256": "169e04e3f85c8c8344b6e59d1d09c7db4b3971a1332cc7e008d8003f89c02723"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/graphs.txt",
+      "bytes": 20626,
+      "sha256": "5337b58b2060b5ad7084d8a212f3650f2c7dbffd0e2dd746301917251bb283f8"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/independent.txt",
+      "bytes": 420,
+      "sha256": "9596dc958403f7b030464a8c01549961842f6c3a2ad941add7db089274a9d5f6"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/initial-planner.txt",
+      "bytes": 357,
+      "sha256": "e0f332c6f7c4fa2f4536ddeee457f9faf687c688fe529e40d8a810afe316aa4e"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/mixed-layer-plan.json",
+      "bytes": 12560,
+      "sha256": "f137779dd4f9f7528f3136cb437621b7fc1d9c5da9e38c57ddd9281b58e01ad2"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/mixed-layer-planner.txt",
+      "bytes": 1366,
+      "sha256": "7e331eb6d350652adf3bfbd35543b9455905cf13fc492da3bf35201a81cd7aa8"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/native-build.txt",
+      "bytes": 39,
+      "sha256": "a1bd90b43ae82e83d4315779563ff35f0d7df276ace807485bfc73caf2f7f408"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/paths.json",
+      "bytes": 9706,
+      "sha256": "5c908122991a49df11fcf0525b0ae66517409df1724f8a040dadcaa889c8b8e8"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/plotting.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/replay.txt",
+      "bytes": 75,
+      "sha256": "e6dc9457e780b9c72389cecac7f1110ee8eeceb615d8cf890f126c9f0fdb6a9d"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/routing-plan.json",
+      "bytes": 28042,
+      "sha256": "f6d49270edf8a45ec749441336c8d2b213454654f98abb76f8cb416c9f0e456c"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/top-pair-planner.txt",
+      "bytes": 263,
+      "sha256": "6455d56724a63927c20eee80e23ec3f068c66890a6fe4b9857f4b3f1dbddf7cd"
+    },
+    {
+      "path": "evidence/power/usb-remaining-branches/typecheck.txt",
+      "bytes": 258,
+      "sha256": "676f2a99de49d4778956fd9744f02cb100bc3fc8d7722bb2e1db1a24bd05c6a6"
+    },
+    {
+      "path": "evidence/power/usb-switch-cluster/STATUS.md",
+      "bytes": 1732,
+      "sha256": "26973168c9ca49c3f33f8055f46c7230b4f05b5064235dec5cd3a2e0889af353"
+    },
+    {
+      "path": "evidence/power/usb-switch-cluster/four-via-trial-log.txt",
+      "bytes": 1503,
+      "sha256": "b8be2b9e145c94e35b9510d0432cc96e1cdb0b2ef0e3429f628b2af88ba9f294"
+    },
+    {
+      "path": "evidence/power/usb-switch-cluster/local-escape-diagnostic.json",
+      "bytes": 2552,
+      "sha256": "9a6717762c8f261b5b107c32636b5320307ba647fef4ccadc6da371b8423fa0d"
+    },
+    {
+      "path": "evidence/power/usb-switch-cluster/paths.json",
+      "bytes": 17283,
+      "sha256": "3142d64b41ec80e8e8eebd68343934973cb361932fe6fc73ccf631a3cf6e43c2"
+    },
+    {
+      "path": "evidence/power/usb-switch-cluster/routing-plan.json",
+      "bytes": 27504,
+      "sha256": "bf9b5d9d1dbacb79ac79872bb87940d483ac906e3d4fe8f215940dac47d2cd27"
+    },
+    {
+      "path": "evidence/power/usb-switch-cluster/supply-seed.json",
+      "bytes": 17283,
+      "sha256": "3142d64b41ec80e8e8eebd68343934973cb361932fe6fc73ccf631a3cf6e43c2"
+    },
+    {
+      "path": "evidence/power/usb-switch-cluster/two-via-incomplete-plan.json",
+      "bytes": 17283,
+      "sha256": "3142d64b41ec80e8e8eebd68343934973cb361932fe6fc73ccf631a3cf6e43c2"
+    },
+    {
+      "path": "evidence/power/usb-switch-cluster/two-via-trial-log.txt",
+      "bytes": 3135,
+      "sha256": "355a41342e39878f536de0c7f3367ca80835c3ca3a6fca947ef4bb7b03b12bbc"
+    },
+    {
+      "path": "imports/RT0603BRD075K76L.tsx",
+      "bytes": 2072,
+      "sha256": "1f56384582f172dc308ba8d3cf315ea8a3c0670e1796cfd2967c49f2a2a34350"
+    },
+    {
+      "path": "scripts/analyze_aon_local_wire.py",
+      "bytes": 2158,
+      "sha256": "96b9369858fcaaaa70888138c38df5969c7166e6b364e680f8d1631ea2f78c31"
+    },
+    {
+      "path": "scripts/analyze_audio_clock_reference.py",
+      "bytes": 5688,
+      "sha256": "e8d57cafc4e55cd239c347c9391ca85713fc5553113c4ddf12211e88b6c9d985"
+    },
+    {
+      "path": "scripts/analyze_audio_usb_pair.py",
+      "bytes": 7360,
+      "sha256": "23ba5d665b4e701c0749cc527fbbff2176ef8e289a2d9402f0a47aa9beb50113"
+    },
+    {
+      "path": "scripts/analyze_controller_usb_placement.py",
+      "bytes": 3621,
+      "sha256": "e1bb3c26c7936cf13692b1112a5e24c46aaceed9560b924c83e56c1db4033b73"
+    },
+    {
+      "path": "scripts/analyze_controller_usb_reference.py",
+      "bytes": 2672,
+      "sha256": "54983e134c3376b49bcc7a16be99c8469d10f403654e705e1313b9de6cd3f21d"
+    },
+    {
+      "path": "scripts/analyze_controller_usb_references.py",
+      "bytes": 5661,
+      "sha256": "7c0703ebb86ca6c62d37570dda7f976005d086788433a94f411915b3c883b526"
+    },
+    {
+      "path": "scripts/analyze_module_3v3.py",
+      "bytes": 2529,
+      "sha256": "660579b92d6957ce408d37b9dee78dd7989fcff3f9a80824fa2b84ee6a11e06d"
+    },
+    {
+      "path": "scripts/analyze_separated_boost_limits.py",
+      "bytes": 6033,
+      "sha256": "f5c0b9829d2157199489ac3c928e3ce743a68134cc7af6a951f29b92e1d1baeb"
+    },
+    {
+      "path": "scripts/analyze_system_local_wire.py",
+      "bytes": 2164,
+      "sha256": "5fad8da2c6eba0d5066818928b87959344cd666bbb137eaf4e1cc169969fe427"
+    },
+    {
+      "path": "scripts/analyze_usb_audio_supply_clock.py",
+      "bytes": 2745,
+      "sha256": "ce1156a2bb5c92124111010c9cfa23c8899c22ced8d6f2bccf78b7b133917a83"
+    },
+    {
+      "path": "scripts/analyze_usb_remaining_branches.py",
+      "bytes": 2165,
+      "sha256": "f5d80b20b6107f7e1d0646e31bcfcbe1aec8c0a92676942b810aa4b0f7ef332c"
+    },
+    {
+      "path": "scripts/audit_carrier_power_ledger.py",
+      "bytes": 6530,
+      "sha256": "c4087c661c17f5261e8c736ae031d0146a6579d8b2edef57905fc8af01554a1a"
+    },
+    {
+      "path": "scripts/audit_display_envelope.py",
+      "bytes": 6576,
+      "sha256": "5ae51019e950c279e04374ffbbde15f3fa2da822a12e07adaef503306dd38461"
+    },
+    {
+      "path": "scripts/audit_dual_module_controls.py",
+      "bytes": 5358,
+      "sha256": "b83290e1295108c984186d3fbd2c2352ccbbf1639bd464194513f22feedc7d11"
+    },
+    {
+      "path": "scripts/build_aon_local_supplies.tsx",
+      "bytes": 1522,
+      "sha256": "9c2b90694903f153982e184944a7d46dfc8db1b2ed6d023fd33498ed0417ec15"
+    },
+    {
+      "path": "scripts/build_audio_usb_pair.tsx",
+      "bytes": 1499,
+      "sha256": "a12c0747a4b3ef174104217fba628db7a9259b8c828ba66475164523e17a6293"
+    },
+    {
+      "path": "scripts/build_controller_usb_placement.tsx",
+      "bytes": 1804,
+      "sha256": "2f7f15d66dc8f6996a33e514b36bec61bb7ed7f8e5de102ff57b6f2ce691b921"
+    },
+    {
+      "path": "scripts/build_controller_usb_reference.tsx",
+      "bytes": 1712,
+      "sha256": "30616c9ba11954dd3ee7aa1216f29542d8b9cec118aa5bcfceac8ab32d431747"
+    },
+    {
+      "path": "scripts/build_fault_separated_boost.tsx",
+      "bytes": 1619,
+      "sha256": "423bfec87b2303421c8d7e7f0fde667daa8dc1adb06c9cf1c48028709d629654"
+    },
+    {
+      "path": "scripts/build_hub_control_escapes.tsx",
+      "bytes": 1703,
+      "sha256": "3a67189cec03414aff908af2fd2add44e08fb3faa236f7bbc1bc12c840478653"
+    },
+    {
+      "path": "scripts/build_module_3v3.tsx",
+      "bytes": 1677,
+      "sha256": "65d1b881d5c68fe7ad6fe0004ae2b90c0d1dca095d3804a687abb392ca004ed2"
+    },
+    {
+      "path": "scripts/build_system_local_supplies.tsx",
+      "bytes": 1531,
+      "sha256": "2bb8e0ae99b316bfa6109ea43cb10f704353b5d3b5e70ba0714b82b69d86d0ab"
+    },
+    {
+      "path": "scripts/build_usb_audio_supply_clock.tsx",
+      "bytes": 1722,
+      "sha256": "18e7a84d1674b1f9e40ce8c39ce963593fb5e823ad7a7eef191bacad605d921f"
+    },
+    {
+      "path": "scripts/build_usb_remaining_branches.tsx",
+      "bytes": 1722,
+      "sha256": "32f95c5a5e4b364352d4a293613595ff742c6cd4d8f6cfb611bdf440c4eda88d"
+    },
+    {
+      "path": "scripts/check_fault_separated_boost_placement.mjs",
+      "bytes": 682,
+      "sha256": "c8fabb0c915b88f02b95dfd85e7c6640ed54a5e415654270dcc592b78aa9b289"
+    },
+    {
+      "path": "scripts/complete_aon_joint_ground.py",
+      "bytes": 4518,
+      "sha256": "fedf5f1bd0b2f71e0fd966e08fd2df126368669f4f258d0bf8b49b442de87fca"
+    },
+    {
+      "path": "scripts/complete_hub_control_endpoint_escapes.py",
+      "bytes": 6492,
+      "sha256": "6d4f9debe8934d13a673eaf6ff57c4d9c08b5b9239121777d16e75c8dd658efe"
+    },
+    {
+      "path": "scripts/complete_hub_control_escapes.py",
+      "bytes": 5794,
+      "sha256": "d7956c2060abc9ddf41747392202095a8334a94981cd6fc769b751901d3c18f4"
+    },
+    {
+      "path": "scripts/complete_hub_control_inner_layers.py",
+      "bytes": 6799,
+      "sha256": "7a9fa70f2d579aca863140fd997358541c3bf2198f1cc5fe630283055900b152"
+    },
+    {
+      "path": "scripts/complete_hub_control_tree.py",
+      "bytes": 5736,
+      "sha256": "929cb06070188257c984a5916bf7fc511d19ff9f83e7d3f60bfd3519a2c8a884"
+    },
+    {
+      "path": "scripts/complete_hub_control_via_endpoints.py",
+      "bytes": 6992,
+      "sha256": "f0a38a728b52c04524b226095461cb3af75e783ed9c06e01992a9b2b166785ad"
+    },
+    {
+      "path": "scripts/diagnose_hub_control_escapes.py",
+      "bytes": 3477,
+      "sha256": "9e5abc96cfb89bc9f5f1ec939d62deaa76fd81fcd38c69537e2c4b8b5d0254a2"
+    },
+    {
+      "path": "scripts/diagnose_hub_control_removal.py",
+      "bytes": 3512,
+      "sha256": "170f919c8527226fa8036db7aaedc263dd8905a11f6c686abb9ff27ed6587e48"
+    },
+    {
+      "path": "scripts/diagnose_switch_control_sources.py",
+      "bytes": 4379,
+      "sha256": "b01397cc7c9f0a1fe736df0715fd1ed6bd02ce9589042c85d8d4fa1d81fb4348"
+    },
+    {
+      "path": "scripts/evaluate_hub_native_fanout.tsx",
+      "bytes": 1066,
+      "sha256": "e7c429416597c9840e4f8b976b3925bb0f407ae277b8930b1cfa3033f4b0cec9"
+    },
+    {
+      "path": "scripts/import_fault_separated_boost_part.mjs",
+      "bytes": 1577,
+      "sha256": "da2924bc3583480274438c946395848b1ef7dfb48b1cdfff9fc13808baff771b"
+    },
+    {
+      "path": "scripts/local_copper_router_via_endpoints.py",
+      "bytes": 5769,
+      "sha256": "a2b3b6d792aa56bd2a79804d0900acdfa7ac4bd4889f3fbdd8b0e16865d816f3"
+    },
+    {
+      "path": "scripts/local_routing_context.py",
+      "bytes": 5027,
+      "sha256": "5386c024fe9273d596bac92514762285df29ae91b9ddb6b39667aa31315a1492"
+    },
+    {
+      "path": "scripts/plan_aon_local_ground.py",
+      "bytes": 3157,
+      "sha256": "e88195c6ce3be7992a9731bc625bd424047ce00a20aec39a0a8b207262fbcea5"
+    },
+    {
+      "path": "scripts/plan_aon_local_supplies.py",
+      "bytes": 2600,
+      "sha256": "d88526229199aecd41e2d24a299065e01ec789c2539b5a22f5009db7655090c5"
+    },
+    {
+      "path": "scripts/plan_audio_usb_pair.py",
+      "bytes": 8002,
+      "sha256": "d5d96a7d3fb0fb91f3ac75ff5b8d09dd4a015ac819e3f4632fd602d905d5ad80"
+    },
+    {
+      "path": "scripts/plan_controller_usb_near_paths.py",
+      "bytes": 9078,
+      "sha256": "f50867ccea833b03506438f8ec1037211a7e7471717424e3523ed36f9a813f88"
+    },
+    {
+      "path": "scripts/plan_controller_usb_near_placement.py",
+      "bytes": 5973,
+      "sha256": "8fc20133a873b3060ef4170dc36c58a8bcb3995f6aaf6aaa270de7c49f477a97"
+    },
+    {
+      "path": "scripts/plan_controller_usb_reference.py",
+      "bytes": 7943,
+      "sha256": "ccce8ee5027777f17f2c35e74db6c455b7d52391b0f8ce2a55bb173402ddf568"
+    },
+    {
+      "path": "scripts/plan_hub_catalog_escapes.py",
+      "bytes": 6239,
+      "sha256": "ad8f3e274e283a79403f971a7cebe1ecfb29543ff61364a9abc4e019378f69a6"
+    },
+    {
+      "path": "scripts/plan_hub_control_escapes.py",
+      "bytes": 6056,
+      "sha256": "eda4d04f9bb02cd81eed18df3a7889199b70f003de409e96ba9fa7b638c6d32a"
+    },
+    {
+      "path": "scripts/plan_hub_control_restoration.py",
+      "bytes": 4647,
+      "sha256": "29d880f5167aed1c94cf7ed0a2dddee15e2b6348c8a49e49c697e603c759b099"
+    },
+    {
+      "path": "scripts/plan_hub_control_second_ground.py",
+      "bytes": 4600,
+      "sha256": "4154a45c4b29c8babd66b8b982c00786bc231a275c8b55cbcf53fe212198f57d"
+    },
+    {
+      "path": "scripts/plan_hub_joint_escapes.py",
+      "bytes": 4623,
+      "sha256": "62cd46d5724ddd6373ddca17d0c1db22fd00ace92e52675db28061a66f4068bd"
+    },
+    {
+      "path": "scripts/plan_hub_narrow_escapes.py",
+      "bytes": 6236,
+      "sha256": "aded7f5195ef9a3e8ddcc8b1fc20b3c11a5c563f0d4cc98652d67443ccc1c4ac"
+    },
+    {
+      "path": "scripts/plan_hub_three_track_escapes.py",
+      "bytes": 6281,
+      "sha256": "746a6761be0079a0fb59695fa9882c7dde64c5aad7fbd64230f18c6211dab2dc"
+    },
+    {
+      "path": "scripts/plan_hub_two_strap_escapes.py",
+      "bytes": 4740,
+      "sha256": "f7616cc1932491cf16435d4fcd3a0eb8e00a8479cf7e197a470f54837d4c4a73"
+    },
+    {
+      "path": "scripts/plan_module_3v3.py",
+      "bytes": 4172,
+      "sha256": "13232985fe56c22e6838616c14e95a305afd96eb555c594efa83d447186b10b0"
+    },
+    {
+      "path": "scripts/plan_module_3v3_ground.py",
+      "bytes": 3688,
+      "sha256": "1ee5f3c4874c4e006d561862c0425ed63e23f5361df874865c08aa3ae8af7780"
+    },
+    {
+      "path": "scripts/plan_system_local_ground.py",
+      "bytes": 2294,
+      "sha256": "a33220cd50d1e2b333a16dcabb1a6fa8f77b38d2b62efea5b82b50268e8a9403"
+    },
+    {
+      "path": "scripts/plan_system_local_supplies.py",
+      "bytes": 2318,
+      "sha256": "fb0b636f693d3841fc4453d33bd1828d106273361db6ff36dd06613587d093ed"
+    },
+    {
+      "path": "scripts/plan_usb_audio_supply_clock.py",
+      "bytes": 5793,
+      "sha256": "d1fba54a661b75680eb237d1ea8b302679cd5bef0ff64bde3603b820447bdbae"
+    },
+    {
+      "path": "scripts/plan_usb_audio_supply_clock_ground.py",
+      "bytes": 4518,
+      "sha256": "96a0882ded72a377a46da70fb5d8018d98b118d72e1d5cc7a47c0b0fc6cf54d7"
+    },
+    {
+      "path": "scripts/plan_usb_remaining_branches.py",
+      "bytes": 4051,
+      "sha256": "4dcf25fa97dfa1acb481cc966064d585055357aaf039a36e2a2393063aa653de"
+    },
+    {
+      "path": "scripts/plan_usb_switch_cluster.py",
+      "bytes": 6110,
+      "sha256": "03b9c004cb6fa116e24cf60221ed31cfa49aab59a1bced78446751da6d184695"
+    },
+    {
+      "path": "scripts/plot_aon_local_supplies.py",
+      "bytes": 4352,
+      "sha256": "690f115c2846a493ba45c0607a4f05a67d284b8ca19d15fd2e6ed525e284153c"
+    },
+    {
+      "path": "scripts/plot_audio_usb_pair.py",
+      "bytes": 4670,
+      "sha256": "31c55604e0db4dae7eb4fb84358ead8ee0d9110a88a12853f5719faed437249a"
+    },
+    {
+      "path": "scripts/plot_controller_usb_placement.py",
+      "bytes": 4463,
+      "sha256": "0b23efafeb43cc8b4ffa99bd13cac53f7b7417d4dc2fef7231397f0b5a5976d4"
+    },
+    {
+      "path": "scripts/plot_controller_usb_reference.py",
+      "bytes": 4518,
+      "sha256": "f2da501cd65ca969b727829f34af4af7dce984cfe45d9d618807f8cf24d1fd30"
+    },
+    {
+      "path": "scripts/plot_hub_control_escapes.py",
+      "bytes": 4848,
+      "sha256": "c6e658e4427a18b1e8f6dc5bc77e7c9b4deb30d1467699d10c495ce5ca83e18f"
+    },
+    {
+      "path": "scripts/plot_hub_local_escapes.py",
+      "bytes": 2810,
+      "sha256": "496c9cc0765d8d3e61286232be5211752b52bf92dc546bbafef5d125854c7dfe"
+    },
+    {
+      "path": "scripts/plot_module_3v3.py",
+      "bytes": 4323,
+      "sha256": "dfe2a38add566c79699748a100e3bec392b1887eaf13eab4dd8836ac7703ef43"
+    },
+    {
+      "path": "scripts/plot_separated_boost_limits.py",
+      "bytes": 2669,
+      "sha256": "f2243ef16ecc571f024b5c9999e9c0672c0f49f70526d96a33d38a8793829f50"
+    },
+    {
+      "path": "scripts/plot_system_local_supplies.py",
+      "bytes": 4448,
+      "sha256": "f06b5fa521ee8a6f8af3b723b3b55b6ee96ec0abe114c34438e148ee8b23fa48"
+    },
+    {
+      "path": "scripts/plot_usb_audio_supply_clock.py",
+      "bytes": 4890,
+      "sha256": "c18e5d329e757767d94e16e504419ea247732394625ee5e37d1b9cff8370703d"
+    },
+    {
+      "path": "scripts/plot_usb_remaining_branches.py",
+      "bytes": 4843,
+      "sha256": "5de8927786026871a317776a054d641244054918ad9a239a70ea22c88bc0524a"
+    },
+    {
+      "path": "scripts/review_usb_audio_interfaces.py",
+      "bytes": 4075,
+      "sha256": "19ec11b7f440d179d18d391b71f4ea4dfac0b0e8c0632d0141435dc28ee0cf47"
+    },
+    {
+      "path": "scripts/screen_controller_usb_bypass_return.py",
+      "bytes": 5813,
+      "sha256": "c5e1522244556412aabda6711029a0eddd11c7184122b2f48035bf3da6d46216"
+    },
+    {
+      "path": "scripts/screen_module_gpio_supply.py",
+      "bytes": 4094,
+      "sha256": "5a8be0afbc0f18ec94e09dd84ad2b44c93569a1c2f704dfd43b34ea4810c6fd2"
+    },
+    {
+      "path": "scripts/search_usb_remaining_branches.py",
+      "bytes": 4560,
+      "sha256": "8c5ca1a45cec08d16c7b82cc6ed8b6650713cafe632207b0404b3a3cf5124b8d"
+    },
+    {
+      "path": "scripts/verify_aon_local_supplies.py",
+      "bytes": 5292,
+      "sha256": "1ca2b41b7fc80455c0245a58d38c776204502aa21374a32b2fb2afb9ad91ff12"
+    },
+    {
+      "path": "scripts/verify_aon_local_supplies.sh",
+      "bytes": 2200,
+      "sha256": "551f3c8431594fb04a5d02f775998c5bafe1e55d9be145db07e3aa63096f905c"
+    },
+    {
+      "path": "scripts/verify_audio_usb_pair.py",
+      "bytes": 7143,
+      "sha256": "9cc17df9f703cf0a89952889e05c5d4fac71c5bed220c059563d2f935eefda1d"
+    },
+    {
+      "path": "scripts/verify_audio_usb_pair.sh",
+      "bytes": 2346,
+      "sha256": "ef492edca5fe234edfe557681b97200ce36914ba214f74b9db224bfbd12c8906"
+    },
+    {
+      "path": "scripts/verify_controller_usb_placement.py",
+      "bytes": 4899,
+      "sha256": "6d870ae833bfaae671d78b176026b3d629a83e5add178027c5a58e9eeb148408"
+    },
+    {
+      "path": "scripts/verify_controller_usb_placement.sh",
+      "bytes": 1791,
+      "sha256": "9004e30e1a143897400fa4eaddf4c2d6df5cd14afe345f9307b1b30757d49073"
+    },
+    {
+      "path": "scripts/verify_controller_usb_placement_cad.mjs",
+      "bytes": 5077,
+      "sha256": "228d16a6d94087cfddbcdb6ffacf175d952c80d9077d7b7c5490f356fc1a6450"
+    },
+    {
+      "path": "scripts/verify_controller_usb_placement_stage.py",
+      "bytes": 2604,
+      "sha256": "331783b4dff02e3cfa6490a3e8441a4073f8c7125ba78287ee0d999386d3b348"
+    },
+    {
+      "path": "scripts/verify_controller_usb_reference.py",
+      "bytes": 4857,
+      "sha256": "dbfb2e1f2cd5610259b7aa521f5a4e66100e124e7247d18c852d17e86719a732"
+    },
+    {
+      "path": "scripts/verify_controller_usb_reference.sh",
+      "bytes": 1764,
+      "sha256": "453a28fab59dd0b845e915a4498cbab018795c524067af94eebeff5b672cfa0b"
+    },
+    {
+      "path": "scripts/verify_controller_usb_reference_cad.mjs",
+      "bytes": 4020,
+      "sha256": "f0ecf1ff2ffca153de4204bb1640062e56206182b7b51fd1710c073b443c9005"
+    },
+    {
+      "path": "scripts/verify_fault_separated_boost.py",
+      "bytes": 3613,
+      "sha256": "a5b9b3bd620f9c1d96caa618cd5bad7cb9613612d4eea15ee6387bf84ed2ab91"
+    },
+    {
+      "path": "scripts/verify_fault_separated_boost.sh",
+      "bytes": 891,
+      "sha256": "4dae8dbfeeabe4b82116f7d9e8308d0af11e0bd81a77b7f06755dcbc70c715de"
+    },
+    {
+      "path": "scripts/verify_fault_separated_boost_cad.mjs",
+      "bytes": 2321,
+      "sha256": "4115f2d929f920eecbce799218aa1e41ab82f8f6d213eb4152e0a76820bd70a2"
+    },
+    {
+      "path": "scripts/verify_hub_control_escapes.py",
+      "bytes": 5620,
+      "sha256": "50c619f604a775735c14aa40be2cf708cb49be3e8ab31a3cc84f55e24d9c33b8"
+    },
+    {
+      "path": "scripts/verify_hub_control_escapes.sh",
+      "bytes": 1932,
+      "sha256": "9398159f273ab2fc6bdefafea9b1ab397a4698c69cf220d2ce3784ac1c89ed7d"
+    },
+    {
+      "path": "scripts/verify_module_3v3.py",
+      "bytes": 4207,
+      "sha256": "0ab7611966e3a9b3bd2be56be138aa6d48241b0d82fc7c3684fca586d386be6a"
+    },
+    {
+      "path": "scripts/verify_module_3v3.sh",
+      "bytes": 1569,
+      "sha256": "419ba4740ffb3209c40cb180dc9a434a169312a6046ab51c668aa320700fc6bb"
+    },
+    {
+      "path": "scripts/verify_system_local_supplies.py",
+      "bytes": 5169,
+      "sha256": "4b523c8459b7683a1fd70c7911fabbdb44720f6f6e97460f923666b1388fbee1"
+    },
+    {
+      "path": "scripts/verify_system_local_supplies.sh",
+      "bytes": 2152,
+      "sha256": "738feb29d41c43421f1922b07464657e90526895ddb93c78379a902ba56b6297"
+    },
+    {
+      "path": "scripts/verify_usb_audio_supply_clock.py",
+      "bytes": 4376,
+      "sha256": "c621195ee491ec6021b176dab3191329c689a66a63ccf704fbae0d9e6efa8024"
+    },
+    {
+      "path": "scripts/verify_usb_audio_supply_clock.sh",
+      "bytes": 2066,
+      "sha256": "2b56a11583ebfef9961bd3af7f3e420161db7c22d67157e868f15dd38d8f1968"
+    },
+    {
+      "path": "scripts/verify_usb_remaining_branches.py",
+      "bytes": 4544,
+      "sha256": "d8c7894a7048cff5cb12153a87766ae504801480a0968fb43226d56dfe85a124"
+    },
+    {
+      "path": "scripts/verify_usb_remaining_branches.sh",
+      "bytes": 1978,
+      "sha256": "da1bb38f1a22b8ca48b0bf8d5e1363fb5b4a531e65be79a66375550b2a25aaec"
+    },
+    {
+      "path": "scripts/verify_via_endpoint_router.py",
+      "bytes": 1317,
+      "sha256": "f3d23f690caad0404484fd66f96e179a042af2629014b921dbe88c5d5e39ae94"
+    },
+    {
+      "path": "studies/aon-local-supplies.tsx",
+      "bytes": 1836,
+      "sha256": "dc9e7ef19e0d7af837af6b3dc532775bbd2e3044faa7577e29328ec8cd53aa83"
+    },
+    {
+      "path": "studies/audio-usb-pair.tsx",
+      "bytes": 2926,
+      "sha256": "409c66d902c2910a0b7d1f8a5a43732f00a66244784ae820afe9944d93a0cbdb"
+    },
+    {
+      "path": "studies/controller-usb-placement.tsx",
+      "bytes": 4964,
+      "sha256": "e808ca64c85f2544b68da25ea2393a564faf2f4b12c06febe75482123e2e6a03"
+    },
+    {
+      "path": "studies/controller-usb-reference.tsx",
+      "bytes": 3368,
+      "sha256": "e0a0bbb84fa0ec1161ef346fb80f4c9e9345450ace1126b00013f88afa805cfa"
+    },
+    {
+      "path": "studies/fault-separated-boost.tsx",
+      "bytes": 567,
+      "sha256": "a6971e8b118822a455539d5a89970785697d858240853d058eac81e41e90aade"
+    },
+    {
+      "path": "studies/hub-control-escape.tsx",
+      "bytes": 4208,
+      "sha256": "17feaf7c2510a90a9826cd300528959479fc5a48d160c01978d52b8e7198b29f"
+    },
+    {
+      "path": "studies/hub-native-fanout.tsx",
+      "bytes": 1184,
+      "sha256": "b1036ccd8121534a8f8fcbcecd58e4fd441b20fbfc078f1849d9d3800f4d43bd"
+    },
+    {
+      "path": "studies/module-3v3.tsx",
+      "bytes": 1391,
+      "sha256": "b7ddb373f358c38d5467cae52c3f630e283d4c41c525dff34edb56a25e0061c8"
+    },
+    {
+      "path": "studies/pcie-controls.tsx",
+      "bytes": 1585,
+      "sha256": "39ac57ccc22fa1158f413b8f08e4fc11a02b712fb21faab5fdfd9f3cffef6ec8"
+    },
+    {
+      "path": "studies/system-local-supplies.tsx",
+      "bytes": 1849,
+      "sha256": "de03c3ab152429384560601b7ac0fd06b7a78c9be86592a7edcc09a146febf32"
+    },
+    {
+      "path": "studies/usb-audio-supply-clock.tsx",
+      "bytes": 1925,
+      "sha256": "6bc91b77fc271f85c564b2884463e272b8064aca9e7c957bb7c292fa5985ea38"
+    },
+    {
+      "path": "studies/usb-remaining-branches.tsx",
+      "bytes": 1433,
+      "sha256": "f5522567c5f8cf02a9c82d791200502214c179cdff8e40ccc5818585b4b94538"
+    },
+    {
+      "path": "studies/usb-switch-cluster.tsx",
+      "bytes": 1401,
+      "sha256": "8795ea3c592bc41fdf0a465f748ba4503216a04e738e39a38061d2dee0b8fc55"
+    }
+  ]
+}

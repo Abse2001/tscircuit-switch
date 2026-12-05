@@ -1,0 +1,31 @@
+{
+  "checked_UTC_date": "2026-12-05",
+  "codec": {
+    "mpn": "PCM2912APJTR",
+    "source": "https://www.ti.com/lit/ds/symlink/pcm2912a.pdf",
+    "revision": "SLES230A August2015",
+    "USB": "full speed",
+    "application_series_resistors_ohm": [
+      22,
+      33
+    ],
+    "existing_R700_R701_ohm": 33,
+    "termination_values_changed": false
+  },
+  "fabricator": {
+    "guide": "https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator",
+    "guide_updated": "2026-11-10",
+    "current_calculator_external_1oz_copper_mil": 1.6,
+    "current_calculator_inner_0p5oz_copper_mil": 0.6,
+    "mask_base_mil": 1.2,
+    "mask_above_trace_mil": 0.6,
+    "mask_between_traces_mil": 1.2,
+    "mask_er": 3.8,
+    "trace_top_width_reduction_mil": 0.7,
+    "guide_says_4_to_8_layer_core_material": "Nan Ya NP-155F",
+    "exact_stackup_or_impedance_calculation_run": false,
+    "old_nominal_thicknesses_are_not_calculator_model_acceptance": true
+  },
+  "coupled_0p3mm_width_0p15mm_gap_is_90ohm_proven": false,
+  "USB_eye_enumeration_audio_or_complete_port3_accepted": false
+}

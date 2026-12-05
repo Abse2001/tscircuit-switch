@@ -55,7 +55,7 @@ class Context:
             elif x['type']=='pcb_via' and x.get('pcb_trace_id')not in self.trace_nets:
                 self.objects.append({'kind':'via','id':x['pcb_via_id'],'g':Point(x['x'],x['y']).buffer(x['outer_diameter']/2),'layers':set(x['layers']),'net':ns.get(x.get('source_net_id'))})
         for t in j:
-            if t['type']!='pcb_trace' or self.trace_nets[t['pcb_trace_id']]not in ['CTRL_USB_N','CTRL_USB_P','CTRL_SWITCH_USB_N','CTRL_SWITCH_USB_P','AUDIO_XTI','AUDIO_XTO']:continue
+            if t['type']!='pcb_trace' or self.trace_nets[t['pcb_trace_id']]not in ['CTRL_USB_N','CTRL_USB_P','CTRL_SWITCH_USB_N','CTRL_SWITCH_USB_P','AUDIO_XTI','AUDIO_XTO','AUDIO_USB_N','AUDIO_USB_P']:continue
             for u,v in zip(t['route'],t['route'][1:]):
                 if u['route_type']==v['route_type']=='wire' and u['layer']==v['layer'] and u['layer']in ['top','bottom']:
                     self.objects.append({'kind':'wire','id':'known-reference-reservation','g':LineString([(u['x'],u['y']),(v['x'],v['y'])]).buffer(max(u['width'],v['width'])/2+.15),'layers':{'inner1'if u['layer']=='top'else'inner2'},'net':'GND_REFERENCE_RESERVATION'})

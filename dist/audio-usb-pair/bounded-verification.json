@@ -1,0 +1,41 @@
+{
+  "status": "PASS_LOCAL_CODEC_USB_AND_BOUNDED_GND_REFERENCE_GEOMETRY",
+  "input_sha256": "6087fb2334b9a8676f9646f2f052072fcf49bba213ceffc22bcb38a9f0edbd8b",
+  "baseline_sha256": "5ac86f0aaf0bb6359606f9d15ecfeac743eb0eac6d4b883ab9d1d13662540aec",
+  "tracks": 541,
+  "vias": 552,
+  "added_signal_tracks": 2,
+  "added_signal_vias": 4,
+  "added_GND_reference_vias": 2,
+  "all_old_parts_pads_positions_pinout_CAD_routed_tracks_and_vias_exact": true,
+  "intentional_pour_changes": {
+    "CTRL_3V3": {
+      "removed_mm2": 28.546188969373414,
+      "added_mm2": 4.253745757027573e-13,
+      "outside_scope_removed_mm2": 5.4004023475329204e-14,
+      "outside_scope_added_mm2": 4.238144701054587e-13
+    },
+    "GND": {
+      "removed_mm2": 0.0,
+      "added_mm2": 10.98191254350897,
+      "outside_scope_removed_mm2": 0.0,
+      "outside_scope_added_mm2": 0.0
+    }
+  },
+  "pour_scope_bounds_mm": [
+    26.389999999999997,
+    -10.709999999999999,
+    30.51,
+    -3.59
+  ],
+  "remaining_findings": 290,
+  "selected_nets": 186,
+  "selected_ports_connected": 979,
+  "GND_ports_connected": 346,
+  "CTRL3V3_ports_connected": 72,
+  "all_prior_physical_tree_partitions_exact": true,
+  "wire_skew_mm": 0.48064793434635256,
+  "outside_pad_wire_skew_mm": 0.48121982318303846,
+  "controlled_impedance_complete_port3_USB_or_hardware_accepted": false,
+  "order_ready": false
+}
