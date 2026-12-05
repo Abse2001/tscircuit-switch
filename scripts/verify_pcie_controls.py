@@ -13,7 +13,10 @@ def extract(j):
   p=ps[pp[pad['pcb_port_id']]['source_port_id']];key=(cs[p['source_component_id']]['name'],p['pin_number']);pads[key]=(pad,pn[p['source_port_id']])
  return pads,{c['name']:c for c in cs.values()}
 def clean(x):return {k:v for k,v in x.items() if not k.endswith('_id') and k!='subcircuit_connectivity_map_key'}
-a,ac=extract(before);b,bc=extract(after);assert a.keys()==b.keys() and ac.keys()==bc.keys()
+a,ac=extract(before);b,bc=extract(after);pd=json.loads((r/'evidence/usb-pd/carrier-additions.json').read_text()) if '--usb-pd' in sys.argv else {'pad_keys':[],'components':[],'added_ground_ports':0}
+assert not a.keys()-b.keys() and b.keys()-a.keys()=={tuple(k) for k in pd['pad_keys']}
+assert not ac.keys()-bc.keys() and bc.keys()-ac.keys()==set(pd['components'])
+expected_ground_ports=334+pd['added_ground_ports']
 changed=[]
 for key,(old,oldnets) in a.items():
  new,newnets=b[key];assert clean(old)==clean(new),(key,'geometry')
@@ -26,5 +29,5 @@ for name,c in ac.items():
 assert next(x for x in before if x['type']=='pcb_board')['outline']==next(x for x in after if x['type']=='pcb_board')['outline']
 def routes(j):return collections.Counter(json.dumps([{k:v for k,v in p.items() if k not in ['start_pcb_port_id','end_pcb_port_id']} for p in t['route']],sort_keys=True) for t in j if t['type']=='pcb_trace')
 assert not routes(before)-routes(after),'Prior accepted copper changed'
-check=json.loads((d/'independent-checks.json').read_text());ground=json.loads((d/'ground-islands.json').read_text());accept=json.loads((d/'acceptance.json').read_text());sha=hashlib.sha256(raw).hexdigest();assert check['input_sha256']==ground['input_sha256']==sha;assert accept['phase_candidate_passes'];assert ground['ground_ports']==334 and ground['disconnected_ground_ports']==0
-out={'result':'PASS','input_sha256':sha,'baseline_sha256':hashlib.sha256(base).hexdigest(),'exact_pin_net_changes':plan['intentional_pin_net_changes'],'unchanged_pad_geometry':len(a),'prior_traces_preserved':sum(routes(before).values()),'all_other_pin_nets_and_values_unchanged':True,'ground_ports_connected':334,'hardware_accepted':False,'remaining':['SSD supply, reference clock, high-speed routing, firmware, mating and complete-board qualification']};(d/'pcie-controls-verification.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))
+check=json.loads((d/'independent-checks.json').read_text());ground=json.loads((d/'ground-islands.json').read_text());accept=json.loads((d/'acceptance.json').read_text());sha=hashlib.sha256(raw).hexdigest();assert check['input_sha256']==ground['input_sha256']==sha;assert accept['phase_candidate_passes'];assert ground['ground_ports']==expected_ground_ports and ground['disconnected_ground_ports']==0
+out={'result':'PASS','input_sha256':sha,'baseline_sha256':hashlib.sha256(base).hexdigest(),'exact_pin_net_changes':plan['intentional_pin_net_changes'],'unchanged_pad_geometry':len(a),'prior_traces_preserved':sum(routes(before).values()),'all_other_pin_nets_and_values_unchanged':True,'ground_ports_connected':expected_ground_ports,'hardware_accepted':False,'remaining':['SSD supply, reference clock, high-speed routing, firmware, mating and complete-board qualification']};(d/'pcie-controls-verification.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))

@@ -1,8 +1,8 @@
 {
   "source_sha256": {
-    "index.tsx": "f90df629fb914dc527371003842276b489dcf60ddc57795b901d14159c26a90e",
-    "package.json": "6b2ca639cd560dfe3d1a1ea281234bd7d0443bf4b990d213dd3721fd8a9f374e",
-    "package-lock.json": "1e667697e5ba5f557719622cd76e95ed1678987c2df38737de6938ffd8adae7d",
+    "index.tsx": "2266378a2b4f4be5705f141bfb0a05ff14abcd2f1c613635e051c64cb0e2ed20",
+    "package.json": "2e2fd31c1fbea506bd3a147a1fa29837d200b4dfdeb2dfb81fb0996f9e724f9e",
+    "package-lock.json": "9486fab8158f32c41a3ec533858614df8581a05eebe2d8b2c684efe5b8a66ef6",
     "circuits/charger-1s.tsx": "12752346969a92c0f6bed3d68c6965fadfacf0861a965657ca2fac10955a1e7a",
     "circuits/controller-routing.tsx": "2e5a3bca44ed152ce9583591f7ee6f622168d91d3bfaf06a54a19c273218a012",
     "circuits/ground-network.tsx": "745891dc64fc6eaec37f41ede37ee85e3232272215443bd1ed418bf040147b17",
@@ -10,15 +10,19 @@
     "circuits/pcie-control-routing.tsx": "65245d2ef8a84009e2f3b4d17f5176bac54d34c60232d47ad6e9056ff02e9449",
     "circuits/sd-power.tsx": "d7ce4a048c614795ff5f046fcb16edac509ce12831d42f6264dfcadf9d3710e3",
     "circuits/supplier-display-review.tsx": "e4cab9827a1ef3dec4c382677856ba7ca89be4e321b04ea0b394faae0bccac04",
+    "circuits/usb-pd-routing.tsx": "e46d664c77cbafdd539d8cab843890c52358ecabcad1dd6f53d4dc36ca33b565",
+    "circuits/usb-pd-support.tsx": "d42acce0dda28aad804d774826090f5bd9c95a01fd2c62bccd815b3c741cfa87",
     "imports/0402WGF4702TCE.tsx": "d6a1f307c3ac2358ee5d1841e7881ffdabfb2350c79f15903fbc4f132c7bb235",
     "imports/APCI0107_P001A.tsx": "87c51def6a1ebd01f8b53b808b59851c2df4189ec90c47c3288125e7e9a1ed0b",
     "imports/BQ25798RQMR.tsx": "0d6e2b712a5c9ac08dd2e3c3e2007c5703b52992fbcbf8e09281d5d0e17abeb6",
+    "imports/DMP4015SPSQ_13.tsx": "091137b8ccc75d44e1d1445fe1e84ed1aa01e81da084b99177249f2cb78278c9",
     "imports/HC_FPC_0_5_10P_FHH10.tsx": "01dc64ed75897abe62c062e8378c3b9d18aabf9c4a91aac86008cfab8c4fd205",
     "imports/HC_FPC_0_5_50P_CSH20.tsx": "8a67150f4c246eabbe7eb92df5a4d464a5a607643a17f5598c66d08024aff5a6",
     "imports/MLD_NGFF_M_3_2H.tsx": "6f7d0bfb786e3f86d2f336d001f61bd6b91449df85cb9d11bd3f3e6be4af2bdd",
     "imports/STUSB4500QTR.tsx": "c8a3a7a894a226dbda693555da852567ed6389c708c6a3810bd262e4da51daea",
     "imports/TPS2553DBVR.tsx": "05a24e80236c17a4064ad0b79d4d06de65f30402907885a5498d39806d182502",
     "imports/TPS61288LRQQR.tsx": "b1c934ccd4f07111538424c1f7634d298d53d660ea584d5f60cdb52a6934c121",
+    "imports/TPS63031DSKR.tsx": "b924067ff1ba955e157ecd7a013aeeb7a819651e23122a6d3d4d8f8d6a764b62",
     "imports/models/C11702.tsx": "713a551becf6400801525d62f8dd4443fb853b5fd993c2a90ca3749037e28835",
     "imports/models/C12891.tsx": "0d335d9ca9c19786302bcf292b8e9b25ba6a2f222d4a20dcece74d9e84f414d5",
     "imports/models/C129313.tsx": "d43423e8d0d38ac04081537b4d45e594d8c5ded32b2a27137101b6bc6ac6cbbe",
@@ -54,5 +58,5 @@
     "imports/models/C841645.tsx": "e1bb54ccadf24fe17a1822e60db518803e3eadefe3a3c67810993236af349c67",
     "imports/models/C9382.tsx": "8b25e56dcec2c6ffafc54c4612bd13aa905d0a0e577b008267f123d268ff2b60"
   },
-  "circuit_json_sha256": "77c02eb63d9499100f34531e7adf5e04c9cd8fa82e49c9d64af8d8a4aec9c25e"
+  "circuit_json_sha256": "4b0beee7dec0543614c58596d03207d42ef6cf9fa13de485958b4f419b5c02f7"
 }

@@ -1,5 +1,5 @@
 import React,{Children,cloneElement,isValidElement} from 'react';
-import Main from '../index';
+import Main from './baselines/1.0.11';
 import Controller from './usb-pd-controller';
 // Isolated placement study; no promotion until circuit/power-path and complete-layout checks.
 export const locations:Record<string,[number,number]>={"U90": [5.3, 41], "C1900": [0.8, 38.5], "C1901": [0.8, 41.5], "C1902": [0.8, 43], "C1903": [0.8, 40], "R1900": [10, 39], "R1901": [10, 41], "R1902": [10, 43], "R1903": [10, 45], "R1904": [5, 45.5]};

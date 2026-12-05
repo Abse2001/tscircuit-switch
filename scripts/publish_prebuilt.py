@@ -11,6 +11,8 @@ parser=argparse.ArgumentParser();parser.add_argument('--dry-run',action='store_t
 version=json.loads((r/'package.json').read_text())['version'];name='abse/tscircuit-switch@'+version
 manifest=json.loads((r/'SHA256-MANIFEST.json').read_text());paths=list(manifest['files'])+['SHA256-MANIFEST.json'];files=[];omitted={}
 def payload(group):return {'package_name_with_version':name,'archive_base64':base64.b64encode(gzip.compress(json.dumps({'files':group},ensure_ascii=False,separators=(',',':')).encode(),compresslevel=9,mtime=0)).decode(),'skip_cloud_build':True}
+external_reference_path=r/'evidence/registry-external-archives.json'
+external_references=json.loads(external_reference_path.read_text()) if external_reference_path.exists() else {}
 for p in paths:
  b=(r/p).read_bytes()
  if p in manifest['files']:assert hashlib.sha256(b).hexdigest()==manifest['files'][p],('Stale manifest',p)
@@ -20,8 +22,17 @@ for p in paths:
   if p.endswith('.zip'):
    with zipfile.ZipFile(io.BytesIO(b)) as archive:
     members={n:hashlib.sha256(archive.read(n)).hexdigest() for n in archive.namelist() if not n.endswith('/')}
-   assert members and all(manifest['files'].get(n)==digest for n,digest in members.items()),('Archive contains files not separately preserved',p)
-   omitted[p]={'reason':'Redundant ZIP exceeds registry upload; every member is separately uploaded and byte-verified; exact ZIP preserved on GitHub','sha256':hashlib.sha256(b).hexdigest(),'separately_preserved_members':members}
+   assert members,('Empty historical archive',p)
+   if all(manifest['files'].get(n)==digest for n,digest in members.items()):
+    omitted[p]={'reason':'Redundant ZIP exceeds registry upload; every member is separately uploaded and byte-verified; exact ZIP preserved on GitHub','sha256':hashlib.sha256(b).hexdigest(),'separately_preserved_members':members}
+   else:
+    reference=external_references.get(p);assert reference,('Archive needs an explicit immutable public backup reference',p)
+    assert reference['sha256']==hashlib.sha256(b).hexdigest(),('Stale archive backup reference',p)
+    url=reference['url'];prefix='https://raw.githubusercontent.com/Abse2001/tscircuit-switch/'
+    assert url.startswith(prefix) and len(url[len(prefix):].split('/')[0])==40,('Backup must pin a Git commit',p)
+    with urllib.request.urlopen(url,timeout=120) as response:remote_archive=response.read()
+    assert hashlib.sha256(remote_archive).hexdigest()==reference['sha256'],('Public historical archive hash mismatch',p)
+    omitted[p]={'reason':reference['reason'],'sha256':reference['sha256'],'immutable_public_backup':url,'remote_archive_hash_verified':True,'preserved_members':len(members)}
   else:
    assert p.endswith('.pdf'),('Source/build file too large; do not silently omit',p)
    omitted[p]={'reason':'Reference PDF exceeds bounded registry upload; preserve exact PDF on GitHub','sha256':hashlib.sha256(b).hexdigest()}

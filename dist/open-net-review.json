@@ -1,16 +1,16 @@
 {
-  "input_sha256": "77c02eb63d9499100f34531e7adf5e04c9cd8fa82e49c9d64af8d8a4aec9c25e",
-  "native_unconnected_findings": 882,
-  "unique_unconnected_pcb_ports": 474,
-  "open_named_nets": 197,
+  "input_sha256": "4b0beee7dec0543614c58596d03207d42ef6cf9fa13de485958b4f419b5c02f7",
+  "native_unconnected_findings": 903,
+  "unique_unconnected_pcb_ports": 497,
+  "open_named_nets": 202,
   "single_terminal_open_nets": 125,
-  "multi_terminal_open_nets": 72,
+  "multi_terminal_open_nets": 77,
   "hardware_accepted": false,
   "nets": [
     {
       "net": "AON_3V3",
-      "terminal_count": 15,
-      "unconnected_terminals": 15,
+      "terminal_count": 21,
+      "unconnected_terminals": 21,
       "review_kind": "Multiple endpoints: electrical/power/timing review plus routing required",
       "terminals": [
         {
@@ -146,6 +146,60 @@
           "pcb_port_id": "pcb_port_1201",
           "x": -16.25,
           "y": -37.75,
+          "unconnected": true
+        },
+        {
+          "component": "U90",
+          "pin": 22,
+          "name": "VSYS",
+          "pcb_port_id": "pcb_port_1391",
+          "x": 3.3000039999999995,
+          "y": 40.750064,
+          "unconnected": true
+        },
+        {
+          "component": "C1901",
+          "pin": 1,
+          "name": "pin1",
+          "pcb_port_id": "pcb_port_1397",
+          "x": 1.500024,
+          "y": 41.5,
+          "unconnected": true
+        },
+        {
+          "component": "R1900",
+          "pin": 1,
+          "name": "pin1",
+          "pcb_port_id": "pcb_port_1403",
+          "x": 10.432816,
+          "y": 39,
+          "unconnected": true
+        },
+        {
+          "component": "R1901",
+          "pin": 1,
+          "name": "pin1",
+          "pcb_port_id": "pcb_port_1405",
+          "x": 10.432816,
+          "y": 41,
+          "unconnected": true
+        },
+        {
+          "component": "R1902",
+          "pin": 1,
+          "name": "pin1",
+          "pcb_port_id": "pcb_port_1407",
+          "x": 10.432816,
+          "y": 43,
+          "unconnected": true
+        },
+        {
+          "component": "R1903",
+          "pin": 1,
+          "name": "pin1",
+          "pcb_port_id": "pcb_port_1409",
+          "x": 10.432816,
+          "y": 45,
           "unconnected": true
         }
       ]
@@ -4367,9 +4421,9 @@
     },
     {
       "net": "PD_ALERT_N",
-      "terminal_count": 1,
-      "unconnected_terminals": 1,
-      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
+      "terminal_count": 3,
+      "unconnected_terminals": 3,
+      "review_kind": "Multiple endpoints: electrical/power/timing review plus routing required",
       "terminals": [
         {
           "component": "U97",
@@ -4379,14 +4433,32 @@
           "x": -7.75,
           "y": -36.75,
           "unconnected": true
+        },
+        {
+          "component": "U90",
+          "pin": 19,
+          "name": "ALERT",
+          "pcb_port_id": "pcb_port_1388",
+          "x": 3.3000039999999995,
+          "y": 42.249934,
+          "unconnected": true
+        },
+        {
+          "component": "R1902",
+          "pin": 2,
+          "name": "pin2",
+          "pcb_port_id": "pcb_port_1408",
+          "x": 9.567184,
+          "y": 43,
+          "unconnected": true
         }
       ]
     },
     {
       "net": "PD_ATTACH_N",
-      "terminal_count": 1,
-      "unconnected_terminals": 1,
-      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
+      "terminal_count": 3,
+      "unconnected_terminals": 3,
+      "review_kind": "Multiple endpoints: electrical/power/timing review plus routing required",
       "terminals": [
         {
           "component": "U97",
@@ -4396,39 +4468,57 @@
           "x": -7.75,
           "y": -36.25,
           "unconnected": true
-        }
-      ]
-    },
-    {
-      "net": "PD_CC1",
-      "terminal_count": 1,
-      "unconnected_terminals": 1,
-      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
-      "terminals": [
+        },
         {
-          "component": "J90",
-          "pin": 6,
-          "name": "CC1",
-          "pcb_port_id": "pcb_port_28",
-          "x": 21.249934,
-          "y": 40.0259568,
+          "component": "U90",
+          "pin": 11,
+          "name": "ATTACH",
+          "pcb_port_id": "pcb_port_1380",
+          "x": 7.299996,
+          "y": 41.750062,
+          "unconnected": true
+        },
+        {
+          "component": "R1903",
+          "pin": 2,
+          "name": "pin2",
+          "pcb_port_id": "pcb_port_1410",
+          "x": 9.567184,
+          "y": 45,
           "unconnected": true
         }
       ]
     },
     {
-      "net": "PD_CC2",
+      "net": "PD_DISCH_BOUNDARY",
       "terminal_count": 1,
       "unconnected_terminals": 1,
       "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
       "terminals": [
         {
-          "component": "J90",
-          "pin": 12,
-          "name": "CC2",
-          "pcb_port_id": "pcb_port_34",
-          "x": 18.24994,
-          "y": 40.0259568,
+          "component": "U90",
+          "pin": 9,
+          "name": "DISCH",
+          "pcb_port_id": "pcb_port_1378",
+          "x": 7.299996,
+          "y": 40.750064,
+          "unconnected": true
+        }
+      ]
+    },
+    {
+      "net": "PD_GPIO_N",
+      "terminal_count": 1,
+      "unconnected_terminals": 1,
+      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
+      "terminals": [
+        {
+          "component": "U90",
+          "pin": 15,
+          "name": "GPIO",
+          "pcb_port_id": "pcb_port_1384",
+          "x": 5.549936,
+          "y": 42.999996,
           "unconnected": true
         }
       ]
@@ -4468,10 +4558,61 @@
       ]
     },
     {
-      "net": "PD_RESET",
+      "net": "PD_ORIENTATION_N",
       "terminal_count": 1,
       "unconnected_terminals": 1,
       "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
+      "terminals": [
+        {
+          "component": "U90",
+          "pin": 17,
+          "name": "A_B_SIDE",
+          "pcb_port_id": "pcb_port_1386",
+          "x": 4.549938,
+          "y": 42.999996,
+          "unconnected": true
+        }
+      ]
+    },
+    {
+      "net": "PD_POWER_OK2_N",
+      "terminal_count": 1,
+      "unconnected_terminals": 1,
+      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
+      "terminals": [
+        {
+          "component": "U90",
+          "pin": 20,
+          "name": "POWER_OK2",
+          "pcb_port_id": "pcb_port_1389",
+          "x": 3.3000039999999995,
+          "y": 41.750062,
+          "unconnected": true
+        }
+      ]
+    },
+    {
+      "net": "PD_POWER_OK3_N",
+      "terminal_count": 1,
+      "unconnected_terminals": 1,
+      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
+      "terminals": [
+        {
+          "component": "U90",
+          "pin": 14,
+          "name": "POWER_OK3",
+          "pcb_port_id": "pcb_port_1383",
+          "x": 6.050062,
+          "y": 42.999996,
+          "unconnected": true
+        }
+      ]
+    },
+    {
+      "net": "PD_RESET",
+      "terminal_count": 3,
+      "unconnected_terminals": 3,
+      "review_kind": "Multiple endpoints: electrical/power/timing review plus routing required",
       "terminals": [
         {
           "component": "U97",
@@ -4481,14 +4622,32 @@
           "x": -7.75,
           "y": -37.25,
           "unconnected": true
+        },
+        {
+          "component": "U90",
+          "pin": 6,
+          "name": "RESET",
+          "pcb_port_id": "pcb_port_1375",
+          "x": 6.549934,
+          "y": 39.000004,
+          "unconnected": true
+        },
+        {
+          "component": "R1904",
+          "pin": 1,
+          "name": "pin1",
+          "pcb_port_id": "pcb_port_1411",
+          "x": 4.567184,
+          "y": 45.5,
+          "unconnected": true
         }
       ]
     },
     {
       "net": "PD_SCL",
-      "terminal_count": 1,
-      "unconnected_terminals": 1,
-      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
+      "terminal_count": 3,
+      "unconnected_terminals": 3,
+      "review_kind": "Multiple endpoints: electrical/power/timing review plus routing required",
       "terminals": [
         {
           "component": "U97",
@@ -4498,14 +4657,32 @@
           "x": -16.25,
           "y": -34.75,
           "unconnected": true
+        },
+        {
+          "component": "U90",
+          "pin": 7,
+          "name": "SCL",
+          "pcb_port_id": "pcb_port_1376",
+          "x": 7.299996,
+          "y": 39.750066,
+          "unconnected": true
+        },
+        {
+          "component": "R1900",
+          "pin": 2,
+          "name": "pin2",
+          "pcb_port_id": "pcb_port_1404",
+          "x": 9.567184,
+          "y": 39,
+          "unconnected": true
         }
       ]
     },
     {
       "net": "PD_SDA",
-      "terminal_count": 1,
-      "unconnected_terminals": 1,
-      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
+      "terminal_count": 3,
+      "unconnected_terminals": 3,
+      "review_kind": "Multiple endpoints: electrical/power/timing review plus routing required",
       "terminals": [
         {
           "component": "U97",
@@ -4514,6 +4691,58 @@
           "pcb_port_id": "pcb_port_1196",
           "x": -16.25,
           "y": -35.25,
+          "unconnected": true
+        },
+        {
+          "component": "U90",
+          "pin": 8,
+          "name": "SDA",
+          "pcb_port_id": "pcb_port_1377",
+          "x": 7.299996,
+          "y": 40.249938,
+          "unconnected": true
+        },
+        {
+          "component": "R1901",
+          "pin": 2,
+          "name": "pin2",
+          "pcb_port_id": "pcb_port_1406",
+          "x": 9.567184,
+          "y": 41,
+          "unconnected": true
+        }
+      ]
+    },
+    {
+      "net": "PD_SINK_GATE_BOUNDARY",
+      "terminal_count": 1,
+      "unconnected_terminals": 1,
+      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
+      "terminals": [
+        {
+          "component": "U90",
+          "pin": 16,
+          "name": "VBUS_EN_SNK",
+          "pcb_port_id": "pcb_port_1385",
+          "x": 5.050064,
+          "y": 42.999996,
+          "unconnected": true
+        }
+      ]
+    },
+    {
+      "net": "PD_VBUS_SENSE_BOUNDARY",
+      "terminal_count": 1,
+      "unconnected_terminals": 1,
+      "review_kind": "Single physical endpoint: investigate missing component/interface, do not invent a route",
+      "terminals": [
+        {
+          "component": "U90",
+          "pin": 18,
+          "name": "VBUS_VS_DISCH",
+          "pcb_port_id": "pcb_port_1387",
+          "x": 4.050065999999999,
+          "y": 42.999996,
           "unconnected": true
         }
       ]
@@ -4974,8 +5203,8 @@
     },
     {
       "net": "USB_C_INPUT_VBUS",
-      "terminal_count": 2,
-      "unconnected_terminals": 2,
+      "terminal_count": 4,
+      "unconnected_terminals": 4,
       "review_kind": "Multiple endpoints: electrical/power/timing review plus routing required",
       "terminals": [
         {
@@ -4994,6 +5223,24 @@
           "pcb_port_id": "pcb_port_38",
           "x": 22.3999571,
           "y": 40.0260203,
+          "unconnected": true
+        },
+        {
+          "component": "U90",
+          "pin": 24,
+          "name": "VDD",
+          "pcb_port_id": "pcb_port_1393",
+          "x": 3.3000039999999995,
+          "y": 39.750066,
+          "unconnected": true
+        },
+        {
+          "component": "C1900",
+          "pin": 1,
+          "name": "pin1",
+          "pcb_port_id": "pcb_port_1395",
+          "x": 1.500024,
+          "y": 38.5,
           "unconnected": true
         }
       ]

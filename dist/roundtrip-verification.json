@@ -1,9 +1,9 @@
 {
   "scope": "SMT and plated-hole pin identity, center, named nets, outline and layer count",
   "result": "PASS",
-  "conductive_pads": 1326,
+  "conductive_pads": 1369,
   "preserved_conductive_pads": 1206,
-  "added_conductive_pads": 120,
+  "added_conductive_pads": 163,
   "smt_pads": 1196,
   "plated_holes": 10,
   "maximum_unplanned_center_difference_mm": 7.105427357601002e-15,
@@ -17,7 +17,7 @@
   "layers": 4,
   "native_error_counts": {
     "pcb_autorouting_error": 1,
-    "pcb_port_not_connected_error": 882
+    "pcb_port_not_connected_error": 903
   },
   "native_warning_counts": {
     "source_refdes_convention_warning": 35,
@@ -28,7 +28,7 @@
     "source_missing_manufacturer_part_number_warning": 1,
     "pcb_component_missing_courtyard_warning": 1,
     "pcb_trace_style_warning": 2,
-    "pcb_copper_pour_isolated_warning": 84
+    "pcb_copper_pour_isolated_warning": 88
   },
   "limitations": [
     "Unrouted connections and preflight autorouting errors remain; not a DRC pass",

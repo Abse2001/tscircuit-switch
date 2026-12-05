@@ -24,6 +24,8 @@ if display_path.exists():
  expected_new.update({(c['name'],pad['pin']) for c in json.loads(display_path.read_text())['components'] for pad in c['pads']})
 sd=json.loads((ROOT/'evidence/sd/carrier-additions.json').read_text())
 expected_new.update((c['name'],pin) for c in sd['components'] for pin in c['pins'])
+pd=json.loads((ROOT/'evidence/usb-pd/carrier-additions.json').read_text())
+expected_new.update((ref,pin) for ref,pin in pd['pad_keys'])
 pcie=json.loads((ROOT/'evidence/pcie/control-net-changes.json').read_text())['changes']
 net_changes={(c['component'],c['pin']):c for c in sd['host_net_changes']+pcie}
 assert not x.keys()-y.keys() and y.keys()-x.keys()==expected_new
