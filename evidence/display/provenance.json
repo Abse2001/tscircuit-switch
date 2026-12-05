@@ -1,0 +1,48 @@
+{
+  "selected_by_user": "ER-TFT070-6 with capacitive ER-TPC070-6",
+  "checked_date": "2026-12-05",
+  "files": {
+    "ER-TFT070-6.zip": {
+      "source": "https://www.buydisplay.com/download/3D/ER-TFT070-6.zip",
+      "sha256": "2fb597e325f7877d297de43f05ad42892e542410fbeecd1c3c1e81c94e02da46"
+    },
+    "ER-TFT070-6_Datasheet.pdf": {
+      "source": "https://www.buydisplay.com/download/manual/ER-TFT070-6_Datasheet.pdf",
+      "sha256": "21ce7d782821a9a4c8ce7afb1136ed0cb56bf5e8ff7268b86b4a1a3bf797f9be"
+    },
+    "ER-TPC070-6_Drawing.pdf": {
+      "source": "https://www.buydisplay.com/download/manual/ER-TPC070-6_Drawing.pdf",
+      "sha256": "31e0d76aafe3202352b0a33d377157911d8f06fe5c76da9470c3b3528765c1cf"
+    },
+    "ER-CON50HT-1.pdf": {
+      "source": "https://www.buydisplay.com/download/connector/ER-CON50HT-1.pdf",
+      "sha256": "44584b15b4eba4ccb9616a944eecd206648d0aaa905436926359d9731e31d979"
+    },
+    "ER-CON10HT-1.pdf": {
+      "source": "https://www.buydisplay.com/download/connector/ER-CON10HT-1.pdf",
+      "sha256": "19ba7f603b41b7f37f099ed1f76f5c2ae74b3f1a1455ff0889045144bd176d74"
+    },
+    "C19273957.pdf": {
+      "source": "https://atta.szlcsc.com/upload/public/pdf/source/20231201/8F1C6588257103362B533B7203431779.pdf",
+      "sha256": "ab04ddf7e0850e086227358b76c7fe4dd4576af91c723fadf5d355cb560b9862"
+    },
+    "C49166976.pdf": {
+      "source": "https://atta.szlcsc.com/upload/public/pdf/source/20250613/962FE238EEFB3FAEE15735E02E67BE89.pdf",
+      "sha256": "ac93e3b45e9c4b7519c317b8beedce2b9c6080c630341f3ac25add8ca7773697"
+    }
+  },
+  "original_cad": {
+    "path": "supplier-cad/ER-TFT070-6.x_t",
+    "sha256": "1d38242562e7e3856fbd7e5cff8ad913b2f72346bce821dcb4896e642ab4745e",
+    "format": "Parasolid text, exported by SolidWorks 2015",
+    "modified": false,
+    "converted_or_3d_fit_verified": false,
+    "limitation": "This runtime does not have a verified Parasolid importer. Preserve original CAD; do not substitute a generated panel body or claim fit. Confirm whether supplier CAD includes capacitive overlay and flex tails."
+  },
+  "supplier_drawing_conflicts": [
+    "Panel page 8 touch tail 71.3 +/-0.5 mm; separate touch drawing 71.50 +/-0.5 mm: use common guaranteed lower bound 70.8 mm pending revision confirmation.",
+    "Touch drawing shows 800x480 touch coordinates although the LCD is 1024x600; verify controller raw range and Linux axis scaling.",
+    "Panel VCOM electrical table lists min 3.4, typ 3.2, max 3.5 V; do not choose a VCOM setting from this contradictory row."
+  ],
+  "engineering_status": "Connectors being placed; bridge, bias, backlight, touch integration and mechanical mating remain unqualified"
+}
