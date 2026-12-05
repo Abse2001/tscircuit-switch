@@ -1,0 +1,280 @@
+{
+  "status": "HASHED_CHECKPOINT",
+  "parent_commit": "8959304e20f6c0f93063adab4aa0f44c8223529b",
+  "design_sha256": "1c0a047ebacd4a736ebd363128d78c7c7c6440aa99b43ef5c529410bc09fc717",
+  "verification": "Typecheck, native build, independent DRC/placement, selected-net acceptance, independent GND/3V3/5V physical connectivity, two drill gates, actual CAD loads, bounded copper/source proofs, display connector gate and DC screens run individually for retained candidate",
+  "complete_script_rerun_claimed": false,
+  "hardware_accepted": false,
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 22813,
+      "sha256": "36a8d21d2034551de7c8493466b7726b077f53442a0fe9bb7e93d6ce6fbbfc49"
+    },
+    {
+      "path": "circuits/controller-thermal-ldo.tsx",
+      "bytes": 1322,
+      "sha256": "9ec891259d00a9b1e0d644ba523532b41921933379d274776fc3f97cc4090cc3"
+    },
+    {
+      "path": "dist/controller-5v/acceptance.json",
+      "bytes": 307,
+      "sha256": "94da4aa886e3d1a7ef66f9da1aac0ec3976e0c9140904e70cba3b499ea0f1961"
+    },
+    {
+      "path": "dist/controller-5v/bounded-verification.json",
+      "bytes": 800,
+      "sha256": "289d9be3a5385ae8dcc59d44ace9e9c45d70d69a136bb10e4b5d9f76407ca65e"
+    },
+    {
+      "path": "dist/controller-5v/cad-verification.json",
+      "bytes": 450,
+      "sha256": "b0c8ad1525211307378ddb00cd5cd76a9ac937d95c5a93b09ae68f6d5cf465f9"
+    },
+    {
+      "path": "dist/controller-5v/circuit.json",
+      "bytes": 11940418,
+      "sha256": "1c0a047ebacd4a736ebd363128d78c7c7c6440aa99b43ef5c529410bc09fc717"
+    },
+    {
+      "path": "dist/controller-5v/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "b73421cd87b0aff062aa166c8e05f2fa9ada60c6bdf56287f8126983e65852a9"
+    },
+    {
+      "path": "dist/controller-5v/core-dc-screen.json",
+      "bytes": 3582,
+      "sha256": "c6e9b991b95d0c2b123dc497a99f6856cd657ca17bf821f2ff0be7c2f84c9b01"
+    },
+    {
+      "path": "dist/controller-5v/ctrl-3v3-islands.json",
+      "bytes": 19747,
+      "sha256": "f7d5f0f610201785b00deb65f62ab91e7015f0416ff36731c2dbc689461c69c7"
+    },
+    {
+      "path": "dist/controller-5v/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "f7a72e6df31325070cf55788933670a1353987dcb955e2cedb2d26aebf960d56"
+    },
+    {
+      "path": "dist/controller-5v/ground-islands.json",
+      "bytes": 99397,
+      "sha256": "5b65c2532c4adba27ae4151207ae0dfbb21ed06ee67545733c656ffa49d2dd37"
+    },
+    {
+      "path": "dist/controller-5v/independent-checks.json",
+      "bytes": 372860,
+      "sha256": "2d1fb236f8f874ffed021a2a1cb14a09e06b9547f9a4bbdbb5b0aea9e0de5dc8"
+    },
+    {
+      "path": "dist/controller-5v/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "45445b8f8117fa44364ab3b985497ab79cd69a5c5227dc35352d6f321f495200"
+    },
+    {
+      "path": "dist/controller-5v/input-dc-screen.json",
+      "bytes": 2842,
+      "sha256": "832739da94bc95e8ff5d0e7eaaacae105ab9e83f006497a4ea30176139411154"
+    },
+    {
+      "path": "dist/controller-5v/pcb.svg",
+      "bytes": 5843905,
+      "sha256": "f29cf03c6477e554bd875c05f123551086bfc21c7e778ba75b3e5f20dd83509f"
+    },
+    {
+      "path": "dist/controller-5v/power-plane-drill-clearance.json",
+      "bytes": 338,
+      "sha256": "0a55387a4ce0a8c291d75e7cd930461f2968d55bc7f91b089c715fc5d19b9a50"
+    },
+    {
+      "path": "dist/controller-5v/regulator-layers.png",
+      "bytes": 136474,
+      "sha256": "7fda7a478df07313d55a9238f9cbe0437559be68d53468078fe074a4c20973f9"
+    },
+    {
+      "path": "dist/controller-thermal-ldo/acceptance.json",
+      "bytes": 307,
+      "sha256": "058f2b6831703ebf163e8d5f67e6df7d6c36ab00b1289eccf6f04edb0e87bb53"
+    },
+    {
+      "path": "dist/controller-thermal-ldo/bounded-verification.json",
+      "bytes": 895,
+      "sha256": "19a7e0be98994f4b081b7f8de843dd1cb4c23471e32121352a175075d091457f"
+    },
+    {
+      "path": "dist/controller-thermal-ldo/cad-verification.json",
+      "bytes": 450,
+      "sha256": "0eeb965ff315590965a37347aa8815cf25a9e7327e4eb7b6362770373dfe4ac1"
+    },
+    {
+      "path": "dist/controller-thermal-ldo/circuit.json",
+      "bytes": 11870835,
+      "sha256": "b09608b1b21fbaf96c9831eef6de5feba7448543e6fdf62189f811bbe73039c9"
+    },
+    {
+      "path": "dist/controller-thermal-ldo/ctrl-3v3-islands.json",
+      "bytes": 19748,
+      "sha256": "71aeb932fd917e2b7edc66b6036c438fa3c1320a83e6256c39cb56ff00745471"
+    },
+    {
+      "path": "dist/controller-thermal-ldo/ground-islands.json",
+      "bytes": 98810,
+      "sha256": "8d99db31886cb00f568c1e4a06f5930727a586b42b68a380e422284e566d71b7"
+    },
+    {
+      "path": "dist/controller-thermal-ldo/independent-checks.json",
+      "bytes": 375648,
+      "sha256": "7bf01c24a04d50c622a51cb33b9c02f16d4e6a1bc38fb7cab54e4c52e4849260"
+    },
+    {
+      "path": "dist/controller-thermal-ldo/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "9d93b258c60ecb2ba0230f5119afee6ea04ce2f3da9a2fe5c7c486449abb9b14"
+    },
+    {
+      "path": "dist/controller-thermal-ldo/pcb.svg",
+      "bytes": 5795697,
+      "sha256": "82b5c36b2615bcf81447cbeafe3005c4b11874230e4c6a3e4e714781f2677072"
+    },
+    {
+      "path": "dist/controller-thermal-ldo/power-plane-drill-clearance.json",
+      "bytes": 338,
+      "sha256": "e5670535119752f039159738369b7996e1eddf13fce2fbdbb1c4130bf8308c62"
+    },
+    {
+      "path": "dist/controller-thermal-ldo/regulator-layers.png",
+      "bytes": 121667,
+      "sha256": "08ccaef36f5819ecfd35e129429be43758d65dce5ea42a27fd985d44e5550065"
+    },
+    {
+      "path": "evidence/CONTROLLER-THERMAL-AND-INPUT.md",
+      "bytes": 7351,
+      "sha256": "24787f8ebbe5195fee0345cb0768e863cb4a5fb056a022c15b4a4e131881cf49"
+    },
+    {
+      "path": "evidence/controller/thermal-ldo/5v-routing-plan.json",
+      "bytes": 24993,
+      "sha256": "3f84fd5e6142c59eb1b86e04552b3eb6328e0e0c02f7e0e18f023974fa4507ff"
+    },
+    {
+      "path": "evidence/controller/thermal-ldo/ctrl-sys-5v-paths.json",
+      "bytes": 8930,
+      "sha256": "cbe3332a58a6dc3e23c38c5500fa15660352bbf856289cd729c703882ed65da6"
+    },
+    {
+      "path": "evidence/controller/thermal-ldo/ground-paths.json",
+      "bytes": 4377,
+      "sha256": "98e36c4271f40b7ad99040c93c911eeaca5e96b6d095186bbdda58b2d5d42593"
+    },
+    {
+      "path": "evidence/controller/thermal-ldo/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "9d93b258c60ecb2ba0230f5119afee6ea04ce2f3da9a2fe5c7c486449abb9b14"
+    },
+    {
+      "path": "evidence/controller/thermal-ldo/land-probe.circuit.json",
+      "bytes": 17327,
+      "sha256": "7f85a0cea5a7b101a5292fa8cd1490fc921ca661c63b626339afdc6af526e3a9"
+    },
+    {
+      "path": "evidence/controller/thermal-ldo/load-thermal-screen.json",
+      "bytes": 6265,
+      "sha256": "4623a34f55ee7f7d76cc6a65876a74050f07131ee96844ded0d7cf6fdfe03e3d"
+    },
+    {
+      "path": "evidence/controller/thermal-ldo/rejected-input-trials.json",
+      "bytes": 933,
+      "sha256": "75bee0d6c36a8d6593894dd8fcf61a7e499fcdd3fad75c55a4c726fa633a0464"
+    },
+    {
+      "path": "imports/TLV75533PDYDR.tsx",
+      "bytes": 2369,
+      "sha256": "bedd9e9bd692058ccbffdac47685ed87e5b1aa2f77563effb425bdc18a1809bc"
+    },
+    {
+      "path": "scripts/analyze_controller_5v_dc.py",
+      "bytes": 4153,
+      "sha256": "e01cb311c620650af816a03fd7fc2a15e97ce706cabefa33ac7585bd1bd14656"
+    },
+    {
+      "path": "scripts/analyze_controller_5v_islands.py",
+      "bytes": 6128,
+      "sha256": "127231a3e1e933b3b4f79681e55d9f2ec9c9544713c7a4d30619ecf0cfc825fd"
+    },
+    {
+      "path": "scripts/analyze_controller_load_thermal.py",
+      "bytes": 4680,
+      "sha256": "67a90eb2d3fc2c4a0efaaacd27c05cb7d7b951e9979c98fa2cf2f09d0305a02e"
+    },
+    {
+      "path": "scripts/audit_thermal_plane_drills.py",
+      "bytes": 1957,
+      "sha256": "300ed4e10098d04dc86dbdaad48307e5beea0b59d2e2ebde284193095d08ab09"
+    },
+    {
+      "path": "scripts/build_controller_5v.tsx",
+      "bytes": 795,
+      "sha256": "9317a192833030b7662dcfba56bab6677db2220353d6b73e49678d69f8b2dc37"
+    },
+    {
+      "path": "scripts/build_controller_thermal_ldo.tsx",
+      "bytes": 813,
+      "sha256": "80a827d9b24a4908af4d7ef0d95831cb59ace505920ab7f9d6720f03e5eacf06"
+    },
+    {
+      "path": "scripts/check_thermal_ldo_land.tsx",
+      "bytes": 1032,
+      "sha256": "7342e5cc43a054fa86a90eceb569226efa73c9e9eb1978b01275d13f350d7536"
+    },
+    {
+      "path": "scripts/import_controller_thermal_ldo.mjs",
+      "bytes": 929,
+      "sha256": "c76272da4907acc6c2981cd8cfffe4a057fe0772f38bce8c4134b2d1462153f5"
+    },
+    {
+      "path": "scripts/plan_controller_thermal_ground.py",
+      "bytes": 3492,
+      "sha256": "27bd2a97738a0f54b01302818c796e97192160a3d435b40e2f58923f620b4bd0"
+    },
+    {
+      "path": "scripts/plot_controller_regulator.py",
+      "bytes": 4332,
+      "sha256": "b64dccd400a75c8f271942d13b9890f529772767b01635e18979179583f785cc"
+    },
+    {
+      "path": "scripts/route_ctrl_sys_5v.py",
+      "bytes": 4075,
+      "sha256": "9f7696f993fdaf49deeb5ac6b6e5ab97bb8f097262756ecce4530d3282b43650"
+    },
+    {
+      "path": "scripts/verify_controller_5v.py",
+      "bytes": 2804,
+      "sha256": "0565b1fe9c3a23070a77489751cbb6f01243999da4941399f68b874fce9921c1"
+    },
+    {
+      "path": "scripts/verify_controller_thermal_cad.mjs",
+      "bytes": 2601,
+      "sha256": "cc3494e9cfa35f3ae9a8641543465ae4cb2dad911dbb58b0e89c568be3aa30cc"
+    },
+    {
+      "path": "scripts/verify_controller_thermal_input.sh",
+      "bytes": 1961,
+      "sha256": "5191e5bf954cdd32771c4e03bfe1cb6616e0feee593ac841d69ba4df1404364d"
+    },
+    {
+      "path": "scripts/verify_controller_thermal_ldo.py",
+      "bytes": 4920,
+      "sha256": "fe3b12d4018821e24cbf9a24651db8d1e6d7bedbf302674ded67100bdcb89667"
+    },
+    {
+      "path": "studies/controller-5v.tsx",
+      "bytes": 1247,
+      "sha256": "9fa44a25573734fdae23319a81d6535a523bb5332b63291a0204fff14701f83c"
+    },
+    {
+      "path": "studies/controller-thermal-ldo.tsx",
+      "bytes": 2249,
+      "sha256": "16d98bdaae8c252563ae8bcb919b103decb703c31a31b196fcf67696a7f3b5bd"
+    }
+  ]
+}

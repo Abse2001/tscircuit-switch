@@ -1,3 +1,15 @@
+# Thermal regulator and input routing candidate — goal ACTIVE
+
+Current development source: `studies/controller-5v.tsx`; output: `dist/controller-5v/circuit.json`, SHA256 `1c0a047ebacd4a736ebd363128d78c7c7c6440aa99b43ef5c529410bc09fc717`. **341 traces / 384 .45/.30 mm full-stack vias / 641 unresolved port findings**. All 156 selected nets / 835 ports pass; all 72 CTRL_3V3, seven CTRL_SYS_5V and 344 GND pads connect. Independent native geometry and both supplemental drill gates pass; five style warnings, 154 isolated pours, one missing courtyard and the retained unrouted preflight error remain.
+
+U62 changes from DBV TLV75533PDBVR to thermal-pad DYD TLV75533PDYDR (JLC C28642215), with checked TI DYD0005A lands, explicit exposed-pad ground and four external thermal stitches. Six supply tracks and a separate ground-return track complete the regulator input cluster. All earlier copper stays exact except U62 OUT's ~17.6 µm anchor correction. The first isolated-ground trial and a direct return that crossed BOOTSEL were rejected; BOOTSEL is unchanged in this candidate. Core DC screen remains 12.46/17.78 mV at 100 mA.
+
+Actual supplier meshes loaded: **292**, zero failed loads. Exact J30 remains missing; the new U62 DYD supplier entry has no 3D model, so its bounding box is explicitly excluded. The older completed DBV candidate still has 293 true meshes. Supplier LCD and Bourns geometry and reset-safe 37-file OBJ bundle remain intact. No remote viewer, folded ribbons, bezel/touch, bottom cavity or complete mechanical fit acceptance.
+
+See [evidence/CONTROLLER-THERMAL-AND-INPUT.md](evidence/CONTROLLER-THERMAL-AND-INPUT.md), `scripts/verify_controller_thermal_input.sh`, and both bounded-verification JSONs. The calculated 238 mA allocation / proposed 250 mA envelope is not a guaranteed current maximum. Qualify shared TPS2051B controller/haptic load, startup, capacitor bias and local bypass/return loops next, then remaining routing, exact CM4/RK3566 compatibility and mechanical/display checks. **Not order-ready.** Canonical source/build and registry remain verified 1.0.17. No new registry/site publication, order, payment or merge.
+
+---
+
 # Controller supply routing completed — goal ACTIVE
 
 Current development source: `studies/ctrl-3v3-final-escape.tsx`; output: `dist/ctrl-3v3-final-escape/circuit.json`, SHA256 `9a4724af43489283c022aafa3fea280a342ec087e950a35073fabdd88b1967af`. **330 traces / 373 .45/.30 mm full-stack vias / 655 unresolved port findings**. All 72 CTRL_3V3 pads now connect to U62 output; all 343 GND pads stay connected. All 155 selected nets / 827 ports, independent geometry checks and both supplemental drill gates pass.

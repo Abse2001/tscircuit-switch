@@ -1,0 +1,81 @@
+{
+  "input_sha256": "1c0a047ebacd4a736ebd363128d78c7c7c6440aa99b43ef5c529410bc09fc717",
+  "status": "ROUTING_SCREEN_ONLY",
+  "method": "Endpoint graph of explicit six supply paths; shortest-resistance paths; shared feed carries sum of assumed sink currents; parallel-path benefit ignored; full 1.6mm barrels charged",
+  "scenarios": [
+    {
+      "name": "design_allocation",
+      "outer_copper_um": 35,
+      "barrel_plating_um": 20,
+      "width_reduction_mm": 0,
+      "copper_temperature_C": 80,
+      "assumed_total_current_A": 0.4,
+      "sinks": [
+        {
+          "sink": [
+            "U62",
+            1
+          ],
+          "assumed_current_A": 0.25,
+          "path_resistance_ohm": 0.0320410648763645,
+          "drop_V_including_shared_feed_load": 0.008302447326594487,
+          "wire_length_mm": 23.53319179103129,
+          "full_length_barrels_charged": 2
+        },
+        {
+          "sink": [
+            "U66",
+            6
+          ],
+          "assumed_current_A": 0.15,
+          "path_resistance_ohm": 0.05111472606319226,
+          "drop_V_including_shared_feed_load": 0.008154177421984439,
+          "wire_length_mm": 29.873185060142408,
+          "full_length_barrels_charged": 4
+        }
+      ],
+      "route_I2R_W": 0.0032987384449462876
+    },
+    {
+      "name": "thin_copper_stress",
+      "outer_copper_um": 25,
+      "barrel_plating_um": 18,
+      "width_reduction_mm": 0.02,
+      "copper_temperature_C": 85,
+      "assumed_total_current_A": 0.5,
+      "sinks": [
+        {
+          "sink": [
+            "U62",
+            1
+          ],
+          "assumed_current_A": 0.3,
+          "path_resistance_ohm": 0.04629751562034399,
+          "drop_V_including_shared_feed_load": 0.014466418241853329,
+          "wire_length_mm": 23.53319179103129,
+          "full_length_barrels_charged": 2
+        },
+        {
+          "sink": [
+            "U66",
+            6
+          ],
+          "assumed_current_A": 0.2,
+          "path_resistance_ohm": 0.07400455364946378,
+          "drop_V_including_shared_feed_load": 0.015666656063517956,
+          "wire_length_mm": 29.873185060142408,
+          "full_length_barrels_charged": 4
+        }
+      ],
+      "route_I2R_W": 0.0074732566852595906
+    }
+  ],
+  "limitations": [
+    "Load split is an engineering allocation, not a guaranteed controller or motor current maximum",
+    "500mA total stress does not qualify TPS2051B current-limit tolerance, startup, motor transients or upstream voltage droop",
+    "Excludes switch on-resistance, source/contact impedance, pad spreading, input/output tolerance, AC/transient behavior and thermal qualification",
+    "Copper and barrel stress dimensions are assumptions, not an agreed fabrication stack",
+    "Input-capacitor bypass return loops require separate review"
+  ],
+  "hardware_accepted": false
+}

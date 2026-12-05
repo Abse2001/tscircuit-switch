@@ -1,0 +1,26 @@
+{
+  "status": "PASS_BOUNDED_ENGINEERING_CANDIDATE",
+  "input_sha256": "b09608b1b21fbaf96c9831eef6de5feba7448543e6fdf62189f811bbe73039c9",
+  "baseline_sha256": "9a4724af43489283c022aafa3fea280a342ec087e950a35073fabdd88b1967af",
+  "part": "TLV75533PDYDR",
+  "jlcpcb": "C28642215",
+  "land_source": "TI DYD0005A drawing 4228946/C 06/2026, TLV755P PDF p38",
+  "land_source_url": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+  "new_GND_pads": 1,
+  "new_GND_traces": 4,
+  "new_fullstack_vias": 4,
+  "other_copper_preserved": true,
+  "other_device_specs_and_pin_net_behavior_preserved": true,
+  "all_72_controller_supply_pads_connected": true,
+  "all_344_ground_pads_connected": true,
+  "pcb_traces": 334,
+  "vias": 377,
+  "unresolved_port_findings": 655,
+  "actual_meshes_loaded": 292,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "thermal_accepted": false,
+  "hardware_accepted": false
+}

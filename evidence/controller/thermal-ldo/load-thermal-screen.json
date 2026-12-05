@@ -1,0 +1,188 @@
+{
+  "status": "ENGINEERING_SCREEN_ONLY",
+  "input_sha256": "b09608b1b21fbaf96c9831eef6de5feba7448543e6fdf62189f811bbe73039c9",
+  "supply_pads": 72,
+  "active_components": [
+    "U112",
+    "U113",
+    "U60",
+    "U61",
+    "U62",
+    "U63",
+    "U67",
+    "U68",
+    "U69"
+  ],
+  "pullup_resistors_ohm": {
+    "R603": 10000,
+    "R604": 10000,
+    "R606": 10000,
+    "R607": 10000,
+    "R1100": 10000,
+    "R1103": 47000,
+    "R630": 4700,
+    "R631": 4700,
+    "R632": 4700,
+    "R633": 4700,
+    "R650": 47000,
+    "R651": 47000,
+    "R652": 47000,
+    "R653": 47000,
+    "R654": 47000,
+    "R655": 47000,
+    "R656": 47000,
+    "R657": 47000,
+    "R658": 47000,
+    "R659": 47000,
+    "R660": 47000,
+    "R661": 47000,
+    "R662": 47000,
+    "R663": 47000,
+    "R664": 47000,
+    "R665": 47000,
+    "R666": 47000,
+    "R667": 47000,
+    "R668": 47000,
+    "R669": 47000
+  },
+  "pullup_current_A_all_low": 0.006082801418439716,
+  "pullup_assumed_resistance_tolerance_fraction": 0.01,
+  "load_allocations": [
+    {
+      "load": "RP2040 core",
+      "current_A": 0.1,
+      "basis": "VREG output allocation; load returns through VREG_VIN, not an extra load on top of it"
+    },
+    {
+      "load": "RP2040 GPIO/QSPI source",
+      "current_A": 0.05,
+      "basis": "Aggregate permitted source-current allocation; not total internal IOVDD current"
+    },
+    {
+      "load": "RP2040 internal I/O",
+      "current_A": 0.04,
+      "basis": "Engineering allowance; no guaranteed all-corner workload maximum established"
+    },
+    {
+      "load": "RP2040 USB",
+      "current_A": 0.01,
+      "basis": "Engineering allowance; firmware and USB states unqualified"
+    },
+    {
+      "load": "RP2040 ADC",
+      "current_A": 0.001,
+      "basis": "Engineering allowance; not a characterized maximum"
+    },
+    {
+      "load": "Flash read",
+      "current_A": 0.025,
+      "basis": "Provisional GD25Q16E 25mA read maximum; mirrored manufacturer document needs exact primary reconciliation"
+    },
+    {
+      "load": "IMU",
+      "current_A": 0.005,
+      "basis": "Engineering allowance above typical data; maximum not guaranteed"
+    },
+    {
+      "load": "Other logic",
+      "current_A": 0.001,
+      "basis": "Engineering allowance; includes VCCA static/dynamic, not haptic B-side load"
+    },
+    {
+      "load": "Pullups all low",
+      "current_A": 0.006082801418439716,
+      "basis": "Calculated 30 resistors, high output voltage and assumed 1% lower resistance"
+    }
+  ],
+  "allocation_sum_A": 0.23808280141843974,
+  "proposed_design_envelope_A": 0.25,
+  "stress_A": 0.3,
+  "guaranteed_all_corner_load_bound": false,
+  "thermal_assumptions": {
+    "Vin_V": 5.25,
+    "Vout_low_V": 3.2504999999999997,
+    "IQ_A": 4e-05,
+    "ambient_C": 50,
+    "TI_JEDEC_DBV_C_per_W": 231.1,
+    "TI_JEDEC_DYD_C_per_W": 92.5,
+    "TI_EVM_DBV_C_per_W": 100.8,
+    "TI_EVM_DYD_C_per_W": 60.3,
+    "recommended_max_Tj_C": 125,
+    "actual_board_Rtheta_measured": false
+  },
+  "scenarios": [
+    {
+      "output_A": 0.05,
+      "loss_W": 0.10018500000000002,
+      "DBV_reference_JEDEC_Tj_C_at_50C": 73.1527535,
+      "DYD_reference_JEDEC_Tj_C_at_50C": 59.2671125,
+      "DBV_reference_EVM_Tj_C_at_50C": 60.098648000000004,
+      "DYD_reference_EVM_Tj_C_at_50C": 56.0411555
+    },
+    {
+      "output_A": 0.1,
+      "loss_W": 0.20016000000000003,
+      "DBV_reference_JEDEC_Tj_C_at_50C": 96.25697600000001,
+      "DYD_reference_JEDEC_Tj_C_at_50C": 68.51480000000001,
+      "DBV_reference_EVM_Tj_C_at_50C": 70.176128,
+      "DYD_reference_EVM_Tj_C_at_50C": 62.069648
+    },
+    {
+      "output_A": 0.15,
+      "loss_W": 0.30013500000000004,
+      "DBV_reference_JEDEC_Tj_C_at_50C": 119.36119850000001,
+      "DYD_reference_JEDEC_Tj_C_at_50C": 77.7624875,
+      "DBV_reference_EVM_Tj_C_at_50C": 80.253608,
+      "DYD_reference_EVM_Tj_C_at_50C": 68.0981405
+    },
+    {
+      "output_A": 0.2,
+      "loss_W": 0.4001100000000001,
+      "DBV_reference_JEDEC_Tj_C_at_50C": 142.46542100000002,
+      "DYD_reference_JEDEC_Tj_C_at_50C": 87.010175,
+      "DBV_reference_EVM_Tj_C_at_50C": 90.33108800000001,
+      "DYD_reference_EVM_Tj_C_at_50C": 74.126633
+    },
+    {
+      "output_A": 0.25,
+      "loss_W": 0.5000850000000001,
+      "DBV_reference_JEDEC_Tj_C_at_50C": 165.56964350000004,
+      "DYD_reference_JEDEC_Tj_C_at_50C": 96.25786250000002,
+      "DBV_reference_EVM_Tj_C_at_50C": 100.408568,
+      "DYD_reference_EVM_Tj_C_at_50C": 80.1551255
+    },
+    {
+      "output_A": 0.3,
+      "loss_W": 0.6000600000000001,
+      "DBV_reference_JEDEC_Tj_C_at_50C": 188.67386600000003,
+      "DYD_reference_JEDEC_Tj_C_at_50C": 105.50555000000001,
+      "DBV_reference_EVM_Tj_C_at_50C": 110.48604800000001,
+      "DYD_reference_EVM_Tj_C_at_50C": 86.18361800000001
+    },
+    {
+      "output_A": 0.5,
+      "loss_W": 0.9999600000000002,
+      "DBV_reference_JEDEC_Tj_C_at_50C": 281.09075600000006,
+      "DYD_reference_JEDEC_Tj_C_at_50C": 142.49630000000002,
+      "DBV_reference_EVM_Tj_C_at_50C": 150.79596800000002,
+      "DYD_reference_EVM_Tj_C_at_50C": 110.297588
+    }
+  ],
+  "sources": {
+    "regulator": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+    "MCU": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
+    "translator": "https://www.ti.com/lit/ds/symlink/tca9800.pdf",
+    "IMU": "https://www.st.com/resource/en/datasheet/lsm6dsox.pdf",
+    "flash_mirror": "https://uploadcdn.oneyac.com/attachments/files/brand_pdf/gigadevice/Gigadevice-GD25Q16E.pdf"
+  },
+  "limitations": [
+    "Allocation sum is not a guaranteed maximum; constrain firmware and measure peak/duty-cycle load over allowed states",
+    "Thermal figures describe TI reference boards, not this carrier; validate actual copper spreading, enclosure ambient and junction temperature",
+    "U67/U68 VCCB and U69 VCCB load HAPTIC_3V3 separately",
+    "U110 TPS2051B shared 500mA nominal switch also supplies haptics; startup, current-limit tolerance and motor transients remain unqualified",
+    "C615/C616 capacitance after DC bias and tolerance remains unqualified",
+    "The upstream disabled circuits remain disabled; no startup behavior was changed"
+  ],
+  "hardware_accepted": false,
+  "inspected_manufacturer_pdf_sha256": "45404def9a9117803716726ee36e84a4d53d93bc1e430b5c26859c97bc323438"
+}

@@ -1,0 +1,199 @@
+{
+  "status": "PASS_NATIVE_AND_INDEPENDENT_GEOMETRY",
+  "geometry_baseline_sha256": "51539964c314b8e66a7131ddfc08dd2f9ab3c59dbc3227cc9d0246b24a65303a",
+  "net": "GND",
+  "paths": [
+    {
+      "connection": ".U62 > .pin6",
+      "source": [
+        "U62",
+        6
+      ],
+      "width_mm": 0.8,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 13.793,
+          "y": -18,
+          "width": 0.8,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 13.0,
+          "y": -17.95,
+          "width": 0.8,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 13.0,
+          "y": -17.95,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 13.0,
+          "y": -17.95,
+          "width": 0.8,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 13.0,
+          "y": -17.95,
+          "width": 0.8,
+          "layer": "inner1"
+        }
+      ]
+    },
+    {
+      "connection": ".U62 > .pin6",
+      "source": [
+        "U62",
+        6
+      ],
+      "width_mm": 0.8,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 13.793,
+          "y": -18,
+          "width": 0.8,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 12.4,
+          "y": -17.9,
+          "width": 0.8,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 12.4,
+          "y": -17.9,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 12.4,
+          "y": -17.9,
+          "width": 0.8,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 12.4,
+          "y": -17.9,
+          "width": 0.8,
+          "layer": "inner1"
+        }
+      ]
+    },
+    {
+      "connection": ".U62 > .pin6",
+      "source": [
+        "U62",
+        6
+      ],
+      "width_mm": 0.8,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 13.793,
+          "y": -18,
+          "width": 0.8,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 13.8,
+          "y": -19.45,
+          "width": 0.8,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 13.8,
+          "y": -19.45,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 13.8,
+          "y": -19.45,
+          "width": 0.8,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 13.8,
+          "y": -19.45,
+          "width": 0.8,
+          "layer": "inner1"
+        }
+      ]
+    },
+    {
+      "connection": ".U62 > .pin6",
+      "source": [
+        "U62",
+        6
+      ],
+      "width_mm": 0.8,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 13.793,
+          "y": -18,
+          "width": 0.8,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 11.8,
+          "y": -17.95,
+          "width": 0.8,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 11.8,
+          "y": -17.95,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 11.8,
+          "y": -17.95,
+          "width": 0.8,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 11.8,
+          "y": -17.95,
+          "width": 0.8,
+          "layer": "inner1"
+        }
+      ]
+    }
+  ],
+  "trace_id_prefix": "thermal_ldo_ground",
+  "ground_pad_via_keepout_expansion_mm": 0.1,
+  "hardware_accepted": false,
+  "geometry_baseline_note": "Planner removed only prior thermal_ldo_ground_* taps from an intermediate trial. Bounded proof against the completed controller supply is dist/controller-thermal-ldo/bounded-verification.json."
+}

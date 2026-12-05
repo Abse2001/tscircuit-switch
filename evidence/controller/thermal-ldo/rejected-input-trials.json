@@ -1,0 +1,22 @@
+{
+  "status": "REJECTED_NOT_RETAINED_AS_DESIGN",
+  "trials": [
+    {
+      "input_sha256": "bcd6551ce8bef53bcb852c81360feec49a7ad73669de0c3cdd11f77057c1f6f8",
+      "finding": "New EN feed isolated U62.pin2 GND pour contact",
+      "independent_ground_ports": 344,
+      "main_ground_component_ports": 343,
+      "unresolved_port_findings": 1307,
+      "disposition": "Reject; reserve external return via and reroute only new EN copper"
+    },
+    {
+      "input_sha256": "d488c04856036a35aed91cde519808a62b0ee07a57bf0afe1786c336c1916086",
+      "finding": "Direct top U62.pin2 to EP return crossed preserved BOOTSEL trace saved_phase_null_61_3 at approximately14.4743,-18mm",
+      "hard_DRC_errors": 1,
+      "independent_ground_ports_connected": 344,
+      "unresolved_port_findings": 641,
+      "disposition": "Reject direct return; use new external ground via without changing BOOTSEL"
+    }
+  ],
+  "hardware_accepted": false
+}
