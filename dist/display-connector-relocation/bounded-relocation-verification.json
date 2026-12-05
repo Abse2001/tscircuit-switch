@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "input_sha256": "a3a5323c0fa75ebe6ff7aae870415ec7bebd4c9e637174e06a0ae19b0c17b0aa",
+  "baseline_sha256": "44a87ad810d3231edc8ffd4e817620309f63ef59857875f813416454b7516805",
+  "pads_rigidly_translated": 52,
+  "connector": "J120",
+  "translation_mm": [
+    8.5,
+    -8.600000000000001
+  ],
+  "changed_trace_nets": [
+    "LCD_LED_A",
+    "LCD_LED_K",
+    "LCD_VCOM"
+  ],
+  "other_copper_exactly_preserved": true,
+  "source_pinout_netlist_unchanged": true,
+  "ground_ports_connected": 343,
+  "below_inner_drill_clearance_requirement": 0,
+  "mechanical_fit_accepted": false,
+  "hardware_accepted": false
+}

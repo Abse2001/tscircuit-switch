@@ -1,0 +1,13 @@
+{
+  "status": "REJECTED",
+  "reason": "Rejected: external top/bottom escape crosses existing control and clock copper and regresses ground connectivity.",
+  "input_sha256": "e7e0e44466695ee1efe561ae8b9957eb0702eef99328b1872ce8801ce8fa62ad",
+  "snapshot_gzip": "evidence/control-escapes/left-stick-external-escape-rejected.circuit.json.gz",
+  "native_error_counts": {
+    "pcb_autorouting_error": 1,
+    "pcb_port_not_connected_error": 1470,
+    "pcb_trace_error": 3,
+    "pcb_via_trace_clearance_error": 1
+  },
+  "promoted": false
+}

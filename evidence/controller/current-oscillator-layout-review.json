@@ -1,0 +1,30 @@
+{
+  "status": "REVIEW_ONLY_NO_COPPER_CHANGE",
+  "input_sha256": "efb1b8ea3b38a38c443f440730719129308401c8f3bf9c7d097d7675995dc9b2",
+  "reference": "https://datasheets.raspberrypi.com/rp2040/hardware-design-with-rp2040.pdf",
+  "reference_release": "2 / build 0444806419d7, 2026-08-20, section 2.3",
+  "installed_crystal": "ABM8-272-T3",
+  "installed_series_resistor_ohms": 1000,
+  "installed_load_caps_pf": [
+    15,
+    15
+  ],
+  "existing_XIN_routes": [
+    {
+      "trace": "saved_phase_null_27_0",
+      "wire_length_mm": 1.740273410042126,
+      "vias": 0
+    },
+    {
+      "trace": "saved_phase_null_27_1",
+      "wire_length_mm": 10.473877502428483,
+      "vias": 2
+    }
+  ],
+  "total_XIN_wire_mm": 12.21415091247061,
+  "clock_accepted": false,
+  "finding": "Specified crystal/resistor/capacitors follow the manufacturer reference, but the inherited XIN layout uses two vias and over 12 mm of wire. A short oscillator loop and parasitic/startup qualification remain necessary. Default routing of the two missing output nets alone would not prove oscillator performance.",
+  "next_action": "Evaluate bounded local R602/Y60/C613/C614 placement and clock-loop rework against all existing copper, ground continuity and supplier footprints. Preserve current clock copper until a fully checked replacement is available.",
+  "prior_rejected_attempt": "evidence/controller/next-clock-routing-review.json",
+  "hardware_accepted": false
+}

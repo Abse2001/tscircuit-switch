@@ -1,0 +1,11 @@
+{
+  "status": "REJECTED",
+  "reason": "Rejected initial default two-stick escape: C601.pin2 and U60.pin19 ground isolated. Final candidate moves the right-stick first via and adds one C601 ground stitch.",
+  "input_sha256": "daa9122fb3e6ef615ecb7f69bcd794e5dee5e8c1d5b207b487214f6f8b7727d7",
+  "snapshot_gzip": "evidence/control-escapes/control-relocated-escape-rejected.circuit.json.gz",
+  "native_error_counts": {
+    "pcb_autorouting_error": 1,
+    "pcb_port_not_connected_error": 1467
+  },
+  "promoted": false
+}

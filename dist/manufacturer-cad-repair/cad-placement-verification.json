@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "input_sha256": "efb1b8ea3b38a38c443f440730719129308401c8f3bf9c7d097d7675995dc9b2",
+  "cad_only_no_copper_change": true,
+  "actual_placed_meshes_loaded": 293,
+  "failed_mesh_loads": 0,
+  "actual_j120_mesh_translation_mm": [
+    8.5,
+    -8.6,
+    0
+  ],
+  "touch_mesh_unchanged": true,
+  "l15": {
+    "manufacturer_step": "https://bourns.com/engineering/SRN3015/srn3015.stp",
+    "mesh_sha256": "26cc3601bb8106b47c0ce195109bcaa521b0037e5aa119aaa27354db6cf33d7b",
+    "vertices": 9016,
+    "triangles": 18028,
+    "placed_bounds_mm": {
+      "min": [
+        22,
+        29.75,
+        0.8
+      ],
+      "max": [
+        25,
+        32.75,
+        2.3
+      ]
+    }
+  },
+  "missing_exact_models": [
+    "J30/C841645"
+  ],
+  "folded_ribbon_fit_accepted": false,
+  "hardware_accepted": false
+}

@@ -1,0 +1,57 @@
+{
+  "baseline_sha256": "586e7001e1964dc192c8e779c8661ad7244f4312d5a2bf537046d4720c34c2c4",
+  "reason": "Current JLCPCB 0.20 mm inner via-drill to different-net wire requirement; target at least 0.205 mm",
+  "maximum_displacement_mm": 0.15,
+  "moves": [
+    {
+      "net": [
+        "CTRL_IMU_INTERRUPT"
+      ],
+      "old_xy": [
+        4.223190153248536,
+        -17.324958554769296
+      ],
+      "new_xy": [
+        4.2131901532485365,
+        -17.324958554769296
+      ],
+      "displacement_mm": 0.009999999999999787,
+      "via_pad_mm": 0.45,
+      "via_drill_mm": 0.3
+    },
+    {
+      "net": [
+        "CTRL_HAPTIC_RIGHT_SCL"
+      ],
+      "old_xy": [
+        4.979539093402234,
+        -17.623165348037382
+      ],
+      "new_xy": [
+        4.989539093402234,
+        -17.62816534803738
+      ],
+      "displacement_mm": 0.011180339887498314,
+      "via_pad_mm": 0.45,
+      "via_drill_mm": 0.3
+    },
+    {
+      "net": [
+        "GND"
+      ],
+      "old_xy": [
+        9.95,
+        -13.125
+      ],
+      "new_xy": [
+        9.955,
+        -13.135
+      ],
+      "displacement_mm": 0.011180339887499108,
+      "via_pad_mm": 0.45,
+      "via_drill_mm": 0.3
+    }
+  ],
+  "status": "Proposed bounded rework; not promoted",
+  "hardware_accepted": false
+}

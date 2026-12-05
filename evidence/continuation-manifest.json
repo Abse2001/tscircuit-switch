@@ -1,0 +1,401 @@
+{
+  "scope": "Development candidate after published 1.0.17; does not replace the registry receipt",
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 13816,
+      "sha256": "fd88f3f2c1dd98e6ef20b3088b06a05079a661aaa22f2ee490015cee4074fb83"
+    },
+    {
+      "path": "WORK-STATE.md",
+      "bytes": 7492,
+      "sha256": "76eb944d710452312d314fe2f0697aa94be7ef42becc733efd08501a8f5feee2"
+    },
+    {
+      "path": "dist/control-relocated-ground-repair/acceptance.json",
+      "bytes": 307,
+      "sha256": "deca90921c38370200a60e5d7934eeb51a1a49fd0f46f432ec5182e49214c615"
+    },
+    {
+      "path": "dist/control-relocated-ground-repair/bounded-controls-verification.json",
+      "bytes": 536,
+      "sha256": "c2b04897ea8a6a0b5e9af298127305e4ff06f327f157f03515143fcff50b4da5"
+    },
+    {
+      "path": "dist/control-relocated-ground-repair/circuit.json",
+      "bytes": 10174941,
+      "sha256": "7de996b73c35fa78cffc49d4bb46b6613317eaef76013da931c424c41ba9099a"
+    },
+    {
+      "path": "dist/control-relocated-ground-repair/ground-islands.json",
+      "bytes": 95258,
+      "sha256": "c95889bbae97a7f570721efe2f318a7ccbc1be98517b0ff9810ae1047ff72a8c"
+    },
+    {
+      "path": "dist/control-relocated-ground-repair/independent-checks.json",
+      "bytes": 410230,
+      "sha256": "2dd821829f1e18f67aaae6a7802346dd0083985968fc463fa2046865cbe44514"
+    },
+    {
+      "path": "dist/control-relocated-ground-repair/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "bf9e814a6543e6441b828bfdb4bb221e1677df95e80eac6f2e87208ea7cc7d2b"
+    },
+    {
+      "path": "dist/control-relocated-ground-repair/pcb.svg",
+      "bytes": 4687030,
+      "sha256": "128e08d1bf2117d36cf85159a48f7973696a730efcb98112a1e9e4cbf25b2b99"
+    },
+    {
+      "path": "dist/display-connector-relocation/acceptance.json",
+      "bytes": 307,
+      "sha256": "a200c8062ad0a02146bb523079a25105745f7fa0c18d763a5b8de39779cccd5b"
+    },
+    {
+      "path": "dist/display-connector-relocation/bounded-relocation-verification.json",
+      "bytes": 625,
+      "sha256": "94d307bd4f584be1cd4922f0f8ac4ce395e16b64c0faff21f1140ff1760b0bc7"
+    },
+    {
+      "path": "dist/display-connector-relocation/circuit.json",
+      "bytes": 10074568,
+      "sha256": "a3a5323c0fa75ebe6ff7aae870415ec7bebd4c9e637174e06a0ae19b0c17b0aa"
+    },
+    {
+      "path": "dist/display-connector-relocation/ground-islands.json",
+      "bytes": 95036,
+      "sha256": "b9afefc72dc4ab2fd789902a5a76acc7526d23ce49e1925796ed355ca9ce3330"
+    },
+    {
+      "path": "dist/display-connector-relocation/independent-checks.json",
+      "bytes": 412219,
+      "sha256": "d008f8ac7aa73e3d79b35b390da9e92c01a36a63f0c802ea84d71caae8acdc72"
+    },
+    {
+      "path": "dist/display-connector-relocation/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "ea5ffbb165a00ff4402682584674f5091cb5df06509fbed91c63b713d62605eb"
+    },
+    {
+      "path": "dist/display-connector-relocation/pcb.svg",
+      "bytes": 4614897,
+      "sha256": "8467aa0464084ec01947895589eea29a42b5b28e18590b938ddab403f72c5b4f"
+    },
+    {
+      "path": "dist/fabrication-via-rework/acceptance.json",
+      "bytes": 307,
+      "sha256": "e1b9246439ab08c4923bc0939008b6c182bf2c32bbd3bd8ef082e6bdc0e82b60"
+    },
+    {
+      "path": "dist/fabrication-via-rework/bounded-rework-verification.json",
+      "bytes": 525,
+      "sha256": "b01675773d0b64d9a5c974fb8261beb8b3302f61118ddb7c3c4c917f48624818"
+    },
+    {
+      "path": "dist/fabrication-via-rework/circuit.json",
+      "bytes": 10091828,
+      "sha256": "44a87ad810d3231edc8ffd4e817620309f63ef59857875f813416454b7516805"
+    },
+    {
+      "path": "dist/fabrication-via-rework/ground-islands.json",
+      "bytes": 95045,
+      "sha256": "8a76827df3e036068861fe9d8d26087b8ad42e51aba9f682ff08fd094c8eb696"
+    },
+    {
+      "path": "dist/fabrication-via-rework/independent-checks.json",
+      "bytes": 412219,
+      "sha256": "71b8f8249c3abbc31a6690101cd97929fe43b102ea2d214975790ea84ba0c355"
+    },
+    {
+      "path": "dist/fabrication-via-rework/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "d585a4afc9daf17ffc0df4eda04aec1b2d2c91043a34199c24e0b5f21e7d6273"
+    },
+    {
+      "path": "dist/fabrication-via-rework/pcb.svg",
+      "bytes": 4630641,
+      "sha256": "fcf289a8f81e3c13a3569f7286194b83f041e0956891f267ed21a53748beee82"
+    },
+    {
+      "path": "dist/index/circuit.json",
+      "bytes": 10091309,
+      "sha256": "586e7001e1964dc192c8e779c8661ad7244f4312d5a2bf537046d4720c34c2c4"
+    },
+    {
+      "path": "dist/manufacturer-cad-repair/acceptance.json",
+      "bytes": 307,
+      "sha256": "deca90921c38370200a60e5d7934eeb51a1a49fd0f46f432ec5182e49214c615"
+    },
+    {
+      "path": "dist/manufacturer-cad-repair/bounded-controls-verification.json",
+      "bytes": 536,
+      "sha256": "6a42be1bcc45c8547a3b1ed98acbfe1e1d8283203213a657ecaad1c32e09450d"
+    },
+    {
+      "path": "dist/manufacturer-cad-repair/cad-placement-verification.json",
+      "bytes": 816,
+      "sha256": "896455a1b512470afe67c3ea48fe2aa73686eb67433ac40b62fc53be068403b3"
+    },
+    {
+      "path": "dist/manufacturer-cad-repair/circuit.json",
+      "bytes": 10175102,
+      "sha256": "efb1b8ea3b38a38c443f440730719129308401c8f3bf9c7d097d7675995dc9b2"
+    },
+    {
+      "path": "dist/manufacturer-cad-repair/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "c0396c9fc4c790f1a881bde5b9e5713f7032a5dc9b91ab82c702514e344ea09d"
+    },
+    {
+      "path": "dist/manufacturer-cad-repair/ground-islands.json",
+      "bytes": 95258,
+      "sha256": "69e963139b2cfc3624fe4e3f43acd9ee06432fdf51c1dfa1dc7761ec3957b79a"
+    },
+    {
+      "path": "dist/manufacturer-cad-repair/independent-checks.json",
+      "bytes": 410230,
+      "sha256": "9ff95dd0ced55f97f24fa4870261831225bf839b5b88c4d7eff66a0ac559fe35"
+    },
+    {
+      "path": "dist/manufacturer-cad-repair/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "4d56521ce5871654e0b16ed2ea04c9acfc03a29f639202e4ba751f53a2eaa19f"
+    },
+    {
+      "path": "dist/manufacturer-cad-repair/pcb.svg",
+      "bytes": 4687030,
+      "sha256": "128e08d1bf2117d36cf85159a48f7973696a730efcb98112a1e9e4cbf25b2b99"
+    },
+    {
+      "path": "evidence/CONTINUATION-CANDIDATE.md",
+      "bytes": 6435,
+      "sha256": "f2ec7588c3f353ed89b11ccdec065d7a42459d6e6fffcaf23b3ecde6c507c432"
+    },
+    {
+      "path": "evidence/cad-recovery/bourns-inductor-model.json",
+      "bytes": 847,
+      "sha256": "7cc113c79dd1378db38e50fd7d58009335cfdac5ff24dc44ccfe0635154d590b"
+    },
+    {
+      "path": "evidence/cad-recovery/j30-latest-query.json",
+      "bytes": 159,
+      "sha256": "2309d8f11101aaa2c74d3c48000c144c35e8b9827f307c305c9edbe4ccf9252f"
+    },
+    {
+      "path": "evidence/continuation-verification.json",
+      "bytes": 437,
+      "sha256": "a8abd3b0d7ccca5bd67618ae9fe6c25cf6830c1f66d4c32770fffec4e41ad5ac"
+    },
+    {
+      "path": "evidence/control-escapes/control-relocated-escape-rejected.circuit.json.gz",
+      "bytes": 723208,
+      "sha256": "ea5815781acd231e4193fd7010006ddcef9aced9e918bdddc5b065ce906e924b"
+    },
+    {
+      "path": "evidence/control-escapes/control-relocated-escape-rejected.json",
+      "bytes": 516,
+      "sha256": "521ccd1d9b3afcbe55127a679d048e8348e45836aa365ae72ae1c3284247c367"
+    },
+    {
+      "path": "evidence/control-escapes/left-stick-external-escape-rejected.circuit.json.gz",
+      "bytes": 720561,
+      "sha256": "d0d83b9ba6ea41d5785483cbf964875e6555ce06cf44fbfbb62ca163b6903315"
+    },
+    {
+      "path": "evidence/control-escapes/left-stick-external-escape-rejected.json",
+      "bytes": 533,
+      "sha256": "a2457db0753e4bb29c1fc4663cf29152d1c6386730e47747c46b1212b6596c1c"
+    },
+    {
+      "path": "evidence/control-escapes/left-stick-prefix-candidate.json",
+      "bytes": 5794,
+      "sha256": "5f724dbbcf98aa2b35f21e9a378d1aaf8fe24dfcb820c40511e2943e2e22b16f"
+    },
+    {
+      "path": "evidence/control-escapes/left-stick-routing-plan.json",
+      "bytes": 23829,
+      "sha256": "d169d95b0c2e312d61fc21ac89b6ad3dfff2ed275651861243cbc3d74d52148a"
+    },
+    {
+      "path": "evidence/control-escapes/relocated-routing-plan.json",
+      "bytes": 24030,
+      "sha256": "70ee7728f06391ffecdbb00ee1af1c4efbb4bbff67cf14a6af2dd494d18e4a6f"
+    },
+    {
+      "path": "evidence/control-escapes/relocated-stick-paths.json",
+      "bytes": 16058,
+      "sha256": "2a1cd5f76ec78b8e73840bd2dcec644f936753deaea56002a9d73775134aa3d0"
+    },
+    {
+      "path": "evidence/controller/current-oscillator-layout-review.json",
+      "bytes": 1437,
+      "sha256": "be77d5f18904488d06610726dd6ecf6f26fd63c40d2919636e48fe1f870aea6f"
+    },
+    {
+      "path": "evidence/controller/oscillator-output-placement-rejected.circuit.json.gz",
+      "bytes": 304791,
+      "sha256": "ec7bdcac7174c9fcd624624f37675fbbc55e38608ba7ab69457053f94e9a434a"
+    },
+    {
+      "path": "evidence/controller/oscillator-output-placement-rejected.json",
+      "bytes": 4907,
+      "sha256": "311e38dda206505687da3c4543a573a569f1a72a0d6b52e88701ec23fa34e801"
+    },
+    {
+      "path": "evidence/display-relocation/placement-plan.json",
+      "bytes": 456882,
+      "sha256": "061faf98e8576f66850c3a408178f8eb60a0927c3fbe88a1592b0b39e7e160f4"
+    },
+    {
+      "path": "evidence/display-relocation/vcom-route.json",
+      "bytes": 1573,
+      "sha256": "e29bac3207d6c8481cf31d0a3e708934603625c58ad300362af0dcd94bb45833"
+    },
+    {
+      "path": "evidence/fabrication-rework/pre-rework-1.0.17.circuit.json.gz",
+      "bytes": 708499,
+      "sha256": "9d7e976892d8937262c93c8ba61c6cdaadef2ece638fcd13c904d748e4efafa7"
+    },
+    {
+      "path": "evidence/fabrication-rework/via-moves.json",
+      "bytes": 1267,
+      "sha256": "f06328d5e676aa727e8724457c19dc43ff2d0c3c9d083529381172f68c600395"
+    },
+    {
+      "path": "index.tsx",
+      "bytes": 1224863,
+      "sha256": "5110ab099dfc286ce3086977b951a8bacb11c44b7d5e72107cf00035f3e0398f"
+    },
+    {
+      "path": "mechanical/SRN3015-bourns.obj",
+      "bytes": 724381,
+      "sha256": "26cc3601bb8106b47c0ce195109bcaa521b0037e5aa119aaa27354db6cf33d7b"
+    },
+    {
+      "path": "scripts/audit_inner_via_clearance.py",
+      "bytes": 2734,
+      "sha256": "15a326bf30efe3fa9041011b4a99e49d35873b0b39a5aae82931906ca8426730"
+    },
+    {
+      "path": "scripts/build_control_relocated_escape.tsx",
+      "bytes": 817,
+      "sha256": "29e120fa3330735eb9facc1f7ae2be6f9ef3d8e13b0bdc5a58d36319bd25e4e5"
+    },
+    {
+      "path": "scripts/build_control_relocated_ground_repair.tsx",
+      "bytes": 872,
+      "sha256": "274754018533adfa03ce874834b9f17983b6fd243a056b921fc9846a84daadbb"
+    },
+    {
+      "path": "scripts/build_display_connector_relocation.tsx",
+      "bytes": 825,
+      "sha256": "f7a38d2b4489267e534519c8c774defc0bcde7334523f7eb934458c160d37fda"
+    },
+    {
+      "path": "scripts/build_fabrication_via_rework.tsx",
+      "bytes": 813,
+      "sha256": "05628d81e96905150487077f982cbd5b1d4da401f0a46e1f213e1d12623ec5bf"
+    },
+    {
+      "path": "scripts/build_left_stick_external_escape.tsx",
+      "bytes": 821,
+      "sha256": "0ab255b71721ac5a39e4054be6f74660cd023768fe288320bce9b5ffdec6f7f3"
+    },
+    {
+      "path": "scripts/build_manufacturer_cad_repair.tsx",
+      "bytes": 815,
+      "sha256": "7d112c288a4c43f597f61ea31ad2a324c4fde699be21dbd361db127b9ec4a55b"
+    },
+    {
+      "path": "scripts/build_oscillator_output_placement.tsx",
+      "bytes": 823,
+      "sha256": "ef35b5983436b2cdad50f212a428f7fe7bdcc5aa2d3d513039ce8018ee58219f"
+    },
+    {
+      "path": "scripts/import_bourns_inductor_mesh.py",
+      "bytes": 2644,
+      "sha256": "ea94c812b5ddc2dc1148d17a260769d5cf58f212c57081bc42b1ed9e70ba03cb"
+    },
+    {
+      "path": "scripts/plan_control_relocated_ground_repair.py",
+      "bytes": 3903,
+      "sha256": "f23db65fb7bd9852f2bcc5d72bdff368df8c849b596f051417848945513a77b8"
+    },
+    {
+      "path": "scripts/plan_display_connector_clearance.py",
+      "bytes": 3204,
+      "sha256": "b5f035b2d5674f4e09e3a922040bebfa2df0c970864d42017cf205cac4ee5be4"
+    },
+    {
+      "path": "scripts/plan_fabrication_via_rework.py",
+      "bytes": 3139,
+      "sha256": "78836517b31b6c10b08bcd5a5801b537cfb1058a464d9f5348c9ddedb8fd26da"
+    },
+    {
+      "path": "scripts/verify_bounded_via_rework.py",
+      "bytes": 5424,
+      "sha256": "4b7823ca18da55094c4e0e2159b1c33d5fb9753e7f33006495f1f0dd291b4d7b"
+    },
+    {
+      "path": "scripts/verify_continuation_candidate.sh",
+      "bytes": 1541,
+      "sha256": "e7db8bbb7f4fb7cc62eac30794bc032021975332353be32848093cfb4d582920"
+    },
+    {
+      "path": "scripts/verify_display_connectors.py",
+      "bytes": 2934,
+      "sha256": "df08038d81a90b4d787a10efcac5ba436a5683708f8a4a9545f087cfd040634d"
+    },
+    {
+      "path": "scripts/verify_display_relocation_scope.py",
+      "bytes": 5573,
+      "sha256": "225aa34e4b0361a5de439aa07130c86502ef3f8583f9d5fd22d9fa16400a0061"
+    },
+    {
+      "path": "scripts/verify_relocated_cad.mjs",
+      "bytes": 4292,
+      "sha256": "05a795df4831713c191590e089ebd92f5cdbe1c66a5ab99424515d4d7a6037d1"
+    },
+    {
+      "path": "scripts/verify_relocated_controls_scope.py",
+      "bytes": 3263,
+      "sha256": "acef2fd70d411615059dfee87421cdc55ad42e3388369230cd6b1d6f63a711f6"
+    },
+    {
+      "path": "studies/control-relocated-escape.tsx",
+      "bytes": 655,
+      "sha256": "79bc5e3e8b17a7c460a419695c2612ea3d116946ee124ca7c398b285b0368eba"
+    },
+    {
+      "path": "studies/control-relocated-ground-repair.tsx",
+      "bytes": 378,
+      "sha256": "57b4ab888d5ea163bfb1911e4ab8ed947ce9d55cd801c1252ca4ed89c78acdd1"
+    },
+    {
+      "path": "studies/display-connector-relocation.tsx",
+      "bytes": 2102,
+      "sha256": "f4b5dbb14502f4e1597a942e630b321a0c7335ffdef4db1006ab2b42c5b402ae"
+    },
+    {
+      "path": "studies/fabrication-via-rework.tsx",
+      "bytes": 1185,
+      "sha256": "0b7c325a99942249d6b47e552c409c6a606f25d8a4deacc774b01409f56e7932"
+    },
+    {
+      "path": "studies/left-stick-external-escape.tsx",
+      "bytes": 3308,
+      "sha256": "b1851f1d857ec64383d07df43efb5231211b6f4534b929e3dadbb127db2b7d4e"
+    },
+    {
+      "path": "studies/manufacturer-cad-repair.tsx",
+      "bytes": 792,
+      "sha256": "837b178968f5d3ba86e3fbf408f295079855a174b4d770ae03aa9890abca7de1"
+    },
+    {
+      "path": "studies/oscillator-output-placement.tsx",
+      "bytes": 1203,
+      "sha256": "9716ce9c0fa90ba5888399795bb9b18135be94979daee9fd764945eebd5a37c8"
+    }
+  ],
+  "hardware_accepted": false
+}

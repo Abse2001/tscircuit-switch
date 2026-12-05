@@ -1,0 +1,123 @@
+{
+  "status": "REJECTED_NOT_IMPORTED_BY_CHECKED_CANDIDATE",
+  "input_sha256": "c3d332008872e061fa63eb579c5445fe9b2e32be25d8c8b6135ae203b1143779",
+  "attempt": "Move only R602 x=-2.8 to x=-0.2, preserving y=-23.2 and component orientation; short top-layer XOUT escape.",
+  "reason": "C602 already occupies this location. Exact native footprint/pad/courtyard overlap prevents all routing; this is not a usable oscillator layout.",
+  "independent_action": "Do not disable placement DRC. Plan the oscillator and C602 cluster together before another build. No changes to checked candidate.",
+  "native_placement_errors": [
+    {
+      "type": "pcb_footprint_overlap_error",
+      "pcb_footprint_overlap_error_id": "pcb_footprint_overlap_error_0",
+      "error_type": "pcb_footprint_overlap_error",
+      "pcb_error_id": "pcb_component_overlap_pcb_component_28_pcb_component_41",
+      "pcb_component_ids": [
+        "pcb_component_28",
+        "pcb_component_41"
+      ],
+      "message": "C602 overlaps R602: 2 footprint overlaps, 3 pad clearance violations, 1 courtyard conflict. Move the components apart.",
+      "related_errors": [
+        {
+          "type": "pcb_footprint_overlap_error",
+          "pcb_error_id": "pcb_footprint_overlap_pcb_smtpad_250_pcb_smtpad_279",
+          "error_type": "pcb_footprint_overlap_error",
+          "message": "pcb_smtpad C602.pin2 overlaps with pcb_smtpad R602.pin2",
+          "pcb_component_ids": [
+            "pcb_component_28",
+            "pcb_component_41"
+          ],
+          "pcb_smtpad_ids": [
+            "pcb_smtpad_250",
+            "pcb_smtpad_279"
+          ]
+        },
+        {
+          "type": "pcb_footprint_overlap_error",
+          "pcb_error_id": "pcb_footprint_overlap_pcb_smtpad_251_pcb_smtpad_280",
+          "error_type": "pcb_footprint_overlap_error",
+          "message": "pcb_smtpad C602.pin1 overlaps with pcb_smtpad R602.pin1",
+          "pcb_component_ids": [
+            "pcb_component_28",
+            "pcb_component_41"
+          ],
+          "pcb_smtpad_ids": [
+            "pcb_smtpad_251",
+            "pcb_smtpad_280"
+          ]
+        },
+        {
+          "type": "pcb_pad_pad_clearance_error",
+          "pcb_pad_pad_clearance_error_id": "pad_pad_clearance_pcb_smtpad_250_pcb_smtpad_279",
+          "error_type": "pcb_pad_pad_clearance_error",
+          "message": "Pads C602.pin2 and R602.pin2 are too close (clearance: 0mm, minimum: 0.15mm)",
+          "pcb_pad_ids": [
+            "pcb_smtpad_250",
+            "pcb_smtpad_279"
+          ],
+          "minimum_clearance": 0.15,
+          "actual_clearance": 0,
+          "center": {
+            "x": -0.3000000000000001,
+            "y": -23.726466
+          }
+        },
+        {
+          "type": "pcb_pad_pad_clearance_error",
+          "pcb_pad_pad_clearance_error_id": "pad_pad_clearance_pcb_smtpad_251_pcb_smtpad_279",
+          "error_type": "pcb_pad_pad_clearance_error",
+          "message": "Pads C602.pin1 and R602.pin2 are too close (clearance: 0.12mm, minimum: 0.15mm)",
+          "pcb_pad_ids": [
+            "pcb_smtpad_251",
+            "pcb_smtpad_279"
+          ],
+          "minimum_clearance": 0.15,
+          "actual_clearance": 0.12010349999999903,
+          "center": {
+            "x": -0.30000000000000004,
+            "y": -23.30635
+          }
+        },
+        {
+          "type": "pcb_pad_pad_clearance_error",
+          "pcb_pad_pad_clearance_error_id": "pad_pad_clearance_pcb_smtpad_251_pcb_smtpad_280",
+          "error_type": "pcb_pad_pad_clearance_error",
+          "message": "Pads C602.pin1 and R602.pin1 are too close (clearance: 0mm, minimum: 0.15mm)",
+          "pcb_pad_ids": [
+            "pcb_smtpad_251",
+            "pcb_smtpad_280"
+          ],
+          "minimum_clearance": 0.15,
+          "actual_clearance": 0,
+          "center": {
+            "x": -0.29999999999999993,
+            "y": -22.873534
+          }
+        },
+        {
+          "type": "pcb_courtyard_overlap_error",
+          "pcb_error_id": "pcb_courtyard_overlap_pcb_component_28_pcb_component_41",
+          "error_type": "pcb_courtyard_overlap_error",
+          "message": "Courtyard of C602 overlaps with courtyard of R602",
+          "pcb_component_ids": [
+            "pcb_component_28",
+            "pcb_component_41"
+          ]
+        }
+      ],
+      "pcb_smtpad_ids": [
+        "pcb_smtpad_250",
+        "pcb_smtpad_251",
+        "pcb_smtpad_279",
+        "pcb_smtpad_280"
+      ]
+    },
+    {
+      "type": "pcb_placement_error",
+      "pcb_placement_error_id": "pcb_placement_error_0",
+      "error_type": "pcb_placement_error",
+      "message": "Copper pour unnamed copper pour (GND) shorts to U10.CFG_SEL0 on top (accidental copper contact)",
+      "subcircuit_id": "subcircuit_source_group_0"
+    }
+  ],
+  "hardware_accepted": false,
+  "snapshot_gzip": "evidence/controller/oscillator-output-placement-rejected.circuit.json.gz"
+}

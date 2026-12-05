@@ -1,3 +1,13 @@
+# Development continuation after 1.0.17 — goal ACTIVE
+
+Checked source: `studies/manufacturer-cad-repair.tsx`; final output: `dist/manufacturer-cad-repair/circuit.json`. **251 traces / 304 .45/.30 mm full-stack vias / 801 unresolved port findings**, all 343 GND pads connected, 151 selected nets / 744 ports pass. Three bounded inherited-via adjustments remove five sub-0.20 mm drill-to-inner-wire findings. J120 relocation permits both stick-click escapes while preserving prior copper, pin nets and all real parts except the explicit rigid header translation.
+
+Actual CAD loads: **293**, zero failures. The exact Bourns L15 manufacturer model is added; only J30 remains missing. Actual J120/J121 transforms are checked. Folded cable fit, full touch assembly and hardware readiness remain unqualified. Source, rejected diagnostics, hash-bound reports and reproduction steps: [evidence/CONTINUATION-CANDIDATE.md](evidence/CONTINUATION-CANDIDATE.md).
+
+Canonical `index.tsx`, published `dist/index`, registry version and publication receipt remain at verified 1.0.17. This is a checked development candidate saved in the existing repository, not a new registry release. No orders, payments, merges or progress-site changes were made.
+
+---
+
 # tscircuit Switch — engineering handoff
 
 Updated 2026-12-05. Goal ACTIVE. **The board is not order-ready.**
