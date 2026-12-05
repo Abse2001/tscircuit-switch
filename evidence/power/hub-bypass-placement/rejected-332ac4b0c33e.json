@@ -1,0 +1,329 @@
+{
+  "status": "REJECTED_NATIVE_CHECKS",
+  "input_sha256": "332ac4b0c33e33239fc913a40e67c0007c475c0cd8b3191492931274b1f2930d",
+  "hard_errors": [
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_0",
+      "message": "Trace [trace connected to C109.pin2] has disconnected endpoint at (10.16, 25.00)",
+      "source_trace_id": "source_net_1",
+      "error_type": "pcb_trace_error",
+      "pcb_trace_id": "hub3v3_ground_0",
+      "center": {
+        "x": 10.1625,
+        "y": 25
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_1",
+      "message": "Trace [trace connected to R201.pin2] has disconnected endpoint at (53.01, 15.00)",
+      "source_trace_id": "source_net_1",
+      "error_type": "pcb_trace_error",
+      "pcb_trace_id": "hub3v3_ground_1",
+      "center": {
+        "x": 53.01,
+        "y": 15
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_2",
+      "message": "Trace [trace connected to R202.pin2] has disconnected endpoint at (62.51, 15.55)",
+      "source_trace_id": "source_net_1",
+      "error_type": "pcb_trace_error",
+      "pcb_trace_id": "hub3v3_ground_2",
+      "center": {
+        "x": 62.51,
+        "y": 15.55
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_3",
+      "message": "Trace [trace connected to U10.TEST] has disconnected endpoint at (-3.50, 14.39)",
+      "source_trace_id": "source_net_1",
+      "error_type": "pcb_trace_error",
+      "pcb_trace_id": "hub3v3_ground_3",
+      "center": {
+        "x": -3.5,
+        "y": 14.3875
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_4",
+      "message": "Trace [trace connected to U10.GND_EP] has disconnected endpoint at (-0.55, 15.40)",
+      "source_trace_id": "source_net_1",
+      "error_type": "pcb_trace_error",
+      "pcb_trace_id": "hub3v3_ground_4",
+      "center": {
+        "x": -0.55,
+        "y": 15.4
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_5",
+      "message": "Trace [trace connected to C100.pin2] has disconnected endpoint at (-7.11, 19.65)",
+      "source_trace_id": "source_net_1",
+      "error_type": "pcb_trace_error",
+      "pcb_trace_id": "hub_bypass_ground_0",
+      "center": {
+        "x": -7.11,
+        "y": 19.65
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_6",
+      "message": "Trace [trace connected to C101.pin2] has disconnected endpoint at (-7.11, 17.25)",
+      "source_trace_id": "source_net_1",
+      "error_type": "pcb_trace_error",
+      "pcb_trace_id": "hub_bypass_ground_1",
+      "center": {
+        "x": -7.11,
+        "y": 17.25
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_7",
+      "message": "Trace [trace connected to C102.pin2] has disconnected endpoint at (-1.20, 11.14)",
+      "source_trace_id": "source_net_1",
+      "error_type": "pcb_trace_error",
+      "pcb_trace_id": "hub_bypass_ground_2",
+      "center": {
+        "x": -1.2,
+        "y": 11.14
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_8",
+      "message": "Trace [trace connected to C103.pin2] has disconnected endpoint at (7.61, 20.35)",
+      "source_trace_id": "source_net_1",
+      "error_type": "pcb_trace_error",
+      "pcb_trace_id": "hub_bypass_ground_3",
+      "center": {
+        "x": 7.61,
+        "y": 20.35
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_9",
+      "message": "Trace [trace connected to C104.pin2] has disconnected endpoint at (0.59, 23.60)",
+      "source_trace_id": "source_net_1",
+      "error_type": "pcb_trace_error",
+      "pcb_trace_id": "hub_bypass_ground_4",
+      "center": {
+        "x": 0.59,
+        "y": 23.6
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_10",
+      "message": "Trace [trace connected to C105.pin2] has disconnected endpoint at (0.15, 25.76)",
+      "source_trace_id": "source_net_1",
+      "error_type": "pcb_trace_error",
+      "pcb_trace_id": "hub_bypass_ground_5",
+      "center": {
+        "x": 0.15,
+        "y": 25.76
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_11",
+      "message": "Trace [trace connected to C106.pin2] has disconnected endpoint at (-5.65, 22.81)",
+      "source_trace_id": "source_net_1",
+      "error_type": "pcb_trace_error",
+      "pcb_trace_id": "hub_bypass_ground_6",
+      "center": {
+        "x": -5.65,
+        "y": 22.81
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_12",
+      "error_type": "pcb_trace_error",
+      "message": "Trace [trace connected to C109.pin2] has dangling endpoint at (10.16, 25.00)",
+      "source_trace_id": "source_net_1",
+      "pcb_trace_id": "hub3v3_ground_0",
+      "center": {
+        "x": 10.1625,
+        "y": 25
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_13",
+      "error_type": "pcb_trace_error",
+      "message": "Trace [trace connected to R201.pin2] has dangling endpoint at (53.01, 15.00)",
+      "source_trace_id": "source_net_1",
+      "pcb_trace_id": "hub3v3_ground_1",
+      "center": {
+        "x": 53.01,
+        "y": 15
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_14",
+      "error_type": "pcb_trace_error",
+      "message": "Trace [trace connected to R202.pin2] has dangling endpoint at (62.51, 15.55)",
+      "source_trace_id": "source_net_1",
+      "pcb_trace_id": "hub3v3_ground_2",
+      "center": {
+        "x": 62.51,
+        "y": 15.55
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_15",
+      "error_type": "pcb_trace_error",
+      "message": "Trace [trace connected to U10.GND_EP] has dangling endpoint at (-0.55, 15.40)",
+      "source_trace_id": "source_net_1",
+      "pcb_trace_id": "hub3v3_ground_4",
+      "center": {
+        "x": -0.55,
+        "y": 15.4
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_16",
+      "error_type": "pcb_trace_error",
+      "message": "Trace [trace connected to C100.pin2] has dangling endpoint at (-7.11, 19.65)",
+      "source_trace_id": "source_net_1",
+      "pcb_trace_id": "hub_bypass_ground_0",
+      "center": {
+        "x": -7.11,
+        "y": 19.65
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_17",
+      "error_type": "pcb_trace_error",
+      "message": "Trace [trace connected to C101.pin2] has dangling endpoint at (-7.11, 17.25)",
+      "source_trace_id": "source_net_1",
+      "pcb_trace_id": "hub_bypass_ground_1",
+      "center": {
+        "x": -7.11,
+        "y": 17.25
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_18",
+      "error_type": "pcb_trace_error",
+      "message": "Trace [trace connected to C102.pin2] has dangling endpoint at (-1.20, 11.14)",
+      "source_trace_id": "source_net_1",
+      "pcb_trace_id": "hub_bypass_ground_2",
+      "center": {
+        "x": -1.2,
+        "y": 11.14
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_19",
+      "error_type": "pcb_trace_error",
+      "message": "Trace [trace connected to C103.pin2] has dangling endpoint at (7.61, 20.35)",
+      "source_trace_id": "source_net_1",
+      "pcb_trace_id": "hub_bypass_ground_3",
+      "center": {
+        "x": 7.61,
+        "y": 20.35
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_20",
+      "error_type": "pcb_trace_error",
+      "message": "Trace [trace connected to C104.pin2] has dangling endpoint at (0.59, 23.60)",
+      "source_trace_id": "source_net_1",
+      "pcb_trace_id": "hub_bypass_ground_4",
+      "center": {
+        "x": 0.59,
+        "y": 23.6
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_21",
+      "error_type": "pcb_trace_error",
+      "message": "Trace [trace connected to C105.pin2] has dangling endpoint at (0.15, 25.76)",
+      "source_trace_id": "source_net_1",
+      "pcb_trace_id": "hub_bypass_ground_5",
+      "center": {
+        "x": 0.15,
+        "y": 25.76
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_22",
+      "error_type": "pcb_trace_error",
+      "message": "Trace [trace connected to C106.pin2] has dangling endpoint at (-5.65, 22.81)",
+      "source_trace_id": "source_net_1",
+      "pcb_trace_id": "hub_bypass_ground_6",
+      "center": {
+        "x": -5.65,
+        "y": 22.81
+      },
+      "pcb_component_ids": [],
+      "pcb_port_ids": []
+    }
+  ],
+  "hardware_accepted": false
+}

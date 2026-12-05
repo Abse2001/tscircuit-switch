@@ -1,0 +1,514 @@
+{
+  "status": "CONDITIONAL_GEOMETRY_DC_COMPARISON_ONLY",
+  "input_sha256": "6eef226c08840b6eb66c1d05a82c055c7e6f9563771932472b06ea1509d954c1",
+  "scenarios": [
+    {
+      "name": "nominal",
+      "outer_copper_um": 35,
+      "barrel_plating_um": 25,
+      "etch_loss_mm": 0,
+      "temperature_C": 20,
+      "capacitors": [
+        {
+          "old_nearest_of_seven_capacitors": "C101",
+          "old_nearest_cap_pin_straight_distance_mm": 5.310226572378998,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C100",
+          "hub_pin": 5,
+          "old_straight_distance_mm": 6.095654702326896,
+          "new_straight_distance_mm": 1.1817386555410643,
+          "legs": [
+            {
+              "source": [
+                "C100",
+                1
+              ],
+              "length_mm": 1.1817386555410643,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.0019403023258598052
+            },
+            {
+              "source": [
+                "C100",
+                2
+              ],
+              "length_mm": 0.5,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.0019015997533208349
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.00384190207918064,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.000384190207918064
+        },
+        {
+          "old_nearest_of_seven_capacitors": "C101",
+          "old_nearest_cap_pin_straight_distance_mm": 7.790924608157879,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C101",
+          "hub_pin": 10,
+          "old_straight_distance_mm": 7.790924608157879,
+          "new_straight_distance_mm": 1.177500000000001,
+          "legs": [
+            {
+              "source": [
+                "C101",
+                1
+              ],
+              "length_mm": 1.177500000000001,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.0019333428571428593
+            },
+            {
+              "source": [
+                "C101",
+                2
+              ],
+              "length_mm": 0.5,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.0019015997533208349
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.0038349426104636944,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.0003834942610463695
+        },
+        {
+          "old_nearest_of_seven_capacitors": "C103",
+          "old_nearest_cap_pin_straight_distance_mm": 11.418176572903398,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C102",
+          "hub_pin": 24,
+          "old_straight_distance_mm": 11.71839392792374,
+          "new_straight_distance_mm": 1.4824831364976783,
+          "legs": [
+            {
+              "source": [
+                "C102",
+                1
+              ],
+              "length_mm": 4.066056035789056,
+              "width_mm": 0.2,
+              "full_1_6mm_barrels_charged": 2,
+              "R_ohm": 0.012175409895737383
+            },
+            {
+              "source": [
+                "C102",
+                2
+              ],
+              "length_mm": 0.5499999999999998,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.0019836949914160728
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.014159104887153457,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.0014159104887153458
+        },
+        {
+          "old_nearest_of_seven_capacitors": "C105",
+          "old_nearest_cap_pin_straight_distance_mm": 4.270949104121939,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C103",
+          "hub_pin": 46,
+          "old_straight_distance_mm": 6.579362146135444,
+          "new_straight_distance_mm": 1.7245307332720978,
+          "legs": [
+            {
+              "source": [
+                "C103",
+                1
+              ],
+              "length_mm": 1.7245307332720987,
+              "width_mm": 0.15,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.0056630304460211405
+            },
+            {
+              "source": [
+                "C103",
+                2
+              ],
+              "length_mm": 0.5,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.0019015997533208349
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.007564630199341975,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.0007564630199341976
+        },
+        {
+          "old_nearest_of_seven_capacitors": "C104",
+          "old_nearest_cap_pin_straight_distance_mm": 2.647405569609612,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C104",
+          "hub_pin": 52,
+          "old_straight_distance_mm": 2.647405569609612,
+          "new_straight_distance_mm": 1.2453940139570259,
+          "legs": [
+            {
+              "source": [
+                "C104",
+                1
+              ],
+              "length_mm": 1.2453940139570294,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.0020448183619637323
+            },
+            {
+              "source": [
+                "C104",
+                2
+              ],
+              "length_mm": 0.5024937810560447,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.0019056943043119028
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.003950512666275635,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.00039505126662756356
+        },
+        {
+          "old_nearest_of_seven_capacitors": "C103",
+          "old_nearest_cap_pin_straight_distance_mm": 2.6124234438543827,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C105",
+          "hub_pin": 57,
+          "old_straight_distance_mm": 4.967167829860392,
+          "new_straight_distance_mm": 1.870763547324989,
+          "legs": [
+            {
+              "source": [
+                "C105",
+                1
+              ],
+              "length_mm": 1.8707635473249924,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.0030716155767507502
+            },
+            {
+              "source": [
+                "C105",
+                2
+              ],
+              "length_mm": 0.5,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.0019015997533208349
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.004973215330071585,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.0004973215330071585
+        },
+        {
+          "old_nearest_of_seven_capacitors": "C102",
+          "old_nearest_cap_pin_straight_distance_mm": 2.7204330997104105,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C106",
+          "hub_pin": 64,
+          "old_straight_distance_mm": 10.368064247968373,
+          "new_straight_distance_mm": 2.206809065143607,
+          "legs": [
+            {
+              "source": [
+                "C106",
+                1
+              ],
+              "length_mm": 5.290711415743125,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.008686844267372526
+            },
+            {
+              "source": [
+                "C106",
+                2
+              ],
+              "length_mm": 0.49999999999999645,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.0019015997533208292
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.010588444020693356,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.0010588444020693357
+        }
+      ]
+    },
+    {
+      "name": "thin_hot",
+      "outer_copper_um": 25,
+      "barrel_plating_um": 18,
+      "etch_loss_mm": 0.02,
+      "temperature_C": 85,
+      "capacitors": [
+        {
+          "old_nearest_of_seven_capacitors": "C101",
+          "old_nearest_cap_pin_straight_distance_mm": 5.310226572378998,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C100",
+          "hub_pin": 5,
+          "old_straight_distance_mm": 6.095654702326896,
+          "new_straight_distance_mm": 1.1817386555410643,
+          "legs": [
+            {
+              "source": [
+                "C100",
+                1
+              ],
+              "length_mm": 1.1817386555410643,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.003653928832501039
+            },
+            {
+              "source": [
+                "C100",
+                2
+              ],
+              "length_mm": 0.5,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.003471779196379244
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.007125708028880283,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.0007125708028880283
+        },
+        {
+          "old_nearest_of_seven_capacitors": "C101",
+          "old_nearest_cap_pin_straight_distance_mm": 7.790924608157879,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C101",
+          "hub_pin": 10,
+          "old_straight_distance_mm": 7.790924608157879,
+          "new_straight_distance_mm": 1.177500000000001,
+          "legs": [
+            {
+              "source": [
+                "C101",
+                1
+              ],
+              "length_mm": 1.177500000000001,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.0036408229350000042
+            },
+            {
+              "source": [
+                "C101",
+                2
+              ],
+              "length_mm": 0.5,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.003471779196379244
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.007112602131379249,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.0007112602131379249
+        },
+        {
+          "old_nearest_of_seven_capacitors": "C103",
+          "old_nearest_cap_pin_straight_distance_mm": 11.418176572903398,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C102",
+          "hub_pin": 24,
+          "old_straight_distance_mm": 11.71839392792374,
+          "new_straight_distance_mm": 1.4824831364976783,
+          "legs": [
+            {
+              "source": [
+                "C102",
+                1
+              ],
+              "length_mm": 4.066056035789056,
+              "width_mm": 0.2,
+              "full_1_6mm_barrels_charged": 2,
+              "R_ohm": 0.023408352407039562
+            },
+            {
+              "source": [
+                "C102",
+                2
+              ],
+              "length_mm": 0.5499999999999998,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.003626378896379244
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.027034731303418807,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.002703473130341881
+        },
+        {
+          "old_nearest_of_seven_capacitors": "C105",
+          "old_nearest_cap_pin_straight_distance_mm": 4.270949104121939,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C103",
+          "hub_pin": 46,
+          "old_straight_distance_mm": 6.579362146135444,
+          "new_straight_distance_mm": 1.7245307332720978,
+          "legs": [
+            {
+              "source": [
+                "C103",
+                1
+              ],
+              "length_mm": 1.7245307332720987,
+              "width_mm": 0.15,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.011484821772507849
+            },
+            {
+              "source": [
+                "C103",
+                2
+              ],
+              "length_mm": 0.5,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.003471779196379244
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.014956600968887093,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.0014956600968887093
+        },
+        {
+          "old_nearest_of_seven_capacitors": "C104",
+          "old_nearest_cap_pin_straight_distance_mm": 2.647405569609612,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C104",
+          "hub_pin": 52,
+          "old_straight_distance_mm": 2.647405569609612,
+          "new_straight_distance_mm": 1.2453940139570259,
+          "legs": [
+            {
+              "source": [
+                "C104",
+                1
+              ],
+              "length_mm": 1.2453940139570294,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.0038507508187910523
+            },
+            {
+              "source": [
+                "C104",
+                2
+              ],
+              "length_mm": 0.5024937810560447,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.003479489952441848
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.0073302407712329005,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.00073302407712329
+        },
+        {
+          "old_nearest_of_seven_capacitors": "C103",
+          "old_nearest_cap_pin_straight_distance_mm": 2.6124234438543827,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C105",
+          "hub_pin": 57,
+          "old_straight_distance_mm": 4.967167829860392,
+          "new_straight_distance_mm": 1.870763547324989,
+          "legs": [
+            {
+              "source": [
+                "C105",
+                1
+              ],
+              "length_mm": 1.8707635473249924,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.005784389663747594
+            },
+            {
+              "source": [
+                "C105",
+                2
+              ],
+              "length_mm": 0.5,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.003471779196379244
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.009256168860126838,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.0009256168860126839
+        },
+        {
+          "old_nearest_of_seven_capacitors": "C102",
+          "old_nearest_cap_pin_straight_distance_mm": 2.7204330997104105,
+          "assigned_name_comparison_is_not_prior_electrical_assignment": true,
+          "capacitor": "C106",
+          "hub_pin": 64,
+          "old_straight_distance_mm": 10.368064247968373,
+          "new_straight_distance_mm": 2.206809065143607,
+          "legs": [
+            {
+              "source": [
+                "C106",
+                1
+              ],
+              "length_mm": 5.290711415743125,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 0,
+              "R_ohm": 0.016358847953209254
+            },
+            {
+              "source": [
+                "C106",
+                2
+              ],
+              "length_mm": 0.49999999999999645,
+              "width_mm": 0.3,
+              "full_1_6mm_barrels_charged": 1,
+              "R_ohm": 0.0034717791963792335
+            }
+          ],
+          "partial_supply_plus_local_ground_R_ohm": 0.019830627149588487,
+          "assumed_comparison_current_A": 0.1,
+          "hypothetical_partial_drop_V": 0.001983062714958849
+        }
+      ]
+    }
+  ],
+  "nominal_capacitance_each_F": 1e-07,
+  "effective_capacitance_ESR_ESL_and_PDN_extracted": false,
+  "no_measured_resonance_or_HF_improvement_claimed": true,
+  "remaining_core_supply_local_1uF_requirement": true,
+  "C102_supply_two_vias_requires_further_escape_review": true,
+  "limits": [
+    "Comparison current is arbitrary, not a DC load of a bypass capacitor or accepted pin-current allocation",
+    "Ground-plane spreading, actual hub return geometry, parallel existing power routes and source impedance excluded",
+    "Full1.6mm via barrels conservatively charged; no fabricated stack acceptance",
+    "Shorter pad distance does not establish low HF impedance, effective capacitance, ringing or startup behavior",
+    "Manufacturer recommends local1uF plus0.1uF at core supply pin24; distant10uF bulk is not claimed equivalent"
+  ],
+  "manufacturer_checklist": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB2517-Hardware-Design-Checklist-00004211.pdf",
+  "hardware_accepted": false
+}

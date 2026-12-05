@@ -1,0 +1,315 @@
+{
+  "status": "HASHED_CHECKED_SEVEN_BYPASS_RELOCATION_ENGINEERING_CHECKPOINT",
+  "parent_commit": "acfe0d8f68fdd047aa681807d05544c57d62aa6a",
+  "verification_script": "scripts/verify_hub_supply_bypass.sh",
+  "complete_script_passed": true,
+  "native_sha256": "6eef226c08840b6eb66c1d05a82c055c7e6f9563771932472b06ea1509d954c1",
+  "tracks": 439,
+  "vias": 445,
+  "unresolved_findings": 477,
+  "added_tracks": 14,
+  "added_fullstack_vias": 9,
+  "moved_existing_capacitors": [
+    "C100",
+    "C101",
+    "C102",
+    "C103",
+    "C104",
+    "C105",
+    "C106"
+  ],
+  "selected_nets": 168,
+  "selected_ports_connected": 919,
+  "ground_pads_connected": 344,
+  "all_original_tracks_and_vias_preserved": true,
+  "all_logical_source_and_BOM_preserved": true,
+  "actual_supplier_meshes_loaded": 293,
+  "seven_mesh_vertex_transforms_and_indices_checked": true,
+  "moved_model_AABB_overlap_over_20um": false,
+  "missing_exact_models": [
+    "J30",
+    "U62"
+  ],
+  "native_checks_waived": false,
+  "core_local1uF_and_two_via_escape_unqualified": true,
+  "PLL_longer_surface_branch_zero_supply_vias_tradeoff_unqualified": true,
+  "hardware_accepted": false,
+  "order_ready": false,
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 46003,
+      "sha256": "39b8644a4f40823a4e8a71deed6371b276f30954f44c9d1532d1d2c3ce40de3b"
+    },
+    {
+      "path": "dist/hub-supply-bypass/HP_3V3-islands.json",
+      "bytes": 1623,
+      "sha256": "06b48be435ae2e70a93cb8d1eded4d1156c635d70cfdeb6d3db2b18a947b298b"
+    },
+    {
+      "path": "dist/hub-supply-bypass/HUB_1V8_CORE-islands.json",
+      "bytes": 1232,
+      "sha256": "b933ac9173e954e061af758cc6078aaeeb28347d74580e47fbd7123ee420ea87"
+    },
+    {
+      "path": "dist/hub-supply-bypass/HUB_1V8_PLL-islands.json",
+      "bytes": 1206,
+      "sha256": "9735f1ed8eb3cac4eb2c50da05efff818145d11ce684586560c2f97d6047040e"
+    },
+    {
+      "path": "dist/hub-supply-bypass/HUB_3V3-islands.json",
+      "bytes": 6853,
+      "sha256": "5f4e5fe9fb16d8f9cacdd018f6a4817bf32c607caac772b79bebb4d92d39cdb9"
+    },
+    {
+      "path": "dist/hub-supply-bypass/HUB_BUCK_SW-islands.json",
+      "bytes": 1200,
+      "sha256": "b6d9147fcf94bde9520e2c761ec70a2de0f614afcc3d793d85d91376da62f3c1"
+    },
+    {
+      "path": "dist/hub-supply-bypass/HUB_XTAL1-islands.json",
+      "bytes": 1635,
+      "sha256": "6b136575ddacd1fe80bd22208fa113085b6578958e7069d2f32bc4a4be268374"
+    },
+    {
+      "path": "dist/hub-supply-bypass/HUB_XTAL2-islands.json",
+      "bytes": 1644,
+      "sha256": "caab72067f1fdd4a04b4768573efa2a6da4bf5930d2f482042829e6ce43110a8"
+    },
+    {
+      "path": "dist/hub-supply-bypass/MODULE_5V-islands.json",
+      "bytes": 2018,
+      "sha256": "9841c9a202de3c86b87bf23c22427591b10e024adbc0b4d6d57c1bafd7f039b0"
+    },
+    {
+      "path": "dist/hub-supply-bypass/NVME_3V3-islands.json",
+      "bytes": 2822,
+      "sha256": "45580b5bbadef79221dfdade21cd371ddfb0fa2a5eaec8d3066ebb9775d3023b"
+    },
+    {
+      "path": "dist/hub-supply-bypass/USB_PORT1_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "1da836423aaea83d077ed8cd075307908a3b58a9af9f262accf1ae9c5451d103"
+    },
+    {
+      "path": "dist/hub-supply-bypass/USB_PORT2_VBUS-islands.json",
+      "bytes": 1206,
+      "sha256": "7f04f944183c1017164006ffa56d98325024743bc75784e5e7a09210339b3f4f"
+    },
+    {
+      "path": "dist/hub-supply-bypass/acceptance.json",
+      "bytes": 307,
+      "sha256": "2dd7a33c6cb8e87882e1e5cfb158b8d9bc29f95a748264ffe9cc6e9cbb62d194"
+    },
+    {
+      "path": "dist/hub-supply-bypass/bounded-verification.json",
+      "bytes": 985,
+      "sha256": "8c1c0ccc474cac11c8a209ebb4480c4c146e10178be113c148a492e213c0d35e"
+    },
+    {
+      "path": "dist/hub-supply-bypass/bypass-electrical-screen.json",
+      "bytes": 17920,
+      "sha256": "78c44afd810031185482b4d1aae536ecc2eee335863b6e110fa4ddff4bc2f1cd"
+    },
+    {
+      "path": "dist/hub-supply-bypass/cad-verification.json",
+      "bytes": 1961,
+      "sha256": "3a50083e405cb96074ab415a80015ad05e2ca05d158b0c41953b65926e18033d"
+    },
+    {
+      "path": "dist/hub-supply-bypass/circuit.json",
+      "bytes": 12559597,
+      "sha256": "6eef226c08840b6eb66c1d05a82c055c7e6f9563771932472b06ea1509d954c1"
+    },
+    {
+      "path": "dist/hub-supply-bypass/controller-5v-islands.json",
+      "bytes": 2260,
+      "sha256": "7ae05daa69d496a73cdfa0b981bc587d0abb1b9c65e2566ba938d08628c85d66"
+    },
+    {
+      "path": "dist/hub-supply-bypass/ctrl-3v3-islands.json",
+      "bytes": 19748,
+      "sha256": "badc56faa0a23a2221ac0908ecd178c6e6d4d0d9f85a4d7f24de5363da1dce27"
+    },
+    {
+      "path": "dist/hub-supply-bypass/display-connector-verification.json",
+      "bytes": 560,
+      "sha256": "c110e6df0750dd8e3986a2ab9925de4051fe255b189b9fd19be4d310917ec1a0"
+    },
+    {
+      "path": "dist/hub-supply-bypass/ground-islands.json",
+      "bytes": 104447,
+      "sha256": "f1f6a8e250acc89ff95cf068ed9bcc251f9ab6592ae505f789218d3ebc7e21ab"
+    },
+    {
+      "path": "dist/hub-supply-bypass/haptic-supply-islands.json",
+      "bytes": 4550,
+      "sha256": "088bef61f564409f127b98a6e45a000f88eb17fcbb2b46104062e5039c05ee7d"
+    },
+    {
+      "path": "dist/hub-supply-bypass/hub-bypass-layers.png",
+      "bytes": 407909,
+      "sha256": "b24cd0c5a75f2979a44c275a17dfd9ff944eabb640eafa0579c020314cca1de3"
+    },
+    {
+      "path": "dist/hub-supply-bypass/independent-checks.json",
+      "bytes": 329257,
+      "sha256": "32727ddfa40c89f17047749164a59057914cc5808a0c6880e864ac099f12436f"
+    },
+    {
+      "path": "dist/hub-supply-bypass/inner-via-clearance.json",
+      "bytes": 541,
+      "sha256": "5a569fdc1d95221f401819f0bd5e89d9ebaeb484c34e2da120c0fabec84304af"
+    },
+    {
+      "path": "dist/hub-supply-bypass/pcb.svg",
+      "bytes": 6253790,
+      "sha256": "a40563809fa33c78376eebecfb687cd2a62b410db0dae5fef8c4c3eace7f0fe1"
+    },
+    {
+      "path": "dist/hub-supply-bypass/power-plane-drill-clearance.json",
+      "bytes": 338,
+      "sha256": "514ab2b0819eb0c070694803d6f2fdacc0875d569044d96e6f45d50a8a01a92e"
+    },
+    {
+      "path": "evidence/HUB-SUPPLY-BYPASS.md",
+      "bytes": 6076,
+      "sha256": "8c116083932fc566341b004c3990623a3cd0488d91113f046305af001ddae616"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/branch-tradeoffs.json",
+      "bytes": 2629,
+      "sha256": "225e5228319e90a1622b6bf378972f1f71310140f7d9f252a8befa2b7f58a24a"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/paths.json",
+      "bytes": 16940,
+      "sha256": "95a3f1db703b7fc5ba32a306e17d2d29726d7425b11f9bcc103e387d3d152bd4"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/placement-plan.json",
+      "bytes": 9491,
+      "sha256": "a087e10f12bed50cc87d0018cc6ca4b55f130c781cfb5ea1904db9de572c8ddc"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/placement-stage.circuit.json.gz",
+      "bytes": 946086,
+      "sha256": "6ebdd0a3973ffb1cd08c27208c3e4c3756a2bbe2aeab663715f7e8711ed7c6a3"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/placement-stage.json",
+      "bytes": 274,
+      "sha256": "4fe6325d7052704558017b223a49d81986d01feb98072f0be79273b6263d8458"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/planning-input.json",
+      "bytes": 695,
+      "sha256": "ad1ff3df18030e298abdce178e1e13f5656c0536402a7668a78ea1820b8179aa"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/rejected-332ac4b0c33e.circuit.json.gz",
+      "bytes": 986872,
+      "sha256": "7f8d37bf17a63fd3988518bad9d0416fdb915c024d3c3a5954191c3fe7429dc7"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/rejected-332ac4b0c33e.json",
+      "bytes": 10277,
+      "sha256": "6d7f93f6f8755aee01c8dda691a0ca86ea7a6660b00918c860cbccab3ca6a587"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/rejected-50c52ebde9bf.circuit.json.gz",
+      "bytes": 963896,
+      "sha256": "7a1930cf89cedd9e199d82894db20c8f4d059358c27d1ecfb79b8c51fd53c693"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/rejected-50c52ebde9bf.json",
+      "bytes": 177,
+      "sha256": "f175cd4c46337984e6015fb79443e18e67e62a9c8a03137c62710277cf5307dc"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/rejected-8b93abe6fc9f.circuit.json.gz",
+      "bytes": 349908,
+      "sha256": "b24b880091b900bc106c340cd6bb977778033e0329cdee2151e8037de042a55c"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/rejected-8b93abe6fc9f.json",
+      "bytes": 496,
+      "sha256": "d47da0bba788d145d625ce2b1d81cba63404bb8b931cf4707338d26d9f959865"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/rejected-a636b1a78d61.circuit.json.gz",
+      "bytes": 963350,
+      "sha256": "2f44cc751be3e1c124777bee635c345f4dbb9a2a34e2f8afced44c1ac4df4d04"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/rejected-a636b1a78d61.json",
+      "bytes": 3002,
+      "sha256": "320046b16275ba0c8e6f5c5b17974271d46edde2a2ba64142eff4e192c2e08ba"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/rejected-ae93600b1c0d.circuit.json.gz",
+      "bytes": 349324,
+      "sha256": "5f19d711d71818721151386c647d54e69be616dd9537b6adefe40b9eb8e35906"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/rejected-ae93600b1c0d.json",
+      "bytes": 496,
+      "sha256": "420e1de5dc2a6df98aac64c71b3613c6ce3565e3d1b7de540f1e9553a0ee1c12"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/rejected-trials-summary.json",
+      "bytes": 1349,
+      "sha256": "0c5cbed9339b211939a909b841ac5b779641d6190e903a99ebc166a6e6b2dcd9"
+    },
+    {
+      "path": "evidence/power/hub-bypass-placement/verification.txt",
+      "bytes": 15244,
+      "sha256": "16e7e1e8cc550cf078c246e406cb333af86374026e9fe86287a3181fafbf8802"
+    },
+    {
+      "path": "scripts/analyze_hub_supply_bypass.py",
+      "bytes": 3741,
+      "sha256": "468a14f2d21e8d1057091be3a6ffad0e771dcc074ab8d37b440697160132219b"
+    },
+    {
+      "path": "scripts/build_hub_supply_bypass.tsx",
+      "bytes": 1656,
+      "sha256": "a7b5835b1c91d1d615388a0f3064d0bf4de626579e980b38b55df6e14636871b"
+    },
+    {
+      "path": "scripts/plan_hub_supply_bypass_paths.py",
+      "bytes": 4802,
+      "sha256": "ac7790e16eb79cf6f81e4cf89b1a3402057a5130cef1d329b9d60d1ec3fed106"
+    },
+    {
+      "path": "scripts/plan_hub_supply_bypass_placement.py",
+      "bytes": 6234,
+      "sha256": "02d6bc2b9d325d6293c7b0e6ccf2265b2a8712f7dc7cf891ad230ed7ce2c8463"
+    },
+    {
+      "path": "scripts/plot_hub_supply_bypass.py",
+      "bytes": 4324,
+      "sha256": "7c9194464313075182eaa0add1b4bec6be7ad7b219aad98a5c171de0e8e00c85"
+    },
+    {
+      "path": "scripts/verify_hub_supply_bypass.py",
+      "bytes": 5358,
+      "sha256": "e9b5a6694d816f8e55cf1c5a5c0db1ee68bc1e10a5e5f9d1e2e1eff378f122b7"
+    },
+    {
+      "path": "scripts/verify_hub_supply_bypass.sh",
+      "bytes": 1484,
+      "sha256": "493702a1b4d82cff016d533e4ed11f8b02f22998b4d0aee004e367f2f8ad7849"
+    },
+    {
+      "path": "scripts/verify_hub_supply_bypass_cad.mjs",
+      "bytes": 4635,
+      "sha256": "38738c704a5d30af24ab6fa6a3f1297a6e77db6ff19399a68ed3ed2648d24ac5"
+    },
+    {
+      "path": "studies/hub-supply-bypass.tsx",
+      "bytes": 4274,
+      "sha256": "5e9bad4657961fb3223cf02ff57ca179a23f8018da15a3ca487de626f1e80086"
+    }
+  ]
+}

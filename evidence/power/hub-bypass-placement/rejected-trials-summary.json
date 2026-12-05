@@ -1,0 +1,19 @@
+{
+  "status": "REJECTED_EARLY_TRIALS_NOT_APPLIED",
+  "accepted_parent": "acfe0d8",
+  "accepted_parent_native_sha256": "4468ecec6b41d83eb88063c2ae3562116983f0a3a89a806c8bebdaa0bb8053e7",
+  "cause": "Start-pad-based saved-route replay failed after capacitor moves. Guarded baseline-ID replay also failed because SRJ uses synthetic connection IDs. Aborted trials omitted old copper and cannot be routing-planning inputs.",
+  "incorrect_planning_input": "rejected-8b93abe6fc9f.circuit.json.gz",
+  "incorrect_input_tracks": 0,
+  "required_tracks": 425,
+  "incorrect_paths_rejected_by_final_native_checks": "rejected-a636b1a78d61.circuit.json.gz",
+  "correction": "Combine all old and new paths in each affected phase. Preserve each original PCB trace source-trace ID, and bind each new local path using the hash-pinned baseline physical source pin plus intended net. A later same-net phase otherwise replaces previous paths. Direct source-net-ID-only replay also lacked required endpoint net metadata and was rejected.",
+  "global_pad_margin_change_retained": false,
+  "all_original_clearances_retained": true,
+  "native_short_check_waived": false,
+  "hardware_accepted": false,
+  "final_native_tracks": 439,
+  "final_native_vias": 445,
+  "final_native_hard_geometry_errors": 0,
+  "all_prior_copper_proved_exact_and_all344_ground_pads_connected": true
+}

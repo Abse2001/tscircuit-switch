@@ -1,0 +1,33 @@
+{
+  "status": "PASS_BOUNDED_SEVEN_BYPASS_RELOCATION_GEOMETRY",
+  "input_sha256": "6eef226c08840b6eb66c1d05a82c055c7e6f9563771932472b06ea1509d954c1",
+  "baseline_sha256": "4468ecec6b41d83eb88063c2ae3562116983f0a3a89a806c8bebdaa0bb8053e7",
+  "moved_existing_parts_only": [
+    "C100",
+    "C101",
+    "C102",
+    "C103",
+    "C104",
+    "C105",
+    "C106"
+  ],
+  "changed_pad_poses": 14,
+  "added_tracks": 14,
+  "added_fullstack_vias": 9,
+  "source_pinout_BOM_other_placements_and_all_prior_tracks_vias_exact": true,
+  "selected_ports_connected": 919,
+  "ground_ports_connected": 344,
+  "tracks": 439,
+  "vias": 445,
+  "remaining_port_findings": 477,
+  "actual_supplier_meshes_loaded": 293,
+  "all_seven_moved_mesh_vertex_transforms_and_indices_checked": true,
+  "missing_exact_models": [
+    "J30",
+    "U62"
+  ],
+  "native_checks_waived": false,
+  "local_core_1uF_requirement_closed": false,
+  "HF_PDN_effective_capacitance_and_startup_accepted": false,
+  "hardware_accepted": false
+}

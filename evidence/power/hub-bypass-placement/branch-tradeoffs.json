@@ -1,0 +1,99 @@
+{
+  "status": "GEOMETRIC_BRANCH_COMPARISON_NOT_HF_ACCEPTANCE",
+  "comparisons": [
+    {
+      "hub_pin": 5,
+      "prior_tree_destination": [
+        "C101",
+        1
+      ],
+      "prior_tree_branch_mm": 7.746998348205384,
+      "prior_branch_vias": 0,
+      "new_capacitor": "C100",
+      "new_branch_mm": 1.1817386555410643,
+      "new_branch_vias": 0,
+      "HF_better_or_worse_claimed": false
+    },
+    {
+      "hub_pin": 10,
+      "prior_tree_destination": [
+        "C101",
+        1
+      ],
+      "prior_tree_branch_mm": 9.976987697946916,
+      "prior_branch_vias": 0,
+      "new_capacitor": "C101",
+      "new_branch_mm": 1.177500000000001,
+      "new_branch_vias": 0,
+      "HF_better_or_worse_claimed": false
+    },
+    {
+      "hub_pin": 24,
+      "prior_tree_destination": [
+        "C103",
+        1
+      ],
+      "prior_tree_branch_mm": 15.428465316201322,
+      "prior_branch_vias": 2,
+      "new_capacitor": "C102",
+      "new_branch_mm": 4.066056035789056,
+      "new_branch_vias": 2,
+      "HF_better_or_worse_claimed": false
+    },
+    {
+      "hub_pin": 46,
+      "prior_tree_destination": [
+        "C103",
+        1
+      ],
+      "prior_tree_branch_mm": 18.091242198721766,
+      "prior_branch_vias": 2,
+      "new_capacitor": "C103",
+      "new_branch_mm": 1.7245307332720987,
+      "new_branch_vias": 0,
+      "HF_better_or_worse_claimed": false
+    },
+    {
+      "hub_pin": 52,
+      "prior_tree_destination": [
+        "C104",
+        1
+      ],
+      "prior_tree_branch_mm": 2.647405569609612,
+      "prior_branch_vias": 0,
+      "new_capacitor": "C104",
+      "new_branch_mm": 1.2453940139570294,
+      "new_branch_vias": 0,
+      "HF_better_or_worse_claimed": false
+    },
+    {
+      "hub_pin": 57,
+      "prior_tree_destination": [
+        "C103",
+        1
+      ],
+      "prior_tree_branch_mm": 2.6124234438543827,
+      "prior_branch_vias": 0,
+      "new_capacitor": "C105",
+      "new_branch_mm": 1.8707635473249924,
+      "new_branch_vias": 0,
+      "HF_better_or_worse_claimed": false
+    },
+    {
+      "hub_pin": 64,
+      "prior_tree_destination": [
+        "C102",
+        1
+      ],
+      "prior_tree_branch_mm": 3.031426625195383,
+      "prior_branch_vias": 2,
+      "new_capacitor": "C106",
+      "new_branch_mm": 5.290711415743125,
+      "new_branch_vias": 0,
+      "HF_better_or_worse_claimed": false
+    }
+  ],
+  "PLL_tradeoff": "Pin64 old3.03mm/two vias versus new5.29mm/top-only. Do not call every new branch shorter.",
+  "core_tradeoff": "Pin24 old15.43mm/two vias versus new4.07mm/two vias. Two-via escape and local1uF still need work.",
+  "hardware_accepted": false
+}
