@@ -1,0 +1,71 @@
+{
+  "scope": "Nominal 200-pin ordering/center check only; no mating/contact/height acceptance",
+  "module_sha256": "6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0",
+  "carrier_sha256": "0314b4239dc5183d804bad2e53571ecf298f0addd4e0317828752eaacc5d270a",
+  "module_translation_mm": [
+    -40.0,
+    0.0
+  ],
+  "connectors": {
+    "module": {
+      "J1": {
+        "mpn": "XY-100DP-DF40C",
+        "center": {
+          "x": -16.96,
+          "y": -2.5
+        },
+        "layer": "bottom",
+        "rotation": 0
+      },
+      "J2": {
+        "mpn": "XY-100DP-DF40C",
+        "center": {
+          "x": 16.96,
+          "y": -2.5
+        },
+        "layer": "bottom",
+        "rotation": 0
+      }
+    },
+    "carrier": {
+      "J1": {
+        "mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+        "center": {
+          "x": -56.96,
+          "y": -2.5
+        },
+        "layer": "top",
+        "rotation": 270
+      },
+      "J2": {
+        "mpn": "DF40HC(3.0)-100DS-0.4V(51)",
+        "center": {
+          "x": -23.04,
+          "y": -2.5
+        },
+        "layer": "top",
+        "rotation": 270
+      }
+    }
+  },
+  "pin_count": 200,
+  "max_longitudinal_delta_mm": 1.7763568394002505e-15,
+  "odd_solder_row_delta_mm": -0.185,
+  "even_solder_row_delta_mm": 0.185,
+  "pin_ordering_check": "PASS",
+  "hardware_accepted": false,
+  "manufacturer_reference": {
+    "carrier": "https://www.hirose.com/en/product/p/CL0684-4151-0-51",
+    "listed_mate": "DF40C-100DP-0.4V(51)",
+    "nominal_mated_height_mm": 3,
+    "module_library": "https://jlcpcb.com/partdetail/XYECONN-XY_100DPDF40C/C53200820",
+    "module_catalog_fit_height_mm": 1.5
+  },
+  "remaining": [
+    "Cross-manufacturer XYECONN/Hirose mating is not established by matching pitch/name",
+    "Catalog fit-height difference is unresolved, not proof either of compatibility or incompatibility",
+    "Obtain exact XY plug contact geometry/tolerances, insertion depth and compatible receptacle confirmation",
+    "Use actual package CAD for module underside, board spacers and thermal/enclosure collision checks",
+    "Solder pad row offsets are expected for different land patterns; do not force them to coincide"
+  ]
+}
