@@ -2,10 +2,10 @@
 from pathlib import Path
 import hashlib,json,zipfile,argparse,subprocess
 root=Path(__file__).resolve().parents[1]
-parser=argparse.ArgumentParser();parser.add_argument('--tracked-only',action='store_true',help='Publish tracked source/build files and committed diagnostic archives; omit loose archived study copies');args=parser.parse_args()
+parser=argparse.ArgumentParser();parser.add_argument('--tracked-only',action='store_true',help='Publish tracked source/build files and committed diagnostic archives; omit loose archived study copies');parser.add_argument('--exclude-publication-status',action='store_true',help='Keep mutable publication status and the current receipt outside the immutable engineering inventory');args=parser.parse_args()
 out=root.parent/'dist'
 out.mkdir(exist_ok=True)
-allowed=['index.tsx','package.json','package-lock.json','tsconfig.json','README.md','SCREEN-SELECTION.md','DISPLAY-INTEGRATION.md','PUBLISHING.md','PUBLICATION.json','WORK-STATE.md','SD-STORAGE.md','SOURCING-NOTICES.md','.gitignore']
+allowed=['index.tsx','package.json','package-lock.json','tsconfig.json','README.md','SCREEN-SELECTION.md','DISPLAY-INTEGRATION.md','PUBLISHING.md','PUBLICATION.json','WORK-STATE.md','HANDOFF.md','SD-STORAGE.md','SOURCING-NOTICES.md','.gitignore']
 files=[root/p for p in allowed if (root/p).is_file()]
 for folder in ['scripts','evidence','dist','imports','circuits','mechanical','studies','publication-receipts']:
     files += [p for p in (root/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts and not p.is_symlink()]
@@ -16,8 +16,13 @@ if args.tracked_only:
     assert not missing_code,('Commit source files before packaging',missing_code)
     files=[p for p in files if str(p.relative_to(root)) in tracked]
     assert all(root/p in files for p in ['index.tsx','dist/index.js','dist/index/circuit.json','dist/native-build-inputs.json']), 'Missing required current build'
+excluded=[]
+if args.exclude_publication_status:
+    version=json.loads((root/'package.json').read_text())['version']
+    excluded=['PUBLICATION.json',f'publication-receipts/{version}.json']
+    files=[p for p in files if str(p.relative_to(root)) not in excluded]
 files=sorted(set(files))
-manifest={'project':'tscircuit-switch','provenance':'reconstructed source, not recovered original TSX','inventory_scope':'Git-tracked source/build files and diagnostic archives' if args.tracked_only else 'All workspace source/build/review files','files':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in files}}
+manifest={'project':'tscircuit-switch','provenance':'reconstructed source, not recovered original TSX','inventory_scope':'Git-tracked engineering source/build files and diagnostic archives; publication status exclusions listed explicitly' if args.tracked_only else 'All workspace source/build/review files','excluded_mutable_publication_metadata':excluded,'files':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in files}}
 (root/'SHA256-MANIFEST.json').write_text(json.dumps(manifest,indent=2)+'\n')
 zip_path=out/'handheld-carrier-reconstructed-source.zip'
 with zipfile.ZipFile(zip_path,'w',zipfile.ZIP_DEFLATED) as z:

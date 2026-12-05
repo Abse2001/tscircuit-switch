@@ -1,3 +1,4 @@
+import {ReconstructedControlRouting} from "./circuits/reconstructed-control-routing";
 import {AudioRouting} from "./circuits/audio-routing";
 import {UsbPdMcuRouting} from "./circuits/usb-pd-mcu-routing";
 import {UsbPdSupport} from "./circuits/usb-pd-support";
@@ -5051,5 +5052,6 @@ export const HandheldCarrierReconstructed = () => (<board autorouter="default" a
 <UsbPdRouting/>
 <UsbPdMcuRouting/>
 <AudioRouting/>
+<ReconstructedControlRouting/>
 </board>);
 export default HandheldCarrierReconstructed;

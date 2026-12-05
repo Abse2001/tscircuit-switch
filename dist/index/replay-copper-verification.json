@@ -1,0 +1,24 @@
+{
+  "result": "PASS",
+  "baseline_sha256": "d490769ad4e8bfdf8e75fb08252ae9b68bbf2203aad4630bdacc38491a5e1e3f",
+  "input_sha256": "586e7001e1964dc192c8e779c8661ad7244f4312d5a2bf537046d4720c34c2c4",
+  "exact_prior_named_net_wire_segments": 3437,
+  "exact_prior_vias": 297,
+  "geometric_tolerance_mm": 0,
+  "ignored": "Zero-length wire records and direction only; no removed or moved copper is allowed",
+  "hardware_accepted": false,
+  "bounded_new_via_refinement": {
+    "net": "USB_PORT5_OVERCURRENT_N",
+    "old_xy": [
+      2.974186016215458,
+      14.491209126671645
+    ],
+    "new_xy": [
+      2.9671149484035926,
+      14.484138058859779
+    ],
+    "displacement_mm": 0.01,
+    "baseline_1_0_14_copper_changed": false,
+    "reason": "Current supplier 0.20 mm inner-layer hole-to-wire requirement"
+  }
+}

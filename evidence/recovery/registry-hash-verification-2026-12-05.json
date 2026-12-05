@@ -1,0 +1,3573 @@
+{
+  "release": "abse/tscircuit-switch@1.0.14",
+  "files": 713,
+  "all_match_github": true,
+  "results": [
+    {
+      "path": ".gitignore",
+      "sha256": "bd60d31eddf6c733bb22b8be575172e434cb79580cc6d7382ddccec3c4e343c4",
+      "matches_github": true
+    },
+    {
+      "path": "DISPLAY-INTEGRATION.md",
+      "sha256": "6afb53ad2599412dff25d8974d30e28d18bb8fa6e2fd232176c7ec7fc28d8308",
+      "matches_github": true
+    },
+    {
+      "path": "PUBLICATION.json",
+      "sha256": "5b0129db77c4a5922756d42d523cc0738516429f5c934fe9002e4d97f469e799",
+      "matches_github": true
+    },
+    {
+      "path": "PUBLISHING.md",
+      "sha256": "74314e8753f9d0382378d89e0e8849f95b8f4fc4b22502f7f282fe588b7a937f",
+      "matches_github": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "a8d869668e498d72c5b85316972782006f391002be9b488bffb6379a6c64a62c",
+      "matches_github": true
+    },
+    {
+      "path": "SCREEN-SELECTION.md",
+      "sha256": "4b2b36216f4e2cd86635131beea0473c55ff58dce09400cd84d3af5e56917887",
+      "matches_github": true
+    },
+    {
+      "path": "SD-STORAGE.md",
+      "sha256": "6819f10550cda37851b82c0009871f123e25e87bd5dca69f035d43db19740e20",
+      "matches_github": true
+    },
+    {
+      "path": "SHA256-MANIFEST.json",
+      "sha256": "70441c0ae7af25a4f79399966739ce10a3440e7808d0baa345099be3492b7195",
+      "matches_github": true
+    },
+    {
+      "path": "SOURCING-NOTICES.md",
+      "sha256": "5ab51e273e42aeca0b7bf95f470e955d29095118482fd499179c78fab0036b5e",
+      "matches_github": true
+    },
+    {
+      "path": "WORK-STATE.md",
+      "sha256": "4540c8c9deb4c06e58c75f10e9452f27b457b266b44c571c4c437956c1ce1bb6",
+      "matches_github": true
+    },
+    {
+      "path": "circuits/audio-routing.tsx",
+      "sha256": "a35ffbe644eb61a945f9d91f71f5dc14cb681cb058da419df87d393dfbdac442",
+      "matches_github": true
+    },
+    {
+      "path": "circuits/charger-1s.tsx",
+      "sha256": "12752346969a92c0f6bed3d68c6965fadfacf0861a965657ca2fac10955a1e7a",
+      "matches_github": true
+    },
+    {
+      "path": "circuits/controller-routing.tsx",
+      "sha256": "2e5a3bca44ed152ce9583591f7ee6f622168d91d3bfaf06a54a19c273218a012",
+      "matches_github": true
+    },
+    {
+      "path": "circuits/ground-network.tsx",
+      "sha256": "24a97f56505e9d449621f0c75413089c0a56437caa41b0232277d384a60f9286",
+      "matches_github": true
+    },
+    {
+      "path": "circuits/low-speed-control-routing.tsx",
+      "sha256": "9b0343b44a7e18bc0728635b7fc78a7e84f35bf5dc95ceeacf9791d3e0f25951",
+      "matches_github": true
+    },
+    {
+      "path": "circuits/pcie-control-routing.tsx",
+      "sha256": "65245d2ef8a84009e2f3b4d17f5176bac54d34c60232d47ad6e9056ff02e9449",
+      "matches_github": true
+    },
+    {
+      "path": "circuits/sd-power.tsx",
+      "sha256": "d7ce4a048c614795ff5f046fcb16edac509ce12831d42f6264dfcadf9d3710e3",
+      "matches_github": true
+    },
+    {
+      "path": "circuits/supplier-display-review.tsx",
+      "sha256": "e4cab9827a1ef3dec4c382677856ba7ca89be4e321b04ea0b394faae0bccac04",
+      "matches_github": true
+    },
+    {
+      "path": "circuits/usb-pd-mcu-routing.tsx",
+      "sha256": "85bad4243adac55973e29348ba61aa8ac36d9d227d6e3563103851398a3399cb",
+      "matches_github": true
+    },
+    {
+      "path": "circuits/usb-pd-routing.tsx",
+      "sha256": "e46d664c77cbafdd539d8cab843890c52358ecabcad1dd6f53d4dc36ca33b565",
+      "matches_github": true
+    },
+    {
+      "path": "circuits/usb-pd-support.tsx",
+      "sha256": "d42acce0dda28aad804d774826090f5bd9c95a01fd2c62bccd815b3c741cfa87",
+      "matches_github": true
+    },
+    {
+      "path": "dist/aon-supply/pcb.circuit.json",
+      "sha256": "cc4b8168d1321b3d6288419a50e5b49b7ea1af845b7f32220c4f5a82ef75a03b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/aon-supply/pcb.svg",
+      "sha256": "9ebf45d92e4d5ea398b00e7a601fdaf04c9f15cb303d43381cda4a18ef2f839d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/aon-supply/provenance.json",
+      "sha256": "51d14ba632d03ceb49c139b887de4ec3c46286eace0f219c846be57c9328bd5a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/aon-supply/schematic.circuit.json",
+      "sha256": "3f38e978e6733ea93b6756e5dc40860dab09fd453a662fb325db09060b1994d3",
+      "matches_github": true
+    },
+    {
+      "path": "dist/aon-supply/schematic.svg",
+      "sha256": "0b73705377a3f3854befb995643f39aa05c74ee1fab7bb45c4f973afb6d1038f",
+      "matches_github": true
+    },
+    {
+      "path": "dist/aon-supply/verification.json",
+      "sha256": "b49dad4c4057be9a589e5cf7dcdd050e2290bfe41e4a224d40aa6fe467f1c19f",
+      "matches_github": true
+    },
+    {
+      "path": "dist/carrier-additions-verification.json",
+      "sha256": "ab0976fa85c4ad40f5e8f821c1e909d8058739b5bc62c5b1fcdee10d674bd427",
+      "matches_github": true
+    },
+    {
+      "path": "dist/charger-startup-limit/pcb.circuit.json",
+      "sha256": "2bd9365be11e87462633a7034d9925ed83ac7408629bfe8413d5183e279b1fe8",
+      "matches_github": true
+    },
+    {
+      "path": "dist/charger-startup-limit/pcb.svg",
+      "sha256": "94d1a8379c1a52b2d036d8adafd7926c52cf836058bf925404022f9a6c0caf21",
+      "matches_github": true
+    },
+    {
+      "path": "dist/charger-startup-limit/provenance.json",
+      "sha256": "fb3b23c2dda40965e05a3c4849f2988fe60ec09b972a3b38545c5ab61b8d35fb",
+      "matches_github": true
+    },
+    {
+      "path": "dist/charger-startup-limit/schematic.circuit.json",
+      "sha256": "c77e047118f5a855e696e4f55cf48108998788fded706c5e67a20c3007b56e00",
+      "matches_github": true
+    },
+    {
+      "path": "dist/charger-startup-limit/schematic.svg",
+      "sha256": "ccf98d0524f98c5be32c1d73bf3d8d68820f3f9bfb23e6a07b94531a327599ea",
+      "matches_github": true
+    },
+    {
+      "path": "dist/charger-startup-limit/verification.json",
+      "sha256": "7e4260abee5b6a14ef04c41a3fd75645f1e5df28bb7850c87bbfbeba94312f20",
+      "matches_github": true
+    },
+    {
+      "path": "dist/cm4-official-pin-comparison.csv",
+      "sha256": "8471dad599ce71bb719f2f0c03afe82fdc7dcd04549f18e53d785d6f965189da",
+      "matches_github": true
+    },
+    {
+      "path": "dist/connector-alignment-review.json",
+      "sha256": "ef7fee6a485b53a702ee7e040793aad20162267260e4d99fb35a728ffd03c5e8",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/acceptance.json",
+      "sha256": "0fe2dbbd67e5ce152288d12e9d47843b4341ef8cb51103a98f43f8342d9dfb4b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/control-buttons-1.paths.json",
+      "sha256": "6b9d6ae06f5ca67a857beb35966d2413136ad0ee9cabf0c92d90fa02f9dbc9b1",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/control-buttons-2.paths.json",
+      "sha256": "4872c0cb8f75a155aad4cae33fe50beee71ae570ced100f36046c66e17160739",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/control-buttons-3.paths.json",
+      "sha256": "eebd50250605607e9dc940682a8daf6d9ef8a794967037c0942b82d2a3710330",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/controller-signals-1.paths.json",
+      "sha256": "05cca5631ce6e99170e7abaf523c382a5ad056c6b047ba85df7eebf31181694e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/controller-signals-2.paths.json",
+      "sha256": "5ba47a7c69758300af7fed1e038cc07a9f71282aaa9960cfd23acdbadb9544e8",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/controller-signals-3.paths.json",
+      "sha256": "e8fa883a7b41b336a15fc55a5f241ef605634119cb50aac7b4420f03b6a5dac9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/display-connector-local-ties.paths.json",
+      "sha256": "c003a509be79fc4fe75ccce3cbe281e8fbdbbac4055fb38a040d8eb0246ab867",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/headphone-local-feedback.paths.json",
+      "sha256": "bb583b219e077d975caaa6aceb510581daf56e4cb08280c91eecdc8be5f42510",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/hub-straps.paths.json",
+      "sha256": "68d65e7c61e7cea93df31201b59fc0177d54e5e9f5fd1a532ab9d671b31a3db9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/local-haptic-control.paths.json",
+      "sha256": "37b11a22b2a9ce1031a2965a70b11e7d02f1f61447193e86c0c3f062fde46f37",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/local-signals-1.paths.json",
+      "sha256": "0ee13443d57e2bee55bff5447baa686c784947bf744b64e15373d0709f29d036",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/local-signals-10.paths.json",
+      "sha256": "68530a1abd25e09dd033d3a1ba7d790e77c4c71d7aa6d0bcd7b4cc167ad9828d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/local-signals-2.paths.json",
+      "sha256": "76576eda2a4a6d01b4ff94bc87027acd2120743bfb0dc67d1b453daf461c3ba6",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/local-signals-3.paths.json",
+      "sha256": "3d964d85da58386337302ee0270a6078a2f54c16c777231a223390a73406adca",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/local-signals-4.paths.json",
+      "sha256": "a3ea303651a41fda7a7b11961df5e9b3737b7d3db6f5cbf3491fac6354bd4d6a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/local-signals-5.paths.json",
+      "sha256": "18ba73de92815ba76d549d8345bdc1e113fd06e36acb4e2bd030b4e401d3b42e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/local-signals-6.paths.json",
+      "sha256": "5b45eb3390fad5aaf1d89a7171dbafc97f0adf0c221df76dab25e906745a1c0a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/local-signals-7.paths.json",
+      "sha256": "8a1d95869c6a6c103cd94c60a7471df56258e668cee01b7d15c91ac6de87578b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/local-signals-8.paths.json",
+      "sha256": "26c48107f9ad5b7c01ae12341b4b8d23d0552a734dcc51889e94c49ca1a9e779",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/local-signals-9.paths.json",
+      "sha256": "1fa1d15a8a800ae1cb476b4efed548f79592f43e3dccfe9bc984be44c7883586",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/sd-data-lower.paths.json",
+      "sha256": "445b8f429c68e3f248416a4c97fbd0e03cc94236a9ce48d3b1572e6b531be5f9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/sd-data-upper.paths.json",
+      "sha256": "1a4909b8a36df3bd996ab934a8fc8379e006f511e09cccd4c21ea88e03259045",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/checkpoints/sd-local-power.paths.json",
+      "sha256": "7312fb4c61f32a173c40832f33c188cd28ef203b1ac1eb42ec626a351405a12d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/circuit.json",
+      "sha256": "8f870cdcf99ab3873d3f9d2df402101c9f9bfeee01dae12ed3456b1b08194976",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/ground-islands.json",
+      "sha256": "fd81397f235eb315c6b87ce1769300dde917715f95d9bf39035e400fe85ef5f4",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/independent-checks.json",
+      "sha256": "f877f468f6a11844a2e4e9bc0cf2a29074652c2fe26d3fae377c53e963907a82",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/pcb.svg",
+      "sha256": "68853fe571c1837f8034112174d1c4d078b92f0c7501c816e2bffbfcb8feea98",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/control-buttons-1.paths.json",
+      "sha256": "35a527453297de2d766c99a8c76098c95d4184709edb49825292a3e2d313b33a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/control-buttons-2.paths.json",
+      "sha256": "3c910203edd0ab2e514bb8ff7d5571de71d32f49e87dcd9c6f552bce73f4a60c",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/control-buttons-3.paths.json",
+      "sha256": "71bfe6dd32370ea61f5ba1f395d478e05b7e7a0a68ad7a6770a9ae7efec0d322",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/controller-signals-1.paths.json",
+      "sha256": "e45772e6b7fb867e87cd8d3ac71698d2a951eaaff19eacf43856247f8bb664ce",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/controller-signals-2.paths.json",
+      "sha256": "88768dfb562d0cf13c3ff1b0672b82e2100b5046a25b4e1ffb30d2335bc5f893",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/controller-signals-3.paths.json",
+      "sha256": "29e9818df3398aa8e301cbb23ce35e266ecd78f498e2b547b82bf0e81c6b5d99",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/controller-signals-4.paths.json",
+      "sha256": "1070753179eefabec309db32a8428f4380cb2391f89bb9bf9fd256c06b35e8e7",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/controller-signals-5.paths.json",
+      "sha256": "ea3072000bcc9c6f3bbae8aedf5be501abbb6c49999b972914c81f0ff717efdc",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/controller-signals-6.paths.json",
+      "sha256": "8f826036dfba6311978c9621b5dfebd78db7d6b23f08cb35cb0bad1f96fb2b8d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/controller-signals-7.paths.json",
+      "sha256": "73dbabf17516d7092fcfd4f205739ec85c46c809e43bc6c2b6d5d9a0859bc1a2",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/controller-signals-8.paths.json",
+      "sha256": "1d871824cb3375c49b6f9419b6f6e727c06bd2468c79a0e732bda86118cfe07e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/display-connector-local-ties.paths.json",
+      "sha256": "e732af4bd4c0e1e94409288c8355a5f02be2b2b21e7aaaedca89908d770b5034",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/headphone-local-feedback.paths.json",
+      "sha256": "354bc0717ace899fb4e54bec5cd20f3bb1a5401fdef6ef1f6999bfd2a2294441",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/hub-straps.paths.json",
+      "sha256": "52c58b30dad39891515784ac1fe35015a02d3dd07cdd87d0ce021bd99c615e8c",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/local-haptic-control.paths.json",
+      "sha256": "f32b60a2dc9e6edeee958fcb90b3d6a1b8ce00bbdde76efba6564dac44c911e2",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/local-signals-1.paths.json",
+      "sha256": "b21cfddd79798d6fb5c313891ff353232a680c5c9cb55ea64bcd015972c8ad68",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/local-signals-10.paths.json",
+      "sha256": "cfd0ca1e10eeb9892b1be7fadef010681c256bc7b2c116926d6535b99de8e3b3",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/local-signals-2.paths.json",
+      "sha256": "3188783eedc1cafa1021032688d4870b159c108d06cac73ecd38d851d89e950b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/local-signals-3.paths.json",
+      "sha256": "47d0e963f80d28c766c282c629f48f647efa7e856258024b4c7a59ba294ba737",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/local-signals-4.paths.json",
+      "sha256": "5d67e2469d40622f26fea1c27ba43d406c9838a70fd7b81f4f2ed3158402fed7",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/local-signals-5.paths.json",
+      "sha256": "42fa743f7fbca47f612d3e4ea856ed25ac731e1959379d34a35f8ff13dec7aa2",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/local-signals-6.paths.json",
+      "sha256": "a72bb09dc702c57b1a0c5c0981db3995aa93ce319bc2bbfecf158f235f06068e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/local-signals-7.paths.json",
+      "sha256": "4b4db13c405ed9bbb0a133b00b6b3384e83eb628a0f79299e477589f71a24ae2",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/local-signals-8.paths.json",
+      "sha256": "3658d3be9af11c2a06849566eaa250fee2ea4a3c4f74e68d51a7c5309b185d61",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/local-signals-9.paths.json",
+      "sha256": "f0b5e11d6a8b3800d914c930d2845eba13a42a4eed84d9427816c9b364452d18",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/sd-data-lower.paths.json",
+      "sha256": "4a86456e7f5672c9aaace869411849534ebda957a16ed2f94ae87379537a947c",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/sd-data-upper.paths.json",
+      "sha256": "401eb3bbd81ddcdbd14a0ea9b48fa9334b1f593c12e4a67fb80694c3773e5c02",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/replay-paths/sd-local-power.paths.json",
+      "sha256": "b71e52b764d8452cc4ba01a5cbb05bc79c0e2c50e2373f5a7055929fee2e1933",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch1/stitch-plan.json",
+      "sha256": "6b11ce762901ab1d41c5b6fe2584c36187da314292293f2cad0d0df481a241cd",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/control-buttons-1.paths.json",
+      "sha256": "6b9d6ae06f5ca67a857beb35966d2413136ad0ee9cabf0c92d90fa02f9dbc9b1",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/control-buttons-2.paths.json",
+      "sha256": "4872c0cb8f75a155aad4cae33fe50beee71ae570ced100f36046c66e17160739",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/control-buttons-3.paths.json",
+      "sha256": "eebd50250605607e9dc940682a8daf6d9ef8a794967037c0942b82d2a3710330",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/controller-signals-1.paths.json",
+      "sha256": "450e9d89aab44820563e38438f882676d78d0815e163cafb205a6d5764d098e1",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/controller-signals-10.paths.json",
+      "sha256": "f0e213f0842d63b6cc60a2faf6531bc674ed2bf0018803a1696a0b94d9c05618",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/controller-signals-11.paths.json",
+      "sha256": "8dd3245849c71f8cadb07799b64ad532e76caee76a0fd70e3aa59bde90b8f82e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/controller-signals-2.paths.json",
+      "sha256": "5ba47a7c69758300af7fed1e038cc07a9f71282aaa9960cfd23acdbadb9544e8",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/controller-signals-3.paths.json",
+      "sha256": "7aa715ce42eee1679a16b9ad714d80c92eabc2f7a624d09715018a46e3da49ac",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/controller-signals-4.paths.json",
+      "sha256": "2eeae545714474943bd5575bb7f67699613bd5b7eb3b73e6636f15a58136cc8c",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/controller-signals-5.paths.json",
+      "sha256": "772ced6df530157e28bd80e5247bfabdcdb1944d63acaaf83121bec5724640c4",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/controller-signals-6.paths.json",
+      "sha256": "6edd7733921bacdf12833114dffd2697da4531f70dade5df6ec6769c40c5bf83",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/controller-signals-7.paths.json",
+      "sha256": "66e5c04c38baa46d6cdc8812597763349afc710b7ef967a1418b4dad04e2b2da",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/controller-signals-8.paths.json",
+      "sha256": "00f385cfaee5b0a3425d62bbdf7e9cb511b1ef07533e8d8d32473ea534fbd707",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/controller-signals-9.paths.json",
+      "sha256": "bf09886091d207e546ef5ba7644843c3a0782916d239a091684654ce6cee9c44",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/display-connector-local-ties.paths.json",
+      "sha256": "c003a509be79fc4fe75ccce3cbe281e8fbdbbac4055fb38a040d8eb0246ab867",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/headphone-local-feedback.paths.json",
+      "sha256": "bb583b219e077d975caaa6aceb510581daf56e4cb08280c91eecdc8be5f42510",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/hub-straps.paths.json",
+      "sha256": "68d65e7c61e7cea93df31201b59fc0177d54e5e9f5fd1a532ab9d671b31a3db9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/local-haptic-control.paths.json",
+      "sha256": "37b11a22b2a9ce1031a2965a70b11e7d02f1f61447193e86c0c3f062fde46f37",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/local-signals-1.paths.json",
+      "sha256": "0ee13443d57e2bee55bff5447baa686c784947bf744b64e15373d0709f29d036",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/local-signals-10.paths.json",
+      "sha256": "68530a1abd25e09dd033d3a1ba7d790e77c4c71d7aa6d0bcd7b4cc167ad9828d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/local-signals-2.paths.json",
+      "sha256": "76576eda2a4a6d01b4ff94bc87027acd2120743bfb0dc67d1b453daf461c3ba6",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/local-signals-3.paths.json",
+      "sha256": "3d964d85da58386337302ee0270a6078a2f54c16c777231a223390a73406adca",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/local-signals-4.paths.json",
+      "sha256": "a3ea303651a41fda7a7b11961df5e9b3737b7d3db6f5cbf3491fac6354bd4d6a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/local-signals-5.paths.json",
+      "sha256": "18ba73de92815ba76d549d8345bdc1e113fd06e36acb4e2bd030b4e401d3b42e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/local-signals-6.paths.json",
+      "sha256": "5b45eb3390fad5aaf1d89a7171dbafc97f0adf0c221df76dab25e906745a1c0a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/local-signals-7.paths.json",
+      "sha256": "8a1d95869c6a6c103cd94c60a7471df56258e668cee01b7d15c91ac6de87578b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/local-signals-8.paths.json",
+      "sha256": "26c48107f9ad5b7c01ae12341b4b8d23d0552a734dcc51889e94c49ca1a9e779",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/local-signals-9.paths.json",
+      "sha256": "1fa1d15a8a800ae1cb476b4efed548f79592f43e3dccfe9bc984be44c7883586",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/sd-data-lower.paths.json",
+      "sha256": "445b8f429c68e3f248416a4c97fbd0e03cc94236a9ce48d3b1572e6b531be5f9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/sd-data-upper.paths.json",
+      "sha256": "1a4909b8a36df3bd996ab934a8fc8379e006f511e09cccd4c21ea88e03259045",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/checkpoints/sd-local-power.paths.json",
+      "sha256": "7312fb4c61f32a173c40832f33c188cd28ef203b1ac1eb42ec626a351405a12d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/circuit.json",
+      "sha256": "e2d6f276be6edbdac0aa999beee3029a9cac3111bde340e62a1a29b8ac493ccc",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-batch2/pcb.svg",
+      "sha256": "6bd24e87179a4f1edb2c01d7758a750b98d373d21afd1f6d07938e054beec977",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-cap-placement/acceptance.json",
+      "sha256": "91edbdfc8a25c6cbc9a4992d4e5c7eaef863194d4f6035d2b75cbcf73c42ef3c",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-cap-placement/circuit.json",
+      "sha256": "ff3e46c49000afda5693e57337fbbd0b4aafc6d6b2d27b1d6b6861cd40091afe",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-cap-placement/controller-verification.json",
+      "sha256": "9d9a75560297c0df15a932ff5495e3586128321eef5a06451171311cd6fd040e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-cap-placement/ground-islands.json",
+      "sha256": "3f6c755aa7d41f78a92ae592760cbac62f4ca9f57d520e175cd242823f2986e0",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-cap-placement/independent-checks.json",
+      "sha256": "031ced46ecd2c7003cd5739b2dd3a67c1573569bcf0f6d264211b5743d365c08",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-cap-placement/pcb.svg",
+      "sha256": "454eda9fbc423ee20a38dc368b5b83f9adf0eb041fdd6246bed1801383306b5a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-ground-repair/circuit.json",
+      "sha256": "fb6d77b2af4457b382056934859f00ce04ed1e11252056614dc9b3015721e84c",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-ground-repair/ground-islands.json",
+      "sha256": "f4de83efb0654c36a98d80ef8ed74691b415d6726c40fccf3ba8412517d266e8",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-ground-repair/ground-spur-plan.json",
+      "sha256": "20f4fef8edad60cf07d35746af6a49b534ac54bd70ddee60d98cceedd8fad100",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-ground-repair/pcb.svg",
+      "sha256": "46e327822c2e4f84ea5b3c445ad336b49292d9520efc26fa473c8c115e0ef507",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/control-buttons-1.paths.json",
+      "sha256": "6b9d6ae06f5ca67a857beb35966d2413136ad0ee9cabf0c92d90fa02f9dbc9b1",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/control-buttons-2.paths.json",
+      "sha256": "4872c0cb8f75a155aad4cae33fe50beee71ae570ced100f36046c66e17160739",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/control-buttons-3.paths.json",
+      "sha256": "eebd50250605607e9dc940682a8daf6d9ef8a794967037c0942b82d2a3710330",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/controller-signals-1.paths.json",
+      "sha256": "b24bcf9765a9e68a781eb086cccbfbbe6c60d03df997bfe0591129d827c582a3",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/controller-signals-2.paths.json",
+      "sha256": "5ba47a7c69758300af7fed1e038cc07a9f71282aaa9960cfd23acdbadb9544e8",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/display-connector-local-ties.paths.json",
+      "sha256": "c003a509be79fc4fe75ccce3cbe281e8fbdbbac4055fb38a040d8eb0246ab867",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/headphone-local-feedback.paths.json",
+      "sha256": "bb583b219e077d975caaa6aceb510581daf56e4cb08280c91eecdc8be5f42510",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/hub-straps.paths.json",
+      "sha256": "68d65e7c61e7cea93df31201b59fc0177d54e5e9f5fd1a532ab9d671b31a3db9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/local-haptic-control.paths.json",
+      "sha256": "37b11a22b2a9ce1031a2965a70b11e7d02f1f61447193e86c0c3f062fde46f37",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/local-signals-1.paths.json",
+      "sha256": "0ee13443d57e2bee55bff5447baa686c784947bf744b64e15373d0709f29d036",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/local-signals-10.paths.json",
+      "sha256": "68530a1abd25e09dd033d3a1ba7d790e77c4c71d7aa6d0bcd7b4cc167ad9828d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/local-signals-2.paths.json",
+      "sha256": "76576eda2a4a6d01b4ff94bc87027acd2120743bfb0dc67d1b453daf461c3ba6",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/local-signals-3.paths.json",
+      "sha256": "3d964d85da58386337302ee0270a6078a2f54c16c777231a223390a73406adca",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/local-signals-4.paths.json",
+      "sha256": "a3ea303651a41fda7a7b11961df5e9b3737b7d3db6f5cbf3491fac6354bd4d6a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/local-signals-5.paths.json",
+      "sha256": "18ba73de92815ba76d549d8345bdc1e113fd06e36acb4e2bd030b4e401d3b42e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/local-signals-6.paths.json",
+      "sha256": "5b45eb3390fad5aaf1d89a7171dbafc97f0adf0c221df76dab25e906745a1c0a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/local-signals-7.paths.json",
+      "sha256": "8a1d95869c6a6c103cd94c60a7471df56258e668cee01b7d15c91ac6de87578b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/local-signals-8.paths.json",
+      "sha256": "26c48107f9ad5b7c01ae12341b4b8d23d0552a734dcc51889e94c49ca1a9e779",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/local-signals-9.paths.json",
+      "sha256": "1fa1d15a8a800ae1cb476b4efed548f79592f43e3dccfe9bc984be44c7883586",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/sd-data-lower.paths.json",
+      "sha256": "445b8f429c68e3f248416a4c97fbd0e03cc94236a9ce48d3b1572e6b531be5f9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/sd-data-upper.paths.json",
+      "sha256": "1a4909b8a36df3bd996ab934a8fc8379e006f511e09cccd4c21ea88e03259045",
+      "matches_github": true
+    },
+    {
+      "path": "dist/controller-routing/checkpoints/sd-local-power.paths.json",
+      "sha256": "7312fb4c61f32a173c40832f33c188cd28ef203b1ac1eb42ec626a351405a12d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/display-connector-verification.json",
+      "sha256": "dbd318281a6be3223d06c4109591ab735a005aab2dda969d0382e557f5b0fed8",
+      "matches_github": true
+    },
+    {
+      "path": "dist/display-envelope-study.json",
+      "sha256": "cd6d190ca7f044073349160b4c397aea2aa5ebbaa63c8ccbe04b1dd63292d874",
+      "matches_github": true
+    },
+    {
+      "path": "dist/display-envelope-study.svg",
+      "sha256": "6bab9bd38e7ddffafd8435962010991568297a90e1989582bf9b6b72f7100cdb",
+      "matches_github": true
+    },
+    {
+      "path": "dist/display-mechanical-review.svg",
+      "sha256": "94a22f6efad94608cc4f0b7421d3a9bfd5608e8aae9fdc5a561f241de3a85285",
+      "matches_github": true
+    },
+    {
+      "path": "dist/geometry-values-verification.json",
+      "sha256": "92e4f070189c47b0df5764d7a75baae0000928f297cf9b1cfc66441ffe352191",
+      "matches_github": true
+    },
+    {
+      "path": "dist/ground-coverage/acceptance.json",
+      "sha256": "98f2ac76eecca1f43b53955056b4d0bd3532a4518816f20d47d89e232c97b023",
+      "matches_github": true
+    },
+    {
+      "path": "dist/ground-coverage/circuit.json",
+      "sha256": "10906be5ff6e4b542c50df64f2d158971437508a2469c53415ea472db917839f",
+      "matches_github": true
+    },
+    {
+      "path": "dist/ground-coverage/ground-islands.json",
+      "sha256": "0cff36509f6c8fa4e8db65152b72774ed5eb6386f9c02df5ae20dedefb9350ea",
+      "matches_github": true
+    },
+    {
+      "path": "dist/ground-coverage/independent-checks.json",
+      "sha256": "1d085e3869d13bddbb135c1aa77c189afce0e6a57448e15e40fd4e8e34e6b831",
+      "matches_github": true
+    },
+    {
+      "path": "dist/ground-coverage/pcb.svg",
+      "sha256": "90c7a8f5fb0a869421b2d7217388fafed2ac3ca4a3365009d552f9cbdd5fd1f7",
+      "matches_github": true
+    },
+    {
+      "path": "dist/ground-coverage/stitch-plan.json",
+      "sha256": "88807ddc83ca07857507fc27292829b676e0459042d9bf9599111c6b63ac2b10",
+      "matches_github": true
+    },
+    {
+      "path": "dist/ground-stitched/circuit.json",
+      "sha256": "72b72997df010c6ac54a6ca01267f6192f5c159b70f604eef9abd73c9fe8b15e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/ground-stitched/ground-islands.json",
+      "sha256": "9b6a090176be30a9b5b7fc05a080cd02358e5739e8c5cee5a304c096a338ae8a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/ground-stitched/independent-checks.json",
+      "sha256": "977352a940b4241d0b4a7d2c0c3cc5149ca231ff5525574bf21d7376f695bb1b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/ground-stitched/pcb.svg",
+      "sha256": "33cb649c5f281e5b96129498d74f568d9aecffa6fa1709a1e4a526415a5dc8a2",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index.js",
+      "sha256": "7e8e7a9d8b4c7fa7a1f89645bbf2fe42c7eac6de4760559cce3ee5a0121955aa",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index/acceptance.json",
+      "sha256": "78de6be6640a273edd7ad805b7f664f4d7444c8c6f5f3b7724b9edb95a1743b7",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index/addition-verification.json",
+      "sha256": "b6f62ab67f4e119a8f4df06609e3b458ade23b7eb4a85066ff6e464c8eb40190",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index/audio-preservation-verification.json",
+      "sha256": "592d472abd1a03051bd13c573c86c66d6f08de09854c553fa9e786187caf0caa",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index/audio-promotion-verification.json",
+      "sha256": "c1ef71a08f41c13ce8cc8f4e0e9c688172ed373e163360e2fd6340fe32534f39",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index/circuit.json",
+      "sha256": "987774e0af4d30655024db065cf71d7ab5f957847c8574e50bd2619ce0b29b5b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index/controller-verification.json",
+      "sha256": "97ac2b92ae0dbad19598e586c9c46068537775f02f265340c7e6b5992745f682",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index/ground-islands.json",
+      "sha256": "1f0373ef20ed6ac414bf832d9a866ee5288083098a6c4d19988d5c8a5b2cc238",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index/independent-checks.json",
+      "sha256": "37745a812b0e9f48cf4279b46c7db04a02011541867facde14deef59dea191de",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index/mcu-preservation-verification.json",
+      "sha256": "3af692a3ffc503c2074aa7256602d2a86b9944061daceff4d8004e5f16ea9f48",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index/pcb.svg",
+      "sha256": "857d479fc4db910d3fd755c8b4ac73ffe759bd71ecd2ee32ecf0ac748f49d33d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index/pcie-controls-verification.json",
+      "sha256": "95205d3eca503c082da910c5c35f23bd26557001b078b381109b1dcc296bb9c2",
+      "matches_github": true
+    },
+    {
+      "path": "dist/index/sd-verification.json",
+      "sha256": "8f1e5297b203b901bdd79ef2cf43a4492cce5da04540a688a589448c367c81e7",
+      "matches_github": true
+    },
+    {
+      "path": "dist/model-asset-audit.json",
+      "sha256": "de6f0e5cb0e4d3c73ab1a1abb151d16b2d5e1286c436ff02c9a123b74081a58c",
+      "matches_github": true
+    },
+    {
+      "path": "dist/module-interface-audit.json",
+      "sha256": "776d5a733399cd0182f85c9a604abeb48c45b5e70983236f4191719ebec3b904",
+      "matches_github": true
+    },
+    {
+      "path": "dist/module-interface-pinout.csv",
+      "sha256": "017786f762d0e019ddca010d0be465266152ed4af60959379e8d3319c75f3dd8",
+      "matches_github": true
+    },
+    {
+      "path": "dist/module-interface-review.md",
+      "sha256": "027ade0573c86defbf39c34b738566c158f7ead50a7a9c7d68bf7eedb6cf2003",
+      "matches_github": true
+    },
+    {
+      "path": "dist/native-build-inputs.json",
+      "sha256": "1790d4449266b85672f15a14ef7a945137b5ab15c764ecae18422d2a7db50cbe",
+      "matches_github": true
+    },
+    {
+      "path": "dist/native-diagnostics.json",
+      "sha256": "3d68a5efd3837466fc04c00246c699cc361d3baa0d6d91c0f62a5aaba8d2a765",
+      "matches_github": true
+    },
+    {
+      "path": "dist/native-roundtrip.circuit.json",
+      "sha256": "987774e0af4d30655024db065cf71d7ab5f957847c8574e50bd2619ce0b29b5b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/open-net-review.json",
+      "sha256": "bf72ed9a5b610167f34e9122c89a9879da523dd9804422b9a863056cc3e68e38",
+      "matches_github": true
+    },
+    {
+      "path": "dist/pcb-review-1.0.10.png",
+      "sha256": "f18cb16e5a5b265b50ae2803d11f26a370dc9bdc00a697330d23f67a5269b3ce",
+      "matches_github": true
+    },
+    {
+      "path": "dist/pcb-review-1.0.11.png",
+      "sha256": "4cde3998b3ffc3522ce848d1f23092756ea70e543becaecde4a8b8c85f16e1ed",
+      "matches_github": true
+    },
+    {
+      "path": "dist/pcb-review-1.0.12.png",
+      "sha256": "0ce2e17294f2f890a794c7644707033e61f15457df9c5eeb03e97a95110826bd",
+      "matches_github": true
+    },
+    {
+      "path": "dist/pcb-review-1.0.13.png",
+      "sha256": "fd608bf91e6ffe4e34a2dbe582b57a70cf4b90448c62ebf607d83db8b576ac15",
+      "matches_github": true
+    },
+    {
+      "path": "dist/pcb-review-1.0.14.png",
+      "sha256": "db2047fea756f5f596dbf0049abaa66a7608f75312c4be4510abbb25c7918186",
+      "matches_github": true
+    },
+    {
+      "path": "dist/pcb-review-1.0.9.png",
+      "sha256": "4833183ce8bb1027c1469d96e5ef04668d68324c44c7e1fec9e563d790adaf88",
+      "matches_github": true
+    },
+    {
+      "path": "dist/pcie-interface-review.json",
+      "sha256": "7c857bfd52ab1494077e0184e4ee52b5abc74f6b08aa3c697d6c5f53deb6e26a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/placement-ready/checks.json",
+      "sha256": "4cbc3ffdbc9f69d59df76c51ab2f0b1c8ee82a250bdf16feb1fca8ec73a2b519",
+      "matches_github": true
+    },
+    {
+      "path": "dist/placement-ready/circuit.json",
+      "sha256": "a9e0263031c1eeb2553aa5a3d16c9409409779a9c9a5250825aa4893214ed985",
+      "matches_github": true
+    },
+    {
+      "path": "dist/power-review/charger-1s.circuit.json",
+      "sha256": "778a30127d1f3ec06fbf6bd3ddc10cfc8a80f38ac7e4e7c5bbfd3fe47de7db27",
+      "matches_github": true
+    },
+    {
+      "path": "dist/power-review/charger-1s.schematic.svg",
+      "sha256": "292b06e4fa4d713bd110ea83245f505f7c6c4fbcec63b2aaccda15837fb4f19b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/power-review/diagnostics.json",
+      "sha256": "7f70ffb42763944f21c96140be54e753e74eddf09231a595cf80e4844f37ca83",
+      "matches_github": true
+    },
+    {
+      "path": "dist/power-review/imported-parts.circuit.json",
+      "sha256": "6d2fa60ef7dc651447c72d00020ec555bf77e2ae97ee4d5486a9ab733b4e4f4e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/power-review/imported-parts.svg",
+      "sha256": "17f66e61ff61f89c7a3a2804485f151a9547604311ce60bec6cc27c169daf156",
+      "matches_github": true
+    },
+    {
+      "path": "dist/reconstructed.circuit.json",
+      "sha256": "c264408f89c2997954c48118b917a8c3a6e2d7f4955d58fb2f076a9768d25784",
+      "matches_github": true
+    },
+    {
+      "path": "dist/reconstructed.svg",
+      "sha256": "857d479fc4db910d3fd755c8b4ac73ffe759bd71ecd2ee32ecf0ac748f49d33d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/reconstruction-report.json",
+      "sha256": "bf139d57ecaae25c2026fa91e46d3899cb0e46ba8c18b66447383cf8fd780ab7",
+      "matches_github": true
+    },
+    {
+      "path": "dist/registry-preparation.json",
+      "sha256": "11003dcffda5975cd3667059c21d8b52ef9eab8f6faf9ddeaa6f904d249bfeb5",
+      "matches_github": true
+    },
+    {
+      "path": "dist/restored-component-types.json",
+      "sha256": "48cd65f7d9e2bb627096c755a10b60e3c501753a927fd6c9f2f2c814662673d2",
+      "matches_github": true
+    },
+    {
+      "path": "dist/roundtrip-verification.json",
+      "sha256": "9ae9d791f3ae5d8282209da2620c9c0993ffdceaf4074e230128af1c548d8cc4",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-candidate/acceptance.json",
+      "sha256": "47b0cf2d98ab99d1985adac622dcb4fe8dc5516319d4638ad6423da89b7dceac",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-candidate/circuit.json",
+      "sha256": "675727aa6aba48b168d14e65c395aaecfb094be3558832e79ae274e06ed15007",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-candidate/diagnostics.json",
+      "sha256": "802f28f95793fd39f29248365d6070559cee3e9644001c08f04d7ce881faea8e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-candidate/independent-checks.json",
+      "sha256": "2324ab17828ba0a7d43e59be81f7682cebf33cb7c0bdf7189797863b594fb33e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-candidate/pcb.svg",
+      "sha256": "6015305fe81fc86d9e295b2d8c571dabd1664102a2f051d6c11a5ee9b19b5355",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-readiness.json",
+      "sha256": "86cb1538fae3ece026c645f85395e15ad0bafdc10b35ad0e59c79d446e227e76",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/acceptance.json",
+      "sha256": "5a6535103c79d8930c008dc99cef646c43a8d26b174c54930626f8a7a610ca42",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/control-buttons-1.paths.json",
+      "sha256": "6b9d6ae06f5ca67a857beb35966d2413136ad0ee9cabf0c92d90fa02f9dbc9b1",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/control-buttons-2.paths.json",
+      "sha256": "4872c0cb8f75a155aad4cae33fe50beee71ae570ced100f36046c66e17160739",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/control-buttons-3.paths.json",
+      "sha256": "eebd50250605607e9dc940682a8daf6d9ef8a794967037c0942b82d2a3710330",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/display-connector-local-ties.paths.json",
+      "sha256": "c003a509be79fc4fe75ccce3cbe281e8fbdbbac4055fb38a040d8eb0246ab867",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/headphone-local-feedback.paths.json",
+      "sha256": "bb583b219e077d975caaa6aceb510581daf56e4cb08280c91eecdc8be5f42510",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/hub-straps.paths.json",
+      "sha256": "68d65e7c61e7cea93df31201b59fc0177d54e5e9f5fd1a532ab9d671b31a3db9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/local-haptic-control.paths.json",
+      "sha256": "37b11a22b2a9ce1031a2965a70b11e7d02f1f61447193e86c0c3f062fde46f37",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/local-signals-1.paths.json",
+      "sha256": "0ee13443d57e2bee55bff5447baa686c784947bf744b64e15373d0709f29d036",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/local-signals-10.paths.json",
+      "sha256": "68530a1abd25e09dd033d3a1ba7d790e77c4c71d7aa6d0bcd7b4cc167ad9828d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/local-signals-2.paths.json",
+      "sha256": "76576eda2a4a6d01b4ff94bc87027acd2120743bfb0dc67d1b453daf461c3ba6",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/local-signals-3.paths.json",
+      "sha256": "3d964d85da58386337302ee0270a6078a2f54c16c777231a223390a73406adca",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/local-signals-4.paths.json",
+      "sha256": "a3ea303651a41fda7a7b11961df5e9b3737b7d3db6f5cbf3491fac6354bd4d6a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/local-signals-5.paths.json",
+      "sha256": "18ba73de92815ba76d549d8345bdc1e113fd06e36acb4e2bd030b4e401d3b42e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/local-signals-6.paths.json",
+      "sha256": "5b45eb3390fad5aaf1d89a7171dbafc97f0adf0c221df76dab25e906745a1c0a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/local-signals-7.paths.json",
+      "sha256": "8a1d95869c6a6c103cd94c60a7471df56258e668cee01b7d15c91ac6de87578b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/local-signals-8.paths.json",
+      "sha256": "26c48107f9ad5b7c01ae12341b4b8d23d0552a734dcc51889e94c49ca1a9e779",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/checkpoints/local-signals-9.paths.json",
+      "sha256": "1fa1d15a8a800ae1cb476b4efed548f79592f43e3dccfe9bc984be44c7883586",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/circuit.json",
+      "sha256": "30a4dec296dca6bcbeff4e156ff00b1cf0c78468134b2665fb3dac14473539a5",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/independent-checks.json",
+      "sha256": "c6bec4a63e1347ef33bfcd90336c428230a41f5fe7b074e39ae2ef2b38f676b2",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-recovery/pcb.svg",
+      "sha256": "f2dc7053f2acb64c80fab4a35524fdaa39e4a29fade7f06b760d54ebb0f25ca1",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/acceptance.json",
+      "sha256": "ea9994693f710fb21e11b5275b3175288a693b515114f347484301fdd5cac46b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/checkpoints/control-buttons-1.paths.json",
+      "sha256": "6b9d6ae06f5ca67a857beb35966d2413136ad0ee9cabf0c92d90fa02f9dbc9b1",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/checkpoints/control-buttons-2.paths.json",
+      "sha256": "4872c0cb8f75a155aad4cae33fe50beee71ae570ced100f36046c66e17160739",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/checkpoints/control-buttons-3.paths.json",
+      "sha256": "eebd50250605607e9dc940682a8daf6d9ef8a794967037c0942b82d2a3710330",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/checkpoints/display-connector-local-ties.paths.json",
+      "sha256": "c003a509be79fc4fe75ccce3cbe281e8fbdbbac4055fb38a040d8eb0246ab867",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/checkpoints/headphone-local-feedback.paths.json",
+      "sha256": "bb583b219e077d975caaa6aceb510581daf56e4cb08280c91eecdc8be5f42510",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/checkpoints/hub-straps.paths.json",
+      "sha256": "68d65e7c61e7cea93df31201b59fc0177d54e5e9f5fd1a532ab9d671b31a3db9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/checkpoints/local-haptic-control.paths.json",
+      "sha256": "37b11a22b2a9ce1031a2965a70b11e7d02f1f61447193e86c0c3f062fde46f37",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/checkpoints/local-signals-1.paths.json",
+      "sha256": "bcfc48f911006f10080f5333397a7141468429bd2a640b8b56212e4d0c807304",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/checkpoints/local-signals-2.paths.json",
+      "sha256": "2c4ab64d08e6f53482ff7072eea43d680b9536d1615007b47a651d87fef0c172",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/checkpoints/local-signals-3.paths.json",
+      "sha256": "0309fa23d678f2355846ec329fcb62652956d95f8344870090daf6f031ad4753",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/circuit.json",
+      "sha256": "7b5b900bd45c0cff8d79af5496323c3b0e3108fa20622773516033ed97458253",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/independent-checks.json",
+      "sha256": "b93728e5b72b35bb21790b0eee1d0ef448eebdc5c39185dcfac2ed806efab7ca",
+      "matches_github": true
+    },
+    {
+      "path": "dist/routing-study/pcb.svg",
+      "sha256": "8a77b0d3a4cc080b9d34c35dcc7a886769ff2748316b6906917e3de4cd6f38aa",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/acceptance.json",
+      "sha256": "98f2ac76eecca1f43b53955056b4d0bd3532a4518816f20d47d89e232c97b023",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/control-buttons-1.paths.json",
+      "sha256": "6b9d6ae06f5ca67a857beb35966d2413136ad0ee9cabf0c92d90fa02f9dbc9b1",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/control-buttons-2.paths.json",
+      "sha256": "4872c0cb8f75a155aad4cae33fe50beee71ae570ced100f36046c66e17160739",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/control-buttons-3.paths.json",
+      "sha256": "eebd50250605607e9dc940682a8daf6d9ef8a794967037c0942b82d2a3710330",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/display-connector-local-ties.paths.json",
+      "sha256": "c003a509be79fc4fe75ccce3cbe281e8fbdbbac4055fb38a040d8eb0246ab867",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/headphone-local-feedback.paths.json",
+      "sha256": "bb583b219e077d975caaa6aceb510581daf56e4cb08280c91eecdc8be5f42510",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/hub-straps.paths.json",
+      "sha256": "68d65e7c61e7cea93df31201b59fc0177d54e5e9f5fd1a532ab9d671b31a3db9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/local-haptic-control.paths.json",
+      "sha256": "37b11a22b2a9ce1031a2965a70b11e7d02f1f61447193e86c0c3f062fde46f37",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/local-signals-1.paths.json",
+      "sha256": "0ee13443d57e2bee55bff5447baa686c784947bf744b64e15373d0709f29d036",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/local-signals-10.paths.json",
+      "sha256": "68530a1abd25e09dd033d3a1ba7d790e77c4c71d7aa6d0bcd7b4cc167ad9828d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/local-signals-2.paths.json",
+      "sha256": "76576eda2a4a6d01b4ff94bc87027acd2120743bfb0dc67d1b453daf461c3ba6",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/local-signals-3.paths.json",
+      "sha256": "3d964d85da58386337302ee0270a6078a2f54c16c777231a223390a73406adca",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/local-signals-4.paths.json",
+      "sha256": "a3ea303651a41fda7a7b11961df5e9b3737b7d3db6f5cbf3491fac6354bd4d6a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/local-signals-5.paths.json",
+      "sha256": "18ba73de92815ba76d549d8345bdc1e113fd06e36acb4e2bd030b4e401d3b42e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/local-signals-6.paths.json",
+      "sha256": "5b45eb3390fad5aaf1d89a7171dbafc97f0adf0c221df76dab25e906745a1c0a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/local-signals-7.paths.json",
+      "sha256": "8a1d95869c6a6c103cd94c60a7471df56258e668cee01b7d15c91ac6de87578b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/local-signals-8.paths.json",
+      "sha256": "26c48107f9ad5b7c01ae12341b4b8d23d0552a734dcc51889e94c49ca1a9e779",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/local-signals-9.paths.json",
+      "sha256": "1fa1d15a8a800ae1cb476b4efed548f79592f43e3dccfe9bc984be44c7883586",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/checkpoints/sd-local-power.paths.json",
+      "sha256": "c0d063327ed02c8d1fc82aadca781feb8bf87226ef6f77501f89cacbbee3427c",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/circuit.json",
+      "sha256": "4dd7567928ade03e5205310ba0dfb3d35a169e78f6ab3507feb989fe4b37b121",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/independent-checks.json",
+      "sha256": "a340fd7de4946be11a058caeecaaac47da4079454c208c7002452ebbd118c064",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/pcb.svg",
+      "sha256": "9d1ded1b11badfec0bd327272fda7566613a7c3848001280b905bfacd45c2a58",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/control-buttons-1.paths.json",
+      "sha256": "35a527453297de2d766c99a8c76098c95d4184709edb49825292a3e2d313b33a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/control-buttons-2.paths.json",
+      "sha256": "3c910203edd0ab2e514bb8ff7d5571de71d32f49e87dcd9c6f552bce73f4a60c",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/control-buttons-3.paths.json",
+      "sha256": "71bfe6dd32370ea61f5ba1f395d478e05b7e7a0a68ad7a6770a9ae7efec0d322",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/display-connector-local-ties.paths.json",
+      "sha256": "e732af4bd4c0e1e94409288c8355a5f02be2b2b21e7aaaedca89908d770b5034",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/headphone-local-feedback.paths.json",
+      "sha256": "354bc0717ace899fb4e54bec5cd20f3bb1a5401fdef6ef1f6999bfd2a2294441",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/hub-straps.paths.json",
+      "sha256": "52c58b30dad39891515784ac1fe35015a02d3dd07cdd87d0ce021bd99c615e8c",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/local-haptic-control.paths.json",
+      "sha256": "f32b60a2dc9e6edeee958fcb90b3d6a1b8ce00bbdde76efba6564dac44c911e2",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/local-signals-1.paths.json",
+      "sha256": "b21cfddd79798d6fb5c313891ff353232a680c5c9cb55ea64bcd015972c8ad68",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/local-signals-10.paths.json",
+      "sha256": "cfd0ca1e10eeb9892b1be7fadef010681c256bc7b2c116926d6535b99de8e3b3",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/local-signals-2.paths.json",
+      "sha256": "3188783eedc1cafa1021032688d4870b159c108d06cac73ecd38d851d89e950b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/local-signals-3.paths.json",
+      "sha256": "47d0e963f80d28c766c282c629f48f647efa7e856258024b4c7a59ba294ba737",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/local-signals-4.paths.json",
+      "sha256": "5d67e2469d40622f26fea1c27ba43d406c9838a70fd7b81f4f2ed3158402fed7",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/local-signals-5.paths.json",
+      "sha256": "42fa743f7fbca47f612d3e4ea856ed25ac731e1959379d34a35f8ff13dec7aa2",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/local-signals-6.paths.json",
+      "sha256": "a72bb09dc702c57b1a0c5c0981db3995aa93ce319bc2bbfecf158f235f06068e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/local-signals-7.paths.json",
+      "sha256": "4b4db13c405ed9bbb0a133b00b6b3384e83eb628a0f79299e477589f71a24ae2",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/local-signals-8.paths.json",
+      "sha256": "3658d3be9af11c2a06849566eaa250fee2ea4a3c4f74e68d51a7c5309b185d61",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/local-signals-9.paths.json",
+      "sha256": "f0b5e11d6a8b3800d914c930d2845eba13a42a4eed84d9427816c9b364452d18",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/sd-data-lower.paths.json",
+      "sha256": "f4ad700f562d1ec533e074af90d0be551a1a6f784b980c43c6b156e032fbcbba",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/sd-data-upper.paths.json",
+      "sha256": "b6fe89535fa2add87c0f734bf8f3c3f5a57da6ccf86206d3c9c246a72aa059b8",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/replay-paths/sd-local-power.paths.json",
+      "sha256": "46c5031c1d66e59f923b3626deff21f0f2f7b1a41f9a2aadbbb106c2883b12f1",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-routing/sd-verification.json",
+      "sha256": "087a8754c87188e7ca28f703fe0ce3e3191a3da045107bff6945afa82303be41",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-study/circuit.json",
+      "sha256": "9416dc466545f70af095f29bcf80f222d1df1a005e6266010b2e8cb688e6f8a7",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-study/independent-checks.json",
+      "sha256": "89b12f5a7761ce4d1d68931150c0925e872d7e27712fa1dc8e166ceb262b7c70",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-study/pcb.svg",
+      "sha256": "0027ba60bdf60709372eadccdd60c5375a83332ee31963f7056e3650024e9e34",
+      "matches_github": true
+    },
+    {
+      "path": "dist/sd-study/sd-verification.json",
+      "sha256": "11c27891565464250f303b9ed396e6df9e7e1837f46c6a93434123a38ee2f41c",
+      "matches_github": true
+    },
+    {
+      "path": "dist/supplier-display-review/circuit.json",
+      "sha256": "c81f8ce9dcc1636f621a6842917f02491b6a757aeb34da02ae17de3e920b3176",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/acceptance.json",
+      "sha256": "e6b8187639130b48e14276a9e0a2bf22af3a8099a665e387c56e1a8498e49b11",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/control-buttons-1.paths.json",
+      "sha256": "6b9d6ae06f5ca67a857beb35966d2413136ad0ee9cabf0c92d90fa02f9dbc9b1",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/control-buttons-2.paths.json",
+      "sha256": "4872c0cb8f75a155aad4cae33fe50beee71ae570ced100f36046c66e17160739",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/control-buttons-3.paths.json",
+      "sha256": "eebd50250605607e9dc940682a8daf6d9ef8a794967037c0942b82d2a3710330",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/display-connector-local-ties.paths.json",
+      "sha256": "c003a509be79fc4fe75ccce3cbe281e8fbdbbac4055fb38a040d8eb0246ab867",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/headphone-local-feedback.paths.json",
+      "sha256": "bb583b219e077d975caaa6aceb510581daf56e4cb08280c91eecdc8be5f42510",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/hub-straps.paths.json",
+      "sha256": "68d65e7c61e7cea93df31201b59fc0177d54e5e9f5fd1a532ab9d671b31a3db9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/local-haptic-control.paths.json",
+      "sha256": "37b11a22b2a9ce1031a2965a70b11e7d02f1f61447193e86c0c3f062fde46f37",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/local-signals-1.paths.json",
+      "sha256": "0ee13443d57e2bee55bff5447baa686c784947bf744b64e15373d0709f29d036",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/local-signals-10.paths.json",
+      "sha256": "68530a1abd25e09dd033d3a1ba7d790e77c4c71d7aa6d0bcd7b4cc167ad9828d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/local-signals-2.paths.json",
+      "sha256": "76576eda2a4a6d01b4ff94bc87027acd2120743bfb0dc67d1b453daf461c3ba6",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/local-signals-3.paths.json",
+      "sha256": "3d964d85da58386337302ee0270a6078a2f54c16c777231a223390a73406adca",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/local-signals-4.paths.json",
+      "sha256": "a3ea303651a41fda7a7b11961df5e9b3737b7d3db6f5cbf3491fac6354bd4d6a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/local-signals-5.paths.json",
+      "sha256": "18ba73de92815ba76d549d8345bdc1e113fd06e36acb4e2bd030b4e401d3b42e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/local-signals-6.paths.json",
+      "sha256": "5b45eb3390fad5aaf1d89a7171dbafc97f0adf0c221df76dab25e906745a1c0a",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/local-signals-7.paths.json",
+      "sha256": "8a1d95869c6a6c103cd94c60a7471df56258e668cee01b7d15c91ac6de87578b",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/local-signals-8.paths.json",
+      "sha256": "26c48107f9ad5b7c01ae12341b4b8d23d0552a734dcc51889e94c49ca1a9e779",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/local-signals-9.paths.json",
+      "sha256": "1fa1d15a8a800ae1cb476b4efed548f79592f43e3dccfe9bc984be44c7883586",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/sd-data-lower.paths.json",
+      "sha256": "445b8f429c68e3f248416a4c97fbd0e03cc94236a9ce48d3b1572e6b531be5f9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/sd-data-upper.paths.json",
+      "sha256": "1a4909b8a36df3bd996ab934a8fc8379e006f511e09cccd4c21ea88e03259045",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/sd-local-power.paths.json",
+      "sha256": "7312fb4c61f32a173c40832f33c188cd28ef203b1ac1eb42ec626a351405a12d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/checkpoints/usb-control-repair-1.paths.json",
+      "sha256": "7a810cf427a72e93fecb3350bd3ec877eff73abe037e2f3762c934e5db4cac8d",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/circuit.json",
+      "sha256": "1c6ac14b2705b5df62522d75f084685ddd3416c7815c76c3af8a8c5807e169a5",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/independent-checks.json",
+      "sha256": "ca48584d90ada9cd8a77741fac75c7f49aba6dc017313dee1f1659aba4ae100c",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-control-repair/pcb.svg",
+      "sha256": "33a33dcb397d3a946b5affa2d6f6cdd0f4c5526eefe5d15975faf472adecb47e",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-pd-controller/pcb.circuit.json",
+      "sha256": "d43230476430ccf1762f2938545d54825ebd20623e8b8628f97963568a196505",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-pd-controller/pcb.svg",
+      "sha256": "0247e0cf529e061885f07a9e52b2ef106fe2ca1c073333546d901950a16f73df",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-pd-controller/provenance.json",
+      "sha256": "02618fe96ba666278486fe5a191ff1bfb9f675f0755e523715c7fe14c62f7ff9",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-pd-controller/schematic.circuit.json",
+      "sha256": "6f8e757802ccf02fb20b2430c4b65d822010567a2bed4cc9223cf6b9f6e347fd",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-pd-controller/schematic.svg",
+      "sha256": "bdc5df39dbcb7c5ccf95df14d9a381b88f2719a368eb973f27557f7f31dc58b3",
+      "matches_github": true
+    },
+    {
+      "path": "dist/usb-pd-controller/verification.json",
+      "sha256": "6f85a80e73dde5154d76f19ba12b1ded787bcbdea6d310454afebc075e7cadf8",
+      "matches_github": true
+    },
+    {
+      "path": "dist/validation-summary.json",
+      "sha256": "a466940a13043262e65fcff8813c4f78772c4beb8b3b15ba376b100352e679dc",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/audio/decoupling-review.json",
+      "sha256": "3488a1259e1c926ba269b2c063661a0b6e50ddfa744892f4f71c68af653f3fab",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/audio/development-layouts-manifest.json",
+      "sha256": "dbd1902c315dd3b9ff48f81daaa093cfc5a23556579727b4fcc8ee664df2100e",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/audio/intentional-dac-r-rework.json",
+      "sha256": "395671e4135c52929243d927c1a606a9211f1fa4a4fcc43b9f74ea2c20635444",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/audio/next-work.json",
+      "sha256": "d74dd8fc598feb7f5e05b765afa80a730a92b60838d71a430a2d71aecfa636b0",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/audio/pre-audio-1.0.13.circuit.json.gz",
+      "sha256": "ef94277b66a6fa727e4d8f70bb44f77b56333000a71680d324fd87efbfa9083b",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/audio/rework-routing-plan.json",
+      "sha256": "9fb1904b35fed8b6bb4c6838f31a53bce63503fe7d6608bb114ef7b2a1b52035",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/audio/routing-plan.json",
+      "sha256": "ad69274283bd5767b68c4f3d9e286d7ce65c8872d37eeb2d97d1cde3ceaafddb",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/baseline-183.circuit.json",
+      "sha256": "284ff65a8784c9626ec4b4a7de6f8be8be4f6a22a8e7334e49935e298262cc56",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/carrier-additions.json",
+      "sha256": "77bd03d41cedd85b5b294e2fb85caeb4eba942b9fe51a54d4a9e840a47f3fb56",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/cm4-official-pin-comparison.json",
+      "sha256": "5c5d0949ee04adaa37b47d05669fa42b7d48850fb2ae1d5962095b2eead4c4b1",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/cm4/cm4-datasheet.txt",
+      "sha256": "95e8c2bf272076c020f39e712e0e4fb49df55140cfa2776dfa52305b6b94fcc5",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/controller-batch1-plan.json",
+      "sha256": "e467597da275b28aa20622bac16d3a5eabd2f8be49ae1444aa7c0cda5a0520fc",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/controller-batch2-plan.json",
+      "sha256": "781a9055592e33e91e5ceb41492cb7c871a1ba2275a9171ba1067ee77c69503f",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/controller-cap-placement.json",
+      "sha256": "8e415c7b2c9c4717ddb09d24b61750cbed88ec9db75ad8a0c66ec5f0655a4368",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/controller-controls1-plan.json",
+      "sha256": "d0b844fe0b6ea77b3aea552e34c52b30ff42763d1cdfa17d5791fef12e8544f2",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/controller-controls2-plan.json",
+      "sha256": "0ce7a9085363c9e0265ecc2e6ac70ce3c0bdb5d0309dd6ea8792ffbc5196157c",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/controller-routing-plan.json",
+      "sha256": "3338056bab6871c5b2e0288e3bf4150da486af80943e89b86f6d0064427b6aad",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/controller/next-clock-routing-review.json",
+      "sha256": "4d3d37b1d755e6e31ada0e40772bbfea7b1c91779d437a06f2fac7d486cf058d",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/controller/pre-controller-1.0.8.circuit.json.gz",
+      "sha256": "a7996b516a69985bf34062bf71ca9b4b617ab8ecf29810dc711145e925abaed6",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/C19273957.pdf",
+      "sha256": "ab04ddf7e0850e086227358b76c7fe4dd4576af91c723fadf5d355cb560b9862",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/C49166976.pdf",
+      "sha256": "ac93e3b45e9c4b7519c317b8beedce2b9c6080c630341f3ac25add8ca7773697",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/EK79001.pdf",
+      "sha256": "75a1a9e05ab6e952028350f28fd3187f99d3603b8d01f8320a8718c9320403d6",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/ER-CON10HT-1.pdf",
+      "sha256": "19ba7f603b41b7f37f099ed1f76f5c2ae74b3f1a1455ff0889045144bd176d74",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/ER-CON50HT-1.pdf",
+      "sha256": "44584b15b4eba4ccb9616a944eecd206648d0aaa905436926359d9731e31d979",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/ER-TFT070-6.zip",
+      "sha256": "2fb597e325f7877d297de43f05ad42892e542410fbeecd1c3c1e81c94e02da46",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/ER-TFT070-6_Datasheet.pdf",
+      "sha256": "21ce7d782821a9a4c8ce7afb1136ed0cb56bf5e8ff7268b86b4a1a3bf797f9be",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/ER-TPC070-6_Drawing.pdf",
+      "sha256": "31e0d76aafe3202352b0a33d377157911d8f06fe5c76da9470c3b3528765c1cf",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/connector-placement.json",
+      "sha256": "633465dc73900a1543f527bd3bf15d96b9e4d42c0a53ed3c612b0a2964888401",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/display-connector.txt",
+      "sha256": "ef6cbd2161eaea7943ce8693b9824d23d1793ffb1c0fca05b600d3899b44c977",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/display-datasheet.txt",
+      "sha256": "c62b607fcfdd8b50ac449fdaddec400c5710b9c4a4f53e2ffa8b04ebc9a6ef7f",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/lt9211-catalog-check.json",
+      "sha256": "9fa7b13831f3cf527b8945762bb51afdee6cb05291a08b9784e67e5b4a228f03",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/provenance.json",
+      "sha256": "faf89863473b0ee0e2210dd07a4feea4612952677ed0ddf68d8ae12e47a71bc9",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/supplier-cad/ER-TFT070-6.x_t",
+      "sha256": "1d38242562e7e3856fbd7e5cff8ad913b2f72346bce821dcb4896e642ab4745e",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/touch-connector.txt",
+      "sha256": "ef6cbd2161eaea7943ce8693b9824d23d1793ffb1c0fca05b600d3899b44c977",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/display/touch-drawing.txt",
+      "sha256": "c0f4719e69814a65a0481158a4c90470c3d330c7f043176fffc92ead73f40769",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/fabrication-profile.json",
+      "sha256": "0f595b02406d912f7594ce8e8dd362ed86e3aee79b7d224f020daa3287b2ae15",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/ground-routing-plan.json",
+      "sha256": "176ef45c4a425fb59f32350d42d5ad4b388c71f25f0ead7ed2ecc8a8966a5c68",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C11702.raweasy.json",
+      "sha256": "26200147c7d4c2ba31f40113a6941473428184b36ac00dfe4c5ccaf06289b446",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C12891.raweasy.json",
+      "sha256": "f3c999a772345ddbeb9823045f9df17052ca5b83ff59dd926dd5d5c4bcb3794b",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C129313.raweasy.json",
+      "sha256": "089d5f626b70b465209604aa3d87a592af4f5a72e3e495ff9bbcc3ad01a477dd",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C15195.raweasy.json",
+      "sha256": "f547ea3b2b4962906589c37ba5ce96cfd2cb3d6fef42c68b44c87176b510e78b",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C1525.raweasy.json",
+      "sha256": "417f9ef199b97e4864be74b0ddb28ebee51aef7e7e32a15a44d7aac7393791ff",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C1548.raweasy.json",
+      "sha256": "99983ce8b84f43400d0806d674dbbaf634b02c363c8a5d7f63ef2a8e1bade406",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C15849.raweasy.json",
+      "sha256": "6e436921fcc4d0467341c78cfda033b7053bba6113d3a000cf74be89e3295021",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C15850.raweasy.json",
+      "sha256": "126ad7417f10148a0cb4f8529fbf9aedf84c66c4d7487fb56cc0481141d5fad0",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C19273957.raweasy.json",
+      "sha256": "ab40fa293359e2725b226e4c5c9522048a8248ad66c78592ce43849a74fde664",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C2041716.raweasy.json",
+      "sha256": "f8e10589879b252781558c4a880c2d752ca7c88ac16786020974f208283664c5",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C20625731.raweasy.json",
+      "sha256": "4ab7b3b17646449667eb702802865b6126cb46ee59ac1942f23b17327acf116d",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C23630.raweasy.json",
+      "sha256": "1b2ac861ba843f3e72ed987a1ef9a1d099e41a8199e3803a39187829265398e9",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C24593.raweasy.json",
+      "sha256": "fe212085946889dd936d8a12b2e42863d82c2a9e305c65dfcbd7e853f396c3d7",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C25741.raweasy.json",
+      "sha256": "6f1847962c0b33b30961f02156d455860f5eaa591141581e79d15a26ebbd5916",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C25744.raweasy.json",
+      "sha256": "86eeb20222fc0f66d2845ea5b933f3abf00e7f806db2688c8eb07370d29eebe0",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C25752.raweasy.json",
+      "sha256": "e77e451be4f3d7f1ecc7b24349158aff4e7ebb61ff639e1064ad99d919e8aab2",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C25779.raweasy.json",
+      "sha256": "7370e48f84303b37e81ba5133ff8aca8a7db804dfa68c800aeae006aedf75b88",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C25792.raweasy.json",
+      "sha256": "8f21a2a56861e8d59a35dc3a15e85e5c1b17ab483f9f8973dba96c435a6d8bdb",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C25900.raweasy.json",
+      "sha256": "fb3b0eecdf048d6e95a00ae9eb41d84a99cc078e535c23d40ae9dd2fbcfe1bf8",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C2677364.raweasy.json",
+      "sha256": "d5cd6ac05066e7daf3de3794e4ee7087381213d66efa1de7ce369919e718afac",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C2678061.raweasy.json",
+      "sha256": "7a280a522ae1a8c199339a388d8501233fc526fefa0d2f39f3a20749aab24d30",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C2861750.raweasy.json",
+      "sha256": "7389fae1b4091f30e5f35bcc9ebba404c0f187b1be7d4f9ee8ede065fa8e7a70",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C2876593.raweasy.json",
+      "sha256": "ff8c3c09c738f2bb28ddfdbfa7ddfa405b6c72897e1e5df23388ec6cf2a3cd7a",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C2922792.raweasy.json",
+      "sha256": "d9088f757fef2f8d9d9eee9077b141199cff065649fd65d8b47b605a3ea343aa",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C40256.raweasy.json",
+      "sha256": "2ac0d37575863fad048132922d05309334dde6899a2d9cd0569c6b9f32674d6c",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C4142.raweasy.json",
+      "sha256": "13bac11f28f0deb8141dbdbc11c51c0459dcd9531d30f5d13934ec454c29432f",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C424649.raweasy.json",
+      "sha256": "a37837739f8eefbdd53193d131fbbda1c28e2e8225e1eb940e7521a4cdc3a94a",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C431659.raweasy.json",
+      "sha256": "191719fcae22205c2a98f247c76a2207d9183c1ee76b96fd9ac5a9ed65cbf70b",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C465977.raweasy.json",
+      "sha256": "6194017321aab2d8c2779ab76ea388f9ff9b64379d231852ddb32b2c0b2a22ef",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C478081.raweasy.json",
+      "sha256": "b2e4393abd15946dbbc034aacdc9028d6a913ffaba71e20ca8420c058340c264",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C481766.raweasy.json",
+      "sha256": "49d9ca2cfadc61ccfb115c22b812fe42eb74e3cb609bfaed0c7d91bd8191f26b",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C485546.raweasy.json",
+      "sha256": "b617ec2098aea7196823b435e83f6ff7b564d624f7ac38a9ad92188d7c429e8a",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C49166976.raweasy.json",
+      "sha256": "3007fb1b579d923b1dbbd4044c6874ddb167153d24280fa2a7a9a350e557c210",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C527464.raweasy.json",
+      "sha256": "3a82cfc566e14581f421c6de1f2e9853490e304c44b6b73b547301eaf04e9c0c",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C52766481.raweasy.json",
+      "sha256": "94050b1aeab271c84f1bec20c34df8e319eff80973e28c1b0357fb35f773e587",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C55266.raweasy.json",
+      "sha256": "7016649323e43603e51696ad95e0e338a5e1d29c46c71e3ed726f1ef27d78579",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C596897.raweasy.json",
+      "sha256": "52e33beaa922ce73c533c5af2731910a32fd2574cb78717c76d8b4a920481d2b",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C7498841.raweasy.json",
+      "sha256": "62ff81666b51c89e97e2fcd5a00b6f55d4f0ffc1ce86cb6e6572a787e49bcebe",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C7835.raweasy.json",
+      "sha256": "65674e4657cafdf8a2f4f80fb78ac78b6a1129e527e29ed064f00ebb0a1ea234",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C841645.raweasy.json",
+      "sha256": "d1ce33fb2d9704585b4a0271fa0de77fa448d3be2751bf4ab1f43b186787df30",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C841661.raweasy.json",
+      "sha256": "7dc4a24e77314d18232fec95338b7940ca49fc4faced977aa770628e1d8a1835",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/jlcpcb/C9382.raweasy.json",
+      "sha256": "993b97c4ac618600c45e2d6aa565db91f0b371334bdb59c79c56546e4859d7c3",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/m2-model-alternatives-review.json",
+      "sha256": "2011158da8f058892c8e127ee590a5410948a2c322969a2605006d8e2023c704",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/model-assignments.json",
+      "sha256": "47b10e25b8c43ca3042f2ce7b284d749d3516ee8d75d1d3edea7cd5ad675058b",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/model-imports.json",
+      "sha256": "84ffc08eb74c623631b187ff19a6126ae1c0f44623c2783da9cd59fa2c6a1c43",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/model-targets.json",
+      "sha256": "fd6c0766c467f7168f2f731b070b9bc5192fc831495b37f28e8b2d6aa1606f58",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/module-0.1.26.circuit.json.gz",
+      "sha256": "a616ee9131682d39d6d5bc4c0d8adcf452bd2c824903633f37079f70316da648",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/module-interface-extract.json",
+      "sha256": "3507ba36a81fa9a333cdada1c8be66939cdc6e9a8f68aa4e58920efc2214ac03",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/module-reference-backup.json",
+      "sha256": "c5fe7b3698d3c686919a7cc6dd7eec4c2e25ba04f647eb63ec79f0c875517163",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/pcie-controls-plan.json",
+      "sha256": "193a46595dd457a9d4247f6224febb5c0a61f88b4787dd08567f4de9477d9ab6",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/pcie-controls-replay-manifest.json",
+      "sha256": "386d4938b06b5357fe4a0a0e2b00980f31aee4b7f8c2b638881ebdf56479236f",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/pcie-controls-replay.zip",
+      "sha256": "2d9564ab2a86ec38e5a669c998cba3e7adf4a26444b05a6f5da710d719c797fe",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/pcie-controls-study-manifest.json",
+      "sha256": "b93e5333412916e16dc2d3e26a2612a8b4fb502c993afe5d749e8e7c24815476",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/pcie-controls-study.zip",
+      "sha256": "3a708631a409b27ddb4010791f4da4c9b66a64b8c27fec14128e6d8d84003029",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/pcie/Advantech-920-M2-pinout.pdf",
+      "sha256": "90965271339a4c9c05320416e712b7a8963cf9bc5a67a36ca8b9272a42e5f515",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/pcie/Advantech-920-M2-pinout.txt",
+      "sha256": "ef75c98a32fff0513e7b308010930233b2d3d3a57e008b99f5b8eb3adb3977b0",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/pcie/INTEGRATION-REVIEW.md",
+      "sha256": "281f9096197d68e6c212fb7fda98ef4f3982cbc040e6a847b197f0e761555160",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/pcie/RK3566-hardware-guide-v1.1.txt",
+      "sha256": "e06f19c8edb52b7399860ba795fce9c9c84f357eaddada6d56c99c3f29425945",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/pcie/control-net-changes.json",
+      "sha256": "0b1b82c8a444d5bf3343b13f43eec15a956d1d35cdafdf1f0834ae9c4e0a3324",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/pcie/pre-controls-1.0.10.circuit.json.gz",
+      "sha256": "4c0c6257d7871244570607909110d17b8c04fd70d7a1b180145b8a6d5bf7f298",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/pcie/sources.json",
+      "sha256": "2a0907e8002fe210f05dea2e3d97ba9675c80bac10eae8af6c775d75bfae36a7",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/power-mcu-pinmap.json",
+      "sha256": "239ba30e4a2efea16769ad780844d836a5a71f613ab338de38994156ceb8a43e",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/power-mcu-placement.json",
+      "sha256": "94a4349481d036a289525428b5c2ef8a0c0cb9c6c9faf357f3d359bcd1cd07a9",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/power/battery-screening-5035.json",
+      "sha256": "65c663777cc4a26aff0c7152fec758bd4f7fd852f09b0cc68b4d5cfbaea362bb",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/recovery/work-state-before-1.0.12.md",
+      "sha256": "587e61fe9aa8296b75beb8f55b4fe75107b4b579175a4aa8f2adaee41b65ab65",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/registry-external-archives.json",
+      "sha256": "44c698778995e1095bc9a3f3566e29de99dba949d675619c45f1ec55196bb535",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/routing-controls2-1.0.10-manifest.json",
+      "sha256": "a74de130dec5df9cdb751f13ed2d29ec3ed5a88c02f7e61f37682e168842e80d",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/routing-controls2-1.0.10.zip",
+      "sha256": "0d6727f9721abd419b4849cfb917a090ecd0b517cf67036c1c30afb546ed6f8a",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/routing-plan.json",
+      "sha256": "e9b3a066ff010f2528dffa3cc5d730a8851e1c6929edf9eb2a9c0cb8f02da036",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/routing-recovery-plan.json",
+      "sha256": "ab4aeeaf650b73ed088ef63a94e6ca76f2dd4b5b4e867c3a7ad2eade67642a9f",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/routing-studies-after-1.0.9-manifest.json",
+      "sha256": "f96d4d2f47eee71ea9cd1a69e4127618187ee26b761f5851c27d99457ad2b99b",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/routing-study-plan.json",
+      "sha256": "a52805b15dd22f801e147fbb8f2beaa1e336d2fb9abb558ae19865aedcfa4c9c",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/saved-routing-phases.json",
+      "sha256": "88f86cb9157f3f89bef80b5226bc5b09006076b9219c2640b3204750d2451d14",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/schematic-406.circuit.json",
+      "sha256": "9e9fe4ca3920a790ff7455422dea0f6bf6c9da3f39900f60ca50f6f3d780b711",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/sd/RK3566-datasheet-V1.5.txt",
+      "sha256": "8928d9db8561414ab2e2f40de330f959c2f45224a0d5024ac4b1d3567a62dffd",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/sd/TPS22918.pdf",
+      "sha256": "1b28eb58003d28b18bf919a15734056f296a499bebee2bd493a1e4358c4dfb1c",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/sd/TPS22918.txt",
+      "sha256": "8db8efa4d2e82d6ffd8017f94d0865baeefe4affba7cb120a9396a580b713fc8",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/sd/TPS2553.txt",
+      "sha256": "1734e35265f1fa7a2dc11e9600f1e1f22640d19b47dbb0a8bde9bbe6e1b71805",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/sd/carrier-additions.json",
+      "sha256": "86150328339b18a972fa6fe3b01d0f24430608d6c052e8c2314aa0379c0f5d32",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/sd/cm4io-datasheet.txt",
+      "sha256": "49c9681b0eafd6f098822df52e7bd123cdbd25ee7997ed303dbe0a42f14d611c",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/sd/pre-sd-1.0.6.circuit.json.gz",
+      "sha256": "127a9e2a712730d9cbd255a578e1bfbe99216d43007ba5d62fc45f1064f7ce05",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/sd/routing-plan.json",
+      "sha256": "299c7d2160ea1913fe615aedb2063355c73388e2a370ad31704a24e4fbcf97c3",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-control-repair-plan.json",
+      "sha256": "60fdf1cc70578d309f5d5d69c81bc1a52f40de353320cefb920ac3b971a34b0d",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/aon-cad-availability.json",
+      "sha256": "e0b92ad041a37be67826e2e71fdd94e3e924201356823cf1baecaeeb377213fa",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/aon-capacitance-review.json",
+      "sha256": "8e800e3df53792417cddf1fb74b2c7a0a71ab02d0e93cf04eab9ad33c54f8205",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/aon-inductor-source.json",
+      "sha256": "a522e24d3ee2344fcd0d47259637ea1eb9b5e4bd030757432e5b6f8ded8e26d6",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/aon-regulator-review.json",
+      "sha256": "8dd3c30ab28cba7ee602e34521d609b48a2405ff5110284df0cceabef3c2e271",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/cap-spacing-rejected.json",
+      "sha256": "2169fa1d12d70693c5c72632dbfc4d229538cb6b68636311d7659e0b7cc28889",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/cap-spacing-rejected.zip",
+      "sha256": "287248dd05b6747c474f388b1f59bdd71bf9a6b3d748ffbcafd5df2bbaeac34a",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/carrier-additions.json",
+      "sha256": "15785c57724405200e6685564ebc8e6eedb1eff493dca9c80068168bd150cb30",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/cold-start-review.json",
+      "sha256": "2a9ccce2f662f83de7df42050cd97b8a1b723b44df2ed2d52161111bcb813242",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/controller-review.json",
+      "sha256": "1be707f63494db2c8cf5c1f01a9fbcb72253b87440297e12bf8ec7d70624bf8f",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/initial-placement-diagnostic.json",
+      "sha256": "aaa4c60eba37f61f5736f06316a983beeaf6e9640488a6ae6a5b55afea9f6343",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/local-route-review.json",
+      "sha256": "ccbf5f6f920b73bf97b203b21d2cbd3e32f7bfd0627c1ea81a80d3c8f8f48030",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/mcu-and-aon-studies-manifest.json",
+      "sha256": "b4a349dc6cc96d03b79ad078a7d446fd8478c2f75606f1400b3bf0e0127d2183",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/mcu-routing-plan.json",
+      "sha256": "b67bef3ca155d017bb0a5d4831d43bb50fbb72030f2e9f54fd0d6adc3526bfd4",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/next-work.json",
+      "sha256": "904bf6ad347ed6bd0ebb9ca6c58d27cac47507e908251b189b96482eda1e5ab2",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/power-fet-candidate.json",
+      "sha256": "4cc842d743240385bbb524028a42b0622b121bc68c45e3660daaaa7f2d1153fc",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/power-study-supplier-sources.json",
+      "sha256": "7bf38a0608a47fd8ce44a64706116f5d29e8b7880fb6d0cbd480b1a305a6191c",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/power-support-studies-manifest.json",
+      "sha256": "d6db4528b465c28a6ebf6b4a8537272815c5cfd7b0b00ded226c63ff9213c3cf",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/power-support-studies.zip",
+      "sha256": "f64872726940b2752996fe580c8b5e848678e8beab71b282a79135459fd3c969",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/pre-mcu-1.0.12.circuit.json.gz",
+      "sha256": "c30131219e7b1dc500b0b32f37528ca45535f07e694d5e0be569baaaefeda996",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/pre-pd-1.0.11.circuit.json.gz",
+      "sha256": "7cd9bb0ac5389c6468a47dfb5098839112d8132ac28da6584ca224e2492ccaa5",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/routing-plan.json",
+      "sha256": "9b8f56948a456766be8d503f08a06b3028ac88e5a23792a735051a64b86a4e72",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/supplier-source-references.json",
+      "sha256": "2756d4f94f98f0a3061f9e6d50a27ce4caeb0c09a997425e1a27439fb894ca04",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/support-fixture.circuit.json.gz",
+      "sha256": "f9e2cca14b0857711a548644643ee4c492be83cf5d85377311ced69d614c2d0f",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/support-placement.json",
+      "sha256": "757d138eaf42e726ece75eff8ccf1cbe45d6a19c0a9ee835b8c7b26178dbd40c",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/usb-pd/verified-local-routing-manifest.json",
+      "sha256": "01ce718bc41a2320ef4403764f29695b22150f6c93d6f6fe979333e7c407e605",
+      "matches_github": true
+    },
+    {
+      "path": "evidence/v31-layout.svg",
+      "sha256": "66d65d9c147b4fd0bd0816213f4f506d02c8679eb6074df9a6e9be3a8f6f6b30",
+      "matches_github": true
+    },
+    {
+      "path": "imports/0402WGF4702TCE.tsx",
+      "sha256": "d6a1f307c3ac2358ee5d1841e7881ffdabfb2350c79f15903fbc4f132c7bb235",
+      "matches_github": true
+    },
+    {
+      "path": "imports/APCI0107_P001A.tsx",
+      "sha256": "87c51def6a1ebd01f8b53b808b59851c2df4189ec90c47c3288125e7e9a1ed0b",
+      "matches_github": true
+    },
+    {
+      "path": "imports/BQ25798RQMR.tsx",
+      "sha256": "0d6e2b712a5c9ac08dd2e3c3e2007c5703b52992fbcbf8e09281d5d0e17abeb6",
+      "matches_github": true
+    },
+    {
+      "path": "imports/DMP4015SPSQ_13.tsx",
+      "sha256": "091137b8ccc75d44e1d1445fe1e84ed1aa01e81da084b99177249f2cb78278c9",
+      "matches_github": true
+    },
+    {
+      "path": "imports/HC_FPC_0_5_10P_FHH10.tsx",
+      "sha256": "01dc64ed75897abe62c062e8378c3b9d18aabf9c4a91aac86008cfab8c4fd205",
+      "matches_github": true
+    },
+    {
+      "path": "imports/HC_FPC_0_5_50P_CSH20.tsx",
+      "sha256": "8a67150f4c246eabbe7eb92df5a4d464a5a607643a17f5598c66d08024aff5a6",
+      "matches_github": true
+    },
+    {
+      "path": "imports/MLD_NGFF_M_3_2H.tsx",
+      "sha256": "6f7d0bfb786e3f86d2f336d001f61bd6b91449df85cb9d11bd3f3e6be4af2bdd",
+      "matches_github": true
+    },
+    {
+      "path": "imports/SPM6530T_1R5M100.tsx",
+      "sha256": "0ac7977e5f3cd265cdcb1eb87468eae055cf9c0cb49ff93d8a9314e5dacfd83e",
+      "matches_github": true
+    },
+    {
+      "path": "imports/STUSB4500QTR.tsx",
+      "sha256": "c8a3a7a894a226dbda693555da852567ed6389c708c6a3810bd262e4da51daea",
+      "matches_github": true
+    },
+    {
+      "path": "imports/TLV431AIDBZR.tsx",
+      "sha256": "87ff0bbf621fc7ef6fbd6552e57ee1a0cd1cf5b6d1f2d4675da07cebfb83b271",
+      "matches_github": true
+    },
+    {
+      "path": "imports/TPS2553DBVR.tsx",
+      "sha256": "05a24e80236c17a4064ad0b79d4d06de65f30402907885a5498d39806d182502",
+      "matches_github": true
+    },
+    {
+      "path": "imports/TPS61288LRQQR.tsx",
+      "sha256": "b1c934ccd4f07111538424c1f7634d298d53d660ea584d5f60cdb52a6934c121",
+      "matches_github": true
+    },
+    {
+      "path": "imports/TPS63031DSKR.tsx",
+      "sha256": "b924067ff1ba955e157ecd7a013aeeb7a819651e23122a6d3d4d8f8d6a764b62",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C11702.tsx",
+      "sha256": "713a551becf6400801525d62f8dd4443fb853b5fd993c2a90ca3749037e28835",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C12891.tsx",
+      "sha256": "0d335d9ca9c19786302bcf292b8e9b25ba6a2f222d4a20dcece74d9e84f414d5",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C129313.tsx",
+      "sha256": "d43423e8d0d38ac04081537b4d45e594d8c5ded32b2a27137101b6bc6ac6cbbe",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C15195.tsx",
+      "sha256": "fa1d84c1a5a326f31895288f098717cfedb08fb40d6da9987ed5b70239caeb17",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C1525.tsx",
+      "sha256": "7c454636e1126d24164ca3e4d4d9a510b018b3c0c65c90378b4e289cdd4e07c7",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C1548.tsx",
+      "sha256": "d9d39d106e2f566f1d756948e946a3c0165d342fcd805c08f1a6299d0d1a1717",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C15849.tsx",
+      "sha256": "8ff65c6471706351cac2b7f7f1f08b2bf0bc24fb347f308770eaa8d2d5df1005",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C15850.tsx",
+      "sha256": "bae4ddb2455163960807007782a51ce608a163ced35f24317c4837bc5df18b57",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C2041716.tsx",
+      "sha256": "503125bfd88d9673af2e6f97d8d7a54d89e7aa01db7f43e6028c5db04ebe1c9b",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C20625731.tsx",
+      "sha256": "ed643a1d4a0882f09b0cb8a6b0ed60b184ad3b45a9b5f668c394de54c0d109ca",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C23630.tsx",
+      "sha256": "f84975b4e1e79ed7ef91729af1342cdcf853cb94e95cd24fc47a9aceb3f1b912",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C24593.tsx",
+      "sha256": "4052c353dc62cd583ee6812ae8a7773b475654b7bf6392f1de173bad2183f124",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C25741.tsx",
+      "sha256": "6b8f85748629fe404ba7a5bb0c7457cdc5f15ac7768df43d7f292792ef7343d1",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C25744.tsx",
+      "sha256": "84d1c6c8bd4085220305c65a59b79b3673223e17cf482ee2a2bad01d9a1d2424",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C25752.tsx",
+      "sha256": "bbee4d8c5844e013b3e038353b64f0caa1c73277f59b59cc7ce3659e0d407f53",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C25779.tsx",
+      "sha256": "e119fb572088fa8dc918111a86a9e4078ff1ec6e17f64f22ff73456925316e1c",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C25792.tsx",
+      "sha256": "d6a1f307c3ac2358ee5d1841e7881ffdabfb2350c79f15903fbc4f132c7bb235",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C25900.tsx",
+      "sha256": "8401aafdd558dfa99ad0cc6438488a7e0ec349779684fc35538937bb569bd6d0",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C2677364.tsx",
+      "sha256": "16fee4be3b218df98b01bce8cd607f1370362f113679699ccc4092281048a7b1",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C2861750.tsx",
+      "sha256": "b07c15b493a9e3e11267f6657ba466835796a30ccb568f01dba6b07ace025a37",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C2922792.tsx",
+      "sha256": "45f57e09e44d9da38e0134506fbfb825391d6ff0910a6cca6cd886cfe359f9f1",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C40256.tsx",
+      "sha256": "d8034d556a30d1f528edf8b59b7bc05706f9d2b4f954bce2212d2c48959e3970",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C4142.tsx",
+      "sha256": "267a7d3fef7578e67a5deaaba432bcfda8e0d9c53dfb1a8f6cd19beb2697b64c",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C424649.tsx",
+      "sha256": "4bb458d0b66111e478d7ae07615018600f6dae176992846d700245eccf99d434",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C431659.tsx",
+      "sha256": "fde7776b0f056e4412e196162aaf86637b12f8f81ac64721cf30aa30be7b95d7",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C465977.tsx",
+      "sha256": "81d546415a12b93f8a5e4683352b777f03b70f784fa441dec8d50c36208acdb5",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C478081.tsx",
+      "sha256": "de6261f0fe06bec94fa847f8c28ec692f37f44fe7177dd3bf810c1e987d3b894",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C481766.tsx",
+      "sha256": "e6c874afade77f3e4c330e379104565e8ed15b19a521a00f2d3aaf78a36bf679",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C485546.tsx",
+      "sha256": "677e743e8e0b6556ce3cd0f0a7f55469afb67417b24a3292683bff75ac215aa4",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C527464.tsx",
+      "sha256": "b87b15316f19956ad7454df09080e1fd030afcc15d7d74dae94ee6f45d231594",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C596897.tsx",
+      "sha256": "3fb810514e10851f06e78d880aa6606516a272e1e875552d826e09a54e7e5196",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C7835.tsx",
+      "sha256": "3e21076b6ee6f21dd5a8c4125836f97b41af426ba49903f497c20177336c65f9",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C841645.tsx",
+      "sha256": "e1bb54ccadf24fe17a1822e60db518803e3eadefe3a3c67810993236af349c67",
+      "matches_github": true
+    },
+    {
+      "path": "imports/models/C9382.tsx",
+      "sha256": "8b25e56dcec2c6ffafc54c4612bd13aa905d0a0e577b008267f123d268ff2b60",
+      "matches_github": true
+    },
+    {
+      "path": "index.tsx",
+      "sha256": "1fceae716c868fdafd055713fa847c15dc4c119c21b31759123f831e924cdf3a",
+      "matches_github": true
+    },
+    {
+      "path": "mechanical/ER-TFT070-6-supplier.obj",
+      "sha256": "b17b03859d2e5fba035bffed45c096eb635d0d5cba03cf52faf36fe7cdbe93dc",
+      "matches_github": true
+    },
+    {
+      "path": "mechanical/display-fit-review.json",
+      "sha256": "54d826f58d4e484291fcaf7181344dab025fe6a78ce5613d8b4523219084e800",
+      "matches_github": true
+    },
+    {
+      "path": "mechanical/display-mesh-import.json",
+      "sha256": "d29843431e32bb5dbadf62fba936e1c72fee1a94b6a7b12a5ad7ba7dd041ba81",
+      "matches_github": true
+    },
+    {
+      "path": "mechanical/supplier-cad-import.json",
+      "sha256": "055b5aec8fde155bcab818a5c2c43919ed62d54b0f80fa9430df1abb0983bda8",
+      "matches_github": true
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "73393f82d3abe27fe58b1f825b6028ca8cf0d8e9978d19e4b32db13aab202d00",
+      "matches_github": true
+    },
+    {
+      "path": "package.json",
+      "sha256": "423cc30a8384640159940d7f285af4fe21ec368db3cf9e1be11de1f40e52ebab",
+      "matches_github": true
+    },
+    {
+      "path": "publication-receipts/1.0.10-pending.json",
+      "sha256": "4896f760c4cf6c10b256e970db979001453f1860a3f92332ee644b1f045d628e",
+      "matches_github": true
+    },
+    {
+      "path": "publication-receipts/1.0.10.json",
+      "sha256": "02edda5fa4be3fcb70b24776f05d48d16ea56224f7d8e1d7cc6847c554846bc5",
+      "matches_github": true
+    },
+    {
+      "path": "publication-receipts/1.0.11.json",
+      "sha256": "2ad99d7d91ad315f0653bdb933bab6a7042bcf29f795ff568090ee57993b7cf6",
+      "matches_github": true
+    },
+    {
+      "path": "publication-receipts/1.0.12.json",
+      "sha256": "914c213bc932abd466ab327dfdcd3b44f20084b0d6183897cb0097d7d4c30f14",
+      "matches_github": true
+    },
+    {
+      "path": "publication-receipts/1.0.13.json",
+      "sha256": "517f2050c595d35aed86e8ffb64831709a0a0dbd0aea4dc77e6a951a03d455d8",
+      "matches_github": true
+    },
+    {
+      "path": "publication-receipts/1.0.4.json",
+      "sha256": "e8c62efdf4f050c351895252eb55cfcd3e1aa54618d206314438e53540923ac9",
+      "matches_github": true
+    },
+    {
+      "path": "publication-receipts/1.0.5.json",
+      "sha256": "5879469d059fb576a11210b7cc45e0326646bfb5bb6080b3e642b07ce6e8dd0e",
+      "matches_github": true
+    },
+    {
+      "path": "publication-receipts/1.0.6.json",
+      "sha256": "88f6ef6aeaa1a4b4df2b603e4f7ad6275918f98dcde7687b3e84bb27ec7ea9ce",
+      "matches_github": true
+    },
+    {
+      "path": "publication-receipts/1.0.7.json",
+      "sha256": "50c5537bd540557d7a19475bc13eb65eeb88f2c2ebbd1b413d80745e767fe059",
+      "matches_github": true
+    },
+    {
+      "path": "publication-receipts/1.0.8.json",
+      "sha256": "dc99a9b0d90bc8ea7d9b5fe6e8f4f8ae7d732a7925ceee9f0442c0ffcd8815fb",
+      "matches_github": true
+    },
+    {
+      "path": "publication-receipts/1.0.9.json",
+      "sha256": "0eafb7a340c02ebc34a49d8adf8f56cd580bfb28c9b54626c880462d04e39663",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/add_display_connectors.py",
+      "sha256": "7b3d6356930fbfe69b4e401e799517928646e428d8f5063ec7093d95fae4947f",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/analyze_cold_start.py",
+      "sha256": "a9def1605097b2c2e7859d8d87dded8aa95cb28d6a4b0cd40d7118231c7a7ce8",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/analyze_ground_islands.py",
+      "sha256": "284a9c76a61dfffb40ca92ca6445da08021fdd096836e4efdceb944bd72d89bd",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/apply_imported_models.py",
+      "sha256": "055a1a024d9c9d9fc8a092c5450ffce842ec3df3c655b1a81b05db9404616c71",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/audio_rework_allowances.py",
+      "sha256": "9414c95f09b594b07ee834c522891d635d2b704baf1fddd0d71cc296f3a58192",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/audit_connector_alignment.py",
+      "sha256": "5bb59a7bb98fd54018706284d3d859cc79b9f2e1a6f374e90417eb3bf6a95272",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/audit_module_interface.py",
+      "sha256": "cc4bf9b068f4ba6d47bcc4540a321e8a9310e2ee09cd1d3adc9bf64c58b55be7",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/audit_official_cm4.py",
+      "sha256": "951508a38649f24e77465bf55c0684776aa9025ebc67d11b7086ba7c64ec0432",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/audit_pcie_interface.py",
+      "sha256": "72181ea8f89dd8c4b537dd35c25187d676a46e38bf13124836d49eb9813708e0",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build.tsx",
+      "sha256": "d5f70bb5b51cdc1209254c3b8064340f2e1576c20fc2406badd9737227a1e912",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_aon_supply.tsx",
+      "sha256": "d63578ef2179f0b163fc9eddf0419a3842f9a36fe5352f2974197c30f9b111a2",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_audio_ground_repair.tsx",
+      "sha256": "57e1d20b0d6b49f0b7b43d11c9a873ccdf82a9c985e15c49afe86acb53e14f3a",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_audio_short_decoupling.tsx",
+      "sha256": "eccdfd56a0e2680d01f066ea8d56e02a9ab3d3406273f667e9ad1b38f0e704cc",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_charger_startup_limit.tsx",
+      "sha256": "8f93764bd0036430b56907a18457bc779334e47905c919450558eba7a03e1c24",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_clock_ground_repair.tsx",
+      "sha256": "e93c910af4281dc74752cdc4166cc89e1a9dfce766a76278a4b17dc158a29326",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_controller_cap_placement.tsx",
+      "sha256": "600a59eeefa9b88a02791a41268ecad3e679a45fb307ec979627ed0440e0c681",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_controller_ground_repair.tsx",
+      "sha256": "8cd3759e7dff801df55d05dd89259d92510a9d3c42af038ebe8c2d7694781419",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_display_mechanical_review.py",
+      "sha256": "ddee6095fd23f948ebf73119c6ef610fd67457ad40288e24b71fbc287c9d3f7e",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_ground_coverage.tsx",
+      "sha256": "c2c4e8674115d0cc75c4d6c89e1dd09dff0e91e8334524a51de742300eae89ac",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_ground_stitched.tsx",
+      "sha256": "746f170a0ff203808e7ee7237694d7b05ee61ebb0839055edac23a1921080981",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_placement.tsx",
+      "sha256": "54dddf9f258668b21e9a44d5da43e2ac6108eda13f42375c6519708a29035f44",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_power_review.tsx",
+      "sha256": "b9e2f7ab84ac3294e8d3cf89f634e228e7c0bcdd9d45dad07be606e7c296ff9f",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_sd_study.tsx",
+      "sha256": "b0b3d41fd130d6dc1a5870b5982ab6c47799f4fc5b064757e36561fc6368b534",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_supplier_display_review.tsx",
+      "sha256": "83033a002743ba4d6470ee30914349999ba8ba43be14706c2785e8bf8e378e6a",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_usb_pd_mcu_ground.tsx",
+      "sha256": "881344243f1a5d86b4b73844e5d10d6cfb7ab0ccf200d6cb0b73684656cf96c7",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_usb_pd_placement.tsx",
+      "sha256": "f4b440b6bceec90282f36793d83849bceb6897f5720a9bd74cf90d0fff971881",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/build_usb_pd_review.tsx",
+      "sha256": "183281b0be53636cb5ad3bcf7c023f0c5513caf62952866563acf99f3eb1f336",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/cache_routed_phases.py",
+      "sha256": "26c7c8411f76659abe86388fc68a92ed13802e117961f8e0a0eece31f547141e",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/check_model_assets.mjs",
+      "sha256": "a09191976f0559e3a444c8858e3f437eae03bbb881ec0fe1b23acd58a7bcda9e",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/check_routing_candidate.mjs",
+      "sha256": "6c28056b1d586f64c3f7c6c5a023921698f233edd851cdb9a0068361c64acfd6",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/controller_placement_allowances.py",
+      "sha256": "82237ed9bbf6328a7358243d0fcdb2173b718e88ffbce661190e9dd7650bc86f",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/display_envelopes.py",
+      "sha256": "b6376f467db04a4eb04b436aa9e1aafea593c084d03361c6fc248583dbaec83a",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/export_phase_paths.py",
+      "sha256": "9670b5db59caa51b2f9c33a2a9eab7088106b0d08a93487325e517973a2ea04f",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/fetch_module_reference.py",
+      "sha256": "24a59bc360c6fe65e6c585ceafd4f73e4bcfbdc07625aa50b088c0199ecc4eff",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/generate.mjs",
+      "sha256": "34ab1915140b726366f6083306b79c26333cf8391f0a7b5144357c4a8d9b9d51",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/import_aon_inductor.mjs",
+      "sha256": "442410a3fad70611c2cbbeee796db7207ddfc159ff4bf661d5f34e70e0d3b0ca",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/import_aon_regulator.mjs",
+      "sha256": "744dd37f07a9219261c782d5a9a34b30a0411f90b7ed16c833aeea90526b0e90",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/import_display_connectors.mjs",
+      "sha256": "ad0ffefc1031785ec1861fe1d2c826f25dd4bb6d07d2c3e2db6de7b4399194bd",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/import_pd_power_fet.mjs",
+      "sha256": "23166301830af521a1804083cf6ec6523e308cc1f16c9e72cfbc9ff3dbe88391",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/import_power_parts.mjs",
+      "sha256": "b6ac3517f54441342567fb453df391f700f639a3f13c7d467404d2705f5d4fb6",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/import_sd_power_part.mjs",
+      "sha256": "38ff1e5b535f5520a7b641f79eeef9f2d3e723ceaf1bb351bd3fe7e25c7d7579",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/import_startup_reference.mjs",
+      "sha256": "9e013e97ad8eae69ee91e3c43b6349f0048101c692c1b4c812f5862e4dea7a15",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/import_supplier_display_mesh.py",
+      "sha256": "5d10c3ec8a54ee8d381a922816031e59817a183ea99aa3cc3583fbeefbfac3db",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/import_usb_pd_part.mjs",
+      "sha256": "938273424c428fa661b7822d1f9bf9625c3c2cc3054463997de737b53266e8d4",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/package_review.py",
+      "sha256": "3f86b0bc7299a50716443b8535207de41930f3bab3776d27dfcb2efe99731500",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/plan_audio_ground.py",
+      "sha256": "5c926e44664bf0c3f8649c3668e60111dd366f16ba9578dfdd94b92c1170d7f2",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/plan_capacitor_ground_spurs.py",
+      "sha256": "c953600f71064dcc1ca5929adef2d8d30fdb6712f8220667069743fcda9ce97f",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/plan_clock_ground_repair.py",
+      "sha256": "f40328ebc3e7893cd907eea7735125990c9c7d26b7fecf4d4cc79975a935f85d",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/plan_controller_cap_placement.py",
+      "sha256": "c2f2d4ec9efaada1635b419b9a4736d15ef70695c5c6e3b8473545541f059407",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/plan_controller_ground_repair.py",
+      "sha256": "55428db2765d2060f85e2a2fea23b184887afc8dac211ee0a231c07ce0607cf9",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/plan_ground_stitches.py",
+      "sha256": "f57810e55d30112b37c021e96999fecc377d49e876059ec3c071310a952af5cd",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/plan_usb_pd_mcu_ground.py",
+      "sha256": "0b6eeb8568b45794eb3f626b45226224c804ed3e3ccb25edd6d470a600694acc",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/plan_xout_escape.py",
+      "sha256": "13c39d27e035ee00457dd2604d615d707241ae438613ba238ee1b8b7ac265109",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/prepare_controller_routing.py",
+      "sha256": "360c32b21a50b0158cdf754c474096bef26dc8cccaff491f7fcaf57f0b5400b2",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/prepare_local_signal_study.py",
+      "sha256": "a66c3bc3395277056245ab4a899a219d427502aeedc793aec06cb9c24b127e04",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/prepare_registry.mjs",
+      "sha256": "d01447be4935eebc840727e0d95f4dde8c3288a41ceed02202ae3c462ede71f7",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/prepare_routing_plan.py",
+      "sha256": "b27282cc081095b0010249bac25cd57dd5d4a05bd0640732817650285af70d69",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/prepare_routing_recovery.py",
+      "sha256": "34c73d26027522155305b72ba42fb415428a402285350244d888bcba0b88c478",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/prepare_sd_routing.py",
+      "sha256": "5a495ef67115bf4dac8de06369513073bc0cb8a66985f571c4f9d66d6844d9a2",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/prepare_usb_control_repair.py",
+      "sha256": "b42db17d9e8b39c5b8e96390b45bf838972b35cf4e5c47f2977146af9a303917",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/probe_m2_supplier_models.mjs",
+      "sha256": "e959ff7ea13b0bbb2da11db02563d30ba0323415680cf9c8787308a97dae78d2",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/publish_prebuilt.py",
+      "sha256": "6cd43039c2c8442a93c2beb3d9fa1b524a5462fb3ee0bce9b139012c11230d54",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/reconstruct.py",
+      "sha256": "ff6833ea52e883a48e463b1741ea64d3d88eacd12a811e2faa2613949ea5ac0f",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/replay_audio_decoupling.tsx",
+      "sha256": "ca8da3e031eb929e63c69c850cb0713a28b4c41f4e84fdc433384f404e57362a",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/replay_pcie_controls.tsx",
+      "sha256": "094ee9665fb11f75dc1b4abbc11ae36a6e2137101675af9b670d07870bf7fd30",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/replay_usb_pd.tsx",
+      "sha256": "422b5dbfb5ab8b0527118d70db1cc60ea7deed27e0733168dc4c44989dbf2c43",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/report_open_nets.py",
+      "sha256": "5eed7f897088dda7b672b5e7fc212ed85024cfcea7d1fc55e7f755058b92b515",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/restore_button_pullups.py",
+      "sha256": "5dde478d328e3cb2d7e7e9eba89678af9c174d7fce6a0f03b2a04f023322ae89",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/restore_component_models.mjs",
+      "sha256": "53929fe306abab7ed5d70e4a73c77e6e6726a387a55efcdd71b738eeb3a0ba4d",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/restore_module_backup.py",
+      "sha256": "677b01d0ac63cc37237887a848fdb67e894fa068e6d386f342cb6b70acd55ea0",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/review_aon_capacitance.py",
+      "sha256": "f1e0ef2cd2a75d8f64024b3975ada6cf1c93eeadec7f01106cd27095ff5b72ef",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_audio_dac_rework.tsx",
+      "sha256": "c4c4c44a72c970c8c9cc04add10f37645dd9b6959f123e4499b3a7ba6e06ca47",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_audio_decoupling.tsx",
+      "sha256": "3bd288efb5ca4cc25a8af17f59f62abd70b7534bc554949fe35b3ab265e62f0d",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_carrier.tsx",
+      "sha256": "2250c165b5fc808c700f687bedc6cd2e181b3fc2ca21279f7e48825c8b076d06",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_controller.tsx",
+      "sha256": "ed859b248652c07bc91d081db982545aef78d8d5823bec324a1d399d0e36dfc8",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_controller_batch1.tsx",
+      "sha256": "0fe4b90131cda995331976cb6b5fa75635ec841277070c62238be313851bc419",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_controller_batch2.tsx",
+      "sha256": "298546c0a14c20a055784906a350f09ad042f8483ac462f28766e8acb5c8b059",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_controller_controls1.tsx",
+      "sha256": "4eb9a2788c4b7b417cf83f52d9ffbf62c241e95127df910775fbdf37854f5056",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_controller_controls2.tsx",
+      "sha256": "ddcd89a2d200b563afdc6641bc6bbd6ec42942c4481427c8831a3ac415c2275a",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_local_signal_study.tsx",
+      "sha256": "37ac9ffe35b870ae2ae602421805544ead4a5ed8649ee4f71998c57de3ca9282",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_pcie_controls.tsx",
+      "sha256": "390837722c67e9a40eae03c5a276b58a828ef338c3214e663e750ebf76204ea3",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_recovery.tsx",
+      "sha256": "1d991ecf2ff775b6d14e7b5caa13dcdf3c8365efe322463f78fa097770a8a6d1",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_sd.tsx",
+      "sha256": "2ea3e65452ba7b973c0aa6b051c50a2cf47f4fe996d12cfec0ee6afac2653614",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_usb_control_repair.tsx",
+      "sha256": "b08d1dd13714ad18e775469d98ed762f3f4bdc0dcc7f60484018b230c71ae2a3",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_usb_pd.tsx",
+      "sha256": "4faf979f41d05145196cf0b111fdf1d6e65d482fed431babd289d033104a6fe3",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/route_usb_pd_mcu.tsx",
+      "sha256": "1d38b9ac57ca01a82df05e05e6b143635e0cd236ab9f9191d91cc42cd61701fb",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/validate_routing_candidate.py",
+      "sha256": "a31788697340c647f20605e575317d9bf1542534fe093adc694bdb3756235781",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_additions.py",
+      "sha256": "a83ade369b3422922a6a2028316af50ae90780e2a3870e53ac72c4ad2c4cb230",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_aon_supply.py",
+      "sha256": "4a12a0ad98f47e9067cab2485a4796c4d33c2f5d769d51bc57f33528ba919a4c",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_audio_candidate.py",
+      "sha256": "a53717b09a5320719a1253c4efd3dc5b41e6b9e3522392a1b6f022fb2159fdfc",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_charger_startup_limit.py",
+      "sha256": "a8f7d27419503f708e08bca51d0741ce00d02dbac02e860b7b7835d0d0387b35",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_controller_candidate.py",
+      "sha256": "22032ca746424326d3ecd85a6a5909cae0f16251c7105625fa8ee09fe05bbd76",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_display_connectors.py",
+      "sha256": "ad7c306b7b4022b0d97497cfa0fb58ea2491830b7ad62842b28ba16a5725153f",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_geometry.py",
+      "sha256": "9abb464f7404c34559d5ec971d0f1f1abedf048b75d8204be76c20c19e296e35",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_pcie_controls.py",
+      "sha256": "c239ff053d0f4006f01eab64c109e40ae7ae95c5eae4c2069281fa3f0447a815",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_roundtrip.py",
+      "sha256": "2766ac9d9743a7ade65f4eda6af0a61826ae05b29a6feb7b0c0c92cb05689625",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_sd_study.py",
+      "sha256": "459b2a2fb6e14382d26d9f15071e35f2466a86b43bc9a6ec2cefea2719090530",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_usb_pd_candidate.py",
+      "sha256": "12d42cd88f978b5010c29f951c0e0f5abdea0a609689f6fd4ffa5dfc90df2440",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_usb_pd_mcu.py",
+      "sha256": "db20915f6cffa374668741cef68b352afa1dc760ef0228f7225877f5f6465044",
+      "matches_github": true
+    },
+    {
+      "path": "scripts/verify_usb_pd_review.py",
+      "sha256": "edef9b9678b264c901abd73ed3235592e71dde9a00ca9d27cf707acee5143dd3",
+      "matches_github": true
+    },
+    {
+      "path": "studies/aon-supply.tsx",
+      "sha256": "9bc4ace2ff90f7547154133d5e1835d36703acd047972df03a44443a66654cf1",
+      "matches_github": true
+    },
+    {
+      "path": "studies/audio-dac-rework-replay.tsx",
+      "sha256": "09d1f1ff021f6ee58dfa7a4b18fde2309c845e600e62d2e331c05e045a1bfbf0",
+      "matches_github": true
+    },
+    {
+      "path": "studies/audio-dac-rework.tsx",
+      "sha256": "65500f286ba0d8ce7ed16945c24c3c7e231e66c6794ab97a3690ed13d70bc2b9",
+      "matches_github": true
+    },
+    {
+      "path": "studies/audio-decoupling-replay.tsx",
+      "sha256": "35b9ff75325b0492ee6e4735d9a0e6221cf008e09b833b5c22ffb60769caee04",
+      "matches_github": true
+    },
+    {
+      "path": "studies/audio-decoupling.tsx",
+      "sha256": "b7dd505fbc31f73451d3d923cd336ea7c3d010bb7131117438c7003450b79a3a",
+      "matches_github": true
+    },
+    {
+      "path": "studies/audio-ground-repair.tsx",
+      "sha256": "37ee984a358b731f0fa88f422446bfacb3d4f3899d8f48d3d0a45cef7bffe371",
+      "matches_github": true
+    },
+    {
+      "path": "studies/audio-short-decoupling.tsx",
+      "sha256": "617c108a10599d967e8704f42d77623decb58f10f748c0e20973a2302e31d9d4",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.10/circuits/controller-routing.tsx",
+      "sha256": "2e5a3bca44ed152ce9583591f7ee6f622168d91d3bfaf06a54a19c273218a012",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.10/circuits/ground-network.tsx",
+      "sha256": "745891dc64fc6eaec37f41ede37ee85e3232272215443bd1ed418bf040147b17",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.10/circuits/low-speed-control-routing.tsx",
+      "sha256": "9b0343b44a7e18bc0728635b7fc78a7e84f35bf5dc95ceeacf9791d3e0f25951",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.10/circuits/sd-power.tsx",
+      "sha256": "4ce1d94a67b6af6eeed0178ea6f0288a7726c19d4aeb67b0a94626cf2b4641e0",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.10/index.tsx",
+      "sha256": "6045e76366c2af555db1ab52dfb0ec44b1740d0dee5bfa114f68521c0bb1311f",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.11/circuits/controller-routing.tsx",
+      "sha256": "2e5a3bca44ed152ce9583591f7ee6f622168d91d3bfaf06a54a19c273218a012",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.11/circuits/ground-network.tsx",
+      "sha256": "745891dc64fc6eaec37f41ede37ee85e3232272215443bd1ed418bf040147b17",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.11/circuits/low-speed-control-routing.tsx",
+      "sha256": "9b0343b44a7e18bc0728635b7fc78a7e84f35bf5dc95ceeacf9791d3e0f25951",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.11/circuits/pcie-control-routing.tsx",
+      "sha256": "65245d2ef8a84009e2f3b4d17f5176bac54d34c60232d47ad6e9056ff02e9449",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.11/circuits/sd-power.tsx",
+      "sha256": "4ce1d94a67b6af6eeed0178ea6f0288a7726c19d4aeb67b0a94626cf2b4641e0",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.11/index.tsx",
+      "sha256": "f90df629fb914dc527371003842276b489dcf60ddc57795b901d14159c26a90e",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.12/circuits/controller-routing.tsx",
+      "sha256": "2e5a3bca44ed152ce9583591f7ee6f622168d91d3bfaf06a54a19c273218a012",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.12/circuits/ground-network.tsx",
+      "sha256": "745891dc64fc6eaec37f41ede37ee85e3232272215443bd1ed418bf040147b17",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.12/circuits/low-speed-control-routing.tsx",
+      "sha256": "9b0343b44a7e18bc0728635b7fc78a7e84f35bf5dc95ceeacf9791d3e0f25951",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.12/circuits/pcie-control-routing.tsx",
+      "sha256": "65245d2ef8a84009e2f3b4d17f5176bac54d34c60232d47ad6e9056ff02e9449",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.12/circuits/sd-power.tsx",
+      "sha256": "4ce1d94a67b6af6eeed0178ea6f0288a7726c19d4aeb67b0a94626cf2b4641e0",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.12/circuits/usb-pd-routing.tsx",
+      "sha256": "e46d664c77cbafdd539d8cab843890c52358ecabcad1dd6f53d4dc36ca33b565",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.12/circuits/usb-pd-support.tsx",
+      "sha256": "bcbccaebb553277ccb76d0e7a7cb5e716851dd93e2e7aad4caddbe384749fd97",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.12/index.tsx",
+      "sha256": "2266378a2b4f4be5705f141bfb0a05ff14abcd2f1c613635e051c64cb0e2ed20",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.13/circuits/controller-routing.tsx",
+      "sha256": "a4930c4470c1aab04c4bf841f56b12b8d3a0e230efe77bc13b49bd3728281dc0",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.13/circuits/ground-network.tsx",
+      "sha256": "0bc5cb07c7dcc8cf0a0eaf2fc3a2e5e1b1e5c7093e586fa41a9bc4c7873f9b9e",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.13/circuits/low-speed-control-routing.tsx",
+      "sha256": "233662a217147e0f9b9a5844447a2926d2625d01a10cdae23b1f148cc7d5fd64",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.13/circuits/pcie-control-routing.tsx",
+      "sha256": "6124d999442ac0511a0a7fe542e55b8e7c6ed386f07255ebf971ee3efe643968",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.13/circuits/sd-power.tsx",
+      "sha256": "bcf9888961d55a891824cd16a45a5acb821d629463c764823a8c58c8e11ec1c6",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.13/circuits/usb-pd-mcu-routing.tsx",
+      "sha256": "ca18372d091500b54e4cd46c7b1bc56388b9a387ddba7cbf4b84f88f18f557a0",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.13/circuits/usb-pd-routing.tsx",
+      "sha256": "1174b78af988c6827e3009fca520b419dd419363b6c89f0d422ab6af99e2f179",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.13/circuits/usb-pd-support.tsx",
+      "sha256": "8be2fd41c42b7f6bfebc0f48cf013549f18480e1e28f11d8746d9a06342e57da",
+      "matches_github": true
+    },
+    {
+      "path": "studies/baselines/1.0.13/index.tsx",
+      "sha256": "fc230233133cf5939bbf1fb99ec5241690d68ab815dd815b9566c827166f8151",
+      "matches_github": true
+    },
+    {
+      "path": "studies/charger-startup-limit.tsx",
+      "sha256": "3c550b5d8b049d692ef9efe558b2758607d45924386d50ffd9e2e3fa21d3c7b3",
+      "matches_github": true
+    },
+    {
+      "path": "studies/clock-ground-repair.tsx",
+      "sha256": "2fcbca06f51c4383189932be8d4bd08f53d31c884fd51b671e2ec8d689846e1e",
+      "matches_github": true
+    },
+    {
+      "path": "studies/controller-batch1.tsx",
+      "sha256": "7ef88da1a1aa5f48141263ce4c1cdab205491185587fd7c0bd801bf34fbd9ca7",
+      "matches_github": true
+    },
+    {
+      "path": "studies/controller-batch2-replay.tsx",
+      "sha256": "cf2c58ed64cc355253b0a916642aff6db602f01e65fcd352d61404e13f112e03",
+      "matches_github": true
+    },
+    {
+      "path": "studies/controller-batch2.tsx",
+      "sha256": "f55e2ca8eedd11829913a3525a6cd8166fd44d0e41ab16f9d52f3fa059cd5843",
+      "matches_github": true
+    },
+    {
+      "path": "studies/controller-cap-placement.tsx",
+      "sha256": "7d3202c83bc4df320e36ce9fbf935943c3c6e90857f9f59e1b4923b84fcd0d8d",
+      "matches_github": true
+    },
+    {
+      "path": "studies/controller-controls1.tsx",
+      "sha256": "ae01eff45f8f93a329298776e5392b8c9d70c4a17e5c64a2881048a78508f87d",
+      "matches_github": true
+    },
+    {
+      "path": "studies/controller-controls2.tsx",
+      "sha256": "f94e56df55dd279c098ca76a275dc4fc6391c5e109dee509ce9b5b8469396e29",
+      "matches_github": true
+    },
+    {
+      "path": "studies/controller-ground-repair.tsx",
+      "sha256": "ebf985200e53e18d9ab67c8fe9e537fda63a0e98e61fc19fcc1282c15c8dd704",
+      "matches_github": true
+    },
+    {
+      "path": "studies/controller-routing.tsx",
+      "sha256": "ed3ba3d82b4abdeac42867a55c2ea75c2bcdf5ca3980535ac50a632ae42fbd2a",
+      "matches_github": true
+    },
+    {
+      "path": "studies/ground-coverage.tsx",
+      "sha256": "b50b7cc863d9f4c24f8b9ceb0c5693df0be86841039e01b3d809ccf2531cd12c",
+      "matches_github": true
+    },
+    {
+      "path": "studies/ground-stitched.tsx",
+      "sha256": "b096ffabf421e7a6c8bdef255b0a1cf7a4dbe8feab236d45c9e04cc3fa37f33e",
+      "matches_github": true
+    },
+    {
+      "path": "studies/local-signal-routing.tsx",
+      "sha256": "1e414d28500d5104d75ea8dd6e6624a274b416a16b300505d26effe703a63ce3",
+      "matches_github": true
+    },
+    {
+      "path": "studies/pcie-controls-replay.tsx",
+      "sha256": "ce08d1ae669c3b46a68936306795ca1a2d27064868146166f9a11993eff71a3b",
+      "matches_github": true
+    },
+    {
+      "path": "studies/pcie-controls.tsx",
+      "sha256": "541a640ae40190d9c4cd29b1d071b4cdd354470abc69784d9f1d4694e5458956",
+      "matches_github": true
+    },
+    {
+      "path": "studies/pre-controller-board.tsx",
+      "sha256": "fb3a4e148d1e437d7437910c52b96eb42f672f7053ff46731a798a48dd42d411",
+      "matches_github": true
+    },
+    {
+      "path": "studies/pre-controls1-board.tsx",
+      "sha256": "3b45c5ee2624b3acfd665e17afd14a1a7a5a328934bf7afe6fe4cbf231de9a6e",
+      "matches_github": true
+    },
+    {
+      "path": "studies/pre-controls2-board.tsx",
+      "sha256": "486c5e2ab9f93f69f79b5afd8ff9ab4083b2a28053245bf8e5c67df1095f974f",
+      "matches_github": true
+    },
+    {
+      "path": "studies/pre-controls2-low-speed.tsx",
+      "sha256": "183032f31e2a7f9785776174dbdacb47844fbf04e68ead728c7e633d0cc9dadc",
+      "matches_github": true
+    },
+    {
+      "path": "studies/pre-ground-board.tsx",
+      "sha256": "499b207f3f55552611b3866f8e5c7ae1c59d03506dcf127814df4cf36b6a5886",
+      "matches_github": true
+    },
+    {
+      "path": "studies/routing-recovery.tsx",
+      "sha256": "cef545bce0021e44b8d0829a190a22b7dd8ba79c52d9672f20e3d125600502a0",
+      "matches_github": true
+    },
+    {
+      "path": "studies/sd-integration.tsx",
+      "sha256": "43b721e2be26b18b3b693e42e2eacaf22b6fb97fe016770f43b7d968f4b11af2",
+      "matches_github": true
+    },
+    {
+      "path": "studies/sd-routing.tsx",
+      "sha256": "2c4e3ecd25b848ae173cc17c1f0bbdc18db01401c9fd280c3168264601ffa6d6",
+      "matches_github": true
+    },
+    {
+      "path": "studies/usb-control-repair.tsx",
+      "sha256": "48b367d10479ccfb7183b1d88a569d2e3a08263acb281fbcec18986b3f8e9478",
+      "matches_github": true
+    },
+    {
+      "path": "studies/usb-pd-controller.tsx",
+      "sha256": "d09ff400bfdc0d7013d43b94a2e7ec26050dc1fa4dec410682d4aacd4394ec99",
+      "matches_github": true
+    },
+    {
+      "path": "studies/usb-pd-mcu-ground.tsx",
+      "sha256": "0d0a874df8f2ec4eb737ce69ecf95371f0227c31636a9c7e08b4b58a670cd812",
+      "matches_github": true
+    },
+    {
+      "path": "studies/usb-pd-mcu-replay.tsx",
+      "sha256": "5b81814a11e3200194fa4d549133a8cd14b2d1075089e7af0ad580093fba7ff6",
+      "matches_github": true
+    },
+    {
+      "path": "studies/usb-pd-mcu.tsx",
+      "sha256": "b9851f34b5cdaa91c92e122aef96c4986d70b79fd99b60450bfa5b1595930197",
+      "matches_github": true
+    },
+    {
+      "path": "studies/usb-pd-placement.tsx",
+      "sha256": "d3d9afd72469b5d69536304b8a5f51438f42c455094bd7f5d6cf849f5d6cb931",
+      "matches_github": true
+    },
+    {
+      "path": "studies/usb-pd-replay.tsx",
+      "sha256": "b006d3f70877d2dcb10372e9f2f4f1e5251bb8be10372057b2b1e6a90af283a6",
+      "matches_github": true
+    },
+    {
+      "path": "studies/usb-pd-routing.tsx",
+      "sha256": "5fe84c5c096efbfa9db52b70c2d5996b96c89da1ec24a52cd7041461fa275dfc",
+      "matches_github": true
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "f082777d1fe3005128b1c44d93853df29b2552f2db8580b5d8cdad0d56864d06",
+      "matches_github": true
+    }
+  ],
+  "hardware_accepted": false
+}

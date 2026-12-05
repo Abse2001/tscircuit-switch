@@ -2,6 +2,18 @@
 
 Updated 2026-12-05. Goal ACTIVE. **The board is not order-ready.**
 
+## Successor checkpoint — 1.0.17
+
+The fresh task restored the verified 1.0.14 source and reconstructed eight nets. Current source/build: **249 traces, 297 .45/.30 mm full-stack vias, 149 selected nets / 740 ports, 807 unresolved port findings plus one preflight error**. All 343 GND pads, 233 prior traces, 259 prior vias and 1,369 pads are preserved. Native output and evidence under `dist/index` are the current source of truth.
+
+Accepted additions: AON_FAULT_N, CTRL_RUN, HAPTIC_DRIVER_ENABLE, USB_PORT5_OVERCURRENT_N, USB_PORT5_POWER_EN and the three HDMI controls. Left-stick click remains rejected for ground continuity. The lost 804-finding layout was not recovered. `WORK-STATE.md` now describes this task and supersedes the historical workspace status below.
+
+Actual CAD loading now verifies 292 placed meshes from 71 supplier assets, not merely references. J30 and L15 remain missing. Private offline carrier and real flat-tail supplier-panel GLBs were generated; no raw new supplier meshes or credentials are published. CDN download/CORS failures and fit limits are documented in `evidence/cad-recovery`.
+
+The original fabrication gates stay intact. A supplemental current-supplier audit flags five preserved baseline drill-to-inner-wire gaps below 0.20 mm; a newly added via was refined by 0.01 mm to meet that requirement. No manufacturing readiness is claimed.
+
+Run the pinned source/build workflow and `scripts/verify_current_checkpoint.sh`. See `WORK-STATE.md` for commands, CAD recovery and next routing/power work. The earlier handoff below is retained as history of the reset, missing files and prior decisions.
+
 ## Start here
 
 This repository is the durable source of truth. The cloud workspace reset removed the newer unpushed engineering checkout. The surviving GitHub checkpoint is version 1.0.14 at commit 64ba4b29bec9c050758c557ec470c0d049c06e35. It was cloned and its canonical Circuit JSON hash verified again during recovery.

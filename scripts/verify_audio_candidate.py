@@ -43,7 +43,8 @@ if rework:
    positions-={(p['x'],p['y']) for p in t['route'] if p['route_type']=='via'}
  allowed_vias=vias([v for v in before if v['type']=='pcb_via' and (v['x'],v['y']) in positions])
 assert not (vias(before)-allowed_vias)-vias(after),'Unapproved prior via copper changed'
-accept=json.loads((d/'acceptance.json').read_text());assert accept['phase_candidate_passes'] and accept['selected_nets']==141
+from reconstructed_selection_gate import selected_count
+accept=json.loads((d/'acceptance.json').read_text());assert accept['phase_candidate_passes'] and accept['selected_nets']==selected_count(141,d,'--reconstructed-controls' in sys.argv)
 # Two-endpoint bypass connections must stay local. This is a geometric screen,
 # not an inductance/return-plane or analog performance qualification.
 local=[]
@@ -62,5 +63,5 @@ for cap,pin in [('C700',5),('C701',15),('C702',19),('C703',21),('C704',26)]:
   candidates.append(length)
  assert len(candidates)==1,(cap,'No unique direct bypass branch',candidates)
  local.append({'capacitor':cap,'chip_pin':pin,'length_mm':candidates[0],'width_mm':.2,'layer':'top','vias':0})
-out={'status':'PASS','baseline_sha256':bsha,'candidate_sha256':asha,'unchanged_pad_shapes_and_pin_nets':len(a),'prior_traces_preserved':sum(traces(before).values())-sum(allowed.values()),'intentionally_replaced_DAC_R_branches':sum(allowed.values()),'prior_vias_required_unchanged':sum(vias(before).values())-sum(allowed_vias.values()),'exclusive_DAC_R_vias_allowed_to_change':sum(allowed_vias.values()),'local_bypass_routes':local,'selected_nets':141,'selected_ports':accept['selected_pcb_ports'],'remaining_unconnected_findings':accept['remaining_port_connectivity_findings'],'hardware_accepted':False,'remaining':['Ground return inductance, effective capacitance and analog noise qualification','USB data, clock, port power, suspend and real audio operation','All other complete-board qualification blockers']}
+out={'status':'PASS','baseline_sha256':bsha,'candidate_sha256':asha,'unchanged_pad_shapes_and_pin_nets':len(a),'prior_traces_preserved':sum(traces(before).values())-sum(allowed.values()),'intentionally_replaced_DAC_R_branches':sum(allowed.values()),'prior_vias_required_unchanged':sum(vias(before).values())-sum(allowed_vias.values()),'exclusive_DAC_R_vias_allowed_to_change':sum(allowed_vias.values()),'local_bypass_routes':local,'selected_nets':accept['selected_nets'],'selected_ports':accept['selected_pcb_ports'],'remaining_unconnected_findings':accept['remaining_port_connectivity_findings'],'hardware_accepted':False,'remaining':['Ground return inductance, effective capacitance and analog noise qualification','USB data, clock, port power, suspend and real audio operation','All other complete-board qualification blockers']}
 (d/'audio-preservation-verification.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))

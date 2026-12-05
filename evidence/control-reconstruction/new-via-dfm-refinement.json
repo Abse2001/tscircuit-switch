@@ -1,0 +1,28 @@
+{
+  "reason": "New USB5 OC via to inner2 USB1 enable wire measured 0.1998455 mm against current JLC 0.20 mm hole-to-wire requirement",
+  "old_xy": [
+    2.974186016215458,
+    14.491209126671645
+  ],
+  "new_xy": [
+    2.9671149484035926,
+    14.484138058859779
+  ],
+  "displacement_mm": 0.01,
+  "changed_files": [
+    {
+      "path": "dist/control-reconstruction/checkpoints/reconstructed-usb-port5-overcurrent-n.paths.json",
+      "route_records_updated": 5
+    },
+    {
+      "path": "dist/hdmi-reconstruction/checkpoints/reconstructed-usb-port5-overcurrent-n.paths.json",
+      "route_records_updated": 7
+    },
+    {
+      "path": "dist/hdmi-reconstruction/replay-paths/reconstructed-usb-port5-overcurrent-n.paths.json",
+      "route_records_updated": 7
+    }
+  ],
+  "old_baseline_copper_changed": false,
+  "native_replay_and_all_gates_required": true
+}

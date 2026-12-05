@@ -1,0 +1,28 @@
+{
+  "version": "1.0.17",
+  "canonical_sha256": "586e7001e1964dc192c8e779c8661ad7244f4312d5a2bf537046d4720c34c2c4",
+  "typecheck": "PASS",
+  "native_build": "PASS",
+  "roundtrip_and_geometry": "PASS",
+  "compiled_registry_source_equivalence": "PASS",
+  "scoped_routing_and_placement": "PASS",
+  "selected_nets": 149,
+  "selected_ports": 740,
+  "traces": 249,
+  "vias": 297,
+  "ground_pads_connected": 343,
+  "baseline_traces_preserved": 233,
+  "baseline_vias_preserved": 259,
+  "pads_preserved": 1369,
+  "remaining_port_findings": 807,
+  "native_preflight_errors": 1,
+  "legacy_pd_mcu_controller_sd_pcie_audio_gates": "PASS with exact eight-net selection extension; original copper/geometry thresholds unchanged",
+  "model_meshes_loaded": 292,
+  "missing_models": [
+    "J30",
+    "L15"
+  ],
+  "fabrication_accepted": false,
+  "remaining_fabrication_gap_pairs": 5,
+  "hardware_accepted": false
+}

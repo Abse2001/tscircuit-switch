@@ -7,7 +7,7 @@ Re-running a completed version verifies it without creating another local build.
 from pathlib import Path
 import urllib.request,urllib.error,json,gzip,base64,hashlib,concurrent.futures,argparse,time,subprocess,zipfile,io
 r=Path(__file__).resolve().parents[1]
-parser=argparse.ArgumentParser();parser.add_argument('--dry-run',action='store_true');args=parser.parse_args()
+parser=argparse.ArgumentParser();parser.add_argument('--dry-run',action='store_true');parser.add_argument('--session-file',type=Path,help='Private CLI-session JSON outside the repository');args=parser.parse_args()
 version=json.loads((r/'package.json').read_text())['version'];name='abse/tscircuit-switch@'+version
 manifest=json.loads((r/'SHA256-MANIFEST.json').read_text());paths=list(manifest['files'])+['SHA256-MANIFEST.json'];files=[];omitted={}
 def payload(group):return {'package_name_with_version':name,'archive_base64':base64.b64encode(gzip.compress(json.dumps({'files':group},ensure_ascii=False,separators=(',',':')).encode(),compresslevel=9,mtime=0)).decode(),'skip_cloud_build':True}
@@ -51,7 +51,9 @@ if args.dry_run:raise SystemExit(0)
 receipt=r/'publication-receipts'/f'{version}.json'
 if receipt.exists():
  previous=json.loads(receipt.read_text());oldhash=previous.get('manifest_sha256');assert oldhash is None or oldhash==hashlib.sha256((r/'SHA256-MANIFEST.json').read_bytes()).hexdigest(),'Bump version before changing a verified release'
-session=json.loads((Path.home()/'.config/tscircuit-switch-publisher/session.json').read_text());token=session['session']['token']
+session_path=args.session_file or Path.home()/'.config/tscircuit-switch-publisher/session.json'
+assert not session_path.resolve().is_relative_to(r.resolve()),'Publishing credentials must remain outside the repository'
+session=json.loads(session_path.read_text());token=session['session']['token']
 def api(endpoint,data=None):
  req=urllib.request.Request('https://registry-api.tscircuit.com/'+endpoint,data=None if data is None else json.dumps(data).encode(),headers={'Content-Type':'application/json','Authorization':'Bearer '+token},method='GET' if data is None else 'POST')
  with urllib.request.urlopen(req,timeout=120) as res:return json.load(res)

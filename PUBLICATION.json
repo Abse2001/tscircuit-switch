@@ -1,22 +1,26 @@
 {
-  "verified_release": "abse/tscircuit-switch@1.0.13",
+  "verified_release": "abse/tscircuit-switch@1.0.17",
   "url": "https://tscircuit.com/abse/tscircuit-switch",
-  "verified_remote_files": 697,
-  "remote_hash_verification": "PASS",
+  "verified_remote_files": 986,
+  "remote_hash_verification": "PASS: all uploaded files downloaded and SHA256-matched",
   "build_source": "local",
   "cloud_build_ran": false,
   "github_repository": "https://github.com/Abse2001/tscircuit-switch",
   "browser_check": {
-    "public_files_and_readme": "visible",
-    "pcb_viewer": "Cloud browser reports WebGPU rendering failed: No WebGPU adapter available",
-    "static_svg": "Loaded successfully at 1800 px wide in the public project README"
+    "live_ui": "Not rerun in this task; previous cloud WebGPU failure remains historical evidence",
+    "static_png": "Generated and visually inspected locally",
+    "actual_cad_meshes_loaded": 292,
+    "cad_offline_artifacts": "Private task files; source/transform validation only, fit unqualified"
   },
   "hardware_accepted": false,
   "github_initial_commit": "fe326d9",
-  "verified_build_id": "f5bec7cf-5ba9-426c-990a-b34c3badde82",
-  "public_png": "https://raw.githubusercontent.com/Abse2001/tscircuit-switch/main/dist/pcb-review-1.0.14.png",
-  "pending_local_release": "abse/tscircuit-switch@1.0.14",
-  "pending_public_png": "https://raw.githubusercontent.com/Abse2001/tscircuit-switch/main/dist/pcb-review-1.0.14.png",
-  "github_checkpoint": "ae1da2d28c64d53da98aac4c547ae853d32338c0",
-  "schematic_preview_limitation": "Registry automatically selected isolated AON study; this is not a complete carrier schematic. PCB preview points to dist/index/pcb.svg."
+  "verified_build_id": "312b05b0-3d09-4fe5-9b00-1807f48cfcde",
+  "public_png": "https://raw.githubusercontent.com/Abse2001/tscircuit-switch/main/dist/pcb-review-1.0.17.png",
+  "schematic_preview_limitation": "Registry automatically selected isolated AON study; this is not a complete carrier schematic. PCB preview points to dist/index/pcb.svg.",
+  "registry_verification_receipt": "publication-receipts/1.0.17.json",
+  "previous_verified_release": "abse/tscircuit-switch@1.0.14",
+  "canonical_circuit_sha256": "586e7001e1964dc192c8e779c8661ad7244f4312d5a2bf537046d4720c34c2c4",
+  "github_ref": "main",
+  "previous_github_checkpoint": "ae1da2d28c64d53da98aac4c547ae853d32338c0",
+  "manifest_scope": "Engineering inventory excludes this mutable status file and the current publication receipt explicitly; all 994 inventoried files remain byte-verified."
 }

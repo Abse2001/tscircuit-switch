@@ -1,0 +1,151 @@
+{
+  "release": "abse/tscircuit-switch@1.0.17",
+  "verified_remote_files": 986,
+  "hash_verification": "PASS",
+  "manifest_sha256": "3f32e7b5a2b21ed6b54f2e4e3f07d03ab7c5e08b3219eac08386e7a83b491fd8",
+  "cloud_build_requested": false,
+  "local_build_response": {
+    "ok": true,
+    "package_build": {
+      "package_build_id": "312b05b0-3d09-4fe5-9b00-1807f48cfcde",
+      "package_release_id": "ba0d967b-d9c9-41f5-b88a-85351aa056f5",
+      "created_at": "2026-12-05T07:55:29.676Z",
+      "build_source": "local",
+      "transpilation_in_progress": false,
+      "transpilation_started_at": null,
+      "transpilation_completed_at": null,
+      "transpilation_logs": [],
+      "transpilation_error": null,
+      "circuit_json_build_in_progress": false,
+      "circuit_json_build_started_at": null,
+      "circuit_json_build_completed_at": null,
+      "circuit_json_build_logs": [],
+      "circuit_json_build_error": null,
+      "image_generation_in_progress": false,
+      "image_generation_started_at": null,
+      "image_generation_completed_at": null,
+      "image_generation_logs": [],
+      "image_generation_error": null,
+      "build_in_progress": false,
+      "package_build_website_url": null,
+      "user_code_job_started_at": "2026-12-05T07:55:29.675Z",
+      "user_code_job_completed_at": "2026-12-05T07:55:29.675Z",
+      "user_code_job_error": null,
+      "user_code_job_completed_logs": [
+        {
+          "message": "Build output was uploaded with the release, no cloud build was run"
+        }
+      ],
+      "user_code_job_log_stream_url": null
+    }
+  },
+  "release_response": {
+    "ok": true,
+    "package_release": {
+      "package_release_id": "ba0d967b-d9c9-41f5-b88a-85351aa056f5",
+      "package_id": "5f5467d3-a9bd-4f03-9293-f1a986a5fa33",
+      "version": "1.0.17",
+      "github_commit_sha": null,
+      "is_locked": false,
+      "is_latest": true,
+      "ready_to_build": true,
+      "is_pr_preview": false,
+      "created_at": "2026-12-05T07:52:19.743Z",
+      "circuit_json_build_error": null,
+      "circuit_json_build_error_last_updated_at": null,
+      "has_transpiled": false,
+      "transpilation_error": null,
+      "transpilation_logs": null,
+      "transpilation_in_progress": false,
+      "transpilation_started_at": null,
+      "transpilation_completed_at": null,
+      "transpilation_is_stale": false,
+      "transpilation_display_status": "pending",
+      "fs_sha": "md5-37ed37b3f3465af572c253ccaf5b7cc1",
+      "circuit_json_build_logs": null,
+      "circuit_json_build_in_progress": false,
+      "circuit_json_build_started_at": null,
+      "circuit_json_build_completed_at": null,
+      "circuit_json_build_is_stale": false,
+      "circuit_json_build_display_status": "pending",
+      "image_generation_error": null,
+      "image_generation_error_last_updated_at": null,
+      "image_generation_logs": null,
+      "image_generation_in_progress": false,
+      "image_generation_started_at": null,
+      "image_generation_completed_at": null,
+      "image_generation_is_stale": false,
+      "image_generation_display_status": "pending",
+      "pcb_preview_image_url": "https://api.tscircuit.com/package_files/view?package_release_id=ba0d967b-d9c9-41f5-b88a-85351aa056f5&file_path=dist%2Findex%2Fpcb.svg",
+      "sch_preview_image_url": "https://api.tscircuit.com/package_files/view?package_release_id=ba0d967b-d9c9-41f5-b88a-85351aa056f5&file_path=dist%2Faon-supply%2Fschematic.svg",
+      "cad_preview_image_url": null,
+      "package_release_website_url": null,
+      "display_status": "pending",
+      "latest_package_build_id": "312b05b0-3d09-4fe5-9b00-1807f48cfcde",
+      "build_source": "local",
+      "user_code_job_started_at": "2026-12-05T07:55:29.675Z",
+      "user_code_job_completed_at": "2026-12-05T07:55:29.675Z",
+      "user_code_job_error": null,
+      "user_code_job_completed_logs": null,
+      "user_code_job_log_stream_url": null,
+      "ai_review_requested": false,
+      "github_pr_number": null,
+      "github_pr_title": null,
+      "github_branch_name": null
+    }
+  },
+  "registry_omissions": {
+    "evidence/audio/development-layouts.zip": {
+      "reason": "Exact archived diagnostic layouts are preserved at this immutable Git commit. Compact registry publication includes their sources and this hash-verified public recovery reference.",
+      "sha256": "5ddb291113a01c29bd73163268263e765133aa66642d91e482437eb75b4f6bb4",
+      "immutable_public_backup": "https://raw.githubusercontent.com/Abse2001/tscircuit-switch/59c3f93f363b7aaeedec8de8b394a663d5794778/evidence/audio/development-layouts.zip",
+      "remote_archive_hash_verified": true,
+      "preserved_members": 239
+    },
+    "evidence/cm4/cm4-datasheet.pdf": {
+      "reason": "Reference PDF exceeds bounded registry upload; preserve exact PDF on GitHub",
+      "sha256": "d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97"
+    },
+    "evidence/routing-studies-after-1.0.9.zip": {
+      "reason": "Exact archived diagnostic layouts are preserved at this immutable Git commit. Compact registry publication includes their sources and this hash-verified public recovery reference.",
+      "sha256": "494c882d06da3d87b752cae2562844c73cd075f730cc26f64581c2c2168bdea4",
+      "immutable_public_backup": "https://raw.githubusercontent.com/Abse2001/tscircuit-switch/59c3f93f363b7aaeedec8de8b394a663d5794778/evidence/routing-studies-after-1.0.9.zip",
+      "remote_archive_hash_verified": true,
+      "preserved_members": 144
+    },
+    "evidence/sd/RK3566-datasheet-V1.5.pdf": {
+      "reason": "Reference PDF exceeds bounded registry upload; preserve exact PDF on GitHub",
+      "sha256": "5609a11b7cb320a56da6cbe59d16c0beb77788e9a12b866a341d28f92ea66b24"
+    },
+    "evidence/sd/TPS2553.pdf": {
+      "reason": "Reference PDF exceeds bounded registry upload; preserve exact PDF on GitHub",
+      "sha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e"
+    },
+    "evidence/sd/cm4io-datasheet.pdf": {
+      "reason": "Reference PDF exceeds bounded registry upload; preserve exact PDF on GitHub",
+      "sha256": "5e89840aba4011f416513ba59f6ca671dae3b342b9e07641bcfe215177f03969"
+    },
+    "evidence/usb-pd/initial-placement-diagnostic.zip": {
+      "reason": "Exact archived diagnostic layouts are preserved at this immutable Git commit. Compact registry publication includes their sources and this hash-verified public recovery reference.",
+      "sha256": "72cf7b45bdb405098f437e93631bb366702879a07cc23883e27e9ccd20b7ac25",
+      "immutable_public_backup": "https://raw.githubusercontent.com/Abse2001/tscircuit-switch/59c3f93f363b7aaeedec8de8b394a663d5794778/evidence/usb-pd/initial-placement-diagnostic.zip",
+      "remote_archive_hash_verified": true,
+      "preserved_members": 54
+    },
+    "evidence/usb-pd/mcu-and-aon-studies.zip": {
+      "reason": "Exact archived diagnostic layouts are preserved at this immutable Git commit. Compact registry publication includes their sources and this hash-verified public recovery reference.",
+      "sha256": "1a57012e37e589cc830347362d34fb65646337c60239dbb7424485ffc1f054f4",
+      "immutable_public_backup": "https://raw.githubusercontent.com/Abse2001/tscircuit-switch/59c3f93f363b7aaeedec8de8b394a663d5794778/evidence/usb-pd/mcu-and-aon-studies.zip",
+      "remote_archive_hash_verified": true,
+      "preserved_members": 113
+    },
+    "evidence/usb-pd/verified-local-routing.zip": {
+      "reason": "Exact archived diagnostic layouts are preserved at this immutable Git commit. Compact registry publication includes their sources and this hash-verified public recovery reference.",
+      "sha256": "7f48efdd38471be1b8efbdc25b8fcf3922d5a1d5bb9637a4affca72a24bbf843",
+      "immutable_public_backup": "https://raw.githubusercontent.com/Abse2001/tscircuit-switch/59c3f93f363b7aaeedec8de8b394a663d5794778/evidence/usb-pd/verified-local-routing.zip",
+      "remote_archive_hash_verified": true,
+      "preserved_members": 141
+    }
+  },
+  "hardware_accepted": false
+}

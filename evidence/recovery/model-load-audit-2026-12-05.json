@@ -1,0 +1,724 @@
+{
+  "method": "HTTPS download through configured environment proxy, parse finite OBJ vertices and faces; no viewer or fit claim",
+  "baseline_sha256": "987774e0af4d30655024db065cf71d7ab5f957847c8574e50bd2619ce0b29b5b",
+  "unique_assets": 71,
+  "loaded_assets": 0,
+  "failed_assets": [
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C165948.obj?uuid=617b05f9bba7410b96c001093d8189e4&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C5151728.obj?uuid=6608a32dbfcf4d81b3e1999a52b55b89&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C7529389.obj?uuid=f69b923474864351bcbfbb345335a481&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C495537.obj?uuid=8e2208379af446bdb2b8a6441e558cfd&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C963349.obj?uuid=d1ba1a65d84b4871ac1456490a2ad18b&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2040.obj?uuid=76b360a9d4c54384a4e47d7e5af156df&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C11702.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C404027.obj?uuid=460193f9bf2d42e58cf3c2f675b07dc6&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25100.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C11702.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C139797.obj?uuid=00d848a7e8384bbd9286566957e8bb9c&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C23630.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C7717.obj?uuid=44ed5406dd034a458721bd52114b4c83&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C475497.obj?uuid=4d9f6c3430024506b87ce44b53201fc5&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15850.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1546.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C53308501.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25867.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25105.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C26083.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C596830.obj?uuid=7facee1f666f40b8a69c3f4540a62a32&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C22978.obj?uuid=6bd5cd867e9542ebae21caaf5d2d4c4d&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1653.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25185.obj?uuid=6bd5cd867e9542ebae21caaf5d2d4c4d&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C21122.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C21120.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C183097.obj?uuid=5377177da492449fa1a3111d646cac17&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C326581.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1588.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C22859.obj?uuid=6bd5cd867e9542ebae21caaf5d2d4c4d&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C158007.obj?uuid=7bcf7bc063f24d3f9ffb0fd16c1acbcf&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C478081.obj?uuid=bd78003bcb1d41e4bbba69dca96032a0&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C23630.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15850.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25752.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C596897.obj?uuid=02485e56ba8d4732a26526d2983fc729&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C431659.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C40256.obj?uuid=2be2baea8d8242eebd2ce617314d92a1&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C12891.obj?uuid=c6790e9475e1483991d2c64340b24e96&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C129313.obj?uuid=4f2277a9b66e456d842c3e2575b0802b&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C485546.obj?uuid=35eb3630a43941e1a375b6d459fabe79&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C424649.obj?uuid=9bcebc23430845fa913d1072ef58ce7f&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1548.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C4142.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15195.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25792.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25779.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C7835.obj?uuid=460193f9bf2d42e58cf3c2f675b07dc6&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25900.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C24593.obj?uuid=460193f9bf2d42e58cf3c2f675b07dc6&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2922792.obj?uuid=fc9b9a2dc0bb4458871072ce0a00885d&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C481766.obj?uuid=f43373e142124ec98babb70d58d97864&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2861750.obj?uuid=c909123e4a7a4da5a0270979fee6c02c&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2677364.obj?uuid=745f4a63f92f44b78c4ba3925feaa542&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C527464.obj?uuid=854098f5cce54b6caab82164a7d3deef&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C9382.obj?uuid=7a0f6368eaad4f179b3263108385ad41&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C20625731.obj?uuid=02485e56ba8d4732a26526d2983fc729&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C465977.obj?uuid=a4b96ad857dc48c08dab3d0efdf20aec&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C19273957.obj?uuid=43726f44426f467281ee1d6fd2637565&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C55266.obj?uuid=229b69761e2c45dba6a83d8866dec72d&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C49166976.obj?uuid=4bb78557183641219d7160c83a1a41ab&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2678061.obj?uuid=f4a3249710724deb990f62f343cd4553&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "missing_references": [
+    "J30",
+    "L15"
+  ],
+  "assets": [
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C165948.obj?uuid=617b05f9bba7410b96c001093d8189e4&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C5151728.obj?uuid=6608a32dbfcf4d81b3e1999a52b55b89&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C7529389.obj?uuid=f69b923474864351bcbfbb345335a481&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C495537.obj?uuid=8e2208379af446bdb2b8a6441e558cfd&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C963349.obj?uuid=d1ba1a65d84b4871ac1456490a2ad18b&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2040.obj?uuid=76b360a9d4c54384a4e47d7e5af156df&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C11702.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C404027.obj?uuid=460193f9bf2d42e58cf3c2f675b07dc6&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25100.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C11702.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C139797.obj?uuid=00d848a7e8384bbd9286566957e8bb9c&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C23630.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C7717.obj?uuid=44ed5406dd034a458721bd52114b4c83&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C475497.obj?uuid=4d9f6c3430024506b87ce44b53201fc5&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15850.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1546.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C53308501.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25867.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25105.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C26083.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C596830.obj?uuid=7facee1f666f40b8a69c3f4540a62a32&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C22978.obj?uuid=6bd5cd867e9542ebae21caaf5d2d4c4d&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1653.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25185.obj?uuid=6bd5cd867e9542ebae21caaf5d2d4c4d&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C21122.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C21120.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C183097.obj?uuid=5377177da492449fa1a3111d646cac17&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C326581.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1588.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C22859.obj?uuid=6bd5cd867e9542ebae21caaf5d2d4c4d&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C158007.obj?uuid=7bcf7bc063f24d3f9ffb0fd16c1acbcf&cachebust_origin=&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C478081.obj?uuid=bd78003bcb1d41e4bbba69dca96032a0&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C23630.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15850.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25752.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C596897.obj?uuid=02485e56ba8d4732a26526d2983fc729&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C431659.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C40256.obj?uuid=2be2baea8d8242eebd2ce617314d92a1&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C12891.obj?uuid=c6790e9475e1483991d2c64340b24e96&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C129313.obj?uuid=4f2277a9b66e456d842c3e2575b0802b&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C485546.obj?uuid=35eb3630a43941e1a375b6d459fabe79&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C424649.obj?uuid=9bcebc23430845fa913d1072ef58ce7f&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1548.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C4142.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15195.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25792.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25779.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C7835.obj?uuid=460193f9bf2d42e58cf3c2f675b07dc6&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25900.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C24593.obj?uuid=460193f9bf2d42e58cf3c2f675b07dc6&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2922792.obj?uuid=fc9b9a2dc0bb4458871072ce0a00885d&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C481766.obj?uuid=f43373e142124ec98babb70d58d97864&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2861750.obj?uuid=c909123e4a7a4da5a0270979fee6c02c&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2677364.obj?uuid=745f4a63f92f44b78c4ba3925feaa542&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C527464.obj?uuid=854098f5cce54b6caab82164a7d3deef&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C9382.obj?uuid=7a0f6368eaad4f179b3263108385ad41&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C20625731.obj?uuid=02485e56ba8d4732a26526d2983fc729&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C465977.obj?uuid=a4b96ad857dc48c08dab3d0efdf20aec&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C19273957.obj?uuid=43726f44426f467281ee1d6fd2637565&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C55266.obj?uuid=229b69761e2c45dba6a83d8866dec72d&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C49166976.obj?uuid=4bb78557183641219d7160c83a1a41ab&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2678061.obj?uuid=f4a3249710724deb990f62f343cd4553&cachebust_origin=",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
+}

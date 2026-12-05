@@ -1,0 +1,29 @@
+{
+  "baseline": "Verified 1.0.14",
+  "accepted_nets": [
+    "AON_FAULT_N",
+    "CTRL_RUN",
+    "HAPTIC_DRIVER_ENABLE",
+    "USB_PORT5_OVERCURRENT_N",
+    "USB_PORT5_POWER_EN",
+    "HDMI_DDC_SCL",
+    "HDMI_DDC_SDA",
+    "HDMI_HPD"
+  ],
+  "rejected_net": "CTRL_BTN_LEFT_STICK_CLICK_N",
+  "reasons": [
+    "Automatic internal escape cuts U60 pin19 ground from the main ground network",
+    "Bounded top/bottom/inner2 local escape searches found no accepted via corridor while retaining all baseline copper",
+    "Raised signal plus a proposed GND via at (0,-20.6) overlaps J120 bottom display lands; rejected by native placement DRC"
+  ],
+  "deferred_nets": [
+    "CTRL_BTN_LEFT_STICK_CLICK_N",
+    "CTRL_BTN_RIGHT_STICK_CLICK_N",
+    "USB_PORT6_POWER_EN",
+    "USB_PORT6_OVERCURRENT_N",
+    "USB_PORT7_POWER_EN",
+    "USB_PORT7_OVERCURRENT_N"
+  ],
+  "rejected_geometry_promoted": false,
+  "board_accepted": false
+}

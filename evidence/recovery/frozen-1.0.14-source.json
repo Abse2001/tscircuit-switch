@@ -1,0 +1,262 @@
+{
+  "git_commit": "64ba4b29bec9c050758c557ec470c0d049c06e35",
+  "only_snapshot_change": "ts-nocheck header; original source hashes recorded",
+  "files": {
+    "index.tsx": {
+      "original_sha256": "1fceae716c868fdafd055713fa847c15dc4c119c21b31759123f831e924cdf3a",
+      "snapshot_sha256": "04f3ee6763789f9d5349dd0e81b965ec22b3b39830334e3a49f467892220edc9"
+    },
+    "circuits/controller-routing.tsx": {
+      "original_sha256": "2e5a3bca44ed152ce9583591f7ee6f622168d91d3bfaf06a54a19c273218a012",
+      "snapshot_sha256": "a4930c4470c1aab04c4bf841f56b12b8d3a0e230efe77bc13b49bd3728281dc0"
+    },
+    "circuits/usb-pd-routing.tsx": {
+      "original_sha256": "e46d664c77cbafdd539d8cab843890c52358ecabcad1dd6f53d4dc36ca33b565",
+      "snapshot_sha256": "1174b78af988c6827e3009fca520b419dd419363b6c89f0d422ab6af99e2f179"
+    },
+    "circuits/ground-network.tsx": {
+      "original_sha256": "24a97f56505e9d449621f0c75413089c0a56437caa41b0232277d384a60f9286",
+      "snapshot_sha256": "8e2b9c8450559f5b1c469a12d517aad218e707fcfacf5d7716aff96f59335f91"
+    },
+    "circuits/usb-pd-mcu-routing.tsx": {
+      "original_sha256": "85bad4243adac55973e29348ba61aa8ac36d9d227d6e3563103851398a3399cb",
+      "snapshot_sha256": "ca18372d091500b54e4cd46c7b1bc56388b9a387ddba7cbf4b84f88f18f557a0"
+    },
+    "circuits/sd-power.tsx": {
+      "original_sha256": "d7ce4a048c614795ff5f046fcb16edac509ce12831d42f6264dfcadf9d3710e3",
+      "snapshot_sha256": "859e18ad58c19fc3e6f267eeb2ccf9c1653bb8db13d6cad63b9eabf90d5fe16e"
+    },
+    "circuits/supplier-display-review.tsx": {
+      "original_sha256": "e4cab9827a1ef3dec4c382677856ba7ca89be4e321b04ea0b394faae0bccac04",
+      "snapshot_sha256": "f4fdb1836462899b0e266fa5bdf9d0e370bbd105159f20517b30b42df1883a30"
+    },
+    "circuits/low-speed-control-routing.tsx": {
+      "original_sha256": "9b0343b44a7e18bc0728635b7fc78a7e84f35bf5dc95ceeacf9791d3e0f25951",
+      "snapshot_sha256": "233662a217147e0f9b9a5844447a2926d2625d01a10cdae23b1f148cc7d5fd64"
+    },
+    "circuits/audio-routing.tsx": {
+      "original_sha256": "a35ffbe644eb61a945f9d91f71f5dc14cb681cb058da419df87d393dfbdac442",
+      "snapshot_sha256": "ced30c4fbfa5bf329a07017218e2dcb3faa163b99476d0e3785b51886823e9c4"
+    },
+    "circuits/charger-1s.tsx": {
+      "original_sha256": "12752346969a92c0f6bed3d68c6965fadfacf0861a965657ca2fac10955a1e7a",
+      "snapshot_sha256": "48f437520bbd3741ca5809f62e8b7964cf845c257f1a998251bfd1eb91ff5227"
+    },
+    "circuits/usb-pd-support.tsx": {
+      "original_sha256": "d42acce0dda28aad804d774826090f5bd9c95a01fd2c62bccd815b3c741cfa87",
+      "snapshot_sha256": "77d5b8d4e859c2b4856c856229a8404e263b810b5a4a71a531dd32d39ff68fc6"
+    },
+    "circuits/pcie-control-routing.tsx": {
+      "original_sha256": "65245d2ef8a84009e2f3b4d17f5176bac54d34c60232d47ad6e9056ff02e9449",
+      "snapshot_sha256": "6124d999442ac0511a0a7fe542e55b8e7c6ed386f07255ebf971ee3efe643968"
+    },
+    "imports/MLD_NGFF_M_3_2H.tsx": {
+      "original_sha256": "6f7d0bfb786e3f86d2f336d001f61bd6b91449df85cb9d11bd3f3e6be4af2bdd",
+      "snapshot_sha256": "ec1c2badd37f97d549bff8c76904600c365996bc0ed815edf60627eead78fc93"
+    },
+    "imports/SPM6530T_1R5M100.tsx": {
+      "original_sha256": "0ac7977e5f3cd265cdcb1eb87468eae055cf9c0cb49ff93d8a9314e5dacfd83e",
+      "snapshot_sha256": "03775aa5f9e786395d77c79132b5d30e77fb68db766f670d93f575f41b51463c"
+    },
+    "imports/CL21A226MAQNNNE.tsx": {
+      "original_sha256": "69c3444a4ec1c8dc7c5561038954e27f21034a41df7f6a3504d2a53e032aab44",
+      "snapshot_sha256": "2fefbb284749e3eb2ee5d0fc11b2d43920ff18c65811baae76d1ea82bad9a768"
+    },
+    "imports/APCI0107_P001A.tsx": {
+      "original_sha256": "87c51def6a1ebd01f8b53b808b59851c2df4189ec90c47c3288125e7e9a1ed0b",
+      "snapshot_sha256": "8c1cd1a65c3682c0a2b69bd103c8c826713c1e58b6ad34f1c36dc3188196d041"
+    },
+    "imports/TPS63031DSKR.tsx": {
+      "original_sha256": "b924067ff1ba955e157ecd7a013aeeb7a819651e23122a6d3d4d8f8d6a764b62",
+      "snapshot_sha256": "591b33adcace3259849e44e3b901d68123c55c38775b699f0053ee17caf0ee47"
+    },
+    "imports/TLV431AIDBZR.tsx": {
+      "original_sha256": "87ff0bbf621fc7ef6fbd6552e57ee1a0cd1cf5b6d1f2d4675da07cebfb83b271",
+      "snapshot_sha256": "8d55d2a3dd5d3826e3aea498c58b87dd23bd8947c60797935a6fb47b740a217e"
+    },
+    "imports/AP63203WU_7.tsx": {
+      "original_sha256": "c6592b62ba5c70e52be679a0bb328d7c16d3a96e1a159a15a29d69ea12b2783e",
+      "snapshot_sha256": "b332658b4ef4e416b70ee979f19bf95565167bf8774fe7280bd927d23eb90739"
+    },
+    "imports/HC_FPC_0_5_10P_FHH10.tsx": {
+      "original_sha256": "01dc64ed75897abe62c062e8378c3b9d18aabf9c4a91aac86008cfab8c4fd205",
+      "snapshot_sha256": "4e9f967f691ce6e0856cd3f6b4316d1826def7afb7284960257cd9e1095f2765"
+    },
+    "imports/CL31A106KBHNNNE.tsx": {
+      "original_sha256": "5534d870df19f7110e0e44cb1455452889edb0e23b1fbc8d48060216c66423e0",
+      "snapshot_sha256": "aab6a9987cd3278508002d8e5a68d698f6de948399c85050072b9da0e55ff28b"
+    },
+    "imports/HC_FPC_0_5_50P_CSH20.tsx": {
+      "original_sha256": "8a67150f4c246eabbe7eb92df5a4d464a5a607643a17f5598c66d08024aff5a6",
+      "snapshot_sha256": "7d0e19d71121cc2680742ba78cf365d78fd2ac600b4d0c42d624310b28135606"
+    },
+    "imports/SWPA6045S4R7MT.tsx": {
+      "original_sha256": "3fc55954d66211057ccbfd834764ce8655d32c6f58d5df48e07c960e3e16e43b",
+      "snapshot_sha256": "af53d30916d62780639f1005924978913cc8f091c58613f1dce9906359b3363f"
+    },
+    "imports/SS14.tsx": {
+      "original_sha256": "c43fd4790699228ce9b0f5abaa8839400611ca0e7e8703496ae6393862756137",
+      "snapshot_sha256": "b2f0aa233302264f13a9da2f2dc57833021527968ca44e55038c3d111a488119"
+    },
+    "imports/TPS61288LRQQR.tsx": {
+      "original_sha256": "b1c934ccd4f07111538424c1f7634d298d53d660ea584d5f60cdb52a6934c121",
+      "snapshot_sha256": "e2cda02d6278f6b0188ad5ce268ef8ffd688cc77b03ad07d4a1c13a78694b2d0"
+    },
+    "imports/BQ25798RQMR.tsx": {
+      "original_sha256": "0d6e2b712a5c9ac08dd2e3c3e2007c5703b52992fbcbf8e09281d5d0e17abeb6",
+      "snapshot_sha256": "17d12ad39c3f04b1cb739875c0f673d44c302504e4016ba39cd790aec082e670"
+    },
+    "imports/TPS2553DBVR.tsx": {
+      "original_sha256": "05a24e80236c17a4064ad0b79d4d06de65f30402907885a5498d39806d182502",
+      "snapshot_sha256": "b6e522331ae63e759f4ce5ac38fa4a2ecec6d486e6de3f58e1324194abb989e2"
+    },
+    "imports/0402WGF4702TCE.tsx": {
+      "original_sha256": "d6a1f307c3ac2358ee5d1841e7881ffdabfb2350c79f15903fbc4f132c7bb235",
+      "snapshot_sha256": "a49d339dc0c23aa48682c5e361ae894ea9de9fb8957b3acdd2fc3566fc6c2cef"
+    },
+    "imports/DMP4015SPSQ_13.tsx": {
+      "original_sha256": "091137b8ccc75d44e1d1445fe1e84ed1aa01e81da084b99177249f2cb78278c9",
+      "snapshot_sha256": "1c8d29cc04730dc05f47f566d82f496b9f9092282670dd6c6aa75e4433f16087"
+    },
+    "imports/STUSB4500QTR.tsx": {
+      "original_sha256": "c8a3a7a894a226dbda693555da852567ed6389c708c6a3810bd262e4da51daea",
+      "snapshot_sha256": "622cbcc540adaf326c23ce6f7b921e1f196059b11a00021324d2aeadcc98d252"
+    },
+    "imports/models/C465977.tsx": {
+      "original_sha256": "81d546415a12b93f8a5e4683352b777f03b70f784fa441dec8d50c36208acdb5",
+      "snapshot_sha256": "e400182bba80cc0eb16e88716c78a30ba23ede62ccf492a6a6ec975ea43c681a"
+    },
+    "imports/models/C25752.tsx": {
+      "original_sha256": "bbee4d8c5844e013b3e038353b64f0caa1c73277f59b59cc7ce3659e0d407f53",
+      "snapshot_sha256": "33f7030890af2b6cdc2bd806131a5273e9ec20670f177b6d4136b54ae1879f2f"
+    },
+    "imports/models/C25779.tsx": {
+      "original_sha256": "e119fb572088fa8dc918111a86a9e4078ff1ec6e17f64f22ff73456925316e1c",
+      "snapshot_sha256": "210738b236a338e0624d155151e5d43012ec4ee5781ed4f1b1fdc79f17326ae6"
+    },
+    "imports/models/C15850.tsx": {
+      "original_sha256": "bae4ddb2455163960807007782a51ce608a163ced35f24317c4837bc5df18b57",
+      "snapshot_sha256": "caeb67e439886ccda0ab19c96f881bdee1bd01c908ab3fe01345fd752ac7b694"
+    },
+    "imports/models/C2041716.tsx": {
+      "original_sha256": "503125bfd88d9673af2e6f97d8d7a54d89e7aa01db7f43e6028c5db04ebe1c9b",
+      "snapshot_sha256": "f02ca44aa7bb730951ec83a9c2af0736f7b51748a91980a1b46aa13857deb1d3"
+    },
+    "imports/models/C20625731.tsx": {
+      "original_sha256": "ed643a1d4a0882f09b0cb8a6b0ed60b184ad3b45a9b5f668c394de54c0d109ca",
+      "snapshot_sha256": "f2306da59927340c8d6eaafae234fefce826eef2e3df51a9e978286fe2f33c43"
+    },
+    "imports/models/C12891.tsx": {
+      "original_sha256": "0d335d9ca9c19786302bcf292b8e9b25ba6a2f222d4a20dcece74d9e84f414d5",
+      "snapshot_sha256": "14df6157cc4742ca5e989938eee806cbe4e5cd9816a0135b8f5c4790205314af"
+    },
+    "imports/models/C25741.tsx": {
+      "original_sha256": "6b8f85748629fe404ba7a5bb0c7457cdc5f15ac7768df43d7f292792ef7343d1",
+      "snapshot_sha256": "2fdc95bcfdf85ac72526f9ec1d7411dc44344349fa665b617be4e42f8c32f3c0"
+    },
+    "imports/models/C11702.tsx": {
+      "original_sha256": "713a551becf6400801525d62f8dd4443fb853b5fd993c2a90ca3749037e28835",
+      "snapshot_sha256": "0dae164ae28e93c15501e1088e13476e993a9edd52f8b328aec8b0c1ba42d161"
+    },
+    "imports/models/C129313.tsx": {
+      "original_sha256": "d43423e8d0d38ac04081537b4d45e594d8c5ded32b2a27137101b6bc6ac6cbbe",
+      "snapshot_sha256": "09992f5e43e493471962df45d9e5980be7d7533497b6d82fa4f93c5763cdc76c"
+    },
+    "imports/models/C2922792.tsx": {
+      "original_sha256": "45f57e09e44d9da38e0134506fbfb825391d6ff0910a6cca6cd886cfe359f9f1",
+      "snapshot_sha256": "fd74e79fb5953f171bc1a6a11884cda2329864337478c4c16fd2d71c1aa7f5ac"
+    },
+    "imports/models/C478081.tsx": {
+      "original_sha256": "de6261f0fe06bec94fa847f8c28ec692f37f44fe7177dd3bf810c1e987d3b894",
+      "snapshot_sha256": "fe8c34fc861d16368d6f7ce935001398f4ba6ee25c93672d29b00c919bff48c9"
+    },
+    "imports/models/C1525.tsx": {
+      "original_sha256": "7c454636e1126d24164ca3e4d4d9a510b018b3c0c65c90378b4e289cdd4e07c7",
+      "snapshot_sha256": "01b00bdb0ea38581f0912d53004e2510c5d49ebc4fe62a4910f65f32755c6df3"
+    },
+    "imports/models/C1548.tsx": {
+      "original_sha256": "d9d39d106e2f566f1d756948e946a3c0165d342fcd805c08f1a6299d0d1a1717",
+      "snapshot_sha256": "ea9838bfeeb6f5056fb2daaf3a17b534b68e264041380893bfd1f2b65eda237e"
+    },
+    "imports/models/C24593.tsx": {
+      "original_sha256": "4052c353dc62cd583ee6812ae8a7773b475654b7bf6392f1de173bad2183f124",
+      "snapshot_sha256": "6b214687b337e2aa4f3300eef2e7164f33e044e9378a6bb276bddf368233c0ba"
+    },
+    "imports/models/C485546.tsx": {
+      "original_sha256": "677e743e8e0b6556ce3cd0f0a7f55469afb67417b24a3292683bff75ac215aa4",
+      "snapshot_sha256": "00ba2941f3f5203ef0a9bd45c6a5d66c92657936f548d5f98b3a3675b3600810"
+    },
+    "imports/models/C424649.tsx": {
+      "original_sha256": "4bb458d0b66111e478d7ae07615018600f6dae176992846d700245eccf99d434",
+      "snapshot_sha256": "11f471147699b99255c78dc624749a99edecc5eb8f4e5ff1f73877346016d558"
+    },
+    "imports/models/C481766.tsx": {
+      "original_sha256": "e6c874afade77f3e4c330e379104565e8ed15b19a521a00f2d3aaf78a36bf679",
+      "snapshot_sha256": "d8cba0d1a123500c36f26d8708e4fb6bafd8dc6f7e429927cb1983d228f61f33"
+    },
+    "imports/models/C7835.tsx": {
+      "original_sha256": "3e21076b6ee6f21dd5a8c4125836f97b41af426ba49903f497c20177336c65f9",
+      "snapshot_sha256": "2afc45115f6f29595d5802549ad37cac822a4cb44064ab0b07f0dd26df704b0a"
+    },
+    "imports/models/C2677364.tsx": {
+      "original_sha256": "16fee4be3b218df98b01bce8cd607f1370362f113679699ccc4092281048a7b1",
+      "snapshot_sha256": "2debe628f9e4e85a8ae9c8b546c4dfd3c0b81f77eb1dbb45a07b4a447bcec16f"
+    },
+    "imports/models/C527464.tsx": {
+      "original_sha256": "b87b15316f19956ad7454df09080e1fd030afcc15d7d74dae94ee6f45d231594",
+      "snapshot_sha256": "329c7665675f81dc23fbfb0289a9f1f6efc8c326e840ec20c3f0a0994d7e50d7"
+    },
+    "imports/models/C25792.tsx": {
+      "original_sha256": "d6a1f307c3ac2358ee5d1841e7881ffdabfb2350c79f15903fbc4f132c7bb235",
+      "snapshot_sha256": "a49d339dc0c23aa48682c5e361ae894ea9de9fb8957b3acdd2fc3566fc6c2cef"
+    },
+    "imports/models/C15195.tsx": {
+      "original_sha256": "fa1d84c1a5a326f31895288f098717cfedb08fb40d6da9987ed5b70239caeb17",
+      "snapshot_sha256": "06345cb0458c3ef9817568534dfc92e5f2b7e41af5d2a5e9547fd71ec59056ae"
+    },
+    "imports/models/C23630.tsx": {
+      "original_sha256": "f84975b4e1e79ed7ef91729af1342cdcf853cb94e95cd24fc47a9aceb3f1b912",
+      "snapshot_sha256": "12fccd6d839ae17baf9c112338c1e40cf377949a3ea34c2852d1c66a147369fe"
+    },
+    "imports/models/C2861750.tsx": {
+      "original_sha256": "b07c15b493a9e3e11267f6657ba466835796a30ccb568f01dba6b07ace025a37",
+      "snapshot_sha256": "31aec9b3c8552598cc73ccda7cb98ddbc06b921ef8d39531f34e3fdd54510e4b"
+    },
+    "imports/models/C15849.tsx": {
+      "original_sha256": "8ff65c6471706351cac2b7f7f1f08b2bf0bc24fb347f308770eaa8d2d5df1005",
+      "snapshot_sha256": "801bb7a570272541fc5ffe8488ea21588d072b46832c25198fe1c636b2db30a5"
+    },
+    "imports/models/C841645.tsx": {
+      "original_sha256": "e1bb54ccadf24fe17a1822e60db518803e3eadefe3a3c67810993236af349c67",
+      "snapshot_sha256": "09d0f31b53b8c8f6daa19865cab7c4e2c05244d918fe990ed355e98745d2317a"
+    },
+    "imports/models/C25900.tsx": {
+      "original_sha256": "8401aafdd558dfa99ad0cc6438488a7e0ec349779684fc35538937bb569bd6d0",
+      "snapshot_sha256": "f844619131d2a4d25a4c198dd0e7dce7d443b980f8ce4fb6fcaafd92dd30cc53"
+    },
+    "imports/models/C9382.tsx": {
+      "original_sha256": "8b25e56dcec2c6ffafc54c4612bd13aa905d0a0e577b008267f123d268ff2b60",
+      "snapshot_sha256": "698122c82b99d6131a56e8ab188db789b983afb70ee6ff4c9cfb7440f2752637"
+    },
+    "imports/models/C431659.tsx": {
+      "original_sha256": "fde7776b0f056e4412e196162aaf86637b12f8f81ac64721cf30aa30be7b95d7",
+      "snapshot_sha256": "55d79b5b5b475343cdcb364b266aeb208c47e3ed0c730c934fa733f213446372"
+    },
+    "imports/models/C25744.tsx": {
+      "original_sha256": "84d1c6c8bd4085220305c65a59b79b3673223e17cf482ee2a2bad01d9a1d2424",
+      "snapshot_sha256": "30ec7ef63a3cd37f740b3be525de6e0c646ea6cf0830da482eee1cf6b5a036fa"
+    },
+    "imports/models/C596897.tsx": {
+      "original_sha256": "3fb810514e10851f06e78d880aa6606516a272e1e875552d826e09a54e7e5196",
+      "snapshot_sha256": "3a8cbd5849006416f26b7859e5fa47948f828224d9f013e429decfbe386ae1d3"
+    },
+    "imports/models/C40256.tsx": {
+      "original_sha256": "d8034d556a30d1f528edf8b59b7bc05706f9d2b4f954bce2212d2c48959e3970",
+      "snapshot_sha256": "0168c371bbdb6f3699d1b647267465a77180a1775ed4a34e5b0d5c914353d4a3"
+    },
+    "imports/models/C4142.tsx": {
+      "original_sha256": "267a7d3fef7578e67a5deaaba432bcfda8e0d9c53dfb1a8f6cd19beb2697b64c",
+      "snapshot_sha256": "b2b2e083c286f46b68f68a663f6079d905b395b7fc82f73428a77bfe8344b547"
+    }
+  }
+}

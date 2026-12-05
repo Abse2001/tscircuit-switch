@@ -1,0 +1,62 @@
+{
+  "status": "DIAGNOSTIC_CANDIDATES",
+  "vias": [
+    {
+      "name": "VGR1",
+      "x": 10.6,
+      "y": -18.1,
+      "joins_ports": [
+        "C609.pin2",
+        "C616.pin2",
+        "U112.pin3"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    },
+    {
+      "name": "VGR2",
+      "x": -3.5,
+      "y": -23.6201,
+      "joins_ports": [
+        "C601.pin2",
+        "C602.pin2"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    },
+    {
+      "name": "VGR3",
+      "x": 0.8,
+      "y": -23.8201,
+      "joins_ports": [
+        "C608.pin2"
+      ],
+      "hole_diameter": 0.3,
+      "outer_diameter": 0.45,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ]
+    }
+  ],
+  "unresolved_groups": [
+    [
+      "U60.pin19"
+    ]
+  ],
+  "hardware_accepted": false
+}

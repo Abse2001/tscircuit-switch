@@ -1,0 +1,13 @@
+import React, {Children, cloneElement} from "react";
+import {readFileSync, existsSync} from "node:fs";
+import Board from "./baselines/1.0.14/index";
+export default () => { const base = Board(); return cloneElement(base, {}, ...Children.toArray(base.props.children),
+<autoroutingphase name="reconstructed-aon-fault-n" phaseIndex={59} connections={[".C937 > .pin1", ".U97 > .pin7", ".U97 > .pin29"]} pcbTracePaths={existsSync("dist/control-reconstruction/checkpoints/reconstructed-aon-fault-n.paths.json") ? JSON.parse(readFileSync("dist/control-reconstruction/checkpoints/reconstructed-aon-fault-n.paths.json", "utf8")) : undefined}/>,
+<autoroutingphase name="reconstructed-ctrl-run" phaseIndex={61} connections={[".R603 > .pin2", ".SW60 > .pin1", ".SW60 > .pin2", ".U112 > .pin2", ".U60 > .pin26"]} pcbTracePaths={existsSync("dist/control-reconstruction/checkpoints/reconstructed-ctrl-run.paths.json") ? JSON.parse(readFileSync("dist/control-reconstruction/checkpoints/reconstructed-ctrl-run.paths.json", "utf8")) : undefined}/>,
+<autoroutingphase name="reconstructed-haptic-driver-enable" phaseIndex={62} connections={[".R635 > .pin1", ".U64 > .pin5", ".U65 > .pin5", ".U69 > .pin4"]} pcbTracePaths={existsSync("dist/control-reconstruction/checkpoints/reconstructed-haptic-driver-enable.paths.json") ? JSON.parse(readFileSync("dist/control-reconstruction/checkpoints/reconstructed-haptic-driver-enable.paths.json", "utf8")) : undefined}/>,
+<autoroutingphase name="reconstructed-usb-port5-overcurrent-n" phaseIndex={63} connections={[".R214 > .pin1", ".U10 > .pin35", ".U21 > .pin16"]} pcbTracePaths={existsSync("dist/control-reconstruction/checkpoints/reconstructed-usb-port5-overcurrent-n.paths.json") ? JSON.parse(readFileSync("dist/control-reconstruction/checkpoints/reconstructed-usb-port5-overcurrent-n.paths.json", "utf8")) : undefined}/>,
+<autoroutingphase name="reconstructed-usb-port5-power-en" phaseIndex={64} connections={[".R204 > .pin1", ".U10 > .pin30", ".U21 > .pin3"]} pcbTracePaths={existsSync("dist/control-reconstruction/checkpoints/reconstructed-usb-port5-power-en.paths.json") ? JSON.parse(readFileSync("dist/control-reconstruction/checkpoints/reconstructed-usb-port5-power-en.paths.json", "utf8")) : undefined}/>,
+<via name="VGR1" pcbX={10.6} pcbY={-18.1} holeDiameter="0.3mm" outerDiameter="0.45mm" fromLayer="top" toLayer="bottom" connectsTo="net.GND" tented="both_sides"/>,
+<via name="VGR2" pcbX={-3.5} pcbY={-23.6201} holeDiameter="0.3mm" outerDiameter="0.45mm" fromLayer="top" toLayer="bottom" connectsTo="net.GND" tented="both_sides"/>,
+<via name="VGR3" pcbX={0.8} pcbY={-23.8201} holeDiameter="0.3mm" outerDiameter="0.45mm" fromLayer="top" toLayer="bottom" connectsTo="net.GND" tented="both_sides"/>,
+); };
