@@ -1,0 +1,204 @@
+{
+  "status": "CONDITIONAL_ROUTING_DC_ONLY",
+  "input_sha256": "de0807187e09f8d8bc66b487c02526366aa0280f6a8bb9225284d52e700078b3",
+  "scenarios": [
+    {
+      "name": "nominal",
+      "outer_copper_um": 35,
+      "barrel_plating_um": 25,
+      "etch_width_loss_mm": 0.0,
+      "temperature_C": 20,
+      "paths": [
+        {
+          "net": "USB_PORT2_VBUS",
+          "source": [
+            "C211",
+            1
+          ],
+          "wire_length_mm": 19.403356070613313,
+          "full1_6mm_barrels_charged": 2,
+          "resistance_ohm": 0.026055141791692153,
+          "hypothetical_current_A": 0.5,
+          "conditional_drop_V": 0.013027570895846077
+        },
+        {
+          "net": "HUB_BUCK_SW",
+          "source": [
+            "U15",
+            7
+          ],
+          "wire_length_mm": 1.4499999999999993,
+          "full1_6mm_barrels_charged": 0,
+          "resistance_ohm": 0.0014284571428571423,
+          "hypothetical_current_A": 1.0,
+          "conditional_drop_V": 0.0014284571428571423
+        },
+        {
+          "net": "HUB_1V8_CORE",
+          "source": [
+            "C107",
+            1
+          ],
+          "wire_length_mm": 4.806556524171178,
+          "full1_6mm_barrels_charged": 2,
+          "resistance_ohm": 0.010053202790137968,
+          "hypothetical_current_A": 0.1,
+          "conditional_drop_V": 0.0010053202790137967
+        },
+        {
+          "net": "HUB_1V8_PLL",
+          "source": [
+            "C108",
+            1
+          ],
+          "wire_length_mm": 2.6234254421515395,
+          "full1_6mm_barrels_charged": 0,
+          "resistance_ohm": 0.004307414725970719,
+          "hypothetical_current_A": 0.02,
+          "conditional_drop_V": 8.614829451941438e-05
+        },
+        {
+          "net": "GND",
+          "source": [
+            "C107",
+            2
+          ],
+          "wire_length_mm": 0.7500000000000018,
+          "full1_6mm_barrels_charged": 1,
+          "resistance_ohm": 0.0023120759437970286,
+          "hypothetical_current_A": 0.1,
+          "conditional_drop_V": 0.00023120759437970288
+        },
+        {
+          "net": "GND",
+          "source": [
+            "C108",
+            2
+          ],
+          "wire_length_mm": 0.6670832032063175,
+          "full1_6mm_barrels_charged": 1,
+          "resistance_ohm": 0.002175934460299589,
+          "hypothetical_current_A": 0.02,
+          "conditional_drop_V": 4.3518689205991776e-05
+        }
+      ],
+      "partial_bypass_loops": [
+        {
+          "capacitor": "C107",
+          "supply_plus_local_ground_path_R_ohm": 0.012365278733934996,
+          "conditional_series_drop_V": 0.0012365278733934997,
+          "ground_plane_and_hub_ground_return_included": false
+        },
+        {
+          "capacitor": "C108",
+          "supply_plus_local_ground_path_R_ohm": 0.006483349186270308,
+          "conditional_series_drop_V": 0.00012966698372540616,
+          "ground_plane_and_hub_ground_return_included": false
+        }
+      ]
+    },
+    {
+      "name": "thin_hot",
+      "outer_copper_um": 25,
+      "barrel_plating_um": 18,
+      "etch_width_loss_mm": 0.02,
+      "temperature_C": 85,
+      "paths": [
+        {
+          "net": "USB_PORT2_VBUS",
+          "source": [
+            "C211",
+            1
+          ],
+          "wire_length_mm": 19.403356070613313,
+          "full1_6mm_barrels_charged": 2,
+          "resistance_ohm": 0.04805845111395845,
+          "hypothetical_current_A": 0.5,
+          "conditional_drop_V": 0.024029225556979224
+        },
+        {
+          "net": "HUB_BUCK_SW",
+          "source": [
+            "U15",
+            7
+          ],
+          "wire_length_mm": 1.4499999999999993,
+          "full1_6mm_barrels_charged": 0,
+          "resistance_ohm": 0.0026153115916666657,
+          "hypothetical_current_A": 1.0,
+          "conditional_drop_V": 0.0026153115916666657
+        },
+        {
+          "net": "HUB_1V8_CORE",
+          "source": [
+            "C107",
+            1
+          ],
+          "wire_length_mm": 4.806556524171178,
+          "full1_6mm_barrels_charged": 2,
+          "resistance_ohm": 0.01871340832615663,
+          "hypothetical_current_A": 0.1,
+          "conditional_drop_V": 0.001871340832615663
+        },
+        {
+          "net": "HUB_1V8_PLL",
+          "source": [
+            "C108",
+            1
+          ],
+          "wire_length_mm": 2.6234254421515395,
+          "full1_6mm_barrels_charged": 0,
+          "resistance_ohm": 0.008111615726579908,
+          "hypothetical_current_A": 0.02,
+          "conditional_drop_V": 0.00016223231453159817
+        },
+        {
+          "net": "GND",
+          "source": [
+            "C107",
+            2
+          ],
+          "wire_length_mm": 0.7500000000000018,
+          "full1_6mm_barrels_charged": 1,
+          "resistance_ohm": 0.004244777696379249,
+          "hypothetical_current_A": 0.1,
+          "conditional_drop_V": 0.00042447776963792493
+        },
+        {
+          "net": "GND",
+          "source": [
+            "C108",
+            2
+          ],
+          "wire_length_mm": 0.6670832032063175,
+          "full1_6mm_barrels_charged": 1,
+          "resistance_ohm": 0.0039883994581939594,
+          "hypothetical_current_A": 0.02,
+          "conditional_drop_V": 7.97679891638792e-05
+        }
+      ],
+      "partial_bypass_loops": [
+        {
+          "capacitor": "C107",
+          "supply_plus_local_ground_path_R_ohm": 0.02295818602253588,
+          "conditional_series_drop_V": 0.002295818602253588,
+          "ground_plane_and_hub_ground_return_included": false
+        },
+        {
+          "capacitor": "C108",
+          "supply_plus_local_ground_path_R_ohm": 0.012100015184773869,
+          "conditional_series_drop_V": 0.00024200030369547738,
+          "ground_plane_and_hub_ground_return_included": false
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Currents are resistance-comparison assumptions only, not actual or accepted load/peak bounds;1.8V branches feed only capacitors, not external DC loads",
+    "Switch-node DC drop does not qualify pulsed current, ringing, loop area, EMI, magnetics or regulator stability",
+    "Bypass route R is not capacitor ESR/ESL, effective capacitance or regulator-loop qualification",
+    "Full1.6mm barrels conservatively charged even for inner-plane taps; stack/plating assumptions are not fabrication acceptance",
+    "Ground plane spreading, hub return geometry, source impedance, connector drops and transients excluded"
+  ],
+  "hardware_accepted": false
+}

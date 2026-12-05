@@ -1,0 +1,30 @@
+{
+  "status": "PASS_BOUNDED_LOCAL_POWER_GEOMETRY_ONLY",
+  "input_sha256": "de0807187e09f8d8bc66b487c02526366aa0280f6a8bb9225284d52e700078b3",
+  "baseline_sha256": "a4dacaec71bc99c8880cb5c3dc24b2eb45093b78909e023d18f252b8652544f8",
+  "added_tracks": 6,
+  "added_fullstack_vias": 6,
+  "moved_parts_only": [
+    "C107",
+    "C108"
+  ],
+  "logical_source_and_all_other_pads_components_and_prior_copper_exact": true,
+  "all_selected_ports_connected": 882,
+  "all_GND_ports_connected": 344,
+  "tracks": 382,
+  "vias": 407,
+  "remaining_port_findings": 547,
+  "actual_meshes_loaded": 292,
+  "two_moved_actual_meshes_vertex_transforms_checked": true,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "fixed_TPS62162_pin_function_net_audit_passes": true,
+  "internal1V8_domains_have_no_external_loads_added": true,
+  "effective_bypass_C_and_ESR_accepted": false,
+  "regulator_switch_loop_transient_thermal_accepted": false,
+  "SYS5V_source_integrated": false,
+  "folded_panel_and_bottom_cavity_fit_accepted": false,
+  "hardware_accepted": false
+}

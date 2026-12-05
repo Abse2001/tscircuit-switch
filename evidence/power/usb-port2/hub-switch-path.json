@@ -1,0 +1,42 @@
+{
+  "status": "PATH_PENDING_NATIVE_CHECKS",
+  "baseline_sha256": "a4dacaec71bc99c8880cb5c3dc24b2eb45093b78909e023d18f252b8652544f8",
+  "attempts": [
+    {
+      "width_mm": 0.6,
+      "reason": "No bounded route HUB_BUCK_SW: 0 nodes, 0.0s"
+    }
+  ],
+  "paths": [
+    {
+      "connection": ".U15 > .pin7",
+      "source": [
+        "U15",
+        7
+      ],
+      "destination": [
+        "L15",
+        1
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 20.95,
+          "y": 31.25,
+          "width": 0.5,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 22.4,
+          "y": 31.25,
+          "width": 0.5,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.5
+    }
+  ],
+  "trace_id_prefix": "hub_buck_switch",
+  "hardware_accepted": false
+}

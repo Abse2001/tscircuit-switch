@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "input_sha256": "de0807187e09f8d8bc66b487c02526366aa0280f6a8bb9225284d52e700078b3",
+  "actual_placed_meshes_loaded": 292,
+  "failed_mesh_loads": 0,
+  "missing_exact_models": [
+    "J30",
+    "U62"
+  ],
+  "moved_meshes": [
+    {
+      "name": "C107",
+      "vertices": 878,
+      "triangles": 1720,
+      "all_vertices_match_expected_rigid_transform": true,
+      "maximum_allowed_vertex_error_mm": 0.00002
+    },
+    {
+      "name": "C108",
+      "vertices": 878,
+      "triangles": 1720,
+      "all_vertices_match_expected_rigid_transform": true,
+      "maximum_allowed_vertex_error_mm": 0.00002
+    }
+  ],
+  "other_cad_records_unchanged": true,
+  "bottom_component_cavity_fit_accepted": false,
+  "power_operation_accepted": false,
+  "folded_display_cable_fit_accepted": false,
+  "hardware_accepted": false
+}

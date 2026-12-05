@@ -1,0 +1,118 @@
+{
+  "status": "PATH_PENDING_NATIVE_CHECKS",
+  "baseline_sha256": "a4dacaec71bc99c8880cb5c3dc24b2eb45093b78909e023d18f252b8652544f8",
+  "attempts": [
+    {
+      "margin_mm": 3,
+      "maxvias": 2,
+      "width_mm": 0.4,
+      "status": "PATH_PENDING_NATIVE_CHECKS"
+    }
+  ],
+  "paths": [
+    {
+      "connection": ".C211 > .pin1",
+      "source": [
+        "C211",
+        1
+      ],
+      "destination": [
+        "U20",
+        14
+      ],
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 51.49,
+          "y": 11,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 51.475,
+          "y": 11.6,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 51.475,
+          "y": 11.6,
+          "from_layer": "top",
+          "to_layer": "bottom",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 51.475,
+          "y": 11.6,
+          "width": 0.4,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 47.175,
+          "y": 19.8,
+          "width": 0.4,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 47.375,
+          "y": 21.7,
+          "width": 0.4,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 51.175,
+          "y": 25.5,
+          "width": 0.4,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "via",
+          "x": 51.175,
+          "y": 25.5,
+          "from_layer": "bottom",
+          "to_layer": "top",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 51.175,
+          "y": 25.5,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 50.775,
+          "y": 26.1,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 49.775,
+          "y": 26.8,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 49.475,
+          "y": 26.905,
+          "width": 0.4,
+          "layer": "top"
+        }
+      ],
+      "width_mm": 0.4
+    }
+  ],
+  "trace_id_prefix": "usb_port2_supply",
+  "hardware_accepted": false
+}

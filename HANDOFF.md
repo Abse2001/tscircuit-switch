@@ -1,3 +1,17 @@
+# Hub local power and second USB output routed — goal ACTIVE
+
+Development: `studies/hub-local-power.tsx`, `dist/hub-local-power/circuit.json`, SHA256 `de0807187e09f8d8bc66b487c02526366aa0280f6a8bb9225284d52e700078b3`. **382 tracks / 407 .45/.30 mm full-stack vias / 547 unresolved findings**. Six new tracks / six vias, 16 fewer findings. All 165 selected nets / 882 ports pass. USB_PORT2_VBUS now routes at .40 mm / two vias; HUB_BUCK_SW is 1.45 mm / .50 mm top-only. Closer C107/C108 1.8 V filter placement plus explicit ground returns is routed; only these two parts move. Every old track/via and every other part/pad remains exact; all source pin/net assignments, values and enables unchanged.
+
+C107: (3.6,11.6),0°; actual supply path 4.81 mm / two vias, with .75 mm local GND return and one GND stitch. C108: (-5.65,23.55),180°; supply 2.62 mm top-only, .667 mm GND return / one stitch. Their straight pin distances improve 11.66→3.21 mm and 8.93→2.37 mm. Nominal 2.2 µF is not proof of Microchip's ≥1 µF/ESR<.1Ω requirement; effective C/ESR, HF loop/stability and full return unaccepted. No external 1.8 V loads added. TPS62162 fixed 3.3 V pin/net audit passes; upstream source, switching loop, load, magnetics, startup and thermal qualification remain open.
+
+All prior 344 GND / 72 CTRL_3V3 / seven CTRL_SYS_5V / 18 haptic pads and previous contact rails remain connected. Hard geometry and both drill gates pass; ten style / 164 isolated-pour /one courtyard warning and native unrouted preflight remain. All 292 actual carrier meshes load, exact J30/U62 still missing. Every vertex of the two moved actual meshes matches its expected rigid transform; other CAD metadata exact. Mechanical/STEP/folded-ribbon fit unaccepted.
+
+See [evidence/HUB-LOCAL-POWER.md](evidence/HUB-LOCAL-POWER.md), native/CAD/preservation/DC receipts and `scripts/verify_hub_local_power.sh`. Next: hub clock/configuration and controller USB placement/routing review; filter/buck qualification, exact SSD/feed and module compatibility; protected battery/PD/AON and tighter boost regulation/protection; panel/mechanical/fabrication acceptance. **Not order-ready**. Canonical root/build/registry remain verified 1.0.17. No publication, order, payment or merge.
+
+The full `scripts/verify_hub_local_power.sh` passed, including typecheck, native replay, independent geometry/connectivity, drill gates, actual CAD/pose checks, display verification and plots. Both layer plots were inspected.
+
+---
+
 # Contact / bypass routing advanced — goal ACTIVE
 
 Current development: `studies/contact-rails.tsx`, `dist/contact-rails/circuit.json`, SHA256 `a4dacaec71bc99c8880cb5c3dc24b2eb45093b78909e023d18f252b8652544f8`. **376 tracks / 401 .45/.30 mm full-stack vias / 563 unresolved findings** (42 fewer). Adds 17 tracks / four vias for six MODULE_5V contacts, nine NVME_3V3 contacts, four HP_3V3 ports and two USB_PORT1_VBUS bypass ports. All 161 selected nets / 874 ports pass; new 21 physical ports connect. Every prior part/pad/source port/pin-net/CAD record and track/via is exact. No source, enable, pin assignment or new regulator/feed added.
