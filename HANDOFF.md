@@ -1,8 +1,24 @@
+# PCIe RX/TX pairs J2→J30 connected; 234 → 218 findings (2026-12-06)
+
+Latest native: `dist/pcie-pairs/circuit.json`, SHA256 **285356f64da2cb749a1ad55152676fa0d09e61fae0b81de452cb223df6174827**, **570 tracks / 630 vias / 218 unresolved port findings**. Source `studies/pcie-pairs.tsx` on top of `remaining-nets-batch1`.
+- Both PCIe lanes are routed as coupled 0.15/0.15 mm pairs, each with one via pair.
+- **Netlist change:** P/N are swapped within each lane at J30 (pins 41↔43, 47↔49). This relies on PCIe's mandatory lane polarity inversion and avoids a crossover in each pair.
+- Two slow-signal traces were re-laid under their own ids to open the channel: CTRL_BTN_DPAD_LEFT_N and CTRL_BTN_LEFT_STICK_CLICK_N.
+- One ground stitch was added.
+- The full check suite passes.
+- Open: impedance, about 1.5 mm intra-pair P−N mismatch (untuned), TX AC coupling and REFCLK.
+
+[Details](evidence/routing/pcie-pairs/README.md).
+
+Still open, multi-pad: **USB_PORT2 (hub→U113 mux)** and **USB_PORT7 (hub→STM32)**. These need the hub 3.3 V re-layout described below.
+
+---
+
 # Remaining nets batch 1: USB-C shield/VBUS and speakers connected; 264 → 234 findings (2026-12-06)
 
 Latest native: `dist/remaining-nets-batch1/circuit.json`, SHA256 **198c49489a26623147a6184ec83771982bddc0ffc72c4fd66c83856466e59f03**, **565 tracks / 619 vias / 234 unresolved port findings**. Source `studies/remaining-nets-batch1.tsx` on top of `aon-short-trunk`. Newly connected: USB_C_SHIELD, USB_C_INPUT_VBUS, SPEAKER_L_P/N, SPEAKER_R_P/N. One existing SYS_5V link at U71 was rerouted through two vias to free OUTR_N; two ground stitches were added. The full check suite passes. [Details](evidence/routing/remaining-nets-batch1/README.md).
 
-Still open, multi-pad: **PCIe RX/TX pairs J2→J30** (pins escape fine; needs coupled-pair routing), **USB_PORT2 (hub→U113 mux)** and **USB_PORT7 (hub→STM32)**. The hub pins for both are sealed in by existing HUB_3V3 traces and by bottom-layer strap/RBIAS traces under the pin rows, so they need a hub 3.3 V re-layout, or a move to one of the hub's free ports (a schematic decision). The other ~125 findings are single-pad nets whose other end is not in the schematic yet: RGB bridge (J120 LCD_*), J80 HDMI_PORT_* versus module HDMI_*, PCIe REFCLK architecture, MCU/PD spare pins, CTP, battery, sticks and haptics outputs.
+Still open at batch 1, multi-pad: PCIe RX/TX (now done, see above), **USB_PORT2 (hub→U113 mux)** and **USB_PORT7 (hub→STM32)**. The hub pins for both are sealed in by existing HUB_3V3 traces and by bottom-layer strap/RBIAS traces under the pin rows, so they need a hub 3.3 V re-layout, or a move to one of the hub's free ports (a schematic decision). The other ~125 findings are single-pad nets whose other end is not in the schematic yet: RGB bridge (J120 LCD_*), J80 HDMI_PORT_* versus module HDMI_*, PCIe REFCLK architecture, MCU/PD spare pins, CTP, battery, sticks and haptics outputs.
 
 ---
 

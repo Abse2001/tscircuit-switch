@@ -1,0 +1,121 @@
+{
+  "status": "UNAPPLIED_GROUND_RESTORATION_REQUIRES_NATIVE_AND_ALL_OLD_CHECKS",
+  "feedback_input_sha256": "69fc5dc75e6f95afc7e15012638eee699d2367b2d2f98bfc03189740319ba431",
+  "paths": [
+    {
+      "net": "GND",
+      "connection": ".J30 > .pin1",
+      "source": [
+        "J30",
+        1
+      ],
+      "island": [
+        [
+          "J30",
+          1
+        ],
+        [
+          "J30",
+          3
+        ],
+        [
+          "J30",
+          9
+        ],
+        [
+          "J30",
+          15
+        ],
+        [
+          "J30",
+          21
+        ],
+        [
+          "J30",
+          27
+        ],
+        [
+          "J30",
+          33
+        ],
+        [
+          "J30",
+          39
+        ],
+        [
+          "J30",
+          45
+        ],
+        [
+          "J30",
+          51
+        ],
+        [
+          "J30",
+          57
+        ],
+        [
+          "J30",
+          71
+        ],
+        [
+          "J30",
+          73
+        ],
+        [
+          "J30",
+          75
+        ]
+      ],
+      "plane": "inner1",
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": -81.8749114,
+          "y": -14.225052,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -82.4249114,
+          "y": -14.225052,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": -82.4249114,
+          "y": -14.225052,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": -82.4249114,
+          "y": -14.225052,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": -82.4249114,
+          "y": -14.225052,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ]
+    }
+  ],
+  "connections": [
+    ".J30 > .pin1"
+  ],
+  "attempts": [],
+  "incomplete": false,
+  "net": "GND",
+  "source_or_enable_added": false,
+  "hardware_accepted": false
+}
