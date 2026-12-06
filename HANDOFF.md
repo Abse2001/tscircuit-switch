@@ -1,3 +1,15 @@
+# Outer drill clearance repair — goal ACTIVE
+
+Current engineering source `studies/outer-drill-repair.tsx`, `GROUND_REPAIR=1 CHANNEL_PULLUP=1`. Native `dist/outer-drill-repair/circuit.json` SHA256 **70dd660a036fb033ce55cc48ecf9d6e1fa9fc05767c6501cbf3ff1640b4d829b**. **549 tracks / 591 full-stack 0.45/0.30 mm vias / 272 unresolved findings**. Root/registry stays 1.0.17. [Evidence, measured plot, exact scope and reproduction](evidence/routing/outer-drill-repair/README.md).
+
+All 42 outer drill-to-track clearance findings repaired to zero. 32 via sites move at most 17.500018 µm; two packed sites retain their vias with neighboring supply-wire relief of at most 9.283482 / 10.316022 µm. 34 tracks change and 515 retain exact copper and bindings. Parts, pads, logic, board and CAD records remain exact; one manual GND primitive and its four ports follow its move. Via counts/dimensions/layers/tenting retained.
+
+Native/typecheck/independent checks pass, 190 selected nets/988 ports pass, 346 GND and 72 control-supply pads connect, supply/control partitions and inner/plane drill checks pass. Existing USB/audio/clock reference coverage outside the original transition conventions is not worse. Two tiny own-antipad projection increases for moved CTRL_SWITCH_USB_N are explicitly reported in the verification and README; no transition zones enlarged. Remaining warnings: 67 style / 422 isolated pour / one courtyard.
+
+Not full DFM, Gerber/tolerance, stackup/SI or hardware acceptance. Next continue module-to-U50 USB routing, power startup/input protection/global rails, both-module compatibility/mating/boot, actual panel/bridge/folded-ribbon mechanics and exact J30/U62 CAD. CAD meshes were not reloaded; 295 previously loaded. Not order-ready. Nothing currently needed from the user. No order/payment/merge/site/registry release.
+
+---
+
 # Hub upstream pair and GND windows — goal ACTIVE
 
 Current engineering source `studies/hub-upstream-ground.tsx`, `GROUND_REPAIR=1 CHANNEL_PULLUP=1`. Native `dist/hub-upstream-pair/circuit.json` SHA256 **ba861c4e6d656f874004866e86ae852cec77a6ce1324fd4ac400c373d11952ea**. **549 tracks / 591 full-stack0.45/0.30mm vias / 272 unresolved findings**. Root/registry stays1.0.17. [Evidence, plot, rejected stages, exact scope and reproduction](evidence/controller/hub-upstream-pair/README.md).

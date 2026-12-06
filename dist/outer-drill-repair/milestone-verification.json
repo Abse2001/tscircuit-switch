@@ -1,0 +1,77 @@
+{
+  "status": "PASS_BOUNDED_OUTER_DRILL_REPAIR_GEOMETRY_NOT_FULL_DFM",
+  "input_sha256": "70dd660a036fb033ce55cc48ecf9d6e1fa9fc05767c6501cbf3ff1640b4d829b",
+  "tracks": 549,
+  "vias": 591,
+  "remaining_findings": 272,
+  "outer_drill_findings_before": 42,
+  "outer_drill_findings_after": 0,
+  "outer_drill_requirement_mm": 0.2,
+  "outer_minimum_nearby_mm": 0.19999999999882442,
+  "via_sites_moved": 32,
+  "largest_via_displacement_mm": 0.017500017596957722,
+  "stationary_via_wire_reliefs": [
+    {
+      "stationary_via_net": "USB_PORT3_OVERCURRENT_N",
+      "stationary_via_xy_mm": [
+        -1.203124702372627,
+        12.984461652254701
+      ],
+      "wire_track": "hub_bypass_supply_2",
+      "wire_net": "HUB_3V3",
+      "radial_scale": 1.02,
+      "largest_vertex_displacement_mm": 0.0092834811838021
+    },
+    {
+      "stationary_via_net": "CTRL_IMU_SDA",
+      "stationary_via_xy_mm": [
+        2.4242457664418637,
+        -19.36066402190533
+      ],
+      "wire_track": "local_ctrl_3v3_6",
+      "wire_net": "CTRL_3V3",
+      "radial_scale": 1.02,
+      "largest_vertex_displacement_mm": 0.01031602165662698
+    }
+  ],
+  "changed_tracks": 34,
+  "other_515_tracks_copper_and_bindings_exact": true,
+  "supplier_parts_pads_and_CAD_exact": true,
+  "one_manual_GND_primitive_and_four_ports_follow_its_move": true,
+  "all_via_counts_sizes_layers_tenting_preserved": true,
+  "selected_nets": 190,
+  "selected_ports": 988,
+  "GND_connected_pads": 346,
+  "CTRL_connected_pads": 72,
+  "own_signal_transition_projection_changes": [
+    {
+      "trace": "saved_phase_null_105_0",
+      "segment": 5,
+      "metric": "centerline_without_connected_adjacent_GND_mm",
+      "before": 0.8475992298813545,
+      "after": 0.8477863437053127
+    },
+    {
+      "trace": "saved_phase_null_105_0",
+      "segment": 10,
+      "metric": "copper_sweep_outside_adjacent_GND_mm2",
+      "before": 0.04619995900666907,
+      "after": 0.04620218217435316
+    }
+  ],
+  "outside_original_0p45mm_transition_convention_reference_not_worse": true,
+  "warnings": {
+    "routing": {
+      "pcb_port_not_connected_error": 272,
+      "pcb_trace_style_warning": 67,
+      "pcb_copper_pour_isolated_warning": 422
+    },
+    "placement": {
+      "pcb_component_missing_courtyard_warning": 1
+    }
+  },
+  "full_manufacturing_gerber_stackup_SI_and_hardware_accepted": false,
+  "CAD_meshes_reloaded": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}

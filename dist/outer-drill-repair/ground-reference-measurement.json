@@ -1,0 +1,96 @@
+{
+  "status": "ACTUAL_MAIN_GND_PROJECTION_AND_RETURN_CONTACT_DIAGNOSTIC_ONLY",
+  "input_sha256": "70dd660a036fb033ce55cc48ecf9d6e1fa9fc05767c6501cbf3ff1640b4d829b",
+  "legs": [
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "top": {
+        "wire_mm": 18.262997957244416,
+        "raw_without_main_GND_mm": 1.9091786542944422,
+        "outside_all_signal_via_zones_without_GND_mm": 0.0,
+        "wire_plus_0p15mm_lateral_margin_missing_GND_mm2": 0.0,
+        "margin_missing_bounds_mm": null
+      },
+      "bottom": {
+        "wire_mm": 36.533070210270154,
+        "raw_without_main_GND_mm": 1.9079831207311244,
+        "outside_all_signal_via_zones_without_GND_mm": 0.0,
+        "wire_plus_0p15mm_lateral_margin_missing_GND_mm2": 0.0,
+        "margin_missing_bounds_mm": null
+      }
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_P_0",
+      "top": {
+        "wire_mm": 18.868893359436182,
+        "raw_without_main_GND_mm": 2.2170460868105195,
+        "outside_all_signal_via_zones_without_GND_mm": 0.0,
+        "wire_plus_0p15mm_lateral_margin_missing_GND_mm2": 0.0,
+        "margin_missing_bounds_mm": null
+      },
+      "bottom": {
+        "wire_mm": 36.07074869065861,
+        "raw_without_main_GND_mm": 2.218982546930906,
+        "outside_all_signal_via_zones_without_GND_mm": 0.0,
+        "wire_plus_0p15mm_lateral_margin_missing_GND_mm2": 0.0,
+        "margin_missing_bounds_mm": null
+      }
+    }
+  ],
+  "ground_returns": [
+    {
+      "xy_mm": [
+        -3.55,
+        17.65
+      ],
+      "annulus_main_GND_contact_mm2": {
+        "inner1": 0.08821542629660403,
+        "inner2": 0.08821542629660403
+      }
+    },
+    {
+      "xy_mm": [
+        -3.55,
+        16.1
+      ],
+      "annulus_main_GND_contact_mm2": {
+        "inner1": 0.0882154262966043,
+        "inner2": 0.0882154262966043
+      }
+    },
+    {
+      "xy_mm": [
+        -0.3,
+        1.8
+      ],
+      "annulus_main_GND_contact_mm2": {
+        "inner1": 0.08821542629660457,
+        "inner2": 0.08821542629660457
+      }
+    },
+    {
+      "xy_mm": [
+        16.6,
+        -3.2
+      ],
+      "annulus_main_GND_contact_mm2": {
+        "inner1": 0.08821542629660409,
+        "inner2": 0.08821542629660409
+      }
+    },
+    {
+      "xy_mm": [
+        25.9,
+        -3.8
+      ],
+      "annulus_main_GND_contact_mm2": {
+        "inner1": 0.08821542629660409,
+        "inner2": 0.08821542629660409
+      }
+    }
+  ],
+  "diagnostic_via_radius_mm": 0.6,
+  "radius_and_lateral_margin_are_USB_requirements": false,
+  "impedance_return_inductance_eye_USB_and_hardware_accepted": false,
+  "order_ready": false
+}
