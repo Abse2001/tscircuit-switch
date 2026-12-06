@@ -1,0 +1,77 @@
+{
+  "status": "PASS_BOUNDED_ROUTING_AND_REFERENCE_GEOMETRY_ONLY",
+  "input_sha256": "ba861c4e6d656f874004866e86ae852cec77a6ce1324fd4ac400c373d11952ea",
+  "tracks": 549,
+  "vias": 591,
+  "remaining_findings": 272,
+  "new_return_annuli": [
+    {
+      "xy_mm": [
+        -2.4,
+        21.599999999999998
+      ],
+      "annulus_missing_main_GND_mm2": {
+        "inner1": 0.0,
+        "inner2": 0.0
+      }
+    },
+    {
+      "xy_mm": [
+        -18.8,
+        11.299999999999999
+      ],
+      "annulus_missing_main_GND_mm2": {
+        "inner1": 0.0,
+        "inner2": 0.0
+      }
+    }
+  ],
+  "new_pair_lateral_reference": [
+    {
+      "track": "hub_upstream_pair_HUB_UPSTREAM_N_0",
+      "wire_plus_0p15mm_margin_missing_main_GND_outside_0p6mm_via_zones_mm2": 0.0
+    },
+    {
+      "track": "hub_upstream_pair_HUB_UPSTREAM_P_0",
+      "wire_plus_0p15mm_margin_missing_main_GND_outside_0p6mm_via_zones_mm2": 0.0
+    }
+  ],
+  "old_tracks_retained_exact": 539,
+  "explicit_old_tracks_replaced": [
+    "hub_3v3_11",
+    "hub_3v3_18",
+    "hub_3v3_8",
+    "hub_bypass_supply_5",
+    "module_3v3_8",
+    "saved_phase_null_0_14",
+    "saved_phase_null_16_5",
+    "saved_phase_null_51_1"
+  ],
+  "unlisted_old_barrels_retained": true,
+  "all_original_parts_pads_logical_CAD_board_exact": true,
+  "selected_nets": 190,
+  "selected_pads": 988,
+  "GND_pads_connected": 346,
+  "CTRL_supply_pads_connected": 72,
+  "pair_length_mm": {
+    "HUB_UPSTREAM_N": 29.909346512671263,
+    "HUB_UPSTREAM_P": 26.94165079466566
+  },
+  "pair_length_difference_mm": 2.9676957180056043,
+  "warnings": {
+    "routing": {
+      "pcb_port_not_connected_error": 272,
+      "pcb_trace_style_warning": 67,
+      "pcb_copper_pour_isolated_warning": 422
+    },
+    "placement": {
+      "pcb_component_missing_courtyard_warning": 1
+    }
+  },
+  "impedance_skew_budget_return_inductance_enumeration_hardware_accepted": false,
+  "unchanged_outer_drill_to_track_findings_below_0p2mm": 42,
+  "new_outer_drill_findings": 0,
+  "CAD_meshes_reloaded": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}

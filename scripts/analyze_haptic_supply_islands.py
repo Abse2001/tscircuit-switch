@@ -45,6 +45,9 @@ for x in j:
  for segment,(u,v) in enumerate(zip(x['route'],x['route'][1:])):
   if u['route_type']=='wire' and v['route_type']=='wire':
    assert u['layer']==v['layer'],'Layer transition without an explicit via'
+   # A via adapter may insert different-width markers at the identical point.
+   # There is no finite segment to sweep there; retain the real adjoining spans.
+   if (u['x'],u['y'])==(v['x'],v['y']) and abs(u['width']-v['width'])>=1e-9:continue
    assert abs(u['width']-v['width'])<1e-9,'Variable-width rail segment needs a tapered polygon'
    g=LineString([(u['x'],u['y']),(v['x'],v['y'])]).buffer(u['width']/2,quad_segs=128)
    conductors.append({'id':x['pcb_trace_id']+':'+str(segment),'kind':'trace','layers':[u['layer']],'g':g})

@@ -1,0 +1,606 @@
+{
+  "status": "OUTER_VIA_DRILL_TO_TRACK_SCREEN_NOT_FULL_DFM",
+  "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+  "checked_date": "2026-12-06",
+  "requirement_mm": 0.2,
+  "scope": "Different-net via drills to finite top/bottom track copper; same-net connections, pads, pours and other PTH/NPTH checks are separate",
+  "baseline_sha256": "af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155",
+  "baseline_findings": 42,
+  "input_sha256": "ba861c4e6d656f874004866e86ae852cec77a6ce1324fd4ac400c373d11952ea",
+  "finite_outer_wire_segments": 2847,
+  "minimum_nearby_drill_to_track_mm": 0.1906703130225388,
+  "unresolved_via_nets": [],
+  "nonconstant_finite_width_segments_conservatively_use_max_width": [],
+  "findings": [
+    {
+      "via_net": "CTRL_BTN_ZR_N",
+      "via_xy_mm": [
+        -4.326753482403049,
+        -21.97922011575
+      ],
+      "via_track": "saved_phase_null_5_14",
+      "wire_net": "CTRL_BTN_ZL_N",
+      "wire_track": "saved_phase_null_5_15",
+      "wire_segment": 7,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.1906703130225388,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "CTRL_BTN_ZR_N",
+      "via_xy_mm": [
+        -4.326753482403049,
+        -21.97922011575
+      ],
+      "via_track": "saved_phase_null_5_14",
+      "wire_net": "CTRL_BTN_ZL_N",
+      "wire_track": "saved_phase_null_5_15",
+      "wire_segment": 6,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19082907786901834,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "PD_SCL",
+      "via_xy_mm": [
+        8.318812800332546,
+        40.476174504991725
+      ],
+      "via_track": "saved_phase_null_51_0",
+      "wire_net": "PD_SDA",
+      "wire_track": "saved_phase_null_52_1",
+      "wire_segment": 35,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19460939872331248,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "HAPTIC_DRIVER_ENABLE",
+      "via_xy_mm": [
+        25.952835631585955,
+        6.899999999999999
+      ],
+      "via_track": "saved_phase_null_62_1",
+      "wire_net": "HAPTIC_RIGHT_SDA",
+      "wire_track": "saved_phase_null_1_0",
+      "wire_segment": 2,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.1949999999999987,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "MICROSD_DAT3",
+      "via_xy_mm": [
+        -64.79239965663075,
+        2.949668191911403
+      ],
+      "via_track": "saved_phase_null_19_2",
+      "wire_net": "MICROSD_DAT1",
+      "wire_track": "saved_phase_null_18_0",
+      "wire_segment": 12,
+      "wire_layer": "bottom",
+      "drill_edge_to_wire_copper_mm": 0.19500099999999512,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "CTRL_RUN",
+      "via_xy_mm": [
+        14.400072000000002,
+        -25.025072
+      ],
+      "via_track": "saved_phase_null_61_3",
+      "wire_net": "CTRL_BOOT_BUTTON",
+      "wire_track": "saved_phase_null_20_1",
+      "wire_segment": 1,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19507300000000002,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "CTRL_3V3",
+      "via_xy_mm": [
+        13.53413,
+        18.83869
+      ],
+      "via_track": "local_ctrl_3v3_27",
+      "wire_net": "HAPTIC_LEFT_SCL",
+      "wire_track": "saved_phase_null_1_3",
+      "wire_segment": 3,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19531354440144996,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "GND",
+      "via_xy_mm": [
+        1.925,
+        -23.9951
+      ],
+      "via_track": null,
+      "wire_net": "CTRL_RUN",
+      "wire_track": "saved_phase_null_61_2",
+      "wire_segment": 27,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19542924347869692,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "GND",
+      "via_xy_mm": [
+        8.349996,
+        41.399936
+      ],
+      "via_track": "aon_local_ground_1",
+      "wire_net": "AON_3V3",
+      "wire_track": "aon_local_3v3_15",
+      "wire_segment": 5,
+      "wire_layer": "bottom",
+      "drill_edge_to_wire_copper_mm": 0.19561591636269218,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "CTRL_SWITCH_USB_N",
+      "via_xy_mm": [
+        11,
+        -13.15
+      ],
+      "via_track": "saved_phase_null_105_0",
+      "wire_net": "CTRL_SWITCH_USB_P",
+      "wire_track": "saved_phase_null_106_0",
+      "wire_segment": 12,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19582796172188102,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "CTRL_3V3",
+      "via_xy_mm": [
+        36.9,
+        12
+      ],
+      "via_track": "local_ctrl_3v3_42",
+      "wire_net": "HAPTIC_3V3",
+      "wire_track": "haptic_supply_1",
+      "wire_segment": 6,
+      "wire_layer": "bottom",
+      "drill_edge_to_wire_copper_mm": 0.195957583370216,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "HUB_3V3",
+      "via_xy_mm": [
+        42.8,
+        15.75
+      ],
+      "via_track": "hub_3v3_19",
+      "wire_net": "USB_PORT1_POWER_EN",
+      "wire_track": "saved_phase_null_15_6",
+      "wire_segment": 28,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19597979746446317,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "HUB_3V3",
+      "via_xy_mm": [
+        20.51,
+        32.75
+      ],
+      "via_track": "hub_3v3_2",
+      "wire_net": "HUB_POWER_GOOD",
+      "wire_track": "saved_phase_null_32_0",
+      "wire_segment": 0,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19597979746446828,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "CTRL_BTN_VOLUME_DOWN_N",
+      "via_xy_mm": [
+        40.826,
+        21.244
+      ],
+      "via_track": "saved_phase_null_5_1",
+      "wire_net": "USB_PORT4_OVERCURRENT_N",
+      "wire_track": "saved_phase_null_16_4",
+      "wire_segment": 22,
+      "wire_layer": "bottom",
+      "drill_edge_to_wire_copper_mm": 0.1960607833624108,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "MICROSD_DAT3",
+      "via_xy_mm": [
+        -64.79239965663075,
+        2.949668191911403
+      ],
+      "via_track": "saved_phase_null_19_2",
+      "wire_net": "MICROSD_DAT1",
+      "wire_track": "saved_phase_null_18_0",
+      "wire_segment": 11,
+      "wire_layer": "bottom",
+      "drill_edge_to_wire_copper_mm": 0.1964108450609022,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "PD_ATTACH_N",
+      "via_xy_mm": [
+        -9.042,
+        -32.678
+      ],
+      "via_track": "saved_phase_null_50_1",
+      "wire_net": "AON_3V3",
+      "wire_track": "aon_local_3v3_7",
+      "wire_segment": 2,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19670061850653667,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT3_OVERCURRENT_N",
+      "via_xy_mm": [
+        -1.203124702372627,
+        12.984461652254701
+      ],
+      "via_track": "saved_phase_null_16_6",
+      "wire_net": "HUB_3V3",
+      "wire_track": "hub_bypass_supply_2",
+      "wire_segment": 9,
+      "wire_layer": "bottom",
+      "drill_edge_to_wire_copper_mm": 0.1968752976273729,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT1_VBUS",
+      "via_xy_mm": [
+        42.29,
+        12.3
+      ],
+      "via_track": "contact_USB_PORT1_VBUS_0",
+      "wire_net": "HUB_3V3",
+      "wire_track": "hub_3v3_22",
+      "wire_segment": 1,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.196997220320434,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT5_POWER_EN",
+      "via_xy_mm": [
+        53.047,
+        12.01
+      ],
+      "via_track": "saved_phase_null_64_0",
+      "wire_net": "HUB_3V3",
+      "wire_track": "hub_3v3_24",
+      "wire_segment": 1,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19709606717414432,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT7_POWER_EN",
+      "via_xy_mm": [
+        21.0625,
+        4.7
+      ],
+      "via_track": "hub_control_USB_PORT7_POWER_EN_0",
+      "wire_net": "CTRL_BTN_X_N",
+      "wire_track": "saved_phase_null_5_12",
+      "wire_segment": 28,
+      "wire_layer": "bottom",
+      "drill_edge_to_wire_copper_mm": 0.1974370371761722,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "CTRL_IMU_SDA",
+      "via_xy_mm": [
+        2.4242457664418637,
+        -19.36066402190533
+      ],
+      "via_track": "saved_phase_null_13_4",
+      "wire_net": "CTRL_3V3",
+      "wire_track": "local_ctrl_3v3_6",
+      "wire_segment": 5,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.1974651494471669,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "AON_3V3",
+      "via_xy_mm": [
+        10.182816,
+        40.5
+      ],
+      "via_track": "aon_local_3v3_16",
+      "wire_net": "PD_CC2",
+      "wire_track": "saved_phase_null_45_1",
+      "wire_segment": 15,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.1975398023268772,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT3_POWER_EN",
+      "via_xy_mm": [
+        38.756,
+        23.044
+      ],
+      "via_track": "saved_phase_null_16_7",
+      "wire_net": "USB_PORT4_OVERCURRENT_N",
+      "wire_track": "saved_phase_null_16_4",
+      "wire_segment": 21,
+      "wire_layer": "bottom",
+      "drill_edge_to_wire_copper_mm": 0.19774756441743555,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT3_VBUS",
+      "via_xy_mm": [
+        48.000024,
+        23.1
+      ],
+      "via_track": "usb_switch_USB_PORT3_VBUS_1",
+      "wire_net": "USB_PORT2_VBUS",
+      "wire_track": "usb_port2_supply_0",
+      "wire_segment": 7,
+      "wire_layer": "bottom",
+      "drill_edge_to_wire_copper_mm": 0.19799078485682406,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT7_POWER_EN",
+      "via_xy_mm": [
+        64.74,
+        17.7
+      ],
+      "via_track": "hub_control_USB_PORT7_POWER_EN_1",
+      "wire_net": "USB_PORT4_POWER_EN",
+      "wire_track": "saved_phase_null_16_1",
+      "wire_segment": 15,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.1979999999999997,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT7_POWER_EN",
+      "via_xy_mm": [
+        61.54,
+        6.55
+      ],
+      "via_track": "hub_control_USB_PORT7_POWER_EN_1",
+      "wire_net": "USB_PORT7_OVERCURRENT_N",
+      "wire_track": "hub_control_USB_PORT7_OVERCURRENT_N_1",
+      "wire_segment": 14,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19804421204329273,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "PD_ATTACH_N",
+      "via_xy_mm": [
+        -9.042,
+        -32.678
+      ],
+      "via_track": "saved_phase_null_50_1",
+      "wire_net": "AON_3V3",
+      "wire_track": "aon_local_3v3_6",
+      "wire_segment": 1,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.198115999999996,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "CTRL_IMU_INTERRUPT",
+      "via_xy_mm": [
+        7.544971125,
+        15.49999999999999
+      ],
+      "via_track": "saved_phase_null_13_7",
+      "wire_net": "HUB_3V3",
+      "wire_track": "hub_3v3_20",
+      "wire_segment": 14,
+      "wire_layer": "bottom",
+      "drill_edge_to_wire_copper_mm": 0.19848986302820174,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT1_POWER_EN",
+      "via_xy_mm": [
+        39.49,
+        13.175
+      ],
+      "via_track": "saved_phase_null_15_7",
+      "wire_net": "CTRL_3V3",
+      "wire_track": "hub_control_ctrl_3v3_bridge_0",
+      "wire_segment": 2,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19852402262187765,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT1_POWER_EN",
+      "via_xy_mm": [
+        39.49,
+        13.175
+      ],
+      "via_track": "saved_phase_null_15_7",
+      "wire_net": "CTRL_3V3",
+      "wire_track": "hub_control_ctrl_3v3_bridge_0",
+      "wire_segment": 3,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19852402262187765,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT6_VBUS",
+      "via_xy_mm": [
+        60.89,
+        10.5
+      ],
+      "via_track": "usb_remaining_USB_PORT6_VBUS_0",
+      "wire_net": "USB_PORT5_VBUS",
+      "wire_track": "usb_remaining_USB_PORT5_VBUS_0",
+      "wire_segment": 7,
+      "wire_layer": "bottom",
+      "drill_edge_to_wire_copper_mm": 0.19856066699167638,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT4_POWER_EN",
+      "via_xy_mm": [
+        8.89438833306778,
+        22.568442455256633
+      ],
+      "via_track": "saved_phase_null_16_5",
+      "wire_net": "HUB_3V3",
+      "wire_track": "hub_3v3_14",
+      "wire_segment": 3,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19871598969421359,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT4_VBUS",
+      "via_xy_mm": [
+        49.675,
+        22.4
+      ],
+      "via_track": "usb_remaining_USB_PORT4_VBUS_0",
+      "wire_net": "USB_PORT3_VBUS",
+      "wire_track": "usb_switch_USB_PORT3_VBUS_0",
+      "wire_segment": 1,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.1988853867477592,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "PD_ATTACH_N",
+      "via_xy_mm": [
+        -9.042,
+        -32.678
+      ],
+      "via_track": "saved_phase_null_50_1",
+      "wire_net": "AON_3V3",
+      "wire_track": "aon_local_3v3_6",
+      "wire_segment": 2,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19929941190431757,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT4_POWER_EN",
+      "via_xy_mm": [
+        8.89438833306778,
+        22.568442455256633
+      ],
+      "via_track": "saved_phase_null_16_5",
+      "wire_net": "HUB_3V3",
+      "wire_track": "hub_3v3_14",
+      "wire_segment": 1,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19943654676768088,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "CTRL_3V3",
+      "via_xy_mm": [
+        0.18,
+        -22.12
+      ],
+      "via_track": "completed_ctrl_3v3_0",
+      "wire_net": "CTRL_BTN_CAPTURE_N",
+      "wire_track": "saved_phase_null_3_12",
+      "wire_segment": 10,
+      "wire_layer": "bottom",
+      "drill_edge_to_wire_copper_mm": 0.19957257702483308,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "POWER_BUTTON_N",
+      "via_xy_mm": [
+        63.891,
+        19.829
+      ],
+      "via_track": "saved_phase_null_34_2",
+      "wire_net": "CTRL_BTN_PLUS_N",
+      "wire_track": "saved_phase_null_4_13",
+      "wire_segment": 45,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.1996251131537459,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT1_OVERCURRENT_N",
+      "via_xy_mm": [
+        43.176,
+        14.667
+      ],
+      "via_track": "saved_phase_null_15_4",
+      "wire_net": "HUB_3V3",
+      "wire_track": "hub_3v3_19",
+      "wire_segment": 19,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19992449429888684,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "USB_PORT1_OVERCURRENT_N",
+      "via_xy_mm": [
+        43.176,
+        14.667
+      ],
+      "via_track": "saved_phase_null_15_4",
+      "wire_net": "HUB_3V3",
+      "wire_track": "hub_3v3_19",
+      "wire_segment": 21,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19992449429888762,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "GND",
+      "via_xy_mm": [
+        8.349996,
+        41.399936
+      ],
+      "via_track": "aon_local_ground_1",
+      "wire_net": "PD_SDA",
+      "wire_track": "saved_phase_null_52_0",
+      "wire_segment": 5,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19993599999999676,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "GND",
+      "via_xy_mm": [
+        40.132816,
+        -32.6
+      ],
+      "via_track": "system_local_ground_1",
+      "wire_net": "AUDIO_AMP_ENABLE",
+      "wire_track": "saved_phase_null_7_3",
+      "wire_segment": 0,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19996222285611107,
+      "geometrically_identical_finding_in_baseline": true
+    },
+    {
+      "via_net": "CTRL_SYS_5V",
+      "via_xy_mm": [
+        17.300024,
+        -1.95
+      ],
+      "via_track": "ctrl_sys_5v_5",
+      "wire_net": "CTRL_SYS_FAULT_N",
+      "wire_track": "saved_phase_null_13_0",
+      "wire_segment": 1,
+      "wire_layer": "top",
+      "drill_edge_to_wire_copper_mm": 0.19997599999999868,
+      "geometrically_identical_finding_in_baseline": true
+    }
+  ],
+  "new_or_changed_findings": 0,
+  "fabrication_accepted": false
+}

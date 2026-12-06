@@ -1,0 +1,44 @@
+{
+  "input_sha256": "d7d812af8f803f9b42c6b7d267b19ef0ee3b036142f1af10639757c32d6818c1",
+  "tracks": 549,
+  "vias": 586,
+  "expected_vias": 586,
+  "hard_errors": [
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_0",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U97.PB6 to U90.SCL overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_51_1",
+      "center": {
+        "x": -15.618,
+        "y": 10.45
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_1196",
+        "pcb_port_1385"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_1",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace U97.PB6 to U90.SCL overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "saved_phase_null_51_1",
+      "center": {
+        "x": -15.573970783568992,
+        "y": 12.819851079351825
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_1196",
+        "pcb_port_1385"
+      ]
+    }
+  ],
+  "port_findings": 272,
+  "USB_and_hardware_accepted": false
+}

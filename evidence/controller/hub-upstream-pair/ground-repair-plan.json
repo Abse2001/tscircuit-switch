@@ -1,0 +1,33 @@
+{
+  "status": "GND_WINDOWS_AND_STITCHES_REQUIRE_NATIVE_AND_ALL_OLD_CHECKS",
+  "unrepaired_candidate_sha256": "03b56198dcc34acc2bdd19da8162f9a9b3c348099dbd02fcff51d867f821dc4b",
+  "patch_bounds_mm": [
+    [
+      -14,
+      11,
+      1,
+      25.6
+    ],
+    [
+      -19.5,
+      8,
+      -14,
+      13.3
+    ]
+  ],
+  "CTRL_cutout_gap_mm": 0.27295,
+  "ground_vias": [
+    {
+      "label": "hub",
+      "x": -2.4,
+      "y": 21.599999999999998
+    },
+    {
+      "label": "mux",
+      "x": -18.8,
+      "y": 11.299999999999999
+    }
+  ],
+  "global_CTRL_supply_preservation_accepted": false,
+  "SI_and_hardware_accepted": false
+}

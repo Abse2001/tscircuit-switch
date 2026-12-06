@@ -1,0 +1,18 @@
+{
+  "status": "PASS_CHANGED_PLAN_GEOMETRY_WITH_RETAINED_BASELINE_SCREEN_FINDINGS",
+  "baseline_sha256": "af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155",
+  "plan_sha256": "7bdb9eee6de3eeaa99800793c03aa7cd9905e976fb4d12a8b360e85af2f9db29",
+  "candidate_primitives_checked": 310,
+  "violations": [],
+  "unchanged_baseline_screen_findings": [
+    {
+      "kind": "via",
+      "candidate": "candidate-3:via59",
+      "other": "saved_phase_null_52_1:35",
+      "other_net": "PD_SDA",
+      "distance_mm": 0.3446093987233056,
+      "minimum_mm": 0.34501
+    }
+  ],
+  "native_plane_reference_and_SI_accepted": false
+}

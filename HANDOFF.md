@@ -1,3 +1,15 @@
+# Hub upstream pair and GND windows — goal ACTIVE
+
+Current engineering source `studies/hub-upstream-ground.tsx`, `GROUND_REPAIR=1 CHANNEL_PULLUP=1`. Native `dist/hub-upstream-pair/circuit.json` SHA256 **ba861c4e6d656f874004866e86ae852cec77a6ce1324fd4ac400c373d11952ea**. **549 tracks / 591 full-stack0.45/0.30mm vias / 272 unresolved findings**. Root/registry stays1.0.17. [Evidence, plot, rejected stages, exact scope and reproduction](evidence/controller/hub-upstream-pair/README.md).
+
+Connected hub U10.58/59 to switch U50.2/1. Five supply and three control tracks explicitly replaced; all other539 tracks, all unlisted barrels, all original parts/pads/poses/logical/CAD/board exact. U10 lower HUB_3V3 feed now joins C101.1 on the same supply tree; independent port partition is exact. Two bounded inner2 GND windows and two return stitches close actual reference gaps. Native/typecheck/independent checks pass,190 selected nets/988 ports pass,346 GND and72 control-supply pads connect, old supply/control partitions and USB/clock reference metrics are preserved. New lateral GND coverage and stitch annuli pass geometric checks. Warnings67style/422isolated-pour/1courtyard remain.
+
+Pair lengths29.909347/26.941651mm (difference2.967696mm),0.25mm coupled width/0.15mm gap, four signal vias per leg. No90Ω/full-channel skew/return-inductance/eye/enumeration/hardware acceptance; module-to-U50 common pins7/8 link still unrouted. HUB_RBIAS layout and switch sequencing remain unqualified. No heavy/charging/input-protection study is installed. CAD records unchanged;295 previously loaded meshes, exactJ30/U62 and folded-panel ribbons remain unresolved.
+
+Current JLC capability review adds an explicit outer drill-to-track audit: **42 unchanged baseline findings below0.2mm, minimum0.190670mm; zero introduced/changed findings**. Existing inner drill and plane/drill screens pass. Next repair these fabrication gaps, continue module USB/channel work, actual input startup/recovery/global supplies, both-module compatibility/mating/boot and selected RGB panel/bridge/mechanics. Not order-ready. Nothing currently needed from the user. No order/payment/merge/site/registry release.
+
+---
+
 # Logic-current margin correction — goal ACTIVE
 
 Carrier remains **547 tracks / 574 vias / 280 findings**, native SHA256 **af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155**. Root/registry1.0.17; carrier source/copper/parts/CAD unchanged.
