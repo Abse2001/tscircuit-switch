@@ -1,3 +1,15 @@
+# Module USB return repair — goal ACTIVE; lateral via-field gaps remain
+
+Working source `studies/module-usb-return.tsx`, flags `GROUND_REPAIR=1 CHANNEL_PULLUP=1`, native `dist/module-usb-return-initial/circuit.json` SHA256 **9ac59c6cbcd39cd9ce2f4a53f026550cd5a085a5c0e56fb1dc40d027734c938a**. **551 tracks / 604 full-stack0.45/0.30mm vias / 264 findings**. [Actual plot, measured before/after, exact scope, limits and reproduction](evidence/controller/module-usb-return/README.md). Prior b741 module candidate and older bases remain intact; root package/receipts1.0.17 unchanged, no site/registry release.
+
+Bounded PD_RESET/PD_SCL/HDMI_DDC_SCL spans rerouted; four control vias added. New inner2 GND window (nominal[-24.8,5.7,-19.2,15.5]mm with0.27295mm CTRL cutout gap) and four ground returns added. All548 other tracks, all596 original via geometries/bindings/settings, all supplier parts/pads/poses/CAD/logic exact. Four actual GND annuli fully contact connected mainGND on both inner layers. Native/typecheck/independent checks pass,192 selected nets/992 ports pass,346 GND/72 CTRL pads connect, global supply/control partitions and old USB/audio/clock reference preserved. Drill screens zero. All295 actual available meshes load, no failures; exactJ30/U62 and panel/ribbon fit still open.
+
+**Centreline gaps outside unchanged own0.45mm zones fall to zero on top and bottom.** Missing lateral area outside unchanged own0.6mm zones falls N7.313412→0mm², P9.920144→1.238391mm² (~92.8% total reduction). Nearest attached return vias improve to0.700–0.800mm; no return-inductance acceptance. P lateral gaps remain around hub signal antipads, HDMI_HPD via and the other module-leg connector via. Not accepted USB. Signal pair lengths and2.354576mm difference unchanged; 90ohm/stackup/skew/eye/enumeration/hardware remain open. Warnings68style/436isolated-pour/1courtyard; cleanup is still required.
+
+Next jointly assess coupled corridor/connector fields and necessary control rework for remaining P-leg antipads, preserving all completed copper/partitions/RF coverage. Do not hide gaps by enlarging transition zones. Mux stays default-disabled; host/recovery/BSP, power startup/charging/global rails, both-module compatibility/boot/mating, actual RGB bridge/panel/mechanics and full fabrication/hardware acceptance remain open. Not order-ready; nothing needed from user. No order/payment/merge/site/registry publication.
+
+---
+
 # Module USB paired candidate — goal ACTIVE; reference repair open
 
 Current working engineering candidate `studies/module-usb-pair.tsx`, flags `GROUND_REPAIR=1 CHANNEL_PULLUP=1`, native `dist/module-usb-pair-initial/circuit.json` SHA256 **b741f1aebbfde768c71368451308ceb73152c8b5ea4dbb1588619f54239c6548**. **551 tracks / 596 full-stack0.45/0.30mm vias / 264 findings**. [Scope, actual CAD, missing reference plot, rejected stages and reproduction](evidence/controller/module-usb-pair/README.md). Prior outer-drill base remains unchanged in `dist/outer-drill-repair` (549/591/272). Root package/publication receipt unchanged1.0.17; no registry/site release.

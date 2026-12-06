@@ -1,0 +1,988 @@
+{
+  "status": "GEOMETRIC_REFERENCE_DEFICIENCIES_IDENTIFIED",
+  "input_sha256": "9ac59c6cbcd39cd9ce2f4a53f026550cd5a085a5c0e56fb1dc40d027734c938a",
+  "adjacency_assumption": "top->inner1,bottom->inner2 in the actual four-layer board",
+  "main_ground_ports": 346,
+  "eligible_ground_vias_attached_to_main_pours": 83,
+  "by_layer": {
+    "top": {
+      "wire_mm": 32.34322188596653,
+      "without_adjacent_main_GND_mm": 1.7141116296964938,
+      "without_adjacent_main_GND_outside_own_transition_disks_mm": 0.0
+    },
+    "bottom": {
+      "wire_mm": 16.717570691374757,
+      "without_adjacent_main_GND_mm": 2.605535830193534,
+      "without_adjacent_main_GND_outside_own_transition_disks_mm": 0.0
+    }
+  },
+  "paths": [
+    {
+      "net": "USB_HOST_N",
+      "segments": [
+        {
+          "index": 0,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 1.7257244855422311,
+          "centerline_over_connected_adjacent_GND_mm": 1.7257244855422311,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 2,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.7999999999999989,
+          "centerline_over_connected_adjacent_GND_mm": 0.7999999999999989,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 3,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.037889394359193224,
+          "centerline_over_connected_adjacent_GND_mm": 0.037889394359193224,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 4,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.03788939435919299,
+          "centerline_over_connected_adjacent_GND_mm": 0.03788939435919299,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 5,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.037889394359194105,
+          "centerline_over_connected_adjacent_GND_mm": 0.037889394359194105,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 6,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.03788939435919313,
+          "centerline_over_connected_adjacent_GND_mm": 0.03788939435919313,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 7,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.037889394359191995,
+          "centerline_over_connected_adjacent_GND_mm": 0.037889394359191995,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 8,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.03788939435919405,
+          "centerline_over_connected_adjacent_GND_mm": 0.03788939435919405,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 9,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.7158910531638183,
+          "centerline_over_connected_adjacent_GND_mm": 0.7158910531638183,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 10,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.04120700852864635,
+          "centerline_over_connected_adjacent_GND_mm": 0.04120700852864635,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 11,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.041207008528647594,
+          "centerline_over_connected_adjacent_GND_mm": 0.041207008528647594,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 12,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 2.5504901489713685,
+          "centerline_over_connected_adjacent_GND_mm": 2.5504901489713685,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 13,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.04237007589718647,
+          "centerline_over_connected_adjacent_GND_mm": 0.04237007589718647,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 14,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.04237007589718484,
+          "centerline_over_connected_adjacent_GND_mm": 0.04237007589718484,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 15,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 1.1423659658795873,
+          "centerline_over_connected_adjacent_GND_mm": 1.1423659658795873,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 16,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.03632688145613711,
+          "centerline_over_connected_adjacent_GND_mm": 0.03632688145613711,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 17,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.036326881456135364,
+          "centerline_over_connected_adjacent_GND_mm": 0.036326881456135364,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 18,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.036326881456138174,
+          "centerline_over_connected_adjacent_GND_mm": 0.036326881456138174,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 19,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.43011626335213105,
+          "centerline_over_connected_adjacent_GND_mm": 0.43011626335213105,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 20,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.040232039459510184,
+          "centerline_over_connected_adjacent_GND_mm": 0.040232039459510184,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 21,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.04023203945950803,
+          "centerline_over_connected_adjacent_GND_mm": 0.04023203945950803,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 22,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.040232039459509795,
+          "centerline_over_connected_adjacent_GND_mm": 0.040232039459509795,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 23,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 6.350787352761862,
+          "centerline_over_connected_adjacent_GND_mm": 6.350787352761862,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 24,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.5618465375116545,
+          "centerline_over_connected_adjacent_GND_mm": 0.4287767965173642,
+          "centerline_without_connected_adjacent_GND_mm": 0.13306974099429028,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.056020422375393224,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 25,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.3000000000000007,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.3000000000000007,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.12399382081098374,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 30,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.3000000000000007,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.3000000000000007,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.12399382081098395,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 31,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.320156211871642,
+          "centerline_over_connected_adjacent_GND_mm": 0.1553577531873805,
+          "centerline_without_connected_adjacent_GND_mm": 0.1647984586842615,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0630510119699403,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 32,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.3000000000000007,
+          "centerline_over_connected_adjacent_GND_mm": 0.3000000000000007,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 33,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03802689181094007,
+          "centerline_over_connected_adjacent_GND_mm": 0.03802689181094007,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 34,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03802689181093601,
+          "centerline_over_connected_adjacent_GND_mm": 0.03802689181093601,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 35,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03802689181094009,
+          "centerline_over_connected_adjacent_GND_mm": 0.03802689181094009,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 36,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.038026891810939704,
+          "centerline_over_connected_adjacent_GND_mm": 0.038026891810939704,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 37,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03802689181093788,
+          "centerline_over_connected_adjacent_GND_mm": 0.03802689181093788,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 38,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03802689181093842,
+          "centerline_over_connected_adjacent_GND_mm": 0.03802689181093842,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 39,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 5.056678751908213,
+          "centerline_over_connected_adjacent_GND_mm": 5.056678751908213,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 40,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.039062049715240146,
+          "centerline_over_connected_adjacent_GND_mm": 0.039062049715240146,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 41,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03906204971524098,
+          "centerline_over_connected_adjacent_GND_mm": 0.03906204971524098,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 42,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 1.3509256086106303,
+          "centerline_over_connected_adjacent_GND_mm": 0.8318695378197343,
+          "centerline_without_connected_adjacent_GND_mm": 0.519056070790896,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.1494285343433513,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 43,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.033339126788989475,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.033339126788989475,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.051645268411226554,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 44,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.024658005216839935,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.024658005216839935,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.04508343689303458,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 45,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.256904322008527,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.256904322008527,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.10296779517421499,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 46,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.25,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.25,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.11150857016478047,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 51,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 1.2311072252245125,
+          "centerline_over_connected_adjacent_GND_mm": 0.8071376085844528,
+          "centerline_without_connected_adjacent_GND_mm": 0.42396961664005967,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.04617748731305654,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 52,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.1414213562373109,
+          "centerline_over_connected_adjacent_GND_mm": 0.1414213562373109,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 53,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.07905694150420836,
+          "centerline_over_connected_adjacent_GND_mm": 0.07905694150420836,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 54,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.27613402542968174,
+          "centerline_over_connected_adjacent_GND_mm": 0.27613402542968174,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 55,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.14142135623731025,
+          "centerline_over_connected_adjacent_GND_mm": 0.14142135623731025,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 56,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.4382065722921114,
+          "centerline_over_connected_adjacent_GND_mm": 0.4382065722921114,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        }
+      ]
+    },
+    {
+      "net": "USB_HOST_P",
+      "segments": [
+        {
+          "index": 0,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 1.7257244855422311,
+          "centerline_over_connected_adjacent_GND_mm": 1.7257244855422311,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 2,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.6720335221034404,
+          "centerline_over_connected_adjacent_GND_mm": 0.6720335221034404,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 3,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.5460479667127042,
+          "centerline_over_connected_adjacent_GND_mm": 0.5460479667127042,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 4,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 2.4655146833341393,
+          "centerline_over_connected_adjacent_GND_mm": 2.4655146833341393,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.022543349626350517,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 5,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 1.0433061828166958,
+          "centerline_over_connected_adjacent_GND_mm": 1.0433061828166958,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.022223553320995494,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 6,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.3117943807839726,
+          "centerline_over_connected_adjacent_GND_mm": 0.3117943807839726,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.019894691355421306,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 7,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 6.28842639617392,
+          "centerline_over_connected_adjacent_GND_mm": 6.28842639617392,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.026518399667409376,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 8,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.5562131786231597,
+          "centerline_over_connected_adjacent_GND_mm": 0.42288654989848407,
+          "centerline_without_connected_adjacent_GND_mm": 0.13332662872467566,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.056069230816009744,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 9,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.3000000000000007,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.3000000000000007,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.12399382081098373,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 14,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.3000000000000007,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.3000000000000007,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.12399382081098395,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 15,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.320156211871642,
+          "centerline_over_connected_adjacent_GND_mm": 0.1553577531873805,
+          "centerline_without_connected_adjacent_GND_mm": 0.1647984586842615,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0630510119699403,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 16,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.17144874991703318,
+          "centerline_over_connected_adjacent_GND_mm": 0.17144874991703318,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 17,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 4.888496268007968,
+          "centerline_over_connected_adjacent_GND_mm": 4.888496268007968,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 18,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 1.2601548584625055,
+          "centerline_over_connected_adjacent_GND_mm": 1.2601548584625055,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.023199922529980602,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 19,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.028208350510465684,
+          "centerline_over_connected_adjacent_GND_mm": 0.028208350510465684,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.004406493519898093,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 20,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.1796765023222897,
+          "centerline_over_connected_adjacent_GND_mm": 0.1796765023222897,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.015997785409362884,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 21,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03920685613182395,
+          "centerline_over_connected_adjacent_GND_mm": 0.03920685613182395,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.012180504109289447,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 22,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03920685613182456,
+          "centerline_over_connected_adjacent_GND_mm": 0.03920685613182456,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.010076194027450736,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 23,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.039206856131824994,
+          "centerline_over_connected_adjacent_GND_mm": 0.039206856131824994,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.006538550066935679,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 24,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.039206856131823835,
+          "centerline_over_connected_adjacent_GND_mm": 0.039206856131823835,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0025550737945892244,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 25,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.039206856131823835,
+          "centerline_over_connected_adjacent_GND_mm": 0.039206856131823835,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 26,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.039206856131824994,
+          "centerline_over_connected_adjacent_GND_mm": 0.039206856131824994,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 27,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03920685613182367,
+          "centerline_over_connected_adjacent_GND_mm": 0.03920685613182367,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 28,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03920685613182552,
+          "centerline_over_connected_adjacent_GND_mm": 0.03920685613182552,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 29,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.039206856131824515,
+          "centerline_over_connected_adjacent_GND_mm": 0.039206856131824515,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 30,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03920685613182221,
+          "centerline_over_connected_adjacent_GND_mm": 0.03920685613182221,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 31,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03920685613182533,
+          "centerline_over_connected_adjacent_GND_mm": 0.03920685613182533,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 32,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.03920685613182489,
+          "centerline_over_connected_adjacent_GND_mm": 0.03920685613182489,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 33,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.6500000000000021,
+          "centerline_over_connected_adjacent_GND_mm": 0.3080186119802448,
+          "centerline_without_connected_adjacent_GND_mm": 0.3419813880197573,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.1068132579748674,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 34,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.25,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.25,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.11150857016478047,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 39,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.4776243293635686,
+          "centerline_over_connected_adjacent_GND_mm": 0.05387868602610188,
+          "centerline_without_connected_adjacent_GND_mm": 0.42374564333746667,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.046179417890242526,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 40,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.4478001786511477,
+          "centerline_over_connected_adjacent_GND_mm": 0.4478001786511477,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.01043138538271796,
+          "other_net_adjacent_projection_mm": {}
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "net": "USB_HOST_N",
+      "signal_via_xy": [
+        -20.4,
+        14.049999999999999
+      ],
+      "from": "top",
+      "to": "bottom",
+      "nearest_main_pour_attached_GND_via": "pcb_via_38",
+      "ground_via_xy": [
+        -20.4,
+        14.85
+      ],
+      "center_distance_mm": 0.8000000000000007,
+      "return_inductance_or_transition_accepted": false
+    },
+    {
+      "net": "USB_HOST_N",
+      "signal_via_xy": [
+        -23.8,
+        7.8500000000000005
+      ],
+      "from": "bottom",
+      "to": "top",
+      "nearest_main_pour_attached_GND_via": "pcb_via_36",
+      "ground_via_xy": [
+        -24,
+        8.6
+      ],
+      "center_distance_mm": 0.7762087348130001,
+      "return_inductance_or_transition_accepted": false
+    },
+    {
+      "net": "USB_HOST_P",
+      "signal_via_xy": [
+        -20.4,
+        13.15
+      ],
+      "from": "top",
+      "to": "bottom",
+      "nearest_main_pour_attached_GND_via": "pcb_via_39",
+      "ground_via_xy": [
+        -20.4,
+        12.35
+      ],
+      "center_distance_mm": 0.8000000000000007,
+      "return_inductance_or_transition_accepted": false
+    },
+    {
+      "net": "USB_HOST_P",
+      "signal_via_xy": [
+        -23.8,
+        6.95
+      ],
+      "from": "bottom",
+      "to": "top",
+      "nearest_main_pour_attached_GND_via": "pcb_via_37",
+      "ground_via_xy": [
+        -23.8,
+        6.25
+      ],
+      "center_distance_mm": 0.7000000000000002,
+      "return_inductance_or_transition_accepted": false
+    }
+  ],
+  "field_extraction": false,
+  "USB_impedance_return_or_hardware_accepted": false,
+  "limits": [
+    "Exact native pour polygons including holes are used; island pours excluded from GND reference",
+    "Centerline and copper-sweep projection do not prove RF return current, impedance or useful plane width",
+    "Own transition disks of radius.45mm are reported separately to distinguish intentional signal-via antipads; this is an engineering diagnostic exclusion, not a qualified permitted return interruption",
+    "Nearby net-tagged ground via is included only if its annulus touches a main GND pour; distance is not a pass/fail return-inductance criterion",
+    "No assumed ground reference through the inner2power plane; coplanar and remote-reference effects require extraction",
+    "Projection does not establish differential coupling, common-mode behavior or a chosen fabricator stack"
+  ],
+  "next": "Joint coupled routing/termination placement with real adjacent ground and transition returns; do not manufacture this connectivity candidate as accepted USB."
+}

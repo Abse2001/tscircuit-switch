@@ -1,0 +1,41 @@
+{
+  "status": "UNAPPLIED_GND_WINDOW_AND_FOUR_FULL_ANNULUS_RETURNS_REQUIRE_NATIVE_CHECKS",
+  "baseline_sha256": "b741f1aebbfde768c71368451308ceb73152c8b5ea4dbb1588619f54239c6548",
+  "window_inner2_mm": [
+    -24.8,
+    5.7,
+    -19.2,
+    15.5
+  ],
+  "CTRL_cutout_gap_mm": 0.27295,
+  "ground_vias": [
+    {
+      "label": "connector-N",
+      "x": -24.0,
+      "y": 8.6
+    },
+    {
+      "label": "connector-P",
+      "x": -23.8,
+      "y": 6.25
+    },
+    {
+      "label": "field-N",
+      "x": -20.4,
+      "y": 14.85
+    },
+    {
+      "label": "field-P",
+      "x": -20.4,
+      "y": 12.35
+    }
+  ],
+  "pad_drill_mm": [
+    0.45,
+    0.3
+  ],
+  "existing_inner1_full_annulus_screen_passes": true,
+  "planned_inner2_full_annulus_screen_passes": true,
+  "native_annuli_connectivity_and_rail_partitions_accepted": false,
+  "USB_SI_or_hardware_accepted": false
+}

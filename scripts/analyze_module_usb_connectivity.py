@@ -1,11 +1,11 @@
 """Conservative minimum-width connectivity; clearance is checked with maximum width."""
 from pathlib import Path
-import json,hashlib
+import json,hashlib,sys
 from shapely.geometry import Point,LineString
 from shapely.ops import unary_union
 from shapely.strtree import STRtree
 from local_routing_context import Context
-R=Path(__file__).resolve().parents[1];D=R/'dist/module-usb-pair-initial';raw=(D/'circuit.json').read_bytes();sha=hashlib.sha256(raw).hexdigest();c=Context(D/'circuit.json',sha)
+R=Path(__file__).resolve().parents[1];D=R/(sys.argv[1]if len(sys.argv)>1 else'dist/module-usb-pair-initial');raw=(D/'circuit.json').read_bytes();sha=hashlib.sha256(raw).hexdigest();c=Context(D/'circuit.json',sha)
 for net,src,dst in [('USB_HOST_N',('J2',3),('U50',7)),('USB_HOST_P',('J2',5),('U50',8))]:
  t=next(t for t in c.j if t['type']=='pcb_trace'and c.trace_nets[t['pcb_trace_id']]==net);r=t['route'];vias=[v for v in r if v['route_type']=='via'];assert len(vias)==2;holes=unary_union([Point(v['x'],v['y']).buffer(.15,quad_segs=128)for v in vias]);objects=[];changes=[]
  for key in [src,dst]:

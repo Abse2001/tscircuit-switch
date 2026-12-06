@@ -1,0 +1,1110 @@
+{
+  "status": "NATIVE_RETURN_SCOPE_ASSESSMENT_NOT_SI_ACCEPTANCE",
+  "baseline_sha256": "b741f1aebbfde768c71368451308ceb73152c8b5ea4dbb1588619f54239c6548",
+  "lateral_margin_mm": 0.15,
+  "own_transition_diagnostic_radius_mm": 0.6,
+  "paths": [
+    {
+      "net": "USB_HOST_N",
+      "trace": "module_usb_pair_USB_HOST_N_0",
+      "segments": [
+        {
+          "segment": 0,
+          "outer_layer": "top",
+          "adjacent_layer": "inner1",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.19642906064166576,
+          "missing_bounds_mm": [
+            -13.91718682468681,
+            8.515690681299446,
+            -13.325115449207438,
+            9.07275413279902
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_51_1:43",
+              "kind": "wire",
+              "net": "PD_SCL",
+              "missing_strip_overlap_mm2": 0.19642906064166576
+            }
+          ]
+        },
+        {
+          "segment": 2,
+          "outer_layer": "top",
+          "adjacent_layer": "inner1",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.31087460325997485,
+          "missing_bounds_mm": [
+            -13.831584494100044,
+            8.525,
+            -12.97592704578716,
+            9.075000000000001
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_51_1:43",
+              "kind": "wire",
+              "net": "PD_SCL",
+              "missing_strip_overlap_mm2": 0.31087460325997046
+            }
+          ]
+        },
+        {
+          "segment": 11,
+          "outer_layer": "top",
+          "adjacent_layer": "inner1",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.0004364814772770956,
+          "missing_bounds_mm": [
+            -12.557518898627823,
+            9.741778280176296,
+            -12.498255145223723,
+            9.836221430578261
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_51_1:43",
+              "kind": "wire",
+              "net": "PD_SCL",
+              "missing_strip_overlap_mm2": 0.0004364814772763197
+            }
+          ]
+        },
+        {
+          "segment": 12,
+          "outer_layer": "top",
+          "adjacent_layer": "inner1",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.5341697874024444,
+          "missing_bounds_mm": [
+            -12.57372111598497,
+            9.71595830822358,
+            -11.98683186543852,
+            11.591918447407455
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_51_1:43",
+              "kind": "wire",
+              "net": "PD_SCL",
+              "missing_strip_overlap_mm2": 0.5341697874024367
+            }
+          ]
+        },
+        {
+          "segment": 23,
+          "outer_layer": "top",
+          "adjacent_layer": "inner1",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.3109230278052657,
+          "missing_bounds_mm": [
+            -18.553,
+            13.50062849583352,
+            -17.767253167778424,
+            14.057159637460654
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_48_1:30",
+              "kind": "wire",
+              "net": "PD_RESET",
+              "missing_strip_overlap_mm2": 0.2645499340159999
+            },
+            {
+              "obstacle": "saved_phase_null_48_1:31",
+              "kind": "wire",
+              "net": "PD_RESET",
+              "missing_strip_overlap_mm2": 0.23063282222634815
+            }
+          ]
+        },
+        {
+          "segment": 31,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.11089172848782211,
+          "missing_bounds_mm": [
+            -21.174978576186376,
+            13.525021423813621,
+            -20.754661672927334,
+            14.121106144555334
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 32,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.27262250533367616,
+          "missing_bounds_mm": [
+            -21.474999999999998,
+            13.524999999999999,
+            -20.754627763255552,
+            14.075
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 33,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.252550666987524,
+          "missing_bounds_mm": [
+            -21.512853454701112,
+            13.521386096526381,
+            -20.92757221903309,
+            14.074998792221615
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 34,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.2581162700935511,
+          "missing_bounds_mm": [
+            -21.549329966854483,
+            13.510681115227436,
+            -20.962865532421297,
+            14.071374018806196
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 35,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.25811627009355353,
+          "missing_bounds_mm": [
+            -21.583109313228068,
+            13.493273609823484,
+            -20.999371030725438,
+            14.060640051356481
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 36,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.25811627009355337,
+          "missing_bounds_mm": [
+            -21.612969634965573,
+            13.469793578905763,
+            -21.033198686218707,
+            14.043184236832845
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 37,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.2581162700935526,
+          "missing_bounds_mm": [
+            -21.6378304013896,
+            13.441090898540336,
+            -21.063126638347455,
+            14.01963657552388
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 38,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.25811627009355353,
+          "missing_bounds_mm": [
+            -21.65679147242453,
+            13.408204598266005,
+            -21.088074354058072,
+            13.990846945871862
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 39,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 3.0183747931470433,
+          "missing_bounds_mm": [
+            -23.756763698889518,
+            8.80823237180102,
+            -21.107111502655695,
+            13.957884568034839
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_65_0:13",
+              "kind": "wire",
+              "net": "HDMI_DDC_SCL",
+              "missing_strip_overlap_mm2": 0.6621841222736915
+            }
+          ]
+        },
+        {
+          "segment": 40,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.2586856069409184,
+          "missing_bounds_mm": [
+            -23.769434652943385,
+            8.771287333494387,
+            -23.207115077816262,
+            9.357880992874275
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 41,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.25868560694091924,
+          "missing_bounds_mm": [
+            -23.774678230293695,
+            8.732587068561637,
+            -23.2197968664467,
+            9.320925119991072
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 42,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.48038721744540047,
+          "missing_bounds_mm": [
+            -23.79570386434858,
+            8.105815482194432,
+            -23.225051387467495,
+            9.282213911387839
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 43,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.00204907862439437,
+          "missing_bounds_mm": [
+            -23.437683929097233,
+            7.372606764439766,
+            -23.286479440518868,
+            7.541081209297926
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 44,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.007874925289330008,
+          "missing_bounds_mm": [
+            -23.50554985740006,
+            7.3278072665848875,
+            -23.270203459054994,
+            7.56852312129079
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 45,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.007875098545198151,
+          "missing_bounds_mm": [
+            -23.50535480660235,
+            7.32792417553393,
+            -23.27003914376544,
+            7.568870536781176
+          ],
+          "obstructions": []
+        }
+      ]
+    },
+    {
+      "net": "USB_HOST_P",
+      "trace": "module_usb_pair_USB_HOST_P_0",
+      "segments": [
+        {
+          "segment": 0,
+          "outer_layer": "top",
+          "adjacent_layer": "inner1",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.06751015292652378,
+          "missing_bounds_mm": [
+            -13.6593355396252,
+            8.925115449207437,
+            -13.325115449207438,
+            9.368043342940744
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_51_1:43",
+              "kind": "wire",
+              "net": "PD_SCL",
+              "missing_strip_overlap_mm2": 0.06751015292652376
+            }
+          ]
+        },
+        {
+          "segment": 2,
+          "outer_layer": "top",
+          "adjacent_layer": "inner1",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.32044595530317904,
+          "missing_bounds_mm": [
+            -13.656567856355425,
+            8.924999999999999,
+            -12.760732462389544,
+            9.475
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_51_1:43",
+              "kind": "wire",
+              "net": "PD_SCL",
+              "missing_strip_overlap_mm2": 0.32044595530317505
+            }
+          ]
+        },
+        {
+          "segment": 3,
+          "outer_layer": "top",
+          "adjacent_layer": "inner1",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.3344088532704293,
+          "missing_bounds_mm": [
+            -13.202749699082448,
+            8.954624925084513,
+            -12.48122204377514,
+            9.970572596950078
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_51_1:43",
+              "kind": "wire",
+              "net": "PD_SCL",
+              "missing_strip_overlap_mm2": 0.334408853270421
+            }
+          ]
+        },
+        {
+          "segment": 4,
+          "outer_layer": "top",
+          "adjacent_layer": "inner1",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.591086231710234,
+          "missing_bounds_mm": [
+            -12.97408776311484,
+            9.426699566450012,
+            -12.39981326479137,
+            12.319231266701308
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_51_1:43",
+              "kind": "wire",
+              "net": "PD_SCL",
+              "missing_strip_overlap_mm2": 0.4771768436319098
+            },
+            {
+              "obstacle": "hub_upstream_pair_HUB_UPSTREAM_P_0:via11",
+              "kind": "via",
+              "net": "HUB_UPSTREAM_P",
+              "missing_strip_overlap_mm2": 0.11390349547976093
+            }
+          ]
+        },
+        {
+          "segment": 5,
+          "outer_layer": "top",
+          "adjacent_layer": "inner1",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.1774605447168856,
+          "missing_bounds_mm": [
+            -13.33676447651567,
+            11.894192776566586,
+            -12.706974656222403,
+            13.214440880350194
+          ],
+          "obstructions": [
+            {
+              "obstacle": "hub_upstream_pair_HUB_UPSTREAM_N_0:via23",
+              "kind": "via",
+              "net": "HUB_UPSTREAM_N",
+              "missing_strip_overlap_mm2": 0.09933182817042223
+            },
+            {
+              "obstacle": "hub_upstream_pair_HUB_UPSTREAM_P_0:via11",
+              "kind": "via",
+              "net": "HUB_UPSTREAM_P",
+              "missing_strip_overlap_mm2": 0.07811752060920171
+            }
+          ]
+        },
+        {
+          "segment": 6,
+          "outer_layer": "top",
+          "adjacent_layer": "inner1",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.10429249735044561,
+          "missing_bounds_mm": [
+            -13.579768501654023,
+            12.844913777844015,
+            -13.045773263029245,
+            13.242453570889532
+          ],
+          "obstructions": [
+            {
+              "obstacle": "hub_upstream_pair_HUB_UPSTREAM_N_0:via23",
+              "kind": "via",
+              "net": "HUB_UPSTREAM_N",
+              "missing_strip_overlap_mm2": 0.10428719401174266
+            }
+          ]
+        },
+        {
+          "segment": 7,
+          "outer_layer": "top",
+          "adjacent_layer": "inner1",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.47193636874487205,
+          "missing_bounds_mm": [
+            -18.553,
+            13.026040829719767,
+            -13.142444084184207,
+            13.65852111046569
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_48_1:30",
+              "kind": "wire",
+              "net": "PD_RESET",
+              "missing_strip_overlap_mm2": 0.27503409795425426
+            },
+            {
+              "obstacle": "saved_phase_null_48_1:31",
+              "kind": "wire",
+              "net": "PD_RESET",
+              "missing_strip_overlap_mm2": 0.007480231004845836
+            },
+            {
+              "obstacle": "hub_upstream_pair_HUB_UPSTREAM_N_0:via23",
+              "kind": "via",
+              "net": "HUB_UPSTREAM_N",
+              "missing_strip_overlap_mm2": 0.10569286157514661
+            },
+            {
+              "obstacle": "hub_upstream_pair_HUB_UPSTREAM_N_0:via30",
+              "kind": "via",
+              "net": "HUB_UPSTREAM_N",
+              "missing_strip_overlap_mm2": 0.09119762401835362
+            }
+          ]
+        },
+        {
+          "segment": 15,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.11089172848782214,
+          "missing_bounds_mm": [
+            -21.174978576186376,
+            13.078893855444665,
+            -20.754661672927334,
+            13.674978576186378
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 16,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.2019193177880439,
+          "missing_bounds_mm": [
+            -21.34644874991703,
+            13.125,
+            -20.754627763255552,
+            13.675
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 17,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 2.8626678905798557,
+          "missing_bounds_mm": [
+            -23.37642994913519,
+            8.678167489947032,
+            -20.843411368448578,
+            13.67482609811691
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_65_0:13",
+              "kind": "wire",
+              "net": "HDMI_DDC_SCL",
+              "missing_strip_overlap_mm2": 0.6621841222736906
+            }
+          ]
+        },
+        {
+          "segment": 18,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.9302866517519118,
+          "missing_bounds_mm": [
+            -23.42305585411543,
+            7.418890565873238,
+            -22.82679227173242,
+            9.227805167349803
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_67_0:via17",
+              "kind": "via",
+              "net": "HDMI_HPD",
+              "missing_strip_overlap_mm2": 0.1162748576350022
+            },
+            {
+              "obstacle": "module_usb_pair_USB_HOST_N_0:via49",
+              "kind": "via",
+              "net": "USB_HOST_N",
+              "missing_strip_overlap_mm2": 0.01059262224828352
+            }
+          ]
+        },
+        {
+          "segment": 19,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.25271607237829324,
+          "missing_bounds_mm": [
+            -23.42314235673227,
+            7.39357374754658,
+            -22.86073103507196,
+            7.9686002270618
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_67_0:via17",
+              "kind": "via",
+              "net": "HDMI_HPD",
+              "missing_strip_overlap_mm2": 0.06169595326897795
+            },
+            {
+              "obstacle": "module_usb_pair_USB_HOST_N_0:via49",
+              "kind": "via",
+              "net": "USB_HOST_N",
+              "missing_strip_overlap_mm2": 0.0038388288316596733
+            }
+          ]
+        },
+        {
+          "segment": 20,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.3360235558747964,
+          "missing_bounds_mm": [
+            -23.41062911697466,
+            7.266421356237311,
+            -22.73357864376269,
+            7.943471829449281
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_67_0:via17",
+              "kind": "via",
+              "net": "HDMI_HPD",
+              "missing_strip_overlap_mm2": 0.092496152381198
+            },
+            {
+              "obstacle": "module_usb_pair_USB_HOST_N_0:via49",
+              "kind": "via",
+              "net": "USB_HOST_N",
+              "missing_strip_overlap_mm2": 0.0008664945586761405
+            }
+          ]
+        },
+        {
+          "segment": 21,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.25876525047003973,
+          "missing_bounds_mm": [
+            -23.283578643762688,
+            7.236114046603921,
+            -22.708706077539492,
+            7.816421356237312
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_67_0:via17",
+              "kind": "via",
+              "net": "HDMI_HPD",
+              "missing_strip_overlap_mm2": 0.08016303490619213
+            }
+          ]
+        },
+        {
+          "segment": 22,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.25876525047004045,
+          "missing_bounds_mm": [
+            -23.25870607753949,
+            7.201536686473019,
+            -22.690224093497743,
+            7.786114046603922
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_67_0:via17",
+              "kind": "via",
+              "net": "HDMI_HPD",
+              "missing_strip_overlap_mm2": 0.07552747550939319
+            }
+          ]
+        },
+        {
+          "segment": 23,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.25876525047004023,
+          "missing_bounds_mm": [
+            -23.24022409349774,
+            7.164018064403226,
+            -22.678842943919353,
+            7.7515366864730195
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_67_0:via17",
+              "kind": "via",
+              "net": "HDMI_HPD",
+              "missing_strip_overlap_mm2": 0.06672144982150141
+            }
+          ]
+        },
+        {
+          "segment": 24,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.25876525047003973,
+          "missing_bounds_mm": [
+            -23.22884294391935,
+            7.125000000000001,
+            -22.675,
+            7.714018064403227
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_67_0:via17",
+              "kind": "via",
+              "net": "HDMI_HPD",
+              "missing_strip_overlap_mm2": 0.0551409162022224
+            }
+          ]
+        },
+        {
+          "segment": 25,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.2587652504700396,
+          "missing_bounds_mm": [
+            -23.22884294391935,
+            7.0859819355967755,
+            -22.675,
+            7.675000000000002
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_67_0:via17",
+              "kind": "via",
+              "net": "HDMI_HPD",
+              "missing_strip_overlap_mm2": 0.041827927552062064
+            }
+          ]
+        },
+        {
+          "segment": 26,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.25876525047004,
+          "missing_bounds_mm": [
+            -23.24022409349774,
+            7.048463313526983,
+            -22.678842943919353,
+            7.635981935596776
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_67_0:via17",
+              "kind": "via",
+              "net": "HDMI_HPD",
+              "missing_strip_overlap_mm2": 0.027897405536973504
+            }
+          ]
+        },
+        {
+          "segment": 27,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.2587652504700394,
+          "missing_bounds_mm": [
+            -23.258706077539486,
+            7.01388595339608,
+            -22.690224093497743,
+            7.598463313526984
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_67_0:via17",
+              "kind": "via",
+              "net": "HDMI_HPD",
+              "missing_strip_overlap_mm2": 0.015011039849563677
+            }
+          ]
+        },
+        {
+          "segment": 28,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.25558421304987156,
+          "missing_bounds_mm": [
+            -23.283578643762688,
+            6.983578643762691,
+            -22.70870607753949,
+            7.56388595339608
+          ],
+          "obstructions": [
+            {
+              "obstacle": "saved_phase_null_67_0:via17",
+              "kind": "via",
+              "net": "HDMI_HPD",
+              "missing_strip_overlap_mm2": 0.00482001255737807
+            }
+          ]
+        },
+        {
+          "segment": 29,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.24634759414555252,
+          "missing_bounds_mm": [
+            -23.307464051096716,
+            6.9587060775394916,
+            -22.73357864376269,
+            7.5335786437626915
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 30,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.2333355335292648,
+          "missing_bounds_mm": [
+            -23.327894038547697,
+            6.940224093497743,
+            -22.76388595339608,
+            7.508706077539492
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 31,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.21770776840011838,
+          "missing_bounds_mm": [
+            -23.347642178063705,
+            6.928842943919354,
+            -22.79846331352698,
+            7.490224093497743
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 32,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.2007671000250091,
+          "missing_bounds_mm": [
+            -23.368578575984024,
+            6.925,
+            -22.835981935596774,
+            7.4788429439193544
+          ],
+          "obstructions": []
+        },
+        {
+          "segment": 33,
+          "outer_layer": "bottom",
+          "adjacent_layer": "inner2",
+          "missing_lateral_strip_mm2_outside_own_0p6mm_zones": 0.1933988332030535,
+          "missing_bounds_mm": [
+            -23.510233498740146,
+            6.925,
+            -22.875,
+            7.4750000000000005
+          ],
+          "obstructions": []
+        }
+      ]
+    }
+  ],
+  "responsible_physical_obstructions": {
+    "saved_phase_null_51_1:43": {
+      "net": "PD_SCL",
+      "kind": "wire",
+      "segments": [
+        {
+          "trace": "module_usb_pair_USB_HOST_N_0",
+          "segment": 0,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.19642906064166576
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_N_0",
+          "segment": 2,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.31087460325997046
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_N_0",
+          "segment": 11,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.0004364814772763197
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_N_0",
+          "segment": 12,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.5341697874024367
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 0,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.06751015292652376
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 2,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.32044595530317505
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 3,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.334408853270421
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 4,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.4771768436319098
+        }
+      ]
+    },
+    "saved_phase_null_48_1:30": {
+      "net": "PD_RESET",
+      "kind": "wire",
+      "segments": [
+        {
+          "trace": "module_usb_pair_USB_HOST_N_0",
+          "segment": 23,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.2645499340159999
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 7,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.27503409795425426
+        }
+      ]
+    },
+    "saved_phase_null_48_1:31": {
+      "net": "PD_RESET",
+      "kind": "wire",
+      "segments": [
+        {
+          "trace": "module_usb_pair_USB_HOST_N_0",
+          "segment": 23,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.23063282222634815
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 7,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.007480231004845836
+        }
+      ]
+    },
+    "saved_phase_null_65_0:13": {
+      "net": "HDMI_DDC_SCL",
+      "kind": "wire",
+      "segments": [
+        {
+          "trace": "module_usb_pair_USB_HOST_N_0",
+          "segment": 39,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.6621841222736915
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 17,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.6621841222736906
+        }
+      ]
+    },
+    "hub_upstream_pair_HUB_UPSTREAM_P_0:via11": {
+      "net": "HUB_UPSTREAM_P",
+      "kind": "via",
+      "segments": [
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 4,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.11390349547976093
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 5,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.07811752060920171
+        }
+      ]
+    },
+    "hub_upstream_pair_HUB_UPSTREAM_N_0:via23": {
+      "net": "HUB_UPSTREAM_N",
+      "kind": "via",
+      "segments": [
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 5,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.09933182817042223
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 6,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.10428719401174266
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 7,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.10569286157514661
+        }
+      ]
+    },
+    "hub_upstream_pair_HUB_UPSTREAM_N_0:via30": {
+      "net": "HUB_UPSTREAM_N",
+      "kind": "via",
+      "segments": [
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 7,
+          "inner_layer": "inner1",
+          "overlap_mm2": 0.09119762401835362
+        }
+      ]
+    },
+    "saved_phase_null_67_0:via17": {
+      "net": "HDMI_HPD",
+      "kind": "via",
+      "segments": [
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 18,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.1162748576350022
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 19,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.06169595326897795
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 20,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.092496152381198
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 21,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.08016303490619213
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 22,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.07552747550939319
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 23,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.06672144982150141
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 24,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.0551409162022224
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 25,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.041827927552062064
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 26,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.027897405536973504
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 27,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.015011039849563677
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 28,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.00482001255737807
+        }
+      ]
+    },
+    "module_usb_pair_USB_HOST_N_0:via49": {
+      "net": "USB_HOST_N",
+      "kind": "via",
+      "segments": [
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 18,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.01059262224828352
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 19,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.0038388288316596733
+        },
+        {
+          "trace": "module_usb_pair_USB_HOST_P_0",
+          "segment": 20,
+          "inner_layer": "inner2",
+          "overlap_mm2": 0.0008664945586761405
+        }
+      ]
+    }
+  },
+  "new_GND_window_needed_for_bottom": true,
+  "old_copper_changed": false,
+  "USB_reference_accepted": false
+}
