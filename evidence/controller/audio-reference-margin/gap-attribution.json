@@ -1,0 +1,163 @@
+{
+  "status": "DIAGNOSTIC_ATTRIBUTION_NOT_ROUTING_OR_USB_ACCEPTANCE",
+  "input_sha256": "517c42c38af7f0268e8da69a5e2b5d1b316cb49df913ac3bbdd6f5ebeb353773",
+  "extra_lateral_margin_mm": 0.15,
+  "via_exclusion_radius_mm": 0.6,
+  "gaps": [
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "layer": "top",
+      "adjacent_layer": "inner1",
+      "area_mm2": 0.1463198351605719,
+      "bounds_mm": [
+        0.565,
+        -1.425,
+        1.1820050669703468,
+        -0.6703287938426673
+      ],
+      "nearby_physical_objects": [
+        {
+          "id": "hub_control_HUB_STRAP_40_0:via23",
+          "kind": "via",
+          "net": "HUB_STRAP_40",
+          "distance_to_gap_mm": 0.0,
+          "object_bounds_mm": [
+            0.765,
+            -1.225,
+            1.215,
+            -0.775
+          ]
+        }
+      ]
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "layer": "bottom",
+      "adjacent_layer": "inner2",
+      "area_mm2": 0.029705309292703146,
+      "bounds_mm": [
+        -3.1459038180051047,
+        19.26611545184576,
+        -2.8490327722975675,
+        19.445322003758427
+      ],
+      "nearby_physical_objects": [
+        {
+          "id": "saved_phase_null_16_4:via8",
+          "kind": "via",
+          "net": "USB_PORT4_OVERCURRENT_N",
+          "distance_to_gap_mm": 0.01735829471690237,
+          "object_bounds_mm": [
+            -3.375,
+            19.4625,
+            -2.925,
+            19.9125
+          ]
+        }
+      ]
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "layer": "bottom",
+      "adjacent_layer": "inner2",
+      "area_mm2": 0.041706148434252445,
+      "bounds_mm": [
+        -1.575,
+        14.192310208184605,
+        -1.4152207306182438,
+        14.729514057220454
+      ],
+      "nearby_physical_objects": [
+        {
+          "id": "hub_bulk_HUB_3V3_0:via6",
+          "kind": "via",
+          "net": "HUB_3V3",
+          "distance_to_gap_mm": 0.08935231646260255,
+          "object_bounds_mm": [
+            -1.375,
+            14.175024,
+            -0.9249999999999999,
+            14.625024
+          ]
+        }
+      ]
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "layer": "bottom",
+      "adjacent_layer": "inner2",
+      "area_mm2": 0.18193499360857363,
+      "bounds_mm": [
+        -3.3769153648095505,
+        12.022236024765704,
+        -2.4371349366938815,
+        13.224519780189476
+      ],
+      "nearby_physical_objects": [
+        {
+          "id": "saved_phase_null_0_7:via4",
+          "kind": "via",
+          "net": "HUB_STRAP_17",
+          "distance_to_gap_mm": 0.02781745801183282,
+          "object_bounds_mm": [
+            -3.1769153648095467,
+            12.123084637019554,
+            -2.7269153648095465,
+            12.573084637019553
+          ]
+        },
+        {
+          "id": "saved_phase_null_16_5:via13",
+          "kind": "via",
+          "net": "USB_PORT4_POWER_EN",
+          "distance_to_gap_mm": 0.04305301838819419,
+          "object_bounds_mm": [
+            -2.703933885525018,
+            12.574519780189478,
+            -2.2539338855250177,
+            13.024519780189477
+          ]
+        }
+      ]
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "layer": "bottom",
+      "adjacent_layer": "inner2",
+      "area_mm2": 0.1359859980499579,
+      "bounds_mm": [
+        -2.67,
+        3.455,
+        -2.1528862422754935,
+        4.196574141596074
+      ],
+      "nearby_physical_objects": [
+        {
+          "id": "saved_phase_null_0_8:via14",
+          "kind": "via",
+          "net": "HUB_STRAP_31",
+          "distance_to_gap_mm": 0.0,
+          "object_bounds_mm": [
+            -2.47,
+            3.655,
+            -2.02,
+            4.1049999999999995
+          ]
+        },
+        {
+          "id": "saved_phase_null_0_8:11",
+          "kind": "wire",
+          "net": "HUB_STRAP_31",
+          "distance_to_gap_mm": 0.16671605124719446,
+          "object_bounds_mm": [
+            -2.295,
+            3.83,
+            -2.1950000000000003,
+            4.7299999999999995
+          ]
+        }
+      ]
+    }
+  ],
+  "order_ready": false
+}

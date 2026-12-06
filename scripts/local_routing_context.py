@@ -55,10 +55,13 @@ class Context:
             elif x['type']=='pcb_via' and x.get('pcb_trace_id')not in self.trace_nets:
                 self.objects.append({'kind':'via','id':x['pcb_via_id'],'g':Point(x['x'],x['y']).buffer(x['outer_diameter']/2),'layers':set(x['layers']),'net':ns.get(x.get('source_net_id'))})
         for t in j:
-            if t['type']!='pcb_trace' or self.trace_nets[t['pcb_trace_id']]not in ['CTRL_USB_N','CTRL_USB_P','CTRL_SWITCH_USB_N','CTRL_SWITCH_USB_P','AUDIO_XTI','AUDIO_XTO','AUDIO_USB_N','AUDIO_USB_P']:continue
+            if t['type']!='pcb_trace' or self.trace_nets[t['pcb_trace_id']]not in ['CTRL_USB_N','CTRL_USB_P','CTRL_SWITCH_USB_N','CTRL_SWITCH_USB_P','AUDIO_XTI','AUDIO_XTO','AUDIO_USB_N','AUDIO_USB_P','USB_PORT3_N','USB_PORT3_P']:continue
+            # The completed hub-to-codec route has an explicit lateral-reference
+            # study. Preserve its wider shadow for later inner wires/drills.
+            margin=.23 if self.trace_nets[t['pcb_trace_id']]in ['USB_PORT3_N','USB_PORT3_P']else .15
             for u,v in zip(t['route'],t['route'][1:]):
                 if u['route_type']==v['route_type']=='wire' and u['layer']==v['layer'] and u['layer']in ['top','bottom']:
-                    self.objects.append({'kind':'wire','id':'known-reference-reservation','g':LineString([(u['x'],u['y']),(v['x'],v['y'])]).buffer(max(u['width'],v['width'])/2+.15),'layers':{'inner1'if u['layer']=='top'else'inner2'},'net':'GND_REFERENCE_RESERVATION'})
+                    self.objects.append({'kind':'wire','id':'known-reference-reservation','g':LineString([(u['x'],u['y']),(v['x'],v['y'])]).buffer(max(u['width'],v['width'])/2+margin),'layers':{'inner1'if u['layer']=='top'else'inner2'},'net':'GND_REFERENCE_RESERVATION'})
 
     def emit(self,route,net,label):
         for i,(u,v)in enumerate(zip(route,route[1:])):

@@ -1,3 +1,13 @@
+# USB lateral reference milestone — goal ACTIVE, not order-ready
+
+Current source `studies/audio-reference-margin.tsx`, `GROUND_REPAIR=1 CHANNEL_PULLUP=1`. Native `dist/audio-reference-margin/circuit.json`, SHA256 **fd00443059e12ffc1c8f71aa37ce668c2bf0765c86c8ce9e886d7f8fc8aeed94**. **547 tracks / 570 full-stack 0.45/0.30 mm vias / 280 findings**. [Checks, exact six-hole rework, plot and reproduction](evidence/controller/audio-reference-margin/README.md). Parent remote checkpoint: `057c0ec8146865b5c8243583d453b66882f28257`. Root/registry remains 1.0.17.
+
+Six nearby non-ground barrels were deliberately relocated to remove all measured extra 0.15 mm lateral ground gaps around the frozen USB pair outside diagnostic 0.6 mm signal-via zones. The other 564 barrels and 541 tracks remain unchanged; all parts/pads/poses/logical/CAD/board records and USB pair/pullup geometry are exact. Native, typecheck, independent routing, 188 selected nets/984 pads, 346 GND, 72 CTRL supply pads, affected net graphs, existing SYS/AON partitions, drill and previous USB/clock reference guards pass. The actual four-layer plot was inspected. No new CAD mesh load is claimed: records/assets are unchanged from the preceding 295-mesh load verification; exact J30/U62 and folded ribbon fit are still unresolved.
+
+This closes a bounded geometry diagnostic, not USB SI: signal-via antipads, return inductance, 90 ohm impedance, eye and hardware operation remain unqualified. Warnings are 65 style, 416 isolated-pour (414 before), one courtyard and 280 findings. Floating GND groups 263 to 265, CTRL stays 26; all pad-bearing ground groups remain connected. General routing Context now protects the new USB adjacent-layer reference shadows. Remaining electrical, power/startup, dual-module, display and mechanical qualification is unchanged. Next: transition fields/return stitches, stackup/impedance and old-reference gaps, then viable high-speed clusters and missing global supplies. Nothing currently needed from the user. No order, payment, merge or publication.
+
+---
+
 # USB ground corridor milestone — goal ACTIVE, not order-ready
 
 Current source: `studies/audio-ground-corridors.tsx` with `GROUND_REPAIR=1 CHANNEL_PULLUP=1`. Native: `dist/audio-ground-corridors-six-repaired/circuit.json`, SHA256 **517c42c38af7f0268e8da69a5e2b5d1b316cb49df913ac3bbdd6f5ebeb353773**. **547 tracks / 570 full-stack 0.45/0.30 mm vias / 280 findings**. [Evidence, reproduction and limitations](evidence/controller/audio-ground-corridors/README.md). Root/registry stays 1.0.17; previous pushed checkpoint was `4a458b621c0afe3c4f9b951d4d730157d4798b0a`.
