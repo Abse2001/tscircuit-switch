@@ -1,0 +1,62 @@
+{
+  "status": "UNAPPLIED_ESCAPE_PROBE_REQUIRES_NATIVE_BUILD_AND_ALL_CHECKS",
+  "baseline_sha256": "6393981b03abde5536a3b7930b9b6f2b6a56fa5326d5603700104783acc31eaa",
+  "route_from_J2_3_to_existing_via": [
+    {
+      "route_type": "wire",
+      "x": -24.58,
+      "y": 6.9,
+      "width": 0.1,
+      "layer": "top"
+    },
+    {
+      "route_type": "wire",
+      "x": -25.0,
+      "y": 7.025,
+      "width": 0.1,
+      "layer": "top"
+    },
+    {
+      "route_type": "wire",
+      "x": -25.1,
+      "y": 7.125,
+      "width": 0.1,
+      "layer": "top"
+    },
+    {
+      "route_type": "wire",
+      "x": -25.125,
+      "y": 7.4,
+      "width": 0.1,
+      "layer": "top"
+    },
+    {
+      "route_type": "wire",
+      "x": -25.1,
+      "y": 7.475,
+      "width": 0.1,
+      "layer": "top"
+    },
+    {
+      "route_type": "wire",
+      "x": -25.0,
+      "y": 7.575,
+      "width": 0.1,
+      "layer": "top"
+    },
+    {
+      "route_type": "wire",
+      "x": -24,
+      "y": 7.85,
+      "width": 0.1,
+      "layer": "top"
+    }
+  ],
+  "old_escape_length_mm": 2.3821756583683253,
+  "proposed_escape_length_mm": 2.1133636773351996,
+  "reduction_mm": 0.26881198103312576,
+  "proposed_missing_lateral_reference_mm2_outside_own_0p6mm_zone": 0.0,
+  "only_one_escape_probed": true,
+  "carrier_source_changed": false,
+  "accepted": false
+}

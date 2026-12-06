@@ -5,9 +5,9 @@ Only geometry/model fields are retained; source response hashes identify the
 public snapshots. Reruns deliberately refresh this dated engineering evidence.
 """
 from pathlib import Path
-import json,hashlib,urllib.request,datetime
+import json,hashlib,urllib.request,datetime,sys
 from concurrent.futures import ThreadPoolExecutor
-R=Path(__file__).resolve().parents[1];D=R/'evidence/fabrication/usb-stackup';D.mkdir(parents=True,exist_ok=True)
+R=Path(__file__).resolve().parents[1];D=R/(sys.argv[1]if len(sys.argv)>1 else'evidence/fabrication/usb-stackup');D.mkdir(parents=True,exist_ok=True)
 BASE='https://jlcpcb.com/api/jlcTools/impedance/'
 requests=[('templates','selectPageImpedanceDefaultTemplate',{'pageNum':1,'pageSize':99999,'plateLayerNumber':4,'plateThickness':1.6,'cuprumThickness':1,'boardType':1,'usePurpose':1,'innerCopperThickness':.5}),('models','selectPageImpedancePicture',{'layerNumber':None,'pageNum':1,'pageSize':999,'usePurpose':1}),('mask','impedance-config/coverlay/list',{}),('copper','impedance-config/copper-trace-width/list',{})]
 def fetch(item):

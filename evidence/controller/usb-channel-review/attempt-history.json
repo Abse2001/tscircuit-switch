@@ -1,0 +1,26 @@
+{
+  "date_utc": "2026-12-06",
+  "scope": "Observed public calculator attempt history; sanitized, no transport identifiers or raw responses",
+  "observations": [
+    {
+      "stage": "initial_nominal_reply",
+      "result": "physical result received; superseded by fully request/channel-correlated nominal receipt"
+    },
+    {
+      "stage": "sensitivity_initial",
+      "result": "one websocket HTTP503 before calculation POST; other replies rejected by strict echoed argument-hash check"
+    },
+    {
+      "stage": "nominal_correlation_diagnostic",
+      "result": "websocket HTTP503 before calculation POST"
+    },
+    {
+      "stage": "frontend_schema_review",
+      "result": "public frontend matches request ID/model; script additionally requires dedicated result-channel UUID. Server argument hash differs and is retained as an explicit false comparison."
+    },
+    {
+      "stage": "final_correlated_cases",
+      "result": "five physical results; all model/request/channel checks true, all argument-hash echoes false; no board or hardware acceptance"
+    }
+  ]
+}

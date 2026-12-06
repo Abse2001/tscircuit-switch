@@ -1,3 +1,17 @@
+# USB channel length and stackup review — goal ACTIVE
+
+Carrier remains the validated `461e19a` geometry: `studies/module-usb-fields.tsx`, native SHA256 **6393981b03abde5536a3b7930b9b6f2b6a56fa5326d5603700104783acc31eaa**, 551 tracks / 604 vias / 264 findings. This review changes no carrier copper, parts, pads, CAD, power or enable logic. [Review, public calculator receipts, exact channel topology, margin sensitivity and unapplied escape probe](evidence/controller/usb-channel-review/README.md).
+
+Actual U50 is **TS3USB221ERSER**, not TS3USB221A. Source/net and native endpoint checks verify J2.3/5→U50.7/8→U50.2/1→U10.58/59 for enabled/select-low operation. Mux still default-disabled; recovery port 2 destination unrouted. Full carrier wire lengths N57.018128883/P51.454009790 mm, **N longer by 5.564119093 mm**: module and hub mismatches add, not cancel. Six full-stack signal vias per leg add equal nominal 9.6 mm vertical distance using current thickness; module/connector/package internals and electrical delay are excluded. No full-channel skew acceptance.
+
+Refreshed public parameters and five request/channel-correlated JLC calculations now available: uniform coated .25/.15 mm pair is **88.677255824 Ω on JLC04161H-7628**, 68.648681812 Ω on3313 and60.794125636 Ω on1080. On7628, widths .225/.275 mm produce92.217816496/85.461768673 Ω. Width cases are sensitivity, not guaranteed fab tolerances. Model ignores actual finite GND windows/coplanar copper/escapes/vias/packages; no order stackup agreed or board impedance accepted. Public frontend matches request ID/model; probe additionally checks dedicated channel UUID. Server argument hash differs from submitted hash and is explicitly reported. Raw transport payloads stay private, no account/order/quote. Earlier503/schema attempts preserved in sanitized history.
+
+Prior module pair zero-gap result remains valid for its **0.15mm margin outside own0.6mm zones**. Wider sensitivity exposes plane boundaries: .4mm margin gives additive per-segment missing area N3.199338/P2.048350 mm²; .75mm gives N19.476534/P13.976688 mm². Do not present geometric diagnostic exclusions as qualified transitions. Existing hub lateral residuals .017069/.019108 mm² remain. A same-via shorter connector-escape probe saves only .268811981 mm and is unapplied, not sufficient alone for full mismatch.
+
+Next joint module/hub routing and reference-field work should reduce combined mismatch while preserving completed copper and return vias, qualify actual tapers and all six transitions, and establish module/package/skew/eye budget. Continue host/recovery+BSP, startup/protection/charging/global rails, both-module current/boot/mating, actual RGB bridge/display/folded-cable/enclosure, exact J30/U62 CAD and full DFM/hardware acceptance. Root/receipts remain1.0.17; no registry/site release/order/payment/merge. Nothing needed from user currently. Not order-ready.
+
+---
+
 # Module USB reference fields clear — goal ACTIVE, not order-ready
 
 Current engineering candidate: `studies/module-usb-fields.tsx`, flags `GROUND_REPAIR=1 CHANNEL_PULLUP=1`; native `dist/module-usb-fields-initial/circuit.json`, SHA256 **6393981b03abde5536a3b7930b9b6f2b6a56fa5326d5603700104783acc31eaa**. **551 tracks / 604 full-stack 0.45/0.30 mm vias / 264 findings**. [Scope, actual CAD, geometry plot, rejected stages and reproduction](evidence/controller/module-usb-fields/README.md).

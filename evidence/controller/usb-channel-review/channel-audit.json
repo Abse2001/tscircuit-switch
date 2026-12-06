@@ -1,0 +1,190 @@
+{
+  "status": "CARRIER_CHANNEL_INVENTORY_AND_REFERENCE_SENSITIVITY_NOT_ELECTRICAL_ACCEPTANCE",
+  "input_sha256": "6393981b03abde5536a3b7930b9b6f2b6a56fa5326d5603700104783acc31eaa",
+  "source": "dist/module-usb-fields-initial/circuit.json",
+  "exact_mux": "TS3USB221ERSER",
+  "exact_hub": "USB2517I-JZX",
+  "path_when_enabled_and_select_low": {
+    "N": [
+      "J2.3 (absolute 103)",
+      "U50.7 common D-",
+      "U50.2 port-1 D-",
+      "U10.58 upstream D-"
+    ],
+    "P": [
+      "J2.5 (absolute 105)",
+      "U50.8 common D+",
+      "U50.1 port-1 D+",
+      "U10.59 upstream D+"
+    ]
+  },
+  "sections": {
+    "USB_HOST_N": {
+      "trace_id": "module_usb_pair_USB_HOST_N_0",
+      "endpoint_ports": [
+        "J2.3",
+        "U50.7"
+      ],
+      "source_net_has_only_expected_ports": true,
+      "route_endpoints_and_via_continuity_checked": true,
+      "wire_length_mm": 27.1087823699534,
+      "wire_by_layer_mm": {
+        "top": 18.858412729667283,
+        "bottom": 8.250369640286117
+      },
+      "wire_by_maximum_endpoint_width_mm": {
+        "0.25": 24.726606711585077,
+        "0.1": 2.3821756583683253
+      },
+      "top_bottom_signal_vias": 2,
+      "nominal_vertical_travel_using_board_thickness_mm": 3.2,
+      "reference_margin_sensitivity": {
+        "0.15": {
+          "missing_mm2_no_exclusions": 2.0974599195539816,
+          "missing_mm2_outside_own_0p6mm_zones": 0.0
+        },
+        "0.4": {
+          "missing_mm2_no_exclusions": 8.161265794540073,
+          "missing_mm2_outside_own_0p6mm_zones": 3.1993375736546423
+        },
+        "0.75": {
+          "missing_mm2_no_exclusions": 28.15737594750539,
+          "missing_mm2_outside_own_0p6mm_zones": 19.47653384675871
+        }
+      }
+    },
+    "USB_HOST_P": {
+      "trace_id": "module_usb_pair_USB_HOST_P_0",
+      "endpoint_ports": [
+        "J2.5",
+        "U50.8"
+      ],
+      "source_net_has_only_expected_ports": true,
+      "route_endpoints_and_via_continuity_checked": true,
+      "wire_length_mm": 24.512358995450658,
+      "wire_by_layer_mm": {
+        "top": 15.99373578077686,
+        "bottom": 8.518623214673799
+      },
+      "wire_by_maximum_endpoint_width_mm": {
+        "0.25": 23.55967779309697,
+        "0.1": 0.9526812023536831
+      },
+      "top_bottom_signal_vias": 2,
+      "nominal_vertical_travel_using_board_thickness_mm": 3.2,
+      "reference_margin_sensitivity": {
+        "0.15": {
+          "missing_mm2_no_exclusions": 1.867519778052384,
+          "missing_mm2_outside_own_0p6mm_zones": 0.0
+        },
+        "0.4": {
+          "missing_mm2_no_exclusions": 6.473773761382146,
+          "missing_mm2_outside_own_0p6mm_zones": 2.04835020519706
+        },
+        "0.75": {
+          "missing_mm2_no_exclusions": 23.479973807312003,
+          "missing_mm2_outside_own_0p6mm_zones": 13.976687951544212
+        }
+      }
+    },
+    "HUB_UPSTREAM_N": {
+      "trace_id": "hub_upstream_pair_HUB_UPSTREAM_N_0",
+      "endpoint_ports": [
+        "U10.58",
+        "U50.2"
+      ],
+      "source_net_has_only_expected_ports": true,
+      "route_endpoints_and_via_continuity_checked": true,
+      "wire_length_mm": 29.909346512671267,
+      "wire_by_layer_mm": {
+        "top": 4.065663280997854,
+        "bottom": 25.843683231673413
+      },
+      "wire_by_maximum_endpoint_width_mm": {
+        "0.1": 1.617800875145058,
+        "0.25": 28.291545637526212
+      },
+      "top_bottom_signal_vias": 4,
+      "nominal_vertical_travel_using_board_thickness_mm": 6.4,
+      "reference_margin_sensitivity": {
+        "0.15": {
+          "missing_mm2_no_exclusions": 3.6446081334823006,
+          "missing_mm2_outside_own_0p6mm_zones": 0.01706854009117042
+        },
+        "0.4": {
+          "missing_mm2_no_exclusions": 9.713261706183943,
+          "missing_mm2_outside_own_0p6mm_zones": 1.962381505802496
+        },
+        "0.75": {
+          "missing_mm2_no_exclusions": 25.4191260109347,
+          "missing_mm2_outside_own_0p6mm_zones": 15.596165017330145
+        }
+      }
+    },
+    "HUB_UPSTREAM_P": {
+      "trace_id": "hub_upstream_pair_HUB_UPSTREAM_P_0",
+      "endpoint_ports": [
+        "U10.59",
+        "U50.1"
+      ],
+      "source_net_has_only_expected_ports": true,
+      "route_endpoints_and_via_continuity_checked": true,
+      "wire_length_mm": 26.941650794665666,
+      "wire_by_layer_mm": {
+        "top": 4.020672620623536,
+        "bottom": 22.92097817404213
+      },
+      "wire_by_maximum_endpoint_width_mm": {
+        "0.1": 1.5728102147707397,
+        "0.25": 25.36884057989493
+      },
+      "top_bottom_signal_vias": 4,
+      "nominal_vertical_travel_using_board_thickness_mm": 6.4,
+      "reference_margin_sensitivity": {
+        "0.15": {
+          "missing_mm2_no_exclusions": 3.969182706018529,
+          "missing_mm2_outside_own_0p6mm_zones": 0.019108473576005754
+        },
+        "0.4": {
+          "missing_mm2_no_exclusions": 9.244767055410621,
+          "missing_mm2_outside_own_0p6mm_zones": 1.0822676188380753
+        },
+        "0.75": {
+          "missing_mm2_no_exclusions": 16.84004315758609,
+          "missing_mm2_outside_own_0p6mm_zones": 6.73535754858177
+        }
+      }
+    }
+  },
+  "combined_carrier_channel": {
+    "N": {
+      "carrier_wire_mm": 57.018128882624666,
+      "nominal_vertical_mm": 9.600000000000001,
+      "vias": 6
+    },
+    "P": {
+      "carrier_wire_mm": 51.454009790116324,
+      "nominal_vertical_mm": 9.600000000000001,
+      "vias": 6
+    }
+  },
+  "signed_carrier_wire_mismatch_N_minus_P_mm": 5.564119092508342,
+  "signed_carrier_wire_mismatch_mil": 219.05980679166703,
+  "vertical_distance_difference_mm": 0.0,
+  "mux_default_enabled": false,
+  "recovery_alternative_routed": false,
+  "selected_fabrication_stackup": null,
+  "impedance_result_ohm": null,
+  "full_channel_skew_ps": null,
+  "limits": [
+    "Native pad-centre paths exclude module PCB, mating-connector internals, mux/package internals and hub package.",
+    "Nominal vertical travel uses current board thickness, not layer-centre fabrication coordinates or an electromagnetic via model. Equal counts cancel only this nominal geometric contribution.",
+    "Per-segment swept-strip missing areas are additive diagnostics, not union areas or RF field extraction. Larger margins are sensitivity checks, not universal acceptance limits.",
+    "The 0.15mm margin and own 0.6mm diagnostic zones remain unchanged from prior studies; zero at that setting does not qualify impedance or return inductance.",
+    "The exact mux has load-dependent RC propagation and specified skew; a PCB length sum is not an electrical skew budget.",
+    "No fixed delay-per-mm is assumed; actual stackup, bounded planes, same-layer copper, coupling and discontinuities need extraction."
+  ],
+  "board_or_hardware_accepted": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}

@@ -1,0 +1,38 @@
+{
+  "captured_at_utc": "2026-12-06T05:20:25.769098+00:00",
+  "public_parameter_sha256": "b0ff5c65aab217392d4b4ff5df73f8b7e07ba82d7e62d5852982ce930d9cb816",
+  "stackup": "JLC04161H-3313",
+  "width_mm": 0.25,
+  "gap_mm": 0.15,
+  "calculator_model": "DiffEdgeCoupledCoatedMicrostrip1B",
+  "arguments_in_mil_except_Er_and_modes": {
+    "dCalculateMode": 3,
+    "H1": 3.9133858267716537,
+    "Er1": 4.1,
+    "W1": 9.84251968503937,
+    "W2": 9.34251968503937,
+    "S1": 5.905511811023622,
+    "T1": 1.6,
+    "C1": 1.0,
+    "C2": 0.6,
+    "C3": 1.0,
+    "CEr": 3.8,
+    "isLinkComputingMode": false,
+    "W2LinkW1Incr": 0.5,
+    "ZoTol": 0.5
+  },
+  "result_channel_connected": true,
+  "calculation_post_submitted": true,
+  "impedance_ohm": 68.6486818118,
+  "accepted": false,
+  "status": "NOMINAL_UNIFORM_PAIR_CALCULATION_ONLY_NOT_BOARD_ACCEPTANCE",
+  "response_sha256": "4b86748d25af1e1f810be2ef2e745587470da6fec59c5a8b577a578be1f71280",
+  "result_message_sha256": "fc6e6d1f4f0fbc2e5387c52bb7c8427e785e22c676bfe0605ef95ff749e8c712",
+  "correlation_checks": {
+    "model": true,
+    "argument_hash": false,
+    "request_id": true,
+    "result_channel_id": true
+  },
+  "effective_relative_permittivity": 3.0658746833
+}

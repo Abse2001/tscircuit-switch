@@ -1,0 +1,23 @@
+{
+  "scope": "USB channel review files, scripts and handoff; not a registry or manufacturing receipt",
+  "carrier_baseline_commit": "461e19a72df00ca3a67b80435a2cfc5632d4ad8d",
+  "carrier_native_sha256": "6393981b03abde5536a3b7930b9b6f2b6a56fa5326d5603700104783acc31eaa",
+  "files": {
+    "HANDOFF.md": "9cb0339654cd89169a4338868bb47de8252ea7eeeb5e87eb81debdd4f14ef1bb",
+    "evidence/controller/usb-channel-review/README.md": "85eb072b697d5c95eae6cf289d2479b2e70ec16b9d8118287f0f4284f5e2b866",
+    "evidence/controller/usb-channel-review/attempt-history.json": "671e274e6dd27ae2d0b1d35ef10cfcbc5e7a04327b5c55f670dc3ef4a9009608",
+    "evidence/controller/usb-channel-review/calculator-JLC04161H-1080-0p25.json": "52e92b4dd7276cd9af8965e4a2c4d8b3af876639cd7e2f0b3b063de611cb61ad",
+    "evidence/controller/usb-channel-review/calculator-JLC04161H-3313-0p25.json": "12cf58031713ce2e34b590760a42547adbb73b19ca7ddc43e4e77b66063df0a6",
+    "evidence/controller/usb-channel-review/calculator-JLC04161H-7628-0p225.json": "e40873035a0b019e679ace1d01961159af0be7855714a93275cf60ff7de1a7cb",
+    "evidence/controller/usb-channel-review/calculator-JLC04161H-7628-0p25.json": "b9ad65403c42b4e43453ce97449f0d5bccdef656f59efc869023347d77af9535",
+    "evidence/controller/usb-channel-review/calculator-JLC04161H-7628-0p275.json": "bb5b460ed0faf1d0ec3e8a3911ca2833faf0a4ae61261f533b6f08f5dbbc3319",
+    "evidence/controller/usb-channel-review/calculator-probe.json": "66477d5ec58241d0f226a83eaae6427016f7955038a3cc14bd0196662df35a18",
+    "evidence/controller/usb-channel-review/channel-audit.json": "68e1c53d514334e4895679ff35d42e32d460e05d79c90dd6ce33337df5487cf2",
+    "evidence/controller/usb-channel-review/shorter-escape-probe.json": "11e7cbb3b0214b09600539d8786eab86540c62501aafccf94a9b609f8698a117",
+    "evidence/controller/usb-channel-review/stackup-refresh/public-parameters.json": "b0ff5c65aab217392d4b4ff5df73f8b7e07ba82d7e62d5852982ce930d9cb816",
+    "scripts/audit_module_hub_channel.py": "77fb286cecea41bb00be5dcf36a66f2676c974df4f34af396d20c5dea2636cf7",
+    "scripts/capture_jlc_stackup.py": "831b7f300fcf348d98f4736ef577716251edeae0d64d1deb058620a02f652314",
+    "scripts/probe_module_usb_impedance.py": "81e30ed9819f86e1afd5e4f229eaad3629b86e148b0e0cd97c8c9d092c2981de",
+    "scripts/probe_module_usb_shorter_escape.py": "5c87d24c7422840b3823f52deb8494c4cca182f6c6253e936fcb0e8c10a53494"
+  }
+}
