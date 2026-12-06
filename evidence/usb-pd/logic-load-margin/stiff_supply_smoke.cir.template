@@ -1,0 +1,13 @@
+Unmodified vendor inverter nominal smoke
+.include @AUP_MODEL_PATH@
+VCC vcc 0 1.4
+VA a 0 PWL(0 1.4 1u 1.4 1.01u .4 3u .4 3.01u 1.4)
+XLOG y a vcc 0 SN74AUP1G04
+RL y 0 100k
+.control
+set wr_singlescale
+set wr_vecnames
+tran 1n 5u
+wrdata @WAVE_OUTPUT_PATH@ v(a) v(y) i(VCC)
+.endc
+.end

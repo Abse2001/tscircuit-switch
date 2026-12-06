@@ -1,0 +1,61 @@
+{
+  "status": "CONDITIONAL_FIVE_BRANCH_500uA_SCREEN_PASS_NOT_HARDWARE_QUALIFIED",
+  "input_sha256": "40e9ee0041c088c725dd999de7f710d41b9b9f2a9aacdf581f064d4134e2b6d9",
+  "parts": 31,
+  "pads": 75,
+  "inherited_pin_net_graph_exact": true,
+  "deliberately_changed_inherited_part": "R1985 1k to 4.7k; primary total feedback 14k to17.7k",
+  "bias_net_name_is_historical_not_new_nominal_voltage": true,
+  "bias_V": [
+    1.411360843580915,
+    1.524440061573462
+  ],
+  "ranges": {
+    "logic_VCC_V": [
+      1.3589754764507675,
+      1.5228765964499424
+    ],
+    "EN_high_V": [
+      1.2589754764507675,
+      1.4228765964499424
+    ],
+    "VIL_margin_V": [
+      0.07564141675776859,
+      0.13300680875747983
+    ],
+    "VIH_margin_V": [
+      0.460796075126356,
+      0.5693054949260279
+    ],
+    "EN_load_A": [
+      1.3884513955542695e-05,
+      1.560015314258731e-05
+    ],
+    "primary_cathode_A": [
+      0.0003148348067760897,
+      0.011089809896200014
+    ],
+    "one_feed_resistor_W": [
+      0.000347118763614599,
+      0.022925724578591072
+    ]
+  },
+  "checks": {
+    "conditional_VCC_table_range": true,
+    "EN_high_min_exceeds_1p223": true,
+    "VIL_margin_positive": true,
+    "VIH_margin_positive": true,
+    "output_load_below_20uA": true,
+    "primary_cathode_100uA_to_15mA": true
+  },
+  "old_14k_feedback_EN_high_lower_bound_at_new_current_hypothesis_V": 1.2158824839790507,
+  "new_nonrail_logic_current_allowance_A": 0.0005,
+  "allowance_is_manufacturer_guarantee": false,
+  "extra_backup_off_leakage_hypothesis_A": 1e-05,
+  "one_feed_resistor_rating_temperature_derating_accepted": false,
+  "logic_model_source": "https://www.ti.com/lit/zip/scem692",
+  "carrier_installed": false,
+  "partial_supply_and_full_power_path_accepted": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}

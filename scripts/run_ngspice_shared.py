@@ -21,7 +21,7 @@ lib.ngSpice_Command.argtypes=[C.c_char_p]
 lib.ngSpice_Command.restype=C.c_int
 assert lib.ngSpice_Init(C.cast(output,C.c_void_p),C.cast(output,C.c_void_p),C.cast(stopped,C.c_void_p),None,None,None,None)==0
 models=Path(os.environ.get('NGSPICE_CODEMODELS','/workspace/task-private/ngspice44/usr/lib/x86_64-linux-gnu/ngspice'))
-for name in ['analog.cm','table.cm','spice2poly.cm']:
+for name in ['analog.cm','table.cm','spice2poly.cm','xtradev.cm']:
     path=models/name
     if path.exists():lib.ngSpice_Command(('codemodel '+str(path)).encode())
 lib.ngSpice_Command(b'set ngbehavior=ps')

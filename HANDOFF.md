@@ -1,3 +1,15 @@
+# Logic-current margin correction — goal ACTIVE
+
+Carrier remains **547 tracks / 574 vias / 280 findings**, native SHA256 **af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155**. Root/registry1.0.17; carrier source/copper/parts/CAD unchanged.
+
+TI's unmodified inverter model exposed more normal non-rail input current than the earlier100µA hypothesis. Under an expanded500µA DC allowance the prior14k-feedback EN lower bound is1.215882V, below1.223V. New isolated `studies/pd-logic-load-margin.tsx` adds two feed branches (five total) and changes R1985 1k→4.7k (totalfeedback17.7k), preserving all inherited pin/net memberships and independentOVLO. **31parts/75pads**, zero native errors, typecheck and all31actual meshes/sixassets load; images inspected. Native PCB SHA256 **40e9ee0041c088c725dd999de7f710d41b9b9f2a9aacdf581f064d4134e2b6d9**. [Evidence, rejected initial stage, model hashes and reproduction](evidence/usb-pd/logic-load-margin/README.md).
+
+Conditional500µA steady-current screen passes: ENhighmin1.258975V, primarycathode0.314835–11.089810mA. Nine combined nominal TI reference+logic simulations complete: stableENmin1.431739V at4.1V; backupfaultVCCpeaks2.484297/2.597736V nominal/stressed. Switching current peaks~852µA exceed the steady allowance; no PVT/real-current or stability acceptance. Slow startup gives modeled0.511V ENpulse, and0.2–0.8V logic behavior remains unqualified. Do not mistake model power-down assumptions for silicon guarantees. Unrouted fixture remains uninstalled.
+
+Next resolve actual partial-power/enable gating and leakage/stability, OVLO/empty-battery recovery, clamps/discharge/current/inrush/thermal and real loads before compact routing/integration. Both-module compatibility/mating/boot, global supplies, USB SI, actual panel/folded ribbons and exactJ30/U62CAD remain open. Carrier CAD count stays295 previously loaded meshes. Not order-ready. Nothing currently needed from the user. No order/payment/merge/site or registry release.
+
+---
+
 # Backup bias clamp and reference SPICE study — goal ACTIVE
 
 Carrier remains **547 tracks / 574 vias / 280 findings**, native SHA256 **af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155**. No carrier copper, parts or power connection changed. Root/registry stays 1.0.17.
