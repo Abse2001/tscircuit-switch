@@ -1,3 +1,15 @@
+# Backup bias clamp and reference SPICE study — goal ACTIVE
+
+Carrier remains **547 tracks / 574 vias / 280 findings**, native SHA256 **af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155**. No carrier copper, parts or power connection changed. Root/registry stays 1.0.17.
+
+New isolated `studies/pd-bias-backup.tsx` adds independent U201 TLV431AIDBZR + 100k/100k backup clamp to the previous 24-part study. **27 parts / 67 pads**, all parent records/pads/CAD exact, native builds/typecheck pass, all 27 actual meshes load from six assets; schematic/PCB/plot inspected. Native PCB SHA256 **93217e862344726c34c8576d7e03e5bb7ddc4ff74aab16dd30a17111608a0067**. [Evidence, limitations and reproduction](evidence/usb-pd/bias-backup/README.md).
+
+Thirteen nominal vendor-reference SPICE experiments completed. Primary-open at20V gives logic peak2.475191V with backup, 18.703417V in the idealized negative control without backup; stressed22V/reference/R/C gives2.589939V. Conditional steady clamp2.370880–2.684266V. The bypassed-filter diagnostic oscillates; keep current100Ω/100nF. TI generic2009 nominal reference model is unmodified, hash recorded and private; full PD/logic/eFuse models are absent. These results develop voltage containment, **not** full fault fail-closed operation, PVT/stability or hardware acceptance. Fixture remains unrouted/uninstalled.
+
+Next qualify backup leakage/stability/feedback faults, partial-power/actual EN transitions and empty-battery/OVLO recovery, transient clamps/discharge/current/inrush and actual loads; then compact routing/integration only after qualification. Carrier global rails, module compatibility/mating/boot, USB SI, actual panel/ribbon mechanics and exactJ30/U62 models remain open. Not order-ready; nothing currently needed from the user. No order/payment/merge/site or registry release.
+
+---
+
 # Independent PD enable / OVLO study — goal ACTIVE
 
 Carrier unchanged: c74ca56, **547 tracks / 574 vias / 280 findings**, native **af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155**. Root/registry remains 1.0.17.

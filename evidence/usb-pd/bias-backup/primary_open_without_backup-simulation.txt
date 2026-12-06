@@ -1,0 +1,54 @@
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-44.2 shared library
+stdout ** Creation Date: Sun Jan 12 08:19:15 UTC 2025
+stdout ******
+stdout Note: Compatibility modes selected: ps
+stdout Circuit: nominal tlv431 backup study primary_open_without_backup
+stdout Reducing trtol to 1 for xspice 'A' devices
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout raw_vbus_boundary                            0
+stdout input_bias_mid_a                   4.97454e-05
+stdout input_bias_1v41_review             9.94908e-05
+stdout input_bias_mid_b                   4.97454e-05
+stdout input_ref_top_mid                  8.90181e-05
+stdout input_ref_top_mid_2                8.81454e-05
+stdout input_ref_sense                    8.72727e-05
+stdout pd_sink_gate_n_boundary            9.72825e-05
+stdout input_bias_mid_c                   4.97454e-05
+stdout input_logic_vcc                    9.84526e-05
+stdout working                                      1
+stdout primary_k                          9.94909e-05
+stdout xprimary.n59715                           1.24
+stdout xprimary.g_g4_int1                 6.03982e-07
+stdout xprimary.g_g4_int2                  -0.0014398
+stdout xprimary.stage2                     -0.0014398
+stdout xprimary.stage1                     -0.0014398
+stdout xprimary.x_d1.g1_int1                  4.95821
+stdout xprimary.x_d1.g1_int2                0.0014398
+stdout xprimary.n59689                          0.015
+stdout xprimary.x_d2.g1_int1             -1.64398e-11
+stdout xprimary.x_d2.g1_int2               -0.0164398
+stdout xprimary.x_d3.g1_int1               6.4768e-07
+stdout xprimary.x_d3.g1_int2             -9.94909e-05
+stdout pd_cmd                                       0
+stdout b.xprimary.x_d3.bg1#branch                   0
+stdout b.xprimary.x_d2.bg1#branch                   0
+stdout b.xprimary.x_d1.bg1#branch                   0
+stdout b.xprimary.bg_g4#branch                      0
+stdout vpd#branch                                   0
+stdout v.xprimary.v_v1#branch            -1.64398e-11
+stdout v.xprimary.v_v2#branch                       0
+stdout vwork#branch                                 0
+stdout vin#branch                         3.17524e-08
+stdout a.xprimary.x_d3.ag1#branch_1_0               0
+stdout a.xprimary.x_d2.ag1#branch_1_0               0
+stdout a.xprimary.x_d1.ag1#branch_1_0               0
+stdout a.xprimary.ag_g4#branch_1_0                  0
+--ready--
+stdout No. of Data Rows : 12231

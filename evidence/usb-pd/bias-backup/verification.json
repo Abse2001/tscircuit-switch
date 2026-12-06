@@ -1,0 +1,23 @@
+{
+  "status": "PASS_ADDITIVE_BACKUP_GRAPH_AND_LIMITED_NOMINAL_REFERENCE_SIMULATIONS",
+  "input_sha256": "93217e862344726c34c8576d7e03e5bb7ddc4ff74aab16dd30a17111608a0067",
+  "parts": 27,
+  "pads": 67,
+  "all_previous_24_part_records_pads_pin_graph_CAD_and_board_exact": true,
+  "conditional_backup_steady_ceiling_V": [
+    2.370880472208559,
+    2.6842658845958316
+  ],
+  "conditional_normal_min_primary_cathode_A_with_10uA_extra_backup_leakage_hypothesis": 0.0002094870009693667,
+  "nominal_fault_with_backup_max_logic_VCC_V": 2.47519114,
+  "negative_control_without_backup_max_logic_VCC_V": 18.7034171,
+  "simulation_scenarios_including_diagnostics": 13,
+  "nominal_cases_are_tolerance_or_hardware_proof": false,
+  "extra_backup_off_leakage_hypothesis_qualified": false,
+  "full_logic_eFuse_PD_transient_model_used": false,
+  "all_single_fault_fail_closed_operation_accepted": false,
+  "reference_temperature_stability_fault_and_hardware_accepted": false,
+  "carrier_installed": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}
