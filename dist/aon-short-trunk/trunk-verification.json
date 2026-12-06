@@ -1,0 +1,113 @@
+{
+  "status": "PASS_AON_CONNECTIVITY_AND_PRESERVATION_NOT_SOURCE_OR_POWER_ACCEPTANCE",
+  "input_sha256": "267a22066c6bbbdae3a747289d96529737b506c31c20fbd2ee81377eb6b85845",
+  "tracks": 553,
+  "vias": 611,
+  "replaces_perimeter_trunk_mm": 303.009754,
+  "new_trunk_barrels": [
+    {
+      "x": 1.932816,
+      "y": -34.5,
+      "outer_diameter": 0.45,
+      "hole_diameter": 0.3
+    },
+    {
+      "x": 1.8,
+      "y": -31.9,
+      "outer_diameter": 0.45,
+      "hole_diameter": 0.3
+    },
+    {
+      "x": -4.2,
+      "y": -25.1,
+      "outer_diameter": 0.45,
+      "hole_diameter": 0.3
+    },
+    {
+      "x": 8.6,
+      "y": 9.9,
+      "outer_diameter": 0.45,
+      "hole_diameter": 0.3
+    },
+    {
+      "x": 9.8,
+      "y": 20.7,
+      "outer_diameter": 0.45,
+      "hole_diameter": 0.3
+    },
+    {
+      "x": 10.432816,
+      "y": 38.5,
+      "outer_diameter": 0.45,
+      "hole_diameter": 0.3
+    }
+  ],
+  "inner_GND_difference_outside_new_copper_regions_mm2": {
+    "inner1": 2.282542034613526e-18,
+    "inner2": 0.0
+  },
+  "minimum_inner2_trunk_to_bottom_reserved_signal_gap_mm": 1.1945725331188026,
+  "remaining_findings": 264,
+  "old_tracks_preserved": 551,
+  "all_604_original_barrels_preserved": true,
+  "new_GND_stitch_barrels": [
+    {
+      "x": 7.71,
+      "y": 18.7,
+      "outer_diameter": 0.45,
+      "hole_diameter": 0.3
+    }
+  ],
+  "all_parts_pads_poses_logic_CAD_holes_and_board_settings_exact": true,
+  "AON_connected_pads_before": [
+    15,
+    6
+  ],
+  "AON_connected_pads_after": 21,
+  "selected_nets": 193,
+  "selected_ports": 1013,
+  "ground_connected_pads": 346,
+  "CTRL_connected_pads": 72,
+  "connected_inner_main_GND_symmetric_difference_mm2": {
+    "inner1": 3.2869216311261997,
+    "inner2": 0.0
+  },
+  "inner_GND_difference_outside_new_stitch_regions_mm2": {
+    "inner1": 3.2869216311262006,
+    "inner2": 0.0
+  },
+  "outer_inner_plane_drill_findings": 0,
+  "minimum_new_stitch_via_to_pad_edge_gap_mm": 0.15499999999999758,
+  "all_ten_NPTH_checked_for_all_new_copper": true,
+  "minimum_new_ground_copper_to_NPTH_gap_mm": 23.942980516880738,
+  "minimum_NPTH_copper_gap_mm": 6.551159042829757,
+  "minimum_same_layer_reserved_signal_edge_gap_mm_top_and_bottom": 2.4641841729571885,
+  "trunk_wire_length_mm": 84.5902703249222,
+  "finite_width_changes": [],
+  "wire_only_resistance_scenarios_ohm": {
+    "35um_20C": 0.10416687574297563,
+    "18um_20C": 0.20254670283356377,
+    "18um_85C": 0.2542872580723976,
+    "18um_125C": 0.28612759975783386
+  },
+  "wire_scenario_limits": "Conditional thickness/temperature scenarios, not fab minima or current/thermal ratings. Excludes six trunk via barrels, source, contacts, old branches, return, capacitor impedance and transients.",
+  "actual_meshes_loaded": 295,
+  "missing_exact_models": [
+    "J30",
+    "U62"
+  ],
+  "warnings": {
+    "routing": {
+      "pcb_port_not_connected_error": 264,
+      "pcb_trace_style_warning": 70,
+      "pcb_copper_pour_isolated_warning": 447
+    },
+    "placement": {
+      "pcb_component_missing_courtyard_warning": 1
+    }
+  },
+  "source_regulator_enable_or_firmware_added": false,
+  "AON_current_voltage_drop_startup_SI_mechanics_and_hardware_accepted": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}

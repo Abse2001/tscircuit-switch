@@ -1,0 +1,57 @@
+{
+  "input_sha256": "267a22066c6bbbdae3a747289d96529737b506c31c20fbd2ee81377eb6b85845",
+  "scope": "Independent diagnostic of PD_SCL pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 2,
+  "rail_vias": 8,
+  "contacts": 124,
+  "rail_ports": 3,
+  "rail_port_components": 1,
+  "main_component_ports": 3,
+  "disconnected_rail_ports": 0,
+  "groups": [
+    {
+      "ports": [
+        {
+          "id": "pcb_port_1196",
+          "kind": "port",
+          "label": "U97.pin42",
+          "layers": [
+            "top"
+          ],
+          "x": -16.25,
+          "y": -34.75
+        },
+        {
+          "id": "pcb_port_1385",
+          "kind": "port",
+          "label": "U90.pin7",
+          "layers": [
+            "top"
+          ],
+          "x": 7.299996,
+          "y": 39.750066
+        },
+        {
+          "id": "pcb_port_1413",
+          "kind": "port",
+          "label": "R1900.pin2",
+          "layers": [
+            "top"
+          ],
+          "x": 9.567184,
+          "y": 39
+        }
+      ],
+      "port_count": 3,
+      "pour_ids": [],
+      "pour_count": 0,
+      "total_pour_area_mm2": 0
+    }
+  ],
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}

@@ -1,3 +1,13 @@
+# AON trunk shortened 303 mm → 84.6 mm — 2026-12-06, goal ACTIVE, not order-ready
+
+The perimeter AON trunk (a top-layer run around the left edge of the board, C934.1→R1903.1, 303.0 mm) is **replaced** by a direct 0.4 mm trunk from R934.1 to R1900.1: **84.59 mm**, mostly on the bottom layer, with a 9 mm inner2 hop, a 10.9 mm top hop and 6 vias. Latest native: `dist/aon-short-trunk/circuit.json`, SHA256 **267a22066c6bbbdae3a747289d96529737b506c31c20fbd2ee81377eb6b85845**. **553 tracks / 611 vias / 264 unresolved port findings.** Source `studies/aon-short-trunk.tsx`, same USB-tuned baseline `4e3fa995…`. One ground stitch (R100.2 → inner1) replaces the old three. [Details, before/after plot, reproduction](evidence/power/aon-short-trunk/README.md).
+
+`scripts/check_aon_short_trunk.sh` passes end to end. All 551 old tracks and 604 old barrels are exact. AON 21/21, GND 346/346 and CTRL 72/72 connected; 193 nets / 1013 ports pass. Drill findings 0. Reference audits are no worse than baseline. Inner GND changes only at the new copper. `npm run check` passes. Wire-only resistance falls from 0.373 Ω to 0.104 Ω (35 µm at 20 °C). Warnings: 70 style / 447 isolated pour / 1 courtyard. `dist/aon-global-trunk` (`cb66427b…`) is kept and superseded.
+
+All open order gates below are unchanged: AON source/load/startup qualification, global rails/charging, both-module validation, USB electrical, RGB bridge/display/ribbons/enclosure, exact J30/U62 CAD, isolated-pour cleanup, full DFM and hardware acceptance. No order, payment, merge, site or registry publication. **GitHub only. Goal remains ACTIVE.**
+
+---
+
 # Latest GitHub checkpoint review — 2026-12-06
 
 This commit saves the latest validated routing candidate; it is **not an all-specification pass or permission to manufacture**. Latest native: `dist/aon-global-trunk/circuit.json`, SHA256 `cb66427b15b542b92a988536ad2510cf7cf4ba17f39a0f04f7ebb3e9d7efc901`. Result: **555 tracks, 607 vias, 264 unresolved port findings**. All 21 AON pads now connect physically; existing 551 tracks and 604 barrels are preserved. See the detailed chapter below and [checkpoint evidence](evidence/power/aon-global-trunk/README.md).
