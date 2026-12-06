@@ -1,0 +1,205 @@
+{
+  "status": "PASS_PCB_GEOMETRY_AND_WIRE_LENGTH_BALANCE_NOT_CHANNEL_TIMING_OR_SI_ACCEPTANCE",
+  "input_sha256": "4e3fa9959d523a8a80e58b17eaeee4364f7614ff13c2fc5da7d3b0da0a94067b",
+  "tracks": 551,
+  "vias": 604,
+  "remaining_findings": 264,
+  "unchanged_tracks": 549,
+  "only_reworked_tracks": [
+    "hub_upstream_pair_HUB_UPSTREAM_P_0",
+    "module_usb_pair_USB_HOST_P_0"
+  ],
+  "all_604_barrel_geometries_and_bindings_exact": true,
+  "parts_pads_poses_logic_CAD_exact": true,
+  "connected_inner_GND_symmetric_difference_mm2": {
+    "inner1": 0.0,
+    "inner2": 0.0
+  },
+  "selected_nets": 192,
+  "selected_ports": 992,
+  "ground_pads": 346,
+  "control_supply_pads": 72,
+  "outer_inner_plane_drill_findings": 0,
+  "RF_reference_comparison": {
+    "saved_phase_null_27_0": {
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "saved_phase_null_27_1": {
+      "before_mm2": 0.6838408319391176,
+      "after_mm2": 0.6838408319391176
+    },
+    "saved_phase_null_71_0": {
+      "before_mm2": 0.3138310902639051,
+      "after_mm2": 0.3138310902639051
+    },
+    "saved_phase_null_72_0": {
+      "before_mm2": 0.5258440097546461,
+      "after_mm2": 0.5258440097546461
+    },
+    "saved_phase_null_72_1": {
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "clock_HUB_XTAL1_0": {
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "clock_HUB_XTAL1_1": {
+      "before_mm2": 0.004831584691795163,
+      "after_mm2": 0.004831584691795163
+    },
+    "clock_HUB_XTAL1_2": {
+      "before_mm2": 0.04520725986419054,
+      "after_mm2": 0.04520725986419054
+    },
+    "clock_HUB_XTAL2_0": {
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "clock_HUB_XTAL2_1": {
+      "before_mm2": 0.02478179660347607,
+      "after_mm2": 0.02478179660347607
+    },
+    "clock_HUB_XTAL2_2": {
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "saved_phase_null_103_0": {
+      "before_mm2": 0.4173268156848472,
+      "after_mm2": 0.4173268156848472
+    },
+    "saved_phase_null_104_0": {
+      "before_mm2": 0.5700924867784398,
+      "after_mm2": 0.5700924867784398
+    },
+    "saved_phase_null_105_0": {
+      "before_mm2": 0.0869128929205896,
+      "after_mm2": 0.0869128929205896
+    },
+    "saved_phase_null_106_0": {
+      "before_mm2": 0.11510681438432958,
+      "after_mm2": 0.11510681438432958
+    },
+    "usb_switch_AUDIO_XTI_0": {
+      "before_mm2": 0.1888279284603045,
+      "after_mm2": 0.1888279284603045
+    },
+    "usb_switch_AUDIO_XTI_1": {
+      "before_mm2": 0.7165753054240556,
+      "after_mm2": 0.7165753054240556
+    },
+    "usb_switch_AUDIO_XTI_2": {
+      "before_mm2": 0.347129936592368,
+      "after_mm2": 0.347129936592368
+    },
+    "usb_switch_AUDIO_XTO_0": {
+      "before_mm2": 0.10681710730156972,
+      "after_mm2": 0.10681710730156972
+    },
+    "usb_switch_AUDIO_XTO_1": {
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "usb_switch_AUDIO_XTO_2": {
+      "before_mm2": 0.340473648379722,
+      "after_mm2": 0.340473648379722
+    },
+    "audio_pair_AUDIO_USB_N_0": {
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "audio_pair_AUDIO_USB_P_0": {
+      "before_mm2": 0.06870396180529767,
+      "after_mm2": 0.06870396180529767
+    },
+    "upstream_pair_USB_PORT3_N_0": {
+      "before_mm2": 0.01837839147824647,
+      "after_mm2": 0.01837839147824647
+    },
+    "upstream_pair_USB_PORT3_P_0": {
+      "before_mm2": 0.09209706063611067,
+      "after_mm2": 0.09209706063611067
+    },
+    "upstream_pair_USB_PORT3_P_1": {
+      "before_mm2": 0.7022591993414363,
+      "after_mm2": 0.7022591993414363
+    },
+    "hub_upstream_pair_HUB_UPSTREAM_N_0": {
+      "before_mm2": 0.01706854009117042,
+      "after_mm2": 0.01706854009117042
+    },
+    "hub_upstream_pair_HUB_UPSTREAM_P_0": {
+      "before_mm2": 0.019108473576005754,
+      "after_mm2": 0.019108473576005754
+    },
+    "module_usb_pair_USB_HOST_N_0": {
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "module_usb_pair_USB_HOST_P_0": {
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    }
+  },
+  "new_bay_reference_checks": [
+    {
+      "net": "USB_HOST_P",
+      "layer": "top",
+      "0p4mm_reference_missing_area_mm2": 0.0,
+      "height_mm": 0.8834204186764473,
+      "run_mm": 1.0,
+      "parallel_leg_edge_gap_mm": 0.35,
+      "parallel_leg_overlap_length_mm": 0.48342041867644725
+    },
+    {
+      "net": "USB_HOST_P",
+      "layer": "bottom",
+      "0p4mm_reference_missing_area_mm2": 0.0,
+      "height_mm": 0.8834204186764473,
+      "run_mm": 1.0,
+      "parallel_leg_edge_gap_mm": 0.35,
+      "parallel_leg_overlap_length_mm": 0.48342041867644725
+    },
+    {
+      "net": "HUB_UPSTREAM_P",
+      "layer": "bottom",
+      "0p4mm_reference_missing_area_mm2": 0.0,
+      "height_mm": 1.7181624340535642,
+      "run_mm": 1.0,
+      "parallel_leg_edge_gap_mm": 0.35,
+      "parallel_leg_overlap_length_mm": 1.3181624340535643
+    }
+  ],
+  "wire_length_mm": {
+    "USB_HOST": {
+      "N": 27.108782369953403,
+      "P": 27.108782369953403,
+      "N_minus_P_mm": 0.0
+    },
+    "HUB_UPSTREAM": {
+      "N": 29.909346512671263,
+      "P": 29.909346512671263,
+      "N_minus_P_mm": 0.0
+    }
+  },
+  "combined_wire_mismatch_N_minus_P_mm": 0.0,
+  "actual_meshes_loaded": 295,
+  "missing_exact_models": [
+    "J30",
+    "U62"
+  ],
+  "warnings": {
+    "routing": {
+      "pcb_port_not_connected_error": 264,
+      "pcb_trace_style_warning": 69,
+      "pcb_copper_pour_isolated_warning": 440
+    },
+    "placement": {
+      "pcb_component_missing_courtyard_warning": 1
+    }
+  },
+  "impedance_full_channel_timing_tuning_self_coupling_eye_and_hardware_accepted": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}

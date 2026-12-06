@@ -1,3 +1,17 @@
+# USB PCB wire-length tuning — goal ACTIVE, not order-ready
+
+Working engineering source `studies/usb-length-tuning.tsx`, flags `GROUND_REPAIR=1 CHANNEL_PULLUP=1`. Native `dist/usb-length-tuning/circuit.json` SHA256 **4e3fa9959d523a8a80e58b17eaeee4364f7614ff13c2fc5da7d3b0da0a94067b**. **551 tracks / 604 full-stack 0.45/0.30 mm vias / 264 unresolved port findings**. [Scope, native plot, validation, limits and reproduction](evidence/controller/usb-length-tuning/README.md). Frozen prior 6393981 native remains available. Root/receipts stay1.0.17; no registry/site release.
+
+Only the module and hub P tracks change, using three bounded chamfered tuning sections. All549 other tracks, all604 barrels, all parts/pads/poses/logic/CAD/settings remain exact. Both connected inner main GND planes have zero symmetric-difference area versus baseline; four module return annuli still fully contained on both. Actual new sections have .25mm copper, .2mm chamfers,1mm runs and .4mm adjacent-main-GND margin without transition exclusions. Nominal parallel-leg edge spacing .35mm; self-coupling/effective delay unqualified.
+
+Module N/P wire lengths both27.108782370mm; hub N/P both29.909346513mm. Combined wire mismatch falls5.564119093→0mm within numeric precision. This is PCB pad-centre wire balance only: six vias/leg unchanged; actual via/connector/module/package propagation, tuning coupling, tapers, impedance/skew/eye/enumeration/hardware remain open. Do not extend prior uniform7628 calculator88.677Ω result to the real channel or tuning sections. Future extraction can require revising tuning.
+
+Typecheck/native/independent hard geometry pass;192nets/992ports pass;346GND/72CTRL pads connect; supply/control partitions preserved; minimum-width module continuity passes. Outer/inner/plane drill findings0. Old RF lateral diagnostics not worse; new three sections pass .4mm reference strips.295 actual meshes load,0 failures; exactJ30/U62 missing. Warnings69style/440isolatedpour/1courtyard (prior70/437/1); isolated-pour cleanup remains required. Acceptance reports now bind native input hashes.
+
+Next establish full channel electrical timing/field and package/module budget, qualify tuning and transitions, then continue host/recovery/enable+BSP, startup/protection/charging/global rails, both-module current/boot/mating, actual RGB bridge/display power/folded-ribbon/enclosure, exactCAD and fullDFM/remainingrouting. Mux remains default-disabled, recovery alternative destination unrouted. Nothing needed from user currently. No order/payment/merge.
+
+---
+
 # USB channel length and stackup review — goal ACTIVE
 
 Carrier remains the validated `461e19a` geometry: `studies/module-usb-fields.tsx`, native SHA256 **6393981b03abde5536a3b7930b9b6f2b6a56fa5326d5603700104783acc31eaa**, 551 tracks / 604 vias / 264 findings. This review changes no carrier copper, parts, pads, CAD, power or enable logic. [Review, public calculator receipts, exact channel topology, margin sensitivity and unapplied escape probe](evidence/controller/usb-channel-review/README.md).
