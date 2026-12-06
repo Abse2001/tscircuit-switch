@@ -1,0 +1,66 @@
+{
+  "status": "PASS_ALL_7_ACTUAL_FIXTURE_MESHES_LOAD_ONLY",
+  "input_sha256": "ee54a14129355b5c88d81f32145f2af9d7dc5fe08bd2e967aacc40355c30d28b",
+  "actual_placed_meshes_loaded": 7,
+  "failed_mesh_loads": 0,
+  "assets": [
+    {
+      "uuid": "d777607a152f4f3aac9bb0d0c14ed6fd",
+      "path": "mechanical/supplier-models/d777607a152f4f3aac9bb0d0c14ed6fd.obj",
+      "sha256": "b579ed36991ffc8657e2b5bba0fd00fea2f2aa889925092ca9c543ce88ba8199",
+      "source_url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C183104.obj?uuid=d777607a152f4f3aac9bb0d0c14ed6fd&cachebust_origin="
+    },
+    {
+      "uuid": "ac9b32e974bc448eab36b1293f859dcb",
+      "path": "mechanical/supplier-models/ac9b32e974bc448eab36b1293f859dcb.obj",
+      "sha256": "3af4d2000750b3be8149bdf53d8b14743d96fc20c1c8a963704802ada85759f2",
+      "source_url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin="
+    },
+    {
+      "uuid": "026a4a15ab5c4a92ac0e421d6d013717",
+      "path": "mechanical/supplier-models/026a4a15ab5c4a92ac0e421d6d013717.obj",
+      "sha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "source_url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C11702.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin="
+    }
+  ],
+  "models": [
+    {
+      "name": "U2040",
+      "vertices": 4944,
+      "triangles": 9872
+    },
+    {
+      "name": "C2040",
+      "vertices": 878,
+      "triangles": 1720
+    },
+    {
+      "name": "C2041",
+      "vertices": 878,
+      "triangles": 1720
+    },
+    {
+      "name": "R2041",
+      "vertices": 289,
+      "triangles": 590
+    },
+    {
+      "name": "R2042",
+      "vertices": 289,
+      "triangles": 590
+    },
+    {
+      "name": "R2043",
+      "vertices": 289,
+      "triangles": 590
+    },
+    {
+      "name": "R2044",
+      "vertices": 289,
+      "triangles": 590
+    }
+  ],
+  "carrier_mesh_count_changed": false,
+  "carrier_installed": false,
+  "mechanical_and_hardware_accepted": false
+}

@@ -1,0 +1,196 @@
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-44.2 shared library
+stdout ** Creation Date: Sun Jan 12 08:19:15 UTC 2025
+stdout ******
+stdout Note: Compatibility modes selected: ps
+stdout Circuit: ref3312 nominal isolated startup
+stdout Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stderr Note: Starting dynamic gmin stepping
+stderr Note: Dynamic gmin stepping completed
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout target                                       0
+stdout reg_source                         2.09849e-07
+stdout chg_regn_boundary                  2.09849e-07
+stdout xref.25                           -2.76957e-08
+stdout chg_limit_1v25_review             -1.11416e-08
+stdout xref.71                             -0.0277069
+stdout xref.81                              -0.346336
+stdout xref.72                              0.0277069
+stdout xref.80                             0.00366416
+stdout xref.4                                0.574855
+stdout xref.5                             5.75709e-10
+stdout xref.6                                       0
+stdout xref.7                             2.09849e-07
+stdout xref.8                             2.09849e-07
+stdout xref.9                             2.09849e-07
+stdout xref.10                            7.81122e-13
+stdout xref.11                            2.09848e-07
+stdout xref.12                            2.09254e-07
+stdout xref.13                            2.09849e-07
+stdout xref.14                            1.95281e-13
+stdout xref.15                            1.02682e-07
+stdout xref.16                            1.02682e-07
+stdout xref.17                            2.09839e-07
+stdout xref.18                            2.09849e-07
+stdout xref.19                            1.00511e-11
+stdout xref.20                               0.599505
+stdout xref.21                               0.599505
+stdout xref.22                               0.558154
+stdout xref.23                               0.558154
+stdout xref.24                           -2.76957e-08
+stdout xref.26                            2.01376e-06
+stdout xref.27                            2.01009e-06
+stdout xref.28                            2.01019e-06
+stdout xref.29                            2.09849e-07
+stdout xref.30                                      0
+stdout xref.31                            9.93031e-07
+stdout xref.32                            9.93031e-07
+stdout xref.33                            2.09828e-11
+stdout xref.34                                      0
+stdout xref.35                            9.92932e-11
+stdout xref.36                            2.01009e-06
+stdout xref.37                           -2.76957e-08
+stdout xref.38                            2.01376e-06
+stdout xref.39                            2.01009e-06
+stdout xref.40                            2.01009e-06
+stdout xref.41                            1.04924e-07
+stdout xref.42                            1.02682e-07
+stdout xref.43                            1.02682e-07
+stdout xref.44                              0.0277069
+stdout xref.45                               0.701914
+stdout xref.46                             -0.0277069
+stdout xref.47                              -0.702447
+stdout xref.48                              -0.702518
+stdout xref.49                            5.53001e-16
+stdout xref.50                            2.01376e-06
+stdout xref.51                            5.53001e-16
+stdout xref.52                           -2.76957e-08
+stdout xref.53                               0.701985
+stdout xref.54                              -0.702447
+stdout xref.55                               0.701914
+stdout xref.56                            1.04924e-07
+stdout xref.57                           -3.34249e-07
+stdout xref.58                              -0.593883
+stdout xref.59                            2.09849e-07
+stdout xref.60                            2.01376e-06
+stdout xref.61                             1.3989e-07
+stdout xref.62                             1.3989e-07
+stdout xref.63                            2.09849e-07
+stdout xref.64                             1.3989e-07
+stdout xref.65                            2.09849e-07
+stdout xref.66                                     -1
+stdout xref.67                            2.09849e-07
+stdout xref.68                            2.09849e-07
+stdout xref.69                              -0.715856
+stdout xref.70                            1.04924e-07
+stdout xref.73                            1.04924e-07
+stdout xref.74                            1.04924e-07
+stdout xref.75                            -0.00698397
+stdout xref.76                              0.0069345
+stdout xref.77                               0.701914
+stdout xref.78                              -0.702447
+stdout xref.79                               0.658664
+stdout xref.82                            2.01019e-06
+stdout xref.83                                1.19999
+stdout xref.84                                    178
+stdout xref.85                                   1.78
+stdout xref.86                            2.09849e-07
+stdout xref.87                            1.67518e-06
+stdout xref.88                                    178
+stdout xref.89                                   1.78
+stdout xref.90                            2.09849e-07
+stdout xref.91                                      1
+stdout xref.92                            1.67518e-06
+stdout xref.93                               0.745869
+stdout xref.94                               0.757438
+stdout xref.95                                1.17484
+stdout xref.96                              0.0543733
+stdout xref.97                               0.686354
+stdout xref.98                               0.465461
+stdout xref.99                               0.757575
+stdout xref.100                              0.445216
+stdout xref.101                               1.13111
+stdout xref.102                             0.0594648
+stdout xref.103                               1.13111
+stdout xref.104                              0.770713
+stdout xref.105                               1.16648
+stdout xref.106                             0.0490512
+stdout xref.107                              0.770713
+stdout xref.108                            0.00118377
+stdout xref.109                                     4
+stdout xref.110                               1.19994
+stdout xref.111                               5.83994
+stdout xref.112                                     0
+stdout chg_limit_mid_review               -1.0245e-08
+stdout chg_ilim_hiz_review                -9.3483e-09
+stdout e.xref.e38#branch                 -9.99999e-13
+stdout e.xref.e37#branch                 -1.00001e-12
+stdout e.xref.e36#branch                 -1.20118e-06
+stdout e.xref.e35#branch                     -0.00012
+stdout e.xref.e34#branch                    -1.78e-07
+stdout e.xref.e32#branch                    -1.78e-07
+stdout e.xref.e31#branch                 -1.00202e-12
+stdout e.xref.e30#branch                  5.93957e-13
+stdout e.xref.e29#branch                  5.74928e-13
+stdout e.xref.e28#branch                  4.36932e-19
+stdout e.xref.e25#branch                 -1.14986e-12
+stdout e.xref.e24#branch                  -5.9403e-13
+stdout e.xref.e21#branch                  2.06795e-25
+stdout e.xref.e20#branch                  2.06795e-25
+stdout e.xref.e19#branch                  1.02073e-09
+stdout e.xref.e18#branch                 -1.02073e-09
+stdout e.xref.e15#branch                  5.33428e-07
+stdout e.xref.e13#branch                 -1.00001e-12
+stdout e.xref.e12#branch                 -1.00001e-12
+stdout e.xref.e11#branch                 -1.00001e-12
+stdout e.xref.e8#branch                  -9.92932e-13
+stdout e.xref.e7#branch                             0
+stdout e.xref.e6#branch                  -2.09828e-13
+stdout e.xref.e5#branch                  -9.99999e-13
+stdout e.xref.e4#branch                  -0.000703947
+stdout e.xref.e3#branch                   0.000703947
+stdout e.xref.e27#branch                  3.25462e-14
+stdout e.xref.e26#branch                  3.25504e-14
+stdout v.xref.v149#branch                 1.32056e-19
+stdout v.xref.v148#branch                 1.37823e-19
+stdout v.xref.v147#branch                -5.83994e-09
+stdout v.xref.v146#branch                -1.18377e-11
+stdout v.xref.v30#branch                       -2e-06
+stdout v.xref.v29#branch                    -1.78e-09
+stdout v.xref.v27#branch                    -1.78e-09
+stdout v.xref.v25#branch                  3.31782e-09
+stdout v.xref.v22#branch                  5.39538e-19
+stdout v.xref.v21#branch                            0
+stdout v.xref.v20#branch                            0
+stdout v.xref.v19#branch                            0
+stdout v.xref.v26#branch                 -3.46336e-10
+stdout vreg#branch                        2.09849e-08
+stdout vset#branch                                  0
+tran: 11.6%
+ Reference value :  5.77616e-03
+tran: 18.7%
+tran: 25.7%
+ Reference value :  1.05958e-02
+tran: 33.4%
+ Reference value :  1.51895e-02
+tran: 40.1%
+tran: 47.1%
+ Reference value :  1.99922e-02
+tran: 54.6%
+tran: 61.1%
+ Reference value :  2.44886e-02
+tran: 68.0%
+ Reference value :  2.89927e-02
+tran: 74.7%
+tran: 81.8%
+ Reference value :  3.34261e-02
+tran: 88.0%
+ Reference value :  3.81432e-02
+tran: 95.5%
+--ready--
+stdout No. of Data Rows : 17562

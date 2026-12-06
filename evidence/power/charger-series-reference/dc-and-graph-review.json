@@ -1,0 +1,164 @@
+{
+  "status": "PASS_ISOLATED_GRAPH_MESHES_AND_CONDITIONAL_REFERENCE_SCREENS_NOT_CHARGER_STARTUP_ACCEPTANCE",
+  "checks": {
+    "schematic": {
+      "input_sha256": "36080f8e8cd5a27b7f3a707553782a37655ff7b694f6a6bf3e0fe92bed76695c",
+      "native_errors": 0
+    },
+    "pcb": {
+      "input_sha256": "ee54a14129355b5c88d81f32145f2af9d7dc5fe08bd2e967aacc40355c30d28b",
+      "native_errors": 0
+    }
+  },
+  "components": 7,
+  "conductive_pads": 15,
+  "actual_meshes_loaded": 7,
+  "top_equivalent_ohm": 1918.3673469387754,
+  "ILIM_thevenin_ohm": 1609.5890410958903,
+  "nominal_ILIM_V": 1.0488013698630136,
+  "nominal_divider_current_A": 0.00010488013698630137,
+  "full_temp_max_reference_IQ_A": 8.5e-06,
+  "screens": {
+    "25C_static": {
+      "corners": 64,
+      "reference_fractional_error_allowance": 0.0017000000000000001,
+      "ILIM_min_V": 1.0411942340183438,
+      "ILIM_max_V": 1.056341454350636,
+      "maximum_divider_input_A": 0.00010737819115815693,
+      "minimum_margin_to_1V_V": 0.04119423401834377,
+      "minimum_margin_to_1p08V_V": 0.023658545649364093,
+      "unqualified_reference_positive_error_headroom_V": 0.028197123794344144,
+      "low_corner": {
+        "ILIM_V": 1.0411942340183438,
+        "reference_V": 1.247875,
+        "divider_input_A": 0.00010667113474932756,
+        "R_signs": [
+          0.01,
+          0.01,
+          0.01,
+          -0.01
+        ],
+        "pin_leakage_A": 1.5e-06
+      },
+      "high_corner": {
+        "ILIM_V": 1.056341454350636,
+        "reference_V": 1.252125,
+        "divider_input_A": 0.00010308826280699371,
+        "R_signs": [
+          -0.01,
+          -0.01,
+          -0.01,
+          0.01
+        ],
+        "pin_leakage_A": -1.5e-06
+      },
+      "full_hardware_guarantee": false
+    },
+    "full_temperature_conditional": {
+      "corners": 64,
+      "reference_fractional_error_allowance": 0.0066500000000000005,
+      "ILIM_min_V": 1.0360194939142129,
+      "ILIM_max_V": 1.0615496211476974,
+      "maximum_divider_input_A": 0.0001079025918430884,
+      "minimum_margin_to_1V_V": 0.036019493914212886,
+      "minimum_margin_to_1p08V_V": 0.018450378852302718,
+      "unqualified_reference_positive_error_headroom_V": 0.021989839285193442,
+      "low_corner": {
+        "ILIM_V": 1.0360194939142129,
+        "reference_V": 1.2416874999999998,
+        "divider_input_A": 0.00010614843372870825,
+        "R_signs": [
+          0.01,
+          0.01,
+          0.01,
+          -0.01
+        ],
+        "pin_leakage_A": 1.5e-06
+      },
+      "high_corner": {
+        "ILIM_V": 1.0615496211476974,
+        "reference_V": 1.2583125000000002,
+        "divider_input_A": 0.00010360392288591059,
+        "R_signs": [
+          -0.01,
+          -0.01,
+          -0.01,
+          0.01
+        ],
+        "pin_leakage_A": -1.5e-06
+      },
+      "full_hardware_guarantee": false
+    }
+  },
+  "ideal_settled_fault_screens": [
+    {
+      "fault": "R2041_open",
+      "ideal_settled_ILIM_V": 0.2192982456140351,
+      "classification": "HiZ_expected"
+    },
+    {
+      "fault": "R2042_open",
+      "ideal_settled_ILIM_V": 0.2192982456140351,
+      "classification": "HiZ_expected"
+    },
+    {
+      "fault": "R2043_open",
+      "ideal_settled_ILIM_V": 1.0416666666666665,
+      "classification": "100mA_ADC_bin_nominal"
+    },
+    {
+      "fault": "R2041_short",
+      "ideal_settled_ILIM_V": 1.1385199240986716,
+      "classification": "UNSAFE_OR_UNQUALIFIED_above_bootstrap_window"
+    },
+    {
+      "fault": "R2042_short",
+      "ideal_settled_ILIM_V": 1.1385199240986716,
+      "classification": "UNSAFE_OR_UNQUALIFIED_above_bootstrap_window"
+    },
+    {
+      "fault": "R2044_open",
+      "ideal_settled_ILIM_V": 1.25,
+      "classification": "UNSAFE_OR_UNQUALIFIED_above_bootstrap_window"
+    },
+    {
+      "fault": "R2043_short_or_REF_output_high_at1p25V",
+      "ideal_settled_ILIM_V": 1.25,
+      "classification": "UNSAFE_above_bootstrap_window"
+    },
+    {
+      "fault": "R2044_short_or_REF_output_grounded",
+      "ideal_settled_ILIM_V": 0,
+      "classification": "HiZ_expected"
+    },
+    {
+      "fault": "REF_IN_to_OUT_short",
+      "ideal_ILIM_range_at_REGN4p6_to5p2V": [
+        3.8595890410958895,
+        4.363013698630136
+      ],
+      "classification": "UNSAFE_above_bootstrap_window_and_partly_outside4V_regulation_range"
+    }
+  ],
+  "fault_safe": false,
+  "nominal_model_cases_solved_without_monitored_warnings": 9,
+  "unaccepted_model_cases": [
+    "slow_5p2V",
+    "branch_limited_1mA_5V"
+  ],
+  "carrier_baseline_sha256": "4e3fa9959d523a8a80e58b17eaeee4364f7614ff13c2fc5da7d3b0da0a94067b",
+  "carrier_changed": false,
+  "limits": [
+    "REGN4.6\u20135.2V envelope is two datasheet test cases, not a full operating/load guarantee.",
+    "REF33 maximum line/load regulation at25C is used as an allowance at temperature; full-temperature entries are typical, not maximum.",
+    "1% resistor corners exclude TCR/aging and matched temperature behavior.",
+    "BQ25798 \u00b11.5uA pin leakage is specified at4V, not specifically1.05V; reuse here is a design allowance.",
+    "No BQ ILIM ADC error, sample aperture, converter current accuracy at100mA, actual startup timing or system load transient is modeled.",
+    "100mA is the minimum programmed ADC/current setting, not guaranteed whole-device or whole-carrier input consumption.",
+    "Reference power-up, available REGN gate-drive budget, output/input cap effective values, reverse current, faults and watchdog/current-ramp hardware remain unqualified.",
+    "The2011 vendor nominal model predates the2026 reference datasheet; temperature runs are not process-corner acceptance."
+  ],
+  "hardware_accepted": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}

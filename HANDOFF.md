@@ -1,3 +1,17 @@
+# Charger series-reference alternative — goal ACTIVE, carrier unchanged
+
+Carrier remains `015719d`, `studies/usb-length-tuning.tsx`, native SHA256 **4e3fa9959d523a8a80e58b17eaeee4364f7614ff13c2fc5da7d3b0da0a94067b**,551tracks/604vias/264findings, nominalPCBwiremismatch0. No carrier/source/routing/power/enable/model changes. New isolated, unrouted `studies/charger-series-reference.tsx` is **not installed or accepted startup**. [Scope, actual meshes, conditional DC corners, model failures, faults and reproduction](evidence/power/charger-series-reference/README.md).
+
+Genuine REF3312AIDBZR/C183104 series reference replaces the earlier study's low-current TLV431 dependency as an alternative fixture. IN1=chargerREGN boundary,OUT2=1.25V,GND3; never rawVBUS. Retained((1k+1k)||47k)/10k divider,1µF input/output. Native PCB SHA **ee54a14129355b5c88d81f32145f2af9d7dc5fe08bd2e967aacc40355c30d28b**; schematic36080f8e8cd5a27b7f3a707553782a37655ff7b694f6a6bf3e0fe92bed76695c.7parts/15pads, native/typecheck pass,all7actualmeshes load/3assets/0failures. Carrier295meshes unchanged; exactJ30/U62 still missing. Supplierraw/modelpackages private; own source and hashed receipts durable.
+
+NominalILIM1.048801370V. Two64-corner screens give25°C1.041194–1.056341V and conditionalfull-temperature1.036019–1.061550V. Do not call fullPVT or ADC acceptance: full-temp line/load rows are typical,25°C maxima reused as allowances; pinleakage±1.5µA test is at4V; resistorTCR/aging, actualADCerror and minimum100mA currentaccuracy unknown.100mAprogramming is not totalconnector consumption. REGN4.6–5.2V is two test cases,not universalbudget.
+
+UnmodifiedTI2011REF3312model:11cases,9solvewithoutmonitoredwarnings,2notaccepted. slow5.2V/100ms aborts~4.574ms atinternalnode; hypothetical1mAavailablebranch hasgminstepping and its unaccepted trace stallsaround1.8Vinput withILIMfarbelow1V. Smallsteadycurrent doesnotprovethatstartupbudget. These are recordedfailures,notfixedbychangingvendormodel. Ideal-source capacitorcurrent spikes are not realREGNpredictions. Solved1ms case has~15.49mA peak/~108.6µA settled; actualREGN/AON/gatedrivebudget and ramps unqualified. Faultscreen notfail-safe:bottomdivideropen/topshort/referencehigh can exceedbootstrapwindow. Existingcharging/defaults unchanged.
+
+Next establish real startup/ADC/source-current/fault/enable fallback and REGN/AON budget before integration; continue other power/globalrails,routing,dual-module boot/current/mating,USB electricaltiming,actualRGBbridge/panel/foldedribbon/enclosure and fullDFM/exactCAD. No blocker requiring userdecision currently. Root/receipts1.0.17 unchanged; noorder/payment/merge/site/registryrelease. Notorder-ready.
+
+---
+
 # USB PCB wire-length tuning — goal ACTIVE, not order-ready
 
 Working engineering source `studies/usb-length-tuning.tsx`, flags `GROUND_REPAIR=1 CHANNEL_PULLUP=1`. Native `dist/usb-length-tuning/circuit.json` SHA256 **4e3fa9959d523a8a80e58b17eaeee4364f7614ff13c2fc5da7d3b0da0a94067b**. **551 tracks / 604 full-stack 0.45/0.30 mm vias / 264 unresolved port findings**. [Scope, native plot, validation, limits and reproduction](evidence/controller/usb-length-tuning/README.md). Frozen prior 6393981 native remains available. Root/receipts stay1.0.17; no registry/site release.
