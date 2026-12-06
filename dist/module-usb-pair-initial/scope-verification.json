@@ -1,0 +1,85 @@
+{
+  "status": "PASS_EXACT_SCOPE_ONLY_REFERENCE_DFM_SI_AND_HARDWARE_UNQUALIFIED",
+  "input_sha256": "b741f1aebbfde768c71368451308ceb73152c8b5ea4dbb1588619f54239c6548",
+  "baseline_sha256": "70dd660a036fb033ce55cc48ecf9d6e1fa9fc05767c6501cbf3ff1640b4d829b",
+  "preserved_tracks": 548,
+  "replaced_select_tracks": 1,
+  "new_tracks": 2,
+  "tracks": 551,
+  "preserved_vias_exact": 591,
+  "new_signal_vias": 4,
+  "vias": 596,
+  "new_DC_ground_vias": 1,
+  "moved_component": "R501",
+  "move_mm": [
+    -1,
+    0.7
+  ],
+  "parts_logic_models_other_pads_and_poses_preserved": true,
+  "native_port_findings": 264,
+  "new_manual_GND_via_source_component": "source_manually_placed_via_35",
+  "native_endpoint_span_width_changes": [
+    {
+      "net": "USB_HOST_N",
+      "segment": [
+        [
+          -25.0,
+          7.025
+        ],
+        [
+          -24.58,
+          6.9
+        ]
+      ],
+      "planned_width_mm": 0.1,
+      "native_endpoint_span_width_mm": 0.25
+    },
+    {
+      "net": "USB_HOST_N",
+      "segment": [
+        [
+          -15.325,
+          8.75
+        ],
+        [
+          -13.6,
+          8.8
+        ]
+      ],
+      "planned_width_mm": 0.1,
+      "native_endpoint_span_width_mm": 0.25
+    },
+    {
+      "net": "USB_HOST_P",
+      "segment": [
+        [
+          -24.58,
+          6.5
+        ],
+        [
+          -24.15,
+          6.625
+        ]
+      ],
+      "planned_width_mm": 0.1,
+      "native_endpoint_span_width_mm": 0.25
+    },
+    {
+      "net": "USB_HOST_P",
+      "segment": [
+        [
+          -15.325,
+          9.25
+        ],
+        [
+          -13.6,
+          9.2
+        ]
+      ],
+      "planned_width_mm": 0.1,
+      "native_endpoint_span_width_mm": 0.25
+    }
+  ],
+  "full_acceptance": false,
+  "order_ready": false
+}

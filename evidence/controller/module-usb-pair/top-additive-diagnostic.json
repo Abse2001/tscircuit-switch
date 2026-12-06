@@ -1,0 +1,15 @@
+{
+  "status": "DIAGNOSTIC_ONLY_NOT_NATIVE_OR_PAIRED_ROUTING",
+  "baseline_sha256": "70dd660a036fb033ce55cc48ecf9d6e1fa9fc05767c6501cbf3ff1640b4d829b",
+  "paths": [],
+  "failures": [
+    {
+      "net": "USB_HOST_N",
+      "error": "No bounded route USB_HOST_N: 6287 nodes, 1.2s"
+    },
+    {
+      "net": "USB_HOST_P",
+      "error": "No bounded route USB_HOST_P: 6287 nodes, 1.1s"
+    }
+  ]
+}

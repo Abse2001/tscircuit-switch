@@ -1,0 +1,268 @@
+{
+  "status": "REJECTED_AS_COMPLETE_PAIR_UNAPPLIED_GEOMETRY_DIAGNOSTIC",
+  "baseline_sha256": "70dd660a036fb033ce55cc48ecf9d6e1fa9fc05767c6501cbf3ff1640b4d829b",
+  "proposal_sha256": "56e4cee61b5f7f1559c69e19528275f08116c1a8bfe91af63b9994d173fa4cd0",
+  "paths": [
+    {
+      "net": "USB_HOST_N",
+      "length_mm": 17.989416967800146,
+      "vias": 2,
+      "native_not_built": true,
+      "wire_clearance_failures": [],
+      "outer_drill_to_wire_failures": [],
+      "projected_non_GND_crossings": [
+        {
+          "segment": 7,
+          "inner_layer": "inner1",
+          "obstacle": "saved_phase_null_48_1:30",
+          "net": "PD_RESET"
+        },
+        {
+          "segment": 7,
+          "inner_layer": "inner1",
+          "obstacle": "saved_phase_null_67_0:12",
+          "net": "HDMI_HPD"
+        },
+        {
+          "segment": 8,
+          "inner_layer": "inner1",
+          "obstacle": "saved_phase_null_51_1:43",
+          "net": "PD_SCL"
+        },
+        {
+          "segment": 9,
+          "inner_layer": "inner1",
+          "obstacle": "saved_phase_null_51_1:43",
+          "net": "PD_SCL"
+        },
+        {
+          "segment": 16,
+          "inner_layer": "inner1",
+          "obstacle": "saved_phase_null_51_1:43",
+          "net": "PD_SCL"
+        }
+      ],
+      "segments": [
+        {
+          "segment": 0,
+          "layer": "top",
+          "length_mm": 0.3299999999999983,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        },
+        {
+          "segment": 1,
+          "layer": "top",
+          "length_mm": 1.3435028842544392,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        },
+        {
+          "segment": 4,
+          "layer": "bottom",
+          "length_mm": 1.3124404748406697,
+          "centerline_without_existing_main_GND_mm": 1.3124404748406697,
+          "swept_copper_without_existing_main_GND_mm2": 0.1390854187104333
+        },
+        {
+          "segment": 7,
+          "layer": "top",
+          "length_mm": 6.373774391990981,
+          "centerline_without_existing_main_GND_mm": 1.1108271639366172,
+          "swept_copper_without_existing_main_GND_mm2": 0.11108271639366044
+        },
+        {
+          "segment": 8,
+          "layer": "top",
+          "length_mm": 1.960229578391265,
+          "centerline_without_existing_main_GND_mm": 0.5664194055795013,
+          "swept_copper_without_existing_main_GND_mm2": 0.05566879906378644
+        },
+        {
+          "segment": 9,
+          "layer": "top",
+          "length_mm": 0.5656854249492386,
+          "centerline_without_existing_main_GND_mm": 0.1937733040253223,
+          "swept_copper_without_existing_main_GND_mm2": 0.02329801601571457
+        },
+        {
+          "segment": 10,
+          "layer": "top",
+          "length_mm": 1.6999999999999993,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        },
+        {
+          "segment": 11,
+          "layer": "top",
+          "length_mm": 0.141421356237309,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        },
+        {
+          "segment": 12,
+          "layer": "top",
+          "length_mm": 0.7017834423809102,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        },
+        {
+          "segment": 13,
+          "layer": "top",
+          "length_mm": 0.11180339887499027,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        },
+        {
+          "segment": 14,
+          "layer": "top",
+          "length_mm": 0.141421356237309,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        },
+        {
+          "segment": 15,
+          "layer": "top",
+          "length_mm": 1.118033988749895,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        },
+        {
+          "segment": 16,
+          "layer": "top",
+          "length_mm": 2.1893206708931414,
+          "centerline_without_existing_main_GND_mm": 0.5542026480547394,
+          "swept_copper_without_existing_main_GND_mm2": 0.05542026480547385
+        }
+      ]
+    },
+    {
+      "net": "USB_HOST_P",
+      "length_mm": 20.259565023770577,
+      "vias": 2,
+      "native_not_built": true,
+      "wire_clearance_failures": [],
+      "outer_drill_to_wire_failures": [],
+      "projected_non_GND_crossings": [
+        {
+          "segment": 6,
+          "inner_layer": "inner2",
+          "obstacle": "saved_phase_null_65_0:13",
+          "net": "HDMI_DDC_SCL"
+        },
+        {
+          "segment": 9,
+          "inner_layer": "inner1",
+          "obstacle": "saved_phase_null_48_1:30",
+          "net": "PD_RESET"
+        }
+      ],
+      "segments": [
+        {
+          "segment": 0,
+          "layer": "top",
+          "length_mm": 0.5299999999999976,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        },
+        {
+          "segment": 1,
+          "layer": "top",
+          "length_mm": 0.494974746830584,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        },
+        {
+          "segment": 4,
+          "layer": "bottom",
+          "length_mm": 1.1500000000000004,
+          "centerline_without_existing_main_GND_mm": 1.1500000000000004,
+          "swept_copper_without_existing_main_GND_mm2": 0.1228413712263666
+        },
+        {
+          "segment": 5,
+          "layer": "bottom",
+          "length_mm": 1.4212670403551884,
+          "centerline_without_existing_main_GND_mm": 1.4212670403551884,
+          "swept_copper_without_existing_main_GND_mm2": 0.1499680752618848
+        },
+        {
+          "segment": 6,
+          "layer": "bottom",
+          "length_mm": 3.00707499075098,
+          "centerline_without_existing_main_GND_mm": 3.00707499075098,
+          "swept_copper_without_existing_main_GND_mm2": 0.30854887030146105
+        },
+        {
+          "segment": 9,
+          "layer": "top",
+          "length_mm": 5.647344508704955,
+          "centerline_without_existing_main_GND_mm": 0.5327683498778261,
+          "swept_copper_without_existing_main_GND_mm2": 0.06151656197592867
+        },
+        {
+          "segment": 10,
+          "layer": "top",
+          "length_mm": 2.049999999999999,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.018736826924816853
+        },
+        {
+          "segment": 11,
+          "layer": "top",
+          "length_mm": 0.3605551275463991,
+          "centerline_without_existing_main_GND_mm": 0.2924147609931567,
+          "swept_copper_without_existing_main_GND_mm2": 0.024202211545992173
+        },
+        {
+          "segment": 12,
+          "layer": "top",
+          "length_mm": 1.077032961426901,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.021917189624083948
+        },
+        {
+          "segment": 13,
+          "layer": "top",
+          "length_mm": 0.25495097567963937,
+          "centerline_without_existing_main_GND_mm": 0.2084238479842551,
+          "swept_copper_without_existing_main_GND_mm2": 0.016762623979888373
+        },
+        {
+          "segment": 14,
+          "layer": "top",
+          "length_mm": 0.4242640687119295,
+          "centerline_without_existing_main_GND_mm": 0.2821379535201302,
+          "swept_copper_without_existing_main_GND_mm2": 0.023027846639203604
+        },
+        {
+          "segment": 15,
+          "layer": "top",
+          "length_mm": 1.4000000000000004,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        },
+        {
+          "segment": 16,
+          "layer": "top",
+          "length_mm": 0.141421356237309,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        },
+        {
+          "segment": 17,
+          "layer": "top",
+          "length_mm": 2.300679247526694,
+          "centerline_without_existing_main_GND_mm": 0.0,
+          "swept_copper_without_existing_main_GND_mm2": 0.0
+        }
+      ]
+    }
+  ],
+  "skew_length_difference_mm": 2.270148055970431,
+  "limitations": [
+    "Two independently searched 0.1mm traces are not a coupled 90ohm design.",
+    "Existing native GND geometry excludes proposed new signal drill antipads. Values expose existing uncovered areas only; no new reference acceptance.",
+    "No native build, restored-route, full drill, supply-partition, reference or SI acceptance. No carrier copper changed."
+  ]
+}

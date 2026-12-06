@@ -1,0 +1,46 @@
+{
+  "status": "PASS_CONNECTIVITY_GEOMETRY_CAD_USB_REFERENCE_REPAIR_REQUIRED",
+  "input_sha256": "b741f1aebbfde768c71368451308ceb73152c8b5ea4dbb1588619f54239c6548",
+  "tracks": 551,
+  "vias": 596,
+  "remaining_findings": 264,
+  "selected_nets": 192,
+  "selected_ports": 992,
+  "GND_connected_pads": 346,
+  "CTRL_supply_connected_pads": 72,
+  "preserved_tracks": 548,
+  "replaced_select_tracks": 1,
+  "new_signal_tracks": 2,
+  "old_via_geometry_preserved": 591,
+  "new_signal_vias": 4,
+  "new_DC_GND_vias": 1,
+  "actual_meshes_loaded": 295,
+  "missing_exact_CAD": [
+    "J30",
+    "U62"
+  ],
+  "old_supply_control_partitions_preserved": true,
+  "old_USB_audio_and_clock_reference_geometry_not_worse": true,
+  "outer_inner_plane_drill_findings": 0,
+  "new_pair_length_mm": {
+    "module_usb_pair_USB_HOST_N_0": 25.707684058562506,
+    "module_usb_pair_USB_HOST_P_0": 23.35310851877878
+  },
+  "new_pair_unreferenced_centerline_outside_own_0p45mm_zones_mm": {
+    "top": 4.4707847129399845,
+    "bottom": 13.984258563080934
+  },
+  "warnings": {
+    "routing": {
+      "pcb_port_not_connected_error": 264,
+      "pcb_trace_style_warning": 68,
+      "pcb_copper_pour_isolated_warning": 424
+    },
+    "placement": {
+      "pcb_component_missing_courtyard_warning": 1
+    }
+  },
+  "USB_reference_SI_full_DFM_and_hardware_accepted": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}

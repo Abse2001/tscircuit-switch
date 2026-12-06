@@ -1,0 +1,26 @@
+{
+  "removed_for_diagnostic_only": [
+    "saved_phase_null_67_0",
+    "saved_phase_null_65_0"
+  ],
+  "max_vias_per_leg": 2,
+  "layers": [
+    "top",
+    "bottom"
+  ],
+  "trace_width_mm": 0.1,
+  "protect_inner_copper_reference": true,
+  "status": "DIAGNOSTIC_ONLY_NOT_NATIVE_OR_PAIRED_ROUTING",
+  "baseline_sha256": "70dd660a036fb033ce55cc48ecf9d6e1fa9fc05767c6501cbf3ff1640b4d829b",
+  "paths": [],
+  "failures": [
+    {
+      "net": "USB_HOST_N",
+      "error": "No bounded route USB_HOST_N: 107449 nodes, 24.4s"
+    },
+    {
+      "net": "USB_HOST_P",
+      "error": "No bounded route USB_HOST_P: 107449 nodes, 25.6s"
+    }
+  ]
+}

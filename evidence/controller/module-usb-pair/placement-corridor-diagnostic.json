@@ -1,0 +1,220 @@
+{
+  "status": "UNAPPLIED_PLACEMENT_AND_CENTERLINE_ONLY_REQUIRES_ROUTE_RESTORATION_NATIVE_REFERENCE_CAD_CHECKS",
+  "baseline_sha256": "70dd660a036fb033ce55cc48ecf9d6e1fa9fc05767c6501cbf3ff1640b4d829b",
+  "removed_for_diagnostic_only": [
+    "module_3v3_8",
+    "saved_phase_null_40_0",
+    "saved_phase_null_41_0"
+  ],
+  "variants": [
+    {
+      "proposed_centers_mm": {
+        "R500": [
+          -13,
+          6.5
+        ],
+        "R501": [
+          -13,
+          11.5
+        ]
+      },
+      "pad_clearance_failures": [
+        {
+          "pad": "pcb_smtpad_629",
+          "obstacle": "hub_upstream_pair_HUB_UPSTREAM_P_0:13",
+          "gap_mm": 0.07029024704835127
+        },
+        {
+          "pad": "pcb_smtpad_629",
+          "obstacle": "hub_upstream_pair_HUB_UPSTREAM_P_0:via11",
+          "gap_mm": 0.0
+        }
+      ],
+      "paths": [],
+      "failures": []
+    },
+    {
+      "proposed_centers_mm": {
+        "R500": [
+          -11.5,
+          7.5
+        ],
+        "R501": [
+          -11.5,
+          10.5
+        ]
+      },
+      "pad_clearance_failures": [],
+      "paths": [
+        {
+          "start_y": 12.4,
+          "center_route": [
+            {
+              "route_type": "wire",
+              "x": -20.4,
+              "y": 12.4,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -15.55,
+              "y": 13.5,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -13.25,
+              "y": 13.5,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -13.15,
+              "y": 13.45,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -12.85,
+              "y": 13.15,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -12.45,
+              "y": 12.2,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -12.45,
+              "y": 11.3,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -12.7,
+              "y": 11.05,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -12.75,
+              "y": 10.95,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -12.8,
+              "y": 9,
+              "width": 0.65,
+              "layer": "top"
+            }
+          ]
+        },
+        {
+          "start_y": 13.6,
+          "center_route": [
+            {
+              "route_type": "wire",
+              "x": -20.4,
+              "y": 13.6,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -13.25,
+              "y": 13.5,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -13.15,
+              "y": 13.45,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -12.85,
+              "y": 13.15,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -12.45,
+              "y": 12.2,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -12.45,
+              "y": 11.3,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -12.7,
+              "y": 11.05,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -12.75,
+              "y": 10.95,
+              "width": 0.65,
+              "layer": "top"
+            },
+            {
+              "route_type": "wire",
+              "x": -12.8,
+              "y": 9,
+              "width": 0.65,
+              "layer": "top"
+            }
+          ]
+        }
+      ],
+      "failures": []
+    },
+    {
+      "proposed_centers_mm": {
+        "R500": [
+          -11.5,
+          6.5
+        ],
+        "R501": [
+          -11.5,
+          11.5
+        ]
+      },
+      "pad_clearance_failures": [],
+      "paths": [],
+      "failures": [
+        {
+          "start_y": 12.4,
+          "error": "No bounded route PAIR_CORRIDOR: 19686 nodes, 3.3s"
+        },
+        {
+          "start_y": 13.6,
+          "error": "No bounded route PAIR_CORRIDOR: 19686 nodes, 3.5s"
+        }
+      ]
+    }
+  ]
+}

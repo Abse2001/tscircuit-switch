@@ -1,0 +1,147 @@
+{
+  "status": "PASS_STATIC_USB_PIN_CONTRACT_FUNCTION_AND_ROUTING_UNQUALIFIED",
+  "carrier_sha256": "70dd660a036fb033ce55cc48ecf9d6e1fa9fc05767c6501cbf3ff1640b4d829b",
+  "module_sha256": "6f8fee300fea33b9c559b555e1edd67e28abf0248dfb34e9e97abe47419008f0",
+  "frozen_module_revision": "0.1.26, not a latest revision claim",
+  "manufacturer_files_sha256": {
+    "evidence/cm4/cm4-datasheet.pdf": "d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97",
+    "evidence/sd/RK3566-datasheet-V1.5.pdf": "5609a11b7cb320a56da6cbe59d16c0beb77788e9a12b866a341d28f92ea66b24"
+  },
+  "pair": [
+    {
+      "absolute_contact": 103,
+      "connector_local_pin": 3,
+      "switch_pin": 7,
+      "carrier_net": "USB_HOST_N",
+      "CM4_signal": "USB_N",
+      "RK_net": "USB_OTG0_DM",
+      "RK_ball": "R38",
+      "module_members": [
+        {
+          "component": "J2",
+          "pin": 3,
+          "name": "3"
+        },
+        {
+          "component": "U1",
+          "pin": 307,
+          "name": "R38"
+        }
+      ]
+    },
+    {
+      "absolute_contact": 105,
+      "connector_local_pin": 5,
+      "switch_pin": 8,
+      "carrier_net": "USB_HOST_P",
+      "CM4_signal": "USB_P",
+      "RK_net": "USB_OTG0_DP",
+      "RK_ball": "R37",
+      "module_members": [
+        {
+          "component": "J2",
+          "pin": 5,
+          "name": "5"
+        },
+        {
+          "component": "U1",
+          "pin": 306,
+          "name": "R37"
+        }
+      ]
+    }
+  ],
+  "mux_OE": {
+    "nets": [
+      "USB_MUX_OE_N"
+    ],
+    "members": [
+      {
+        "component": "R500",
+        "pin": 2,
+        "name": "pin2"
+      },
+      {
+        "component": "U50",
+        "pin": 6,
+        "name": "OE_N"
+      }
+    ]
+  },
+  "mux_select": {
+    "nets": [
+      "USB_MUX_SELECT_RECOVERY"
+    ],
+    "members": [
+      {
+        "component": "R501",
+        "pin": 1,
+        "name": "pin1"
+      },
+      {
+        "component": "U50",
+        "pin": 9,
+        "name": "SELECT_RECOVERY"
+      }
+    ]
+  },
+  "ID_contact": {
+    "carrier": {
+      "nets": [
+        "USB_HOST_ID"
+      ],
+      "members": [
+        {
+          "component": "J2",
+          "pin": 1,
+          "name": "USB_OTG_ID_101"
+        }
+      ]
+    },
+    "RK": {
+      "nets": [
+        "USB_OTG0_ID"
+      ],
+      "members": [
+        {
+          "component": "J2",
+          "pin": 1,
+          "name": "1"
+        },
+        {
+          "component": "U1",
+          "pin": 309,
+          "name": "T37"
+        }
+      ]
+    }
+  },
+  "RK_VBUSDET": {
+    "nets": [
+      "USB_OTG0_VBUSDET"
+    ],
+    "members": [
+      {
+        "component": "R46",
+        "pin": 1,
+        "name": "pin1"
+      },
+      {
+        "component": "U1",
+        "pin": 310,
+        "name": "T38"
+      }
+    ]
+  },
+  "findings": [
+    "D-/D+ contact polarity and exact RK balls agree with archived manufacturer tables; this is not electrical or functional qualification.",
+    "R500 10kohm pulls active-low OE to MODULE_3V3. No active enable driver is present: connecting copper alone leaves the switch disabled under normal powered conditions. Preserve safe default until host/recovery sequencing is qualified.",
+    "R501 100kohm selects hub branch when OE is eventually enabled; recovery branch has no external connector implementation.",
+    "Carrier ID contact101 is connector-only; CM4 host configuration and RK OTG ID/role/BSP behavior must be qualified before installing a shared role strap.",
+    "RK VBUSDET ball T38 is pulled to module VCC_3V3 through R46 10kohm; it does not sense the carrier input connector. Validate host/device role and detach behavior in the actual BSP.",
+    "No stackup/90ohm/skew/ESD/eye/enumeration/backpower or actual-mating acceptance."
+  ],
+  "carrier_changed": false,
+  "functional_USB_accepted": false,
+  "order_ready": false
+}

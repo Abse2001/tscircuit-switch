@@ -1,16 +1,20 @@
 """Local multilayer path search with explicit copper width and fabrication checks.
 Source derived from the checked clock search; caller supplies all immutable obstacles.
+Optional via_obstacles separates new-route reference shadows from physical via
+clearance checks. Callers must retain all physical copper and old return-path
+reservations, then independently check each new signal transition/reference.
+Omitting it preserves the previous search behavior.
 """
 import time,math,heapq,json
 from shapely.geometry import Point,LineString
 from shapely.strtree import STRtree
-def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None):
+def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,via_obstacles=None):
  STEP=step;X0,Y0,X1,Y1=bounds;NX=round((X1-X0)/STEP)+1;NY=round((Y1-Y0)/STEP)+1
  def wire(x,y,l):return {'route_type':'wire','x':x,'y':y,'width':width,'layer':l}
  def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':.45,'via_hole_diameter':.3}
  def gap(o,l):return width/2+(.126 if o['kind']=='via' and l in ['inner1','inner2'] else .121 if o['kind']=='via' else .12001)
  QUERY=width/2+.14
- begin=time.monotonic();obs=[o for o in objects if o['net']!=n];trees={l:STRtree([o['g'] for o in obs if l in o['layers']]) for l in layers};layobs={l:[o for o in obs if l in o['layers']] for l in layers};allobs=list(objects);vt=STRtree([o['g'] for o in allobs]);wc={};ec={};vc={}
+ begin=time.monotonic();obs=[o for o in objects if o['net']!=n];trees={l:STRtree([o['g'] for o in obs if l in o['layers']]) for l in layers};layobs={l:[o for o in obs if l in o['layers']] for l in layers};allobs=list(objects if via_obstacles is None else via_obstacles);vt=STRtree([o['g'] for o in allobs]);wc={};ec={};vc={}
  def xy(i,k):return (round(X0+i*STEP,8),round(Y0+k*STEP,8))
  def valid_point(i,k,l):
   key=(i,k,l)

@@ -1,3 +1,15 @@
+# Module USB paired candidate — goal ACTIVE; reference repair open
+
+Current working engineering candidate `studies/module-usb-pair.tsx`, flags `GROUND_REPAIR=1 CHANNEL_PULLUP=1`, native `dist/module-usb-pair-initial/circuit.json` SHA256 **b741f1aebbfde768c71368451308ceb73152c8b5ea4dbb1588619f54239c6548**. **551 tracks / 596 full-stack0.45/0.30mm vias / 264 findings**. [Scope, actual CAD, missing reference plot, rejected stages and reproduction](evidence/controller/module-usb-pair/README.md). Prior outer-drill base remains unchanged in `dist/outer-drill-repair` (549/591/272). Root package/publication receipt unchanged1.0.17; no registry/site release.
+
+Two new paired module USB tracks J2.3/5→U50.7/8, four signal vias. Only R501 moves(-1,+0.7)mm; one select track replaced; one DC ground via(-13.8,10.55)mm reconnects its pad. All548 other tracks and591 original via geometries/bindings/settings remain exact; all other parts/pads/poses/models and logic preserved. Native/typecheck/independent checks pass,192 selected nets/992 ports pass,346 GND and72 CTRL pads connect. Existing supply/control partitions and USB/audio/clock reference geometry preserved. Outer/inner/plane drill screens zero. All295 available meshes actually load; R501 rigid transform and model AABB checks pass. ExactJ30/U62 and panel folded-ribbon/assembly-fit remain open.
+
+**Do not treat this as accepted USB.** New lengths N25.707684/P23.353109mm, difference2.354576mm, exclude via propagation. Outside original0.45mm diagnostic transition zones,4.470785mm top/13.984259mm bottom lack adjacent mainGND. Entire bottom route is outside current inner2 GND windows. R501 via is a DC connection, not a qualified return stitch. Four core-emitted endpoint width-envelope changes are explicitly recorded; min-width continuity/max-width clearance both checked, no taper/export/SI acceptance. Next repair return planes/transitions with only necessary control rework and consider a shorter connector fanout together with real stackup/SI. Keep old RF and all supply partitions.
+
+Mux remains safely disabled by R50010k; no active enable driver. ID101 remains connector-only; RK VBUSDET is pulled to module3V3. Host/recovery/startup/BSP remain unqualified. Frozen RK0.1.26/CM4 pin polarity verified, not full module compatibility. Global supplies/input startup/charging, module boot/mating, actual RGB bridge/panel/mechanics and full fabrication/hardware checks remain open. Not order-ready. Nothing needed from user; no order/payment/merge/publication.
+
+---
+
 # Outer drill clearance repair — goal ACTIVE
 
 Current engineering source `studies/outer-drill-repair.tsx`, `GROUND_REPAIR=1 CHANNEL_PULLUP=1`. Native `dist/outer-drill-repair/circuit.json` SHA256 **70dd660a036fb033ce55cc48ecf9d6e1fa9fc05767c6501cbf3ff1640b4d829b**. **549 tracks / 591 full-stack 0.45/0.30 mm vias / 272 unresolved findings**. Root/registry stays 1.0.17. [Evidence, measured plot, exact scope and reproduction](evidence/routing/outer-drill-repair/README.md).

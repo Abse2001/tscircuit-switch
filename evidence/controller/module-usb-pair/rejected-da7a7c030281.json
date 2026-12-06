@@ -1,0 +1,41 @@
+{
+  "status": "INITIAL_NATIVE_CANDIDATE_REQUIRES_INDEPENDENT_REFERENCE_CAD_DFM_SI_CHECKS",
+  "input_sha256": "da7a7c03028184c6c476d5342c23bea4031df3bb6b8a43610952b2dcc8eb9122",
+  "tracks": 551,
+  "vias": 595,
+  "replacement_routes_applied": 1,
+  "hard_errors": [
+    {
+      "type": "pcb_pad_trace_clearance_error",
+      "pcb_pad_trace_clearance_error_id": "pcb_pad_trace_clearance_error_0",
+      "error_type": "pcb_pad_trace_clearance_error",
+      "message": "Pad R501.pin2 and trace .U10 > .imported_pcb_port_556 to net.HUB_UPSTREAM_P are too close (clearance: 0.038mm, minimum: 0.12mm)",
+      "pcb_pad_id": "pcb_smtpad_630",
+      "pcb_trace_id": "hub_upstream_pair_HUB_UPSTREAM_P_0",
+      "minimum_clearance": 0.12,
+      "actual_clearance": 0.03754642911047057,
+      "center": {
+        "x": -13.131974656222402,
+        "y": 11.838773214555236
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_0",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad R501.pin2 are too close (clearance: 0mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_588",
+        "pcb_smtpad_630"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0,
+      "center": {
+        "x": -13.131974656222402,
+        "y": 11.82
+      }
+    }
+  ],
+  "port_findings": 857,
+  "order_ready": false
+}
