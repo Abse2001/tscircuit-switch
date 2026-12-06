@@ -1,0 +1,83 @@
+{
+  "status": "CONDITIONAL_DC_INDEPENDENT_EN_AND_OVLO_PASS_TRANSIENTS_UNQUALIFIED",
+  "input_sha256": "293617630683f32ebd3b3cec9ad44c80de68302f34fb444d30147a5ea3fc78c0",
+  "source_sha256": "5d5873e369143565b84efd1d933065e4933cc8f960ae2103442cb808f7b52d0d",
+  "parts": 24,
+  "pads": 60,
+  "logic_corner_cases": 256,
+  "bias_V": [
+    1.3682232661091982,
+    1.4722972238434164
+  ],
+  "ranges": {
+    "logic_VCC_V": [
+      1.3565424839790508,
+      1.470784208774897
+    ],
+    "EN_high_V": [
+      1.2565424839790507,
+      1.370784208774897
+    ],
+    "VIL_margin_V": [
+      0.07478986939266768,
+      0.11477447307121391
+    ],
+    "VIH_margin_V": [
+      0.44567079386729225,
+      0.5245914716478539
+    ],
+    "EN_load_A": [
+      1.3460140345392998e-05,
+      1.5069976856567529e-05
+    ],
+    "reference_cathode_A": [
+      0.00022697198939765047,
+      0.006667354344578447
+    ],
+    "OV_trip_V": [
+      21.5139137245633,
+      22.667666125489134
+    ],
+    "OV_release_V": [
+      19.559001906280738,
+      20.693248964469234
+    ]
+  },
+  "checks": {
+    "logic_supply_within_1p1_to_1p95V_threshold_table": true,
+    "EN_high_exceeds_1p223V": true,
+    "output_load_within_20uA_VOH_spec": true,
+    "PD_low_meets_logic_VIL": true,
+    "PD_released_meets_logic_VIH": true,
+    "off_EN_0p1V_below_shutdown": true,
+    "power_off_EN_leakage_below_shutdown": true,
+    "conditional_reference_cathode_100uA_to_15mA": true,
+    "independent_OVLO_trip_above_21V_hypothesis": true,
+    "independent_OVLO_trip_below_23V_operating_ceiling": true
+  },
+  "basic_resistor_tolerance_plus_TCR_hypothesis": 0.0165,
+  "precision_resistor_tolerance_plus_TCR_hypothesis": 0.002625,
+  "unqualified_PD_off_leakage_hypothesis_A": 1e-05,
+  "unqualified_nonrail_logic_ICC_allowance_A": 0.0001,
+  "unqualified_reference_extra_error_V": 0.01,
+  "input_capacitance_layout_hypothesis_F": 2e-11,
+  "conditional_input_rise_rate_ns_per_V": 136.90410108213794,
+  "input_transition_rate_max_ns_per_V": 200,
+  "input_edge_rate_accepted": false,
+  "partial_supply_0p2_to_0p8V_behavior_qualified": false,
+  "independent_OVLO_unchanged_by_PD_state": true,
+  "bias_reference_open_short_fault_protection_accepted": false,
+  "reference_loop_and_filter_stability_accepted": false,
+  "current_inrush_thermal_clamps_discharge_accepted": false,
+  "nominal_current_limit_formula_A": 0.537741935483871,
+  "USB_contract_current_limit_accepted": false,
+  "carrier_installed": false,
+  "order_ready": false,
+  "hardware_accepted": false,
+  "primary_sources": {
+    "logic": "https://www.ti.com/lit/ds/symlink/sn74aup1g04.pdf",
+    "eFuse": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+    "reference": "https://www.ti.com/lit/ds/symlink/tlv431a.pdf",
+    "PD": "https://www.st.com/resource/en/datasheet/stusb4500.pdf"
+  }
+}

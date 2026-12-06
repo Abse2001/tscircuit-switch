@@ -1,3 +1,17 @@
+# Independent PD enable / OVLO study — goal ACTIVE
+
+Carrier unchanged: c74ca56, **547 tracks / 574 vias / 280 findings**, native **af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155**. Root/registry remains 1.0.17.
+
+New isolated `studies/pd-independent-control.tsx` separates the PD control signal from overvoltage cutoff: exact TI SN74AUP1G04DBVR drives EN, and a separate 1M/57.6k precision divider drives OVLO. Native PCB SHA256 **293617630683f32ebd3b3cec9ad44c80de68302f34fb444d30147a5ea3fc78c0**. **24 parts / 60 pads**, schematic/PCB zero native errors and passing typecheck; all 24 actual fixture meshes load from six assets. The new logic mesh is bundled, not a placeholder. [Evidence, exact imports, conditional bounds and reproduction](evidence/usb-pd/independent-control/README.md).
+
+Conditional DC input/output margins and independent cutoff pass, with TCR/tolerance, explicit unverified reference/leakage/non-rail logic-current allowances. Model OVLO trip is 21.5139 to 22.6677V, release 19.5590 to 20.6932V. The initial 21-part network failed its assumed20pF edge screen; strengthening the pull-up AND reference feed gives the current 24-part case136.904ns/V against200ns/V. Actual capacitance/waveforms are still unqualified. Source graph proves OVLO has no PD-control member, NC1 is clear, and the retained reference/current/slew graph is unchanged. Both images were inspected.
+
+Do not integrate yet. Bias-reference open/short containment, reference/filter stability, partial-supply transitions, detach/hard-reset, transient clamps/discharge, current/inrush/SOA/thermal and actual downstream loads remain open. A return to20V after OV fault may not release every corner: verify input-reset recovery, especially empty-battery operation. Nominal0.538A current limit is not100mA pre-contract protection or a whole-carrier supply allocation. Next address bias faults/partial power, recovery and transients, then compact fixture routing and integration only after qualification. The raw supplier payloads stay private; no new charging/heavy-power path is installed.
+
+Carrier CAD still295 previously loaded meshes, exactJ30/U62missing; display ribbons, both-module electrical/mating/boot, global supplies, high-speed and full mechanics remain open. Not order-ready. Nothing currently needed from the user. No order/payment/merge/site or registry release.
+
+---
+
 # Autonomous input enable/bias study — goal ACTIVE
 
 Carrier remains c74ca56: **547 tracks / 574 vias / 280 findings**, native SHA256 **af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155**. No carrier source, routing, component or power connection changed. Root/registry stays 1.0.17.
