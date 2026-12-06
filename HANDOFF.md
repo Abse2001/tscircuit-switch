@@ -1,3 +1,15 @@
+# USB ground corridor milestone — goal ACTIVE, not order-ready
+
+Current source: `studies/audio-ground-corridors.tsx` with `GROUND_REPAIR=1 CHANNEL_PULLUP=1`. Native: `dist/audio-ground-corridors-six-repaired/circuit.json`, SHA256 **517c42c38af7f0268e8da69a5e2b5d1b316cb49df913ac3bbdd6f5ebeb353773**. **547 tracks / 570 full-stack 0.45/0.30 mm vias / 280 findings**. [Evidence, reproduction and limitations](evidence/controller/audio-ground-corridors/README.md). Root/registry stays 1.0.17; previous pushed checkpoint was `4a458b621c0afe3c4f9b951d4d730157d4798b0a`.
+
+Six inner crossing tracks were reworked; two bounded inner2 ground regions, five return stitches and three supply feeds were installed. All 555 previous drilled barrels and all original real parts, pads, poses, logical records and CAD are preserved. The other 538 old tracks, including the USB pair/pullup, have exact geometry/binding except regenerated pour annotations. Native/typecheck/independent checks pass; all 188 selected nets/984 pads, 346 GND and 72 CTRL supply pads connect. The final source rebuild reproduced the same native hash. CAD loads 295 actual meshes with zero failures; exact J30/U62 still missing. Existing SYS_5V/AON local trees keep their pad partitions. No old USB/audio-clock reference metric worsens.
+
+USB centrelines now have adjacent connected main GND outside diagnostic 0.6 mm signal-via zones on both outer layers. Five new GND annuli fully contact both inner main planes. Extra lateral ground margins, via transitions, impedance, eye and hardware operation remain unqualified. Native warnings: 65 style, 414 isolated-pour, one courtyard; 280 port findings remain. No order readiness or full USB acceptance. Both-module electrical/mating/boot, global protected power/startup, battery, display bridge/bias, folded ribbons, enclosure and fabrication closure remain open. No user input is currently needed.
+
+Historical intermediate and rejected studies are explicitly identified in the evidence README. Do not use their larger findings counts or incomplete pad groups as the current board. Next work: remaining lateral reference defects/transition fields, viable route clusters and global supply/startup qualification. Preserve the new USB adjacent-layer shadows in future routing planners. Goal ACTIVE. No order/payment/merge/site or registry release.
+
+---
+
 # Hub-to-codec routing milestone — goal ACTIVE, not order-ready
 
 Source: `studies/audio-upstream-channel.tsx` with `CHANNEL_PULLUP=1`. Native: `dist/audio-upstream-pullup/circuit.json`, SHA256 **48cc32cb0437f71a8000173095c7076096ede2973a1068e73eec7eda5ba1d07f**. **544 tracks / 555 full-stack 0.45/0.30 mm vias / 280 findings**; parent a98c438 was 541/552/290. [Evidence, actual four-layer plot and reproduction](evidence/controller/audio-upstream-channel/README.md). Root/registry remains 1.0.17. Existing origin/main was fetched and verified at `3177068963d68c097c7a2d756c7713ae4ba48f9e` before preparing this substantial checkpoint; verify final push via git.

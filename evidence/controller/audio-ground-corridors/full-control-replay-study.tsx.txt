@@ -1,0 +1,46 @@
+// Bounded GND corridors and return stitches; actual native reference checks required.
+import React,{Children,cloneElement,isValidElement}from'react';import{readFileSync}from'node:fs';import{createHash}from'node:crypto';import Base from'./audio-reference-crossings';
+const planFile=process.env.GROUND_REPAIR==='1'?'repaired-plan.json':'plan.json';
+const p=JSON.parse(readFileSync('evidence/controller/audio-ground-corridors/'+planFile,'utf8'));
+const baselineDir=p.baseline_native_directory??'dist/audio-reference-crossings-four';
+const raw=readFileSync(baselineDir+'/circuit.json'),old=JSON.parse(raw.toString());
+const ns=new Map(old.filter((x:any)=>x.type==='source_net').map((x:any)=>[x.source_net_id,x.name]));
+const st=new Map(old.filter((x:any)=>x.type==='source_trace').map((x:any)=>[x.source_trace_id,x]));
+const netOf=(t:any)=>ns.get(t.source_trace_id)??ns.get((st.get(t.source_trace_id)as any).connected_source_net_ids[0]);
+const clean=(r:any[])=>r.map(({start_pcb_port_id,end_pcb_port_id,...q}:any)=>q);
+function fixed(traces:any[]){const hs:Record<string,any[]>={complete:[],error:[],progress:[]};return{on(e:string,cb:any){hs[e].push(cb);},start(){for(const cb of hs.complete)cb({type:'complete',traces});},stop(){}};}
+const outline=([a,b,c,d]:number[])=>[{x:a,y:b},{x:c,y:b},{x:c,y:d},{x:a,y:d}];
+export default()=>{
+ if(p.status!=='GND_CORRIDOR_PLAN_REQUIRES_NATIVE_CTRL_GND_AND_REFERENCE_PROOF'||p.ground_vias.length!==5||p.power_paths.length<1||createHash('sha256').update(raw).digest('hex')!==p.baseline_sha256)throw Error('Incomplete verified ground-corridor input');
+ if(baselineDir.endsWith('-four')&&process.env.REF_CROSSING_STAGE!=='4')throw Error('Use REF_CROSSING_STAGE=4 for this frozen predecessor');
+ let pours=0;
+ function visit(v:React.ReactNode):React.ReactNode{
+  if(!isValidElement(v))return v;const e=v as React.ReactElement<any>,q={...e.props};
+  if(e.type==='copperpour'&&q.layer==='inner2'&&q.connectsTo==='net.CTRL_3V3'){
+   if(q.outline.length!==4)throw Error('Expected rectangular control pour');const xs=q.outline.map((p:any)=>p.x),ys=q.outline.map((p:any)=>p.y);let pieces=[[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)]];let changed=false;
+   for(const[x0,y0,x1,y1]of p.patch_bounds_mm){const g=p.CTRL_cutout_gap_mm;pieces=pieces.flatMap(([a,b,c,d])=>{
+    if(a>=x1+g||c<=x0-g||b>=y1+g||d<=y0-g)return[[a,b,c,d]];changed=true;
+    // Overlap strips so native outline margins cannot create artificial slits.
+    return[[a,b,Math.min(c,x0-g),d],[Math.max(a,x1+g),b,c,d],[a,b,c,Math.min(d,y0-g)],[a,Math.max(b,y1+g),c,d]].filter(([a,b,c,d])=>c>a&&d>b);
+   });}
+   if(changed){pours++;return pieces.map((b:number[],i:number)=>cloneElement(e,{...q,key:q.name+'_UP_REF_'+i,name:q.name+'_UP_REF_'+i,outline:outline(b)}));}
+  }
+
+  return cloneElement(e,q,...Children.toArray(q.children).map(visit));
+ }
+ const b=visit(Base())as React.ReactElement<any>;if(pours!==5)throw Error('Unexpected pour scope '+pours);
+ const ctrl=old.filter((t:any)=>t.type==='pcb_trace'&&netOf(t)==='CTRL_3V3');if(ctrl.length!==80)throw Error('Incomplete 80-track control replay');
+ const cs=new Map(old.filter((x:any)=>x.type==='source_component').map((x:any)=>[x.source_component_id,x.name]));
+ const ports=new Map(old.filter((x:any)=>x.type==='source_port').map((x:any)=>[x.source_port_id,x]));
+ const ids=new Set<string>(old.filter((x:any)=>x.type==='source_trace'&&x.connected_source_net_ids.some((n:string)=>ns.get(n)==='CTRL_3V3')).flatMap((x:any)=>x.connected_source_port_ids));
+ const connections=[...ids].map(id=>{const q:any=ports.get(id);return `.${cs.get(q.source_component_id)} > .pin${q.pin_number}`;});if(connections.length!==72)throw Error('Wrong control port scope');
+ const extras=p.power_paths.map((q:any,i:number)=>{
+  const a=ctrl.find((t:any)=>t.pcb_trace_id===q.source_parent_track);if(!a||a.source_trace_id!==q.source_trace_id)throw Error('Changed control feed binding');
+  const route=q.route.flatMap((v:any)=>v.route_type==='via'?[{route_type:'wire',x:v.x,y:v.y,layer:v.from_layer,width:q.width_mm},v,{route_type:'wire',x:v.x,y:v.y,layer:v.to_layer,width:q.width_mm}]:[v]);
+  return{type:'pcb_trace',pcb_trace_id:'upstream_ref_CTRL_feed_'+i,source_trace_id:q.source_trace_id,connectsTo:q.connectsTo,route};
+ });
+ const all=[...ctrl.map((t:any)=>({...t,route:clean(t.route)})),...extras];
+ return cloneElement(b,{},...Children.toArray(b.props.children),<autoroutingphase name="upstream-reference-control-replay" phaseIndex={132} autorouter="fanout" connections={connections} algorithmFn={async()=>fixed(all)}/>,
+  ...p.patch_bounds_mm.map((q:number[],i:number)=><copperpour name={'UPSTREAM_USB_GND_'+i} key={'GND_'+i} layer="inner2" connectsTo="net.GND" outline={outline(q)} clearance="0.2mm" boardEdgeMargin="0.3mm" cutoutMargin="0.3mm" useThermalReliefs={false}/>),
+  ...p.ground_vias.map((q:any,i:number)=><via name={'UPSTREAM_GND_REF_'+i} key={'VIA_'+i} pcbX={q.x} pcbY={q.y} holeDiameter={.3} outerDiameter={.45} fromLayer="top" toLayer="bottom" connectsTo="net.GND" tented/>));
+};

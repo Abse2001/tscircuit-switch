@@ -1,0 +1,285 @@
+{
+  "status": "GND_CORRIDOR_PLAN_REQUIRES_NATIVE_CTRL_GND_AND_REFERENCE_PROOF",
+  "baseline_sha256": "a5a469f9fc6149c125de297ffa6af6d3bd170c75f6cd3405070c235fc504c310",
+  "baseline_native_directory": "dist/audio-reference-crossings-six",
+  "patch_bounds_mm": [
+    [
+      -5.0,
+      -1.0,
+      1.5,
+      22.5
+    ],
+    [
+      13.6,
+      -7.4,
+      28.3,
+      -2.5
+    ]
+  ],
+  "CTRL_cutout_gap_mm": 0.2,
+  "ground_vias": [
+    {
+      "x": -3.55,
+      "y": 17.65,
+      "preferred_xy_mm": [
+        -3.1,
+        19.9
+      ],
+      "preferred_index": 0,
+      "required_field_return": false
+    },
+    {
+      "x": -3.55,
+      "y": 16.1,
+      "preferred_xy_mm": [
+        -3.1,
+        17.4
+      ],
+      "preferred_index": 1,
+      "required_field_return": false
+    },
+    {
+      "x": -0.3,
+      "y": 1.8,
+      "preferred_xy_mm": [
+        -0.3,
+        1.3
+      ],
+      "preferred_index": 2,
+      "required_field_return": true
+    },
+    {
+      "x": 16.6,
+      "y": -3.2,
+      "preferred_xy_mm": [
+        15.9,
+        -3.2
+      ],
+      "preferred_index": 3,
+      "required_field_return": true
+    },
+    {
+      "x": 25.9,
+      "y": -3.8,
+      "preferred_xy_mm": [
+        25.9,
+        -3.8
+      ],
+      "preferred_index": 4,
+      "required_field_return": false
+    }
+  ],
+  "power_paths": [
+    {
+      "net": "CTRL_3V3",
+      "source_parent_track": "local_ctrl_3v3_31",
+      "source_trace_id": "source_trace_485",
+      "connectsTo": [
+        "source_trace_485",
+        "pcb_port_1026"
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 17.24218,
+          "y": -2.63708,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 17.75,
+          "y": -2.2,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 17.95,
+          "y": -1.75,
+          "width": 0.25,
+          "layer": "inner2"
+        }
+      ]
+    },
+    {
+      "net": "CTRL_3V3",
+      "source_parent_track": "local_ctrl_3v3_13",
+      "source_trace_id": "source_trace_463",
+      "connectsTo": [
+        "source_trace_463",
+        "pcb_port_260"
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 4.51697,
+          "y": -19.325,
+          "width": 0.25,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 2.21697,
+          "y": -19.925,
+          "width": 0.25,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "via",
+          "x": 2.21697,
+          "y": -19.925,
+          "from_layer": "bottom",
+          "to_layer": "inner2",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 2.21697,
+          "y": -19.925,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 2.21697,
+          "y": -20.025,
+          "width": 0.25,
+          "layer": "inner2"
+        }
+      ],
+      "join_existing_fullstack_barrel_layer": "bottom"
+    },
+    {
+      "net": "CTRL_3V3",
+      "source_parent_track": "placed_ctrl_3v3_1",
+      "source_trace_id": "source_trace_492",
+      "connectsTo": [
+        "source_trace_492",
+        "pcb_port_1083"
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 9.25,
+          "y": -16.3,
+          "width": 0.25,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "wire",
+          "x": 12.05,
+          "y": -16.3,
+          "width": 0.25,
+          "layer": "bottom"
+        },
+        {
+          "route_type": "via",
+          "x": 12.05,
+          "y": -16.3,
+          "from_layer": "bottom",
+          "to_layer": "inner2",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 12.05,
+          "y": -16.3,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 12.05,
+          "y": -16.5,
+          "width": 0.25,
+          "layer": "inner2"
+        }
+      ],
+      "join_existing_fullstack_barrel_layer": "bottom"
+    }
+  ],
+  "trials": [],
+  "order_ready": false,
+  "hardware_accepted": false,
+  "feedback_sha256": "7b9e28fa1e8ca1d64905cf0c5ab51b366ef10190f5c2938bb03f7aa7cb9e5a22",
+  "power_repair_trials": [
+    {
+      "source_parent_track": "local_ctrl_3v3_13",
+      "source_layer": "inner2",
+      "width": 0.25,
+      "reason": "No bounded route CTRL_3V3: 4901 nodes, 1.4s"
+    },
+    {
+      "source_parent_track": "local_ctrl_3v3_13",
+      "source_layer": "inner2",
+      "width": 0.2,
+      "reason": "No bounded route CTRL_3V3: 5182 nodes, 1.3s"
+    },
+    {
+      "source_parent_track": "local_ctrl_3v3_13",
+      "source_layer": "inner2",
+      "width": 0.15,
+      "reason": "No bounded route CTRL_3V3: 5441 nodes, 1.4s"
+    },
+    {
+      "source_parent_track": "local_ctrl_3v3_13",
+      "source_layer": "top",
+      "width": 0.25,
+      "reason": "No bounded route CTRL_3V3: 2051 nodes, 0.5s"
+    },
+    {
+      "source_parent_track": "local_ctrl_3v3_13",
+      "source_layer": "top",
+      "width": 0.2,
+      "reason": "No bounded route CTRL_3V3: 2218 nodes, 0.6s"
+    },
+    {
+      "source_parent_track": "local_ctrl_3v3_13",
+      "source_layer": "top",
+      "width": 0.15,
+      "reason": "No bounded route CTRL_3V3: 2368 nodes, 0.6s"
+    },
+    {
+      "source_parent_track": "placed_ctrl_3v3_1",
+      "source_layer": "inner2",
+      "width": 0.25,
+      "reason": "No bounded route CTRL_3V3: 19147 nodes, 5.6s"
+    },
+    {
+      "source_parent_track": "placed_ctrl_3v3_1",
+      "source_layer": "inner2",
+      "width": 0.2,
+      "reason": "No bounded route CTRL_3V3: 19914 nodes, 5.7s"
+    },
+    {
+      "source_parent_track": "placed_ctrl_3v3_1",
+      "source_layer": "inner2",
+      "width": 0.15,
+      "reason": "No bounded route CTRL_3V3: 20479 nodes, 6.0s"
+    },
+    {
+      "source_parent_track": "placed_ctrl_3v3_1",
+      "source_layer": "top",
+      "width": 0.25,
+      "reason": "No bounded route CTRL_3V3: 2051 nodes, 0.5s"
+    },
+    {
+      "source_parent_track": "placed_ctrl_3v3_1",
+      "source_layer": "top",
+      "width": 0.2,
+      "reason": "No bounded route CTRL_3V3: 2221 nodes, 0.6s"
+    },
+    {
+      "source_parent_track": "placed_ctrl_3v3_1",
+      "source_layer": "top",
+      "width": 0.15,
+      "reason": "No bounded route CTRL_3V3: 2365 nodes, 0.7s"
+    }
+  ]
+}

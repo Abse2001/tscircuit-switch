@@ -1,0 +1,63 @@
+{
+  "status": "PASS_BOUNDED_ROUTING_REFERENCE_DIAGNOSTIC_ONLY",
+  "input_sha256": "517c42c38af7f0268e8da69a5e2b5d1b316cb49df913ac3bbdd6f5ebeb353773",
+  "tracks": 547,
+  "vias": 570,
+  "remaining_findings": 280,
+  "unchanged_old_tracks": 538,
+  "reworked_old_tracks": [
+    "saved_phase_null_0_10",
+    "saved_phase_null_12_7",
+    "saved_phase_null_12_8",
+    "saved_phase_null_13_2",
+    "saved_phase_null_13_4",
+    "saved_phase_null_13_7"
+  ],
+  "original_drilled_barrels_retained": 555,
+  "GND_pads_connected": 346,
+  "CTRL_3V3_pads_connected": 72,
+  "selected_nets": 188,
+  "selected_pads": 984,
+  "old_USB_and_audio_clock_reference_metrics_not_worse": true,
+  "plane_delta_from_six_crossing_stage": {
+    "inner1/GND": {
+      "added_mm2": 0.0,
+      "removed_mm2": 0.8107869759635535,
+      "outside_scope_delta_mm2": 0.0
+    },
+    "inner1/CTRL_3V3": {
+      "added_mm2": 0.0,
+      "removed_mm2": 0.0,
+      "outside_scope_delta_mm2": 0.0
+    },
+    "inner2/GND": {
+      "added_mm2": 160.56812503882372,
+      "removed_mm2": 0.0,
+      "outside_scope_delta_mm2": 0.0
+    },
+    "inner2/CTRL_3V3": {
+      "added_mm2": 0.0,
+      "removed_mm2": 217.3013974311803,
+      "outside_scope_delta_mm2": 0.0
+    }
+  },
+  "actual_loaded_meshes": 295,
+  "missing_exact_models": [
+    "J30",
+    "U62"
+  ],
+  "warnings": {
+    "routing": {
+      "pcb_port_not_connected_error": 280,
+      "pcb_trace_style_warning": 65,
+      "pcb_copper_pour_isolated_warning": 414
+    },
+    "placement": {
+      "pcb_component_missing_courtyard_warning": 1
+    }
+  },
+  "USB_impedance_return_inductance_eye_and_hardware_accepted": false,
+  "extra_lateral_reference_margin_still_incomplete": true,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}

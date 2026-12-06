@@ -1,0 +1,47 @@
+{
+  "input_sha256": "517c42c38af7f0268e8da69a5e2b5d1b316cb49df913ac3bbdd6f5ebeb353773",
+  "scope": "Independent diagnostic of HUB_STRAP_48 pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 1,
+  "rail_vias": 2,
+  "contacts": 14,
+  "rail_ports": 2,
+  "rail_port_components": 1,
+  "main_component_ports": 2,
+  "disconnected_rail_ports": 0,
+  "groups": [
+    {
+      "ports": [
+        {
+          "id": "pcb_port_545",
+          "kind": "port",
+          "label": "U10.pin48",
+          "layers": [
+            "top"
+          ],
+          "x": 4.4125,
+          "y": 21.75
+        },
+        {
+          "id": "pcb_port_609",
+          "kind": "port",
+          "label": "R121.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -6.51,
+          "y": -1
+        }
+      ],
+      "port_count": 2,
+      "pour_ids": [],
+      "pour_count": 0,
+      "total_pour_area_mm2": 0
+    }
+  ],
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "status": "PASS_INNER_SECTION_REWORKS_ONLY_BOTTOM_REFERENCE_STILL_UNFINISHED",
+  "input_sha256": "ae8b84eefe7593a27b3d336aa960e11a606562a2c00a793fb92a76ac68d453c5",
+  "baseline_sha256": "48cc32cb0437f71a8000173095c7076096ede2973a1068e73eec7eda5ba1d07f",
+  "tracks": 544,
+  "vias": 557,
+  "findings": 280,
+  "reworked_tracks": [
+    "saved_phase_null_0_10",
+    "saved_phase_null_12_8",
+    "saved_phase_null_13_2",
+    "saved_phase_null_13_7"
+  ],
+  "unchanged_old_tracks_geometry_and_binding": 540,
+  "all_original_parts_pads_poses_logical_records_CAD_board_exact": true,
+  "all_555_old_drilled_barrels_retained": true,
+  "new_drilled_barrels": 2,
+  "USB_pair_and_pullup_geometry_exact": true,
+  "GND_ports_connected": 346,
+  "CTRL3V3_ports_connected": 72,
+  "selected_nets": 188,
+  "selected_ports": 984,
+  "actual_pair_reference": [
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "top": {
+        "wire_mm": 18.262997957244416,
+        "without_main_GND_mm": 1.9091786542944422,
+        "outside_0p6mm_diagnostic_via_zones_without_main_GND_mm": 0.0
+      },
+      "bottom": {
+        "wire_mm": 36.533070210270154,
+        "without_main_GND_mm": 36.533070210270154,
+        "outside_0p6mm_diagnostic_via_zones_without_main_GND_mm": 33.88584346135919
+      }
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_P_0",
+      "top": {
+        "wire_mm": 18.868893359436182,
+        "without_main_GND_mm": 2.2170460868105195,
+        "outside_0p6mm_diagnostic_via_zones_without_main_GND_mm": 0.0
+      },
+      "bottom": {
+        "wire_mm": 36.07074869065861,
+        "without_main_GND_mm": 36.07074869065861,
+        "outside_0p6mm_diagnostic_via_zones_without_main_GND_mm": 33.11259018260371
+      }
+    }
+  ],
+  "diagnostic_radius_is_USB_limit": false,
+  "reference_impedance_or_hardware_accepted": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}

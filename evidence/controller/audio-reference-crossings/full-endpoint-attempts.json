@@ -1,0 +1,42 @@
+{
+  "status": "PARTIAL_UNAPPLIED_NO_NATIVE_COPPER_CHANGED",
+  "baseline_sha256": "48cc32cb0437f71a8000173095c7076096ede2973a1068e73eec7eda5ba1d07f",
+  "removed_tracks": {
+    "saved_phase_null_0_10": "HUB_STRAP_47",
+    "saved_phase_null_12_8": "CTRL_HAPTIC_RIGHT_SDA",
+    "saved_phase_null_13_2": "CTRL_IMU_SCL"
+  },
+  "paths": [],
+  "trials": [
+    {
+      "track": "saved_phase_null_0_10",
+      "layers": [
+        "top"
+      ],
+      "maxvias": 0,
+      "reason": "No bounded route HUB_STRAP_47: 1032 nodes, 0.2s"
+    },
+    {
+      "track": "saved_phase_null_0_10",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "maxvias": 2,
+      "reason": "No bounded route HUB_STRAP_47: 6391 nodes, 1.5s"
+    },
+    {
+      "track": "saved_phase_null_0_10",
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "maxvias": 4,
+      "reason": "No bounded route HUB_STRAP_47: 11750 nodes, 1.5s"
+    }
+  ],
+  "all_other_saved_copper_frozen": true,
+  "new_USB_reference_reservation_buffer_beyond_wire_halfwidth_mm": 0.23,
+  "order_ready": false,
+  "hardware_accepted": false
+}

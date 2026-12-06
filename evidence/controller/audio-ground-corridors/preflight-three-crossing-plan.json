@@ -1,0 +1,66 @@
+{
+  "status": "PARTIAL_NO_NATIVE_COPPER_APPLIED",
+  "baseline_sha256": "397d7c37d0866ae9b60ecf5e74f8d7898220379bde0968713f57d168860c5fbf",
+  "patch_bounds_mm": [
+    [
+      -5.0,
+      -1.0,
+      1.5,
+      20.8
+    ],
+    [
+      13.6,
+      -7.4,
+      28.3,
+      -2.5
+    ]
+  ],
+  "CTRL_cutout_gap_mm": 0.2,
+  "ground_vias": [],
+  "power_paths": [
+    {
+      "net": "CTRL_3V3",
+      "source_parent_track": "local_ctrl_3v3_31",
+      "source_trace_id": "source_trace_485",
+      "connectsTo": [
+        "source_trace_485",
+        "pcb_port_1026"
+      ],
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 17.24218,
+          "y": -2.63708,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 17.75,
+          "y": -2.2,
+          "width": 0.25,
+          "layer": "inner2"
+        },
+        {
+          "route_type": "wire",
+          "x": 17.95,
+          "y": -1.75,
+          "width": 0.25,
+          "layer": "inner2"
+        }
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "preferred": [
+        -3.1,
+        19.9
+      ],
+      "reason": "No clear via on actual inner1 GND and proposed inset patch"
+    }
+  ],
+  "order_ready": false,
+  "hardware_accepted": false
+}

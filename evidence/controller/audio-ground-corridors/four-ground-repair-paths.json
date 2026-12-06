@@ -1,0 +1,80 @@
+{
+  "status": "PARTIAL_NO_NEW_NATIVE_APPLIED",
+  "baseline_native_directory": "dist/audio-ground-corridors-repaired",
+  "baseline_sha256": "fed6c0dc0e945c2ee55e18b5a5a5de3e142837a61a621061abb560a9663769e3",
+  "paths": [
+    {
+      "net": "GND",
+      "source": [
+        "C606",
+        2
+      ],
+      "connection": ".C606 > .pin2",
+      "width_mm": 0.25,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": 6.120116,
+          "y": -14.7,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 5.970116,
+          "y": -13.4,
+          "width": 0.25,
+          "layer": "top"
+        },
+        {
+          "route_type": "via",
+          "x": 5.970116,
+          "y": -13.4,
+          "from_layer": "top",
+          "to_layer": "inner1",
+          "via_diameter": 0.45,
+          "via_hole_diameter": 0.3
+        },
+        {
+          "route_type": "wire",
+          "x": 5.970116,
+          "y": -13.4,
+          "width": 0.25,
+          "layer": "inner1"
+        },
+        {
+          "route_type": "wire",
+          "x": 7.770116,
+          "y": -14.05,
+          "width": 0.25,
+          "layer": "inner1"
+        }
+      ],
+      "floating_group_ports": [
+        "C604.pin2",
+        "C606.pin2"
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "source": "C610.pin2",
+      "width": 0.25,
+      "reason": "No bounded route GND: 338 nodes, 0.1s"
+    },
+    {
+      "source": "C610.pin2",
+      "width": 0.2,
+      "reason": "No bounded route GND: 358 nodes, 0.1s"
+    },
+    {
+      "source": "C610.pin2",
+      "width": 0.15,
+      "reason": "No bounded route GND: 419 nodes, 0.1s"
+    }
+  ],
+  "old_main_GND_ports": 343,
+  "all_GND_ports": 346,
+  "order_ready": false,
+  "hardware_accepted": false
+}

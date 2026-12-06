@@ -1,0 +1,67 @@
+{
+  "input_sha256": "517c42c38af7f0268e8da69a5e2b5d1b316cb49df913ac3bbdd6f5ebeb353773",
+  "scope": "Independent diagnostic of CTRL_IMU_SDA pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 3,
+  "rail_vias": 9,
+  "contacts": 114,
+  "rail_ports": 4,
+  "rail_port_components": 1,
+  "main_component_ports": 4,
+  "disconnected_rail_ports": 0,
+  "groups": [
+    {
+      "ports": [
+        {
+          "id": "pcb_port_227",
+          "kind": "port",
+          "label": "U60.pin31",
+          "layers": [
+            "top"
+          ],
+          "x": 3.424936,
+          "y": -19.799971
+        },
+        {
+          "id": "pcb_port_1043",
+          "kind": "port",
+          "label": "R630.pin2",
+          "layers": [
+            "top"
+          ],
+          "x": 3.432816,
+          "y": 34.8
+        },
+        {
+          "id": "pcb_port_1105",
+          "kind": "port",
+          "label": "U63.pin14",
+          "layers": [
+            "top"
+          ],
+          "x": 4.5,
+          "y": 32.9125
+        },
+        {
+          "id": "pcb_port_1135",
+          "kind": "port",
+          "label": "U67.pin3",
+          "layers": [
+            "top"
+          ],
+          "x": 15.325,
+          "y": 18.8
+        }
+      ],
+      "port_count": 4,
+      "pour_ids": [],
+      "pour_count": 0,
+      "total_pour_area_mm2": 0
+    }
+  ],
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
