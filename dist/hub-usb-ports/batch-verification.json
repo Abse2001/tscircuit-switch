@@ -1,0 +1,134 @@
+{
+  "status": "PASS_HUB_USB_PORTS_CONNECTIVITY_AND_PRESERVATION_NOT_SI_POWER_OR_HARDWARE_ACCEPTANCE",
+  "input_sha256": "cd18c2584a3208081acec88411049fa6447a860f51bf6c2eb4086c6d81109a08",
+  "tracks": 574,
+  "vias": 662,
+  "remaining_findings": 202,
+  "previous_findings": 218,
+  "ports_connected": [
+    "U10.DN2_DM",
+    "U10.DN2_DP",
+    "U10.DN7_DM",
+    "U10.DN7_DP",
+    "U113.HUB_DM",
+    "U113.HUB_DP",
+    "U97.PA11",
+    "U97.PA12"
+  ],
+  "connected_nets_ports": {
+    "USB_PORT2_P": 2,
+    "USB_PORT2_N": 2,
+    "USB_PORT7_P": 2,
+    "USB_PORT7_N": 2,
+    "HUB_3V3": 31,
+    "HUB_RBIAS": 2,
+    "HUB_STRAP_47": 2,
+    "HUB_STRAP_50": 2,
+    "USB_PORT4_OVERCURRENT_N": 3,
+    "USB_PORT4_POWER_EN": 3,
+    "CTRL_BTN_VOLUME_DOWN_N": 3
+  },
+  "old_tracks_exact": 559,
+  "rerouted_existing_tracks": [
+    "hub_3v3_11",
+    "hub_3v3_15",
+    "hub_3v3_17",
+    "hub_bypass_supply_5",
+    "hub_bypass_supply_6",
+    "saved_phase_null_0_10",
+    "saved_phase_null_0_14",
+    "saved_phase_null_0_5",
+    "saved_phase_null_16_4",
+    "saved_phase_null_16_5",
+    "saved_phase_null_5_1"
+  ],
+  "removed_barrels_of_rerouted_tracks": [
+    [
+      "saved_phase_null_0_10",
+      2.212,
+      21.044
+    ],
+    [
+      "saved_phase_null_0_14",
+      -0.85,
+      21.4
+    ],
+    [
+      "saved_phase_null_0_14",
+      3.35,
+      20.2
+    ],
+    [
+      "saved_phase_null_0_14",
+      6.041,
+      17.445
+    ],
+    [
+      "saved_phase_null_16_4",
+      -3.15,
+      20.587
+    ],
+    [
+      "saved_phase_null_16_5",
+      -5.85,
+      17.967
+    ],
+    [
+      "saved_phase_null_16_5",
+      -1.85,
+      20.767
+    ]
+  ],
+  "other_old_barrels_preserved": true,
+  "ground_connected_pads": 346,
+  "CTRL_connected_pads": 72,
+  "inner_GND_difference_outside_new_copper_mm2": {
+    "inner1": 0.0,
+    "inner2": 0.0
+  },
+  "pair_lengths_mm": {
+    "USB_PORT2_P": 66.3418,
+    "USB_PORT2_N": 68.3194,
+    "USB_PORT7_P": 79.2126,
+    "USB_PORT7_N": 80.1576
+  },
+  "pairs": {
+    "USB_PORT2": {
+      "center_length_mm": 63.751,
+      "P_minus_N_mm": -1.9776,
+      "corridor_layer_changes": 3,
+      "pn_twist": false,
+      "inner_layer_section": true,
+      "corridor_layers": [
+        "bottom",
+        "inner1",
+        "inner2",
+        "top"
+      ]
+    },
+    "USB_PORT7": {
+      "center_length_mm": 75.784,
+      "P_minus_N_mm": -0.945,
+      "corridor_layer_changes": 4,
+      "pn_twist": true,
+      "inner_layer_section": true,
+      "corridor_layers": [
+        "bottom",
+        "inner2",
+        "top"
+      ]
+    }
+  },
+  "impedance_skew_accepted": false,
+  "warnings": {
+    "routing": {
+      "pcb_port_not_connected_error": 202,
+      "pcb_trace_style_warning": 79,
+      "pcb_copper_pour_isolated_warning": 469
+    },
+    "placement": {
+      "pcb_component_missing_courtyard_warning": 1
+    }
+  },
+  "order_ready": false
+}

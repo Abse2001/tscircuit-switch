@@ -1,0 +1,29 @@
+{
+  "status": "HUB_USB_PORTS_NATIVE_CANDIDATE_REQUIRES_ALL_INDEPENDENT_CHECKS",
+  "input_sha256": "cd18c2584a3208081acec88411049fa6447a860f51bf6c2eb4086c6d81109a08",
+  "tracks": 574,
+  "vias": 662,
+  "expected_tracks": 574,
+  "expected_vias": 662,
+  "new_path_vias": 20,
+  "replacement_vias": 34,
+  "removed_replacement_vias": 22,
+  "new_ground_vias": 0,
+  "replacements_applied": {
+    "saved_phase_null_0_5": 1,
+    "saved_phase_null_0_10": 1,
+    "saved_phase_null_0_14": 1,
+    "saved_phase_null_5_1": 1,
+    "saved_phase_null_16_4": 1,
+    "saved_phase_null_16_5": 1,
+    "hub_3v3_11": 1,
+    "hub_3v3_15": 1,
+    "hub_3v3_17": 1,
+    "hub_bypass_supply_5": 1,
+    "hub_bypass_supply_6": 1
+  },
+  "hard_errors": [],
+  "port_findings": 202,
+  "baseline_port_findings": 218,
+  "order_ready": false
+}

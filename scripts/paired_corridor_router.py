@@ -7,7 +7,7 @@ Derived from local_copper_router.py; does not change existing single-net searche
 import time,math,heapq,json
 from shapely.geometry import Point,LineString
 from shapely.strtree import STRtree
-def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None):
+def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,max_nodes=600000,max_seconds=70,straight_vias=False):
  STEP=step;X0,Y0,X1,Y1=bounds;NX=round((X1-X0)/STEP)+1;NY=round((Y1-Y0)/STEP)+1
  def wire(x,y,l):return {'route_type':'wire','x':x,'y':y,'width':width,'layer':l}
  def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':1.35,'via_hole_diameter':.3}
@@ -49,8 +49,24 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
   if g>cost[s]+1e-9:continue
   i,k,l,vias=s;expanded+=1;q=xy(i,k)
   if l==goal[2] and ((goal_is_plane and (plane_geometry is None or plane_geometry.covers(Point(*q).buffer(.225)))) or (not goal_is_plane and math.dist(q,goal[:2])<.10001 and edge(q,tuple(goal[:2]),l))):winner=s;break
-  if expanded>600000 or time.monotonic()-begin>70:break
+  if expanded>max_nodes or time.monotonic()-begin>max_seconds:break
+  # straight_vias: after a layer change the corridor first runs 0.8 mm straight on along the move that reached
+  # the via site, so a paired field never sits on a hairpin.
+  din=None
+  if straight_vias and prev.get(s) is not None and prev[s][:2]==(i,k):
+   p1=prev[s];p2=prev.get(p1)
+   if p2 is not None and p2[:2]!=(i,k):din=(i-p2[0],k-p2[1])
   for di,dj in [(1,0),(-1,0),(0,1),(0,-1),(1,1),(1,-1),(-1,1),(-1,-1)]:
+   if din:
+    # macro move: 8 steps straight on along the arrival direction
+    if (di,dj)!=din:continue
+    ii,kk=i+8*di,k+8*dj
+    if not (0<=ii<NX and 0<=kk<NY) or not all(valid_point(i+z*di,k+z*dj,l)for z in range(1,9)):continue
+    qq=xy(ii,kk)
+    if not edge(q,qq,l):continue
+    ss=(ii,kk,l,vias);ng=g+8*STEP*math.hypot(di,dj)
+    if ng>=cost.get(ss,1e100)-1e-9:continue
+    cost[ss]=ng;prev[ss]=s;heapq.heappush(queue,(ng+h(ii,kk,l),counter,ng,ss));counter+=1;continue
    ii,kk=i+di,k+dj
    if not (0<=ii<NX and 0<=kk<NY) or not valid_point(ii,kk,l):continue
    qq=xy(ii,kk)

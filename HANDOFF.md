@@ -1,3 +1,29 @@
+# Hub USB_PORT2 → U113 and USB_PORT7 → U97 connected; 218 → 202 findings (2026-12-06)
+
+Latest native: `dist/hub-usb-ports/circuit.json`, SHA256 **cd18c2584a3208081acec88411049fa6447a860f51bf6c2eb4086c6d81109a08**, **574 tracks / 662 vias / 202 unresolved port findings**. Source `studies/hub-usb-ports.tsx` on top of `pcie-pairs`. No netlist change.
+- Both pairs are routed as coupled 0.15/0.15 mm pairs from via pairs inside the hub's pin rows:
+  - USB_PORT2: 66/68 mm, 3 layer changes, including inner1/inner2 sections.
+  - USB_PORT7: 79/80 mm, 4 layer changes, an inner2 hop and one P/N twist.
+- The hub 3.3 V copper around U10 was re-laid locally under its own trace ids: five HUB_3V3 drops, with pin 57 now dropping to its own via.
+- Also re-laid: HUB_RBIAS, the HUB_STRAP_47/50 sections, the USB_PORT4 OC/enable sections, and one CTRL_BTN_VOLUME_DOWN_N section that sealed U113's pins.
+- No ground stitch was needed. The full check suite passes.
+- Open:
+  - impedance and length skew (P−N 2.0 / 0.9 mm);
+  - reference continuity of the inner sections;
+  - the long PORT7 detour north of the hub;
+  - 6 extra off-45° style warnings.
+
+[Details](evidence/routing/hub-usb-ports/README.md).
+
+All multi-pad nets in the current schematic are now routed. The remaining 202 findings cover 125 pads. Each is the only placed pad of its net, because the other end is not in the schematic yet. They need schematic decisions, not routing:
+- RGB bridge for J120 LCD_*;
+- J80 HDMI_PORT_* versus module HDMI_*;
+- PCIe REFCLK/CLKREQ architecture;
+- MCU/PD spare pins;
+- CTP, battery, sticks and haptics outputs.
+
+---
+
 # PCIe RX/TX pairs J2→J30 connected; 234 → 218 findings (2026-12-06)
 
 Latest native: `dist/pcie-pairs/circuit.json`, SHA256 **285356f64da2cb749a1ad55152676fa0d09e61fae0b81de452cb223df6174827**, **570 tracks / 630 vias / 218 unresolved port findings**. Source `studies/pcie-pairs.tsx` on top of `remaining-nets-batch1`.
@@ -10,7 +36,7 @@ Latest native: `dist/pcie-pairs/circuit.json`, SHA256 **285356f64da2cb749a1ad551
 
 [Details](evidence/routing/pcie-pairs/README.md).
 
-Still open, multi-pad: **USB_PORT2 (hub→U113 mux)** and **USB_PORT7 (hub→STM32)**. These need the hub 3.3 V re-layout described below.
+Still open at this stage, multi-pad: USB_PORT2 and USB_PORT7 (now done, see above).
 
 ---
 
