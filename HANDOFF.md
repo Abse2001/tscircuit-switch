@@ -1,3 +1,13 @@
+# Module USB reference fields clear — goal ACTIVE, not order-ready
+
+Current engineering candidate: `studies/module-usb-fields.tsx`, flags `GROUND_REPAIR=1 CHANNEL_PULLUP=1`; native `dist/module-usb-fields-initial/circuit.json`, SHA256 **6393981b03abde5536a3b7930b9b6f2b6a56fa5326d5603700104783acc31eaa**. **551 tracks / 604 full-stack 0.45/0.30 mm vias / 264 findings**. [Scope, actual CAD, geometry plot, rejected stages and reproduction](evidence/controller/module-usb-fields/README.md).
+
+Both module USB legs have zero measured centreline and lateral reference gaps outside unchanged diagnostic transition zones. Four tracks reworked (two USB, PD_SCL, HDMI_HPD); 547 other tracks exact. Only two existing signal barrels move; 602 other barrels exact. Parts/pads/poses/logic/CAD/GND window/four ground-return positions unchanged; all four return annuli fully inside main GND on both inner planes. Native/typecheck/independent checks pass; 192 nets/992 ports, 346 GND and 72 CTRL pads connected. Old supply/control partitions and USB/audio/clock references preserved, including full lateral-strip comparisons. Outer/inner/plane drill findings zero. All 295 available meshes load; exact J30/U62 remain missing. Warnings: 70 style / 437 isolated pour / one courtyard.
+
+This closes geometric reference repair only. Native connector escapes remain 0.1 mm; two explicitly recorded U50 endpoint width envelopes remain 0.25 mm. Pair centreline length difference 2.596423375 mm excludes via propagation. Actual stackup impedance/full-channel skew/eye/return inductance/enumeration and export/taper/hardware acceptance remain open. Next qualify chosen four-layer stackup and complete USB channel, then continue power startup/input protection/charging/global rails, both-module compatibility/boot/mating, actual RGB bridge/panel/folded-ribbon mechanics, missing exact CAD and full DFM. Mux stays default-disabled. Root/receipts remain 1.0.17, no registry or site release. Nothing currently needed from user; no order/payment/merge.
+
+---
+
 # Module USB return repair — goal ACTIVE; lateral via-field gaps remain
 
 Working source `studies/module-usb-return.tsx`, flags `GROUND_REPAIR=1 CHANNEL_PULLUP=1`, native `dist/module-usb-return-initial/circuit.json` SHA256 **9ac59c6cbcd39cd9ce2f4a53f026550cd5a085a5c0e56fb1dc40d027734c938a**. **551 tracks / 604 full-stack0.45/0.30mm vias / 264 findings**. [Actual plot, measured before/after, exact scope, limits and reproduction](evidence/controller/module-usb-return/README.md). Prior b741 module candidate and older bases remain intact; root package/receipts1.0.17 unchanged, no site/registry release.

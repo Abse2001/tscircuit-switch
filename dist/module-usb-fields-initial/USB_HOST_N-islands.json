@@ -1,0 +1,37 @@
+{
+  "input_sha256": "6393981b03abde5536a3b7930b9b6f2b6a56fa5326d5603700104783acc31eaa",
+  "scope": "Lower-bound connectivity using min endpoint width per finite span, with drilled holes removed. Maximum-width clearance is separately audited. No taper/export/SI assumption accepted.",
+  "main_component_ports": 2,
+  "rail_port_components": 1,
+  "rail_ports": 2,
+  "groups": [
+    {
+      "ports": [
+        {
+          "label": "J2.pin3"
+        },
+        {
+          "label": "U50.pin7"
+        }
+      ],
+      "pour_ids": []
+    }
+  ],
+  "signal_vias": 2,
+  "finite_variable_width_segments": [
+    {
+      "segment": 0,
+      "start_width_mm": 0.1,
+      "end_width_mm": 0.25,
+      "connectivity_lower_bound_width_mm": 0.1
+    },
+    {
+      "segment": 30,
+      "start_width_mm": 0.25,
+      "end_width_mm": 0.1,
+      "connectivity_lower_bound_width_mm": 0.1
+    }
+  ],
+  "native_connected_path": true,
+  "USB_SI_or_hardware_accepted": false
+}

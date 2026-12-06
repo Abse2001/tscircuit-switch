@@ -1,0 +1,290 @@
+{
+  "status": "PASS_FULL_GEOMETRIC_MODULE_USB_REFERENCE_NOT_SI_OR_HARDWARE_ACCEPTANCE",
+  "input_sha256": "6393981b03abde5536a3b7930b9b6f2b6a56fa5326d5603700104783acc31eaa",
+  "tracks": 551,
+  "vias": 604,
+  "remaining_findings": 264,
+  "selected_nets": 192,
+  "selected_ports": 992,
+  "GND_connected_pads": 346,
+  "CTRL_supply_connected_pads": 72,
+  "preserved_tracks": 547,
+  "explicit_tracks_reworked": [
+    "module_usb_pair_USB_HOST_N_0",
+    "module_usb_pair_USB_HOST_P_0",
+    "saved_phase_null_51_1",
+    "saved_phase_null_67_0"
+  ],
+  "explicit_barrel_moves": [
+    {
+      "net": "USB_HOST_N",
+      "from": [
+        -23.8,
+        7.8500000000000005
+      ],
+      "to": [
+        -24,
+        7.85
+      ]
+    },
+    {
+      "net": "HDMI_HPD",
+      "from": [
+        -22.665,
+        7.873
+      ],
+      "to": [
+        -22.45,
+        6.8
+      ]
+    }
+  ],
+  "all_other_602_barrels_preserved": true,
+  "original_parts_pads_poses_logic_CAD_GND_window_and_returns_exact": true,
+  "old_supply_control_partitions_preserved": true,
+  "old_USB_audio_and_clock_reference_not_worse": true,
+  "old_RF_lateral_reference_comparison": {
+    "saved_phase_null_27_0": {
+      "net": "CTRL_XIN",
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "saved_phase_null_27_1": {
+      "net": "CTRL_XIN",
+      "before_mm2": 0.6838408319391176,
+      "after_mm2": 0.6838408319391176
+    },
+    "saved_phase_null_71_0": {
+      "net": "CTRL_XOUT",
+      "before_mm2": 0.3138310902639051,
+      "after_mm2": 0.3138310902639051
+    },
+    "saved_phase_null_72_0": {
+      "net": "CTRL_XTAL_OUT",
+      "before_mm2": 0.5258440097546461,
+      "after_mm2": 0.5258440097546461
+    },
+    "saved_phase_null_72_1": {
+      "net": "CTRL_XTAL_OUT",
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "clock_HUB_XTAL1_0": {
+      "net": "HUB_XTAL1",
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "clock_HUB_XTAL1_1": {
+      "net": "HUB_XTAL1",
+      "before_mm2": 0.004831584691795163,
+      "after_mm2": 0.004831584691795163
+    },
+    "clock_HUB_XTAL1_2": {
+      "net": "HUB_XTAL1",
+      "before_mm2": 0.04520725986419054,
+      "after_mm2": 0.04520725986419054
+    },
+    "clock_HUB_XTAL2_0": {
+      "net": "HUB_XTAL2",
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "clock_HUB_XTAL2_1": {
+      "net": "HUB_XTAL2",
+      "before_mm2": 0.02478179660347607,
+      "after_mm2": 0.02478179660347607
+    },
+    "clock_HUB_XTAL2_2": {
+      "net": "HUB_XTAL2",
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "saved_phase_null_103_0": {
+      "net": "CTRL_USB_N",
+      "before_mm2": 0.4173268156848472,
+      "after_mm2": 0.4173268156848472
+    },
+    "saved_phase_null_104_0": {
+      "net": "CTRL_USB_P",
+      "before_mm2": 0.5700924867784398,
+      "after_mm2": 0.5700924867784398
+    },
+    "saved_phase_null_105_0": {
+      "net": "CTRL_SWITCH_USB_N",
+      "before_mm2": 0.0869128929205896,
+      "after_mm2": 0.0869128929205896
+    },
+    "saved_phase_null_106_0": {
+      "net": "CTRL_SWITCH_USB_P",
+      "before_mm2": 0.11510681438432958,
+      "after_mm2": 0.11510681438432958
+    },
+    "usb_switch_AUDIO_XTI_0": {
+      "net": "AUDIO_XTI",
+      "before_mm2": 0.1888279284603045,
+      "after_mm2": 0.1888279284603045
+    },
+    "usb_switch_AUDIO_XTI_1": {
+      "net": "AUDIO_XTI",
+      "before_mm2": 0.7165753054240556,
+      "after_mm2": 0.7165753054240556
+    },
+    "usb_switch_AUDIO_XTI_2": {
+      "net": "AUDIO_XTI",
+      "before_mm2": 0.347129936592368,
+      "after_mm2": 0.347129936592368
+    },
+    "usb_switch_AUDIO_XTO_0": {
+      "net": "AUDIO_XTO",
+      "before_mm2": 0.10681710730156972,
+      "after_mm2": 0.10681710730156972
+    },
+    "usb_switch_AUDIO_XTO_1": {
+      "net": "AUDIO_XTO",
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "usb_switch_AUDIO_XTO_2": {
+      "net": "AUDIO_XTO",
+      "before_mm2": 0.340473648379722,
+      "after_mm2": 0.340473648379722
+    },
+    "audio_pair_AUDIO_USB_N_0": {
+      "net": "AUDIO_USB_N",
+      "before_mm2": 0.0,
+      "after_mm2": 0.0
+    },
+    "audio_pair_AUDIO_USB_P_0": {
+      "net": "AUDIO_USB_P",
+      "before_mm2": 0.06870396180529767,
+      "after_mm2": 0.06870396180529767
+    },
+    "upstream_pair_USB_PORT3_N_0": {
+      "net": "USB_PORT3_N",
+      "before_mm2": 0.01837839147824647,
+      "after_mm2": 0.01837839147824647
+    },
+    "upstream_pair_USB_PORT3_P_0": {
+      "net": "USB_PORT3_P",
+      "before_mm2": 0.09209706063611067,
+      "after_mm2": 0.09209706063611067
+    },
+    "upstream_pair_USB_PORT3_P_1": {
+      "net": "USB_PORT3_P",
+      "before_mm2": 0.7022591993414363,
+      "after_mm2": 0.7022591993414363
+    },
+    "hub_upstream_pair_HUB_UPSTREAM_N_0": {
+      "net": "HUB_UPSTREAM_N",
+      "before_mm2": 0.01706854009117042,
+      "after_mm2": 0.01706854009117042
+    },
+    "hub_upstream_pair_HUB_UPSTREAM_P_0": {
+      "net": "HUB_UPSTREAM_P",
+      "before_mm2": 0.019108473576005754,
+      "after_mm2": 0.019108473576005754
+    }
+  },
+  "module_USB_centreline_gap_outside_own_0p45mm_zones_mm": {
+    "top": 0.0,
+    "bottom": 0.0
+  },
+  "lateral_gap_area_outside_own_0p6mm_zones_mm2": {
+    "USB_HOST_N": 0,
+    "USB_HOST_P": 0
+  },
+  "unchanged_full_annulus_GND_returns": [
+    {
+      "xy": [
+        -24.0,
+        8.6
+      ],
+      "outside_main_GND_mm2": {
+        "inner1": 0.0,
+        "inner2": 0.0
+      }
+    },
+    {
+      "xy": [
+        -23.8,
+        6.25
+      ],
+      "outside_main_GND_mm2": {
+        "inner1": 0.0,
+        "inner2": 0.0
+      }
+    },
+    {
+      "xy": [
+        -20.4,
+        14.85
+      ],
+      "outside_main_GND_mm2": {
+        "inner1": 0.0,
+        "inner2": 0.0
+      }
+    },
+    {
+      "xy": [
+        -20.4,
+        12.35
+      ],
+      "outside_main_GND_mm2": {
+        "inner1": 0.0,
+        "inner2": 0.0
+      }
+    }
+  ],
+  "outer_inner_plane_drill_findings": 0,
+  "native_endpoint_width_envelopes": [
+    {
+      "track": "module_usb_pair_USB_HOST_N_0",
+      "span": [
+        [
+          -15.325,
+          8.75
+        ],
+        [
+          -13.6,
+          8.8
+        ]
+      ],
+      "planned_width_mm": 0.1,
+      "native_endpoint_upper_envelope_mm": 0.25
+    },
+    {
+      "track": "module_usb_pair_USB_HOST_P_0",
+      "span": [
+        [
+          -15.325,
+          9.25
+        ],
+        [
+          -13.6,
+          9.2
+        ]
+      ],
+      "planned_width_mm": 0.1,
+      "native_endpoint_upper_envelope_mm": 0.25
+    }
+  ],
+  "connector_escapes_preserve_0p1mm_native_width": true,
+  "new_pair_length_mm": {
+    "module_usb_pair_USB_HOST_N_0": 27.108782369953403,
+    "module_usb_pair_USB_HOST_P_0": 24.51235899545066
+  },
+  "actual_meshes_loaded": 295,
+  "warnings": {
+    "routing": {
+      "pcb_port_not_connected_error": 264,
+      "pcb_trace_style_warning": 70,
+      "pcb_copper_pour_isolated_warning": 437
+    },
+    "placement": {
+      "pcb_component_missing_courtyard_warning": 1
+    }
+  },
+  "stackup_impedance_full_channel_skew_eye_enumeration_and_hardware_accepted": false,
+  "order_ready": false,
+  "goal_status": "ACTIVE"
+}

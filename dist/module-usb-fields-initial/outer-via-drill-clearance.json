@@ -1,0 +1,34 @@
+{
+  "status": "OUTER_VIA_DRILL_TO_TRACK_SCREEN_NOT_FULL_DFM",
+  "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+  "checked_date": "2026-12-06",
+  "requirement_mm": 0.2,
+  "scope": "Different-net via drills to finite top/bottom track copper; same-net connections, pads, pours and other PTH/NPTH checks are separate",
+  "baseline_sha256": "9ac59c6cbcd39cd9ce2f4a53f026550cd5a085a5c0e56fb1dc40d027734c938a",
+  "baseline_findings": 0,
+  "input_sha256": "6393981b03abde5536a3b7930b9b6f2b6a56fa5326d5603700104783acc31eaa",
+  "finite_outer_wire_segments": 2930,
+  "minimum_nearby_drill_to_track_mm": 0.19999999999882442,
+  "unresolved_via_nets": [],
+  "nonconstant_finite_width_segments_conservatively_use_max_width": [
+    [
+      "module_usb_pair_USB_HOST_N_0",
+      0
+    ],
+    [
+      "module_usb_pair_USB_HOST_N_0",
+      30
+    ],
+    [
+      "module_usb_pair_USB_HOST_P_0",
+      0
+    ],
+    [
+      "module_usb_pair_USB_HOST_P_0",
+      10
+    ]
+  ],
+  "findings": [],
+  "new_or_changed_findings": 0,
+  "fabrication_accepted": false
+}
