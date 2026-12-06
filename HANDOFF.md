@@ -1,3 +1,11 @@
+# Remaining nets batch 1: USB-C shield/VBUS and speakers connected; 264 → 234 findings (2026-12-06)
+
+Latest native: `dist/remaining-nets-batch1/circuit.json`, SHA256 **198c49489a26623147a6184ec83771982bddc0ffc72c4fd66c83856466e59f03**, **565 tracks / 619 vias / 234 unresolved port findings**. Source `studies/remaining-nets-batch1.tsx` on top of `aon-short-trunk`. Newly connected: USB_C_SHIELD, USB_C_INPUT_VBUS, SPEAKER_L_P/N, SPEAKER_R_P/N. One existing SYS_5V link at U71 was rerouted through two vias to free OUTR_N; two ground stitches were added. The full check suite passes. [Details](evidence/routing/remaining-nets-batch1/README.md).
+
+Still open, multi-pad: **PCIe RX/TX pairs J2→J30** (pins escape fine; needs coupled-pair routing), **USB_PORT2 (hub→U113 mux)** and **USB_PORT7 (hub→STM32)**. The hub pins for both are sealed in by existing HUB_3V3 traces and by bottom-layer strap/RBIAS traces under the pin rows, so they need a hub 3.3 V re-layout, or a move to one of the hub's free ports (a schematic decision). The other ~125 findings are single-pad nets whose other end is not in the schematic yet: RGB bridge (J120 LCD_*), J80 HDMI_PORT_* versus module HDMI_*, PCIe REFCLK architecture, MCU/PD spare pins, CTP, battery, sticks and haptics outputs.
+
+---
+
 # AON trunk shortened 303 mm → 84.6 mm — 2026-12-06, goal ACTIVE, not order-ready
 
 The perimeter AON trunk (a top-layer run around the left edge of the board, C934.1→R1903.1, 303.0 mm) is **replaced** by a direct 0.4 mm trunk from R934.1 to R1900.1: **84.59 mm**, mostly on the bottom layer, with a 9 mm inner2 hop, a 10.9 mm top hop and 6 vias. Latest native: `dist/aon-short-trunk/circuit.json`, SHA256 **267a22066c6bbbdae3a747289d96529737b506c31c20fbd2ee81377eb6b85845**. **553 tracks / 611 vias / 264 unresolved port findings.** Source `studies/aon-short-trunk.tsx`, same USB-tuned baseline `4e3fa995…`. One ground stitch (R100.2 → inner1) replaces the old three. [Details, before/after plot, reproduction](evidence/power/aon-short-trunk/README.md).

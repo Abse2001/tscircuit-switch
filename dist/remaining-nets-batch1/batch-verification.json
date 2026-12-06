@@ -1,0 +1,50 @@
+{
+  "status": "PASS_BATCH1_CONNECTIVITY_AND_PRESERVATION_NOT_SI_POWER_OR_HARDWARE_ACCEPTANCE",
+  "input_sha256": "198c49489a26623147a6184ec83771982bddc0ffc72c4fd66c83856466e59f03",
+  "tracks": 565,
+  "vias": 619,
+  "remaining_findings": 234,
+  "previous_findings": 264,
+  "newly_connected_nets": {
+    "USB_C_SHIELD": 4,
+    "USB_C_INPUT_VBUS": 4,
+    "SPEAKER_R_N": 2,
+    "SPEAKER_R_P": 2,
+    "SPEAKER_L_P": 2,
+    "SPEAKER_L_N": 2
+  },
+  "old_tracks_exact": 552,
+  "rerouted_existing_tracks": [
+    "system_local_5v_5"
+  ],
+  "all_old_barrels_preserved": true,
+  "ground_connected_pads": 346,
+  "CTRL_connected_pads": 72,
+  "inner_GND_difference_outside_new_copper_mm2": {
+    "inner1": 3.008661028647275e-17,
+    "inner2": 0.0
+  },
+  "path_lengths_mm": {
+    "USB_C_SHIELD J90.2->J90.1": 4.179824,
+    "USB_C_SHIELD J90.3->J90.2": 8.650224,
+    "USB_C_SHIELD J90.4->J90.3": 4.179824,
+    "USB_C_INPUT_VBUS U90.24->C1900.1": 2.191482,
+    "USB_C_INPUT_VBUS J90.15->U90.24": 16.505779,
+    "USB_C_INPUT_VBUS J90.16->J90.15": 6.291309,
+    "SPEAKER_R_N U71.11->J71.2": 43.608296,
+    "SPEAKER_R_P U71.14->J71.1": 45.21871,
+    "SPEAKER_L_P U71.2->J70.1": 129.67547,
+    "SPEAKER_L_N U71.5->J70.2": 131.195774
+  },
+  "warnings": {
+    "routing": {
+      "pcb_port_not_connected_error": 234,
+      "pcb_trace_style_warning": 73,
+      "pcb_copper_pour_isolated_warning": 454
+    },
+    "placement": {
+      "pcb_component_missing_courtyard_warning": 1
+    }
+  },
+  "order_ready": false
+}

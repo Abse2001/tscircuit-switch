@@ -1,0 +1,22 @@
+{
+  "status": "NATIVE_RETURN_SCOPE_ASSESSMENT_NOT_SI_ACCEPTANCE",
+  "baseline_sha256": "198c49489a26623147a6184ec83771982bddc0ffc72c4fd66c83856466e59f03",
+  "lateral_margin_mm": 0.15,
+  "own_transition_diagnostic_radius_mm": 0.6,
+  "paths": [
+    {
+      "net": "USB_HOST_N",
+      "trace": "module_usb_pair_USB_HOST_N_0",
+      "segments": []
+    },
+    {
+      "net": "USB_HOST_P",
+      "trace": "module_usb_pair_USB_HOST_P_0",
+      "segments": []
+    }
+  ],
+  "responsible_physical_obstructions": {},
+  "new_GND_window_needed_for_bottom": false,
+  "copper_preservation_requires_separate_verification": true,
+  "USB_reference_accepted": false
+}

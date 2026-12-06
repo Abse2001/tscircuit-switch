@@ -1,46 +1,41 @@
-"""Find economy through-via candidates that join grounded islands, never via-in-pad.
-Diagnostic candidates only; native rebuild and full DRC are required.
-"""
-import analyze_ground_islands as a
-from shapely.geometry import Point,LineString,Polygon
+"""Restore ground pads split by new copper; usage: plan_ground_stitches.py <evidence dir>. Feedback is that dir's frozen pre-stitch candidate."""
+from pathlib import Path
+import json,gzip,hashlib,tempfile
+from shapely.geometry import Polygon,Point
 from shapely.ops import unary_union
-from shapely.strtree import STRtree
-import math,json
-j=a.j;ports=a.pp
-# All copper pad outlines are conservatively avoided, including same-net pads.
-obstacles=[]
-for x in j:
- if x['type'] in ['pcb_smtpad','pcb_plated_hole']:obstacles.append(a.pad_shape(x).buffer(.375))
- elif x['type']=='pcb_via':obstacles.append(Point(x['x'],x['y']).buffer(max((x['outer_diameter']+.45)/2+.15,(x['hole_diameter']+.3)/2+.24)))
- elif x['type']=='pcb_hole':obstacles.append(Point(x['x'],x['y']).buffer(x.get('hole_diameter',x.get('diameter',max(x.get('hole_width',0),x.get('hole_height',0))))/2+.65))
- elif x['type']=='pcb_trace':
-  route=x['route']
-  for u,v in zip(route,route[1:]):
-   if u['route_type']=='wire' and v['route_type']=='wire' and u['layer']==v['layer']:
-    obstacles.append(LineString([(u['x'],u['y']),(v['x'],v['y'])]).buffer(max(u['width'],v['width'])/2+.225+.12))
-# Existing vias have complete stack spans; checking all layers is conservative.
-tree=STRtree(obstacles);board=next(x for x in j if x['type']=='pcb_board');boundary=Polygon([(p['x'],p['y']) for p in board['outline']]).buffer(-.525)
-byid={c['id']:c for c in a.conductors};main=unary_union([byid[i]['g'] for i in a.groups[0]['pour_ids'] if 'inner1' in byid[i]['layers'] or 'bottom' in byid[i]['layers']])
-plans=[];unresolved=[]
-for group in a.groups[1:]:
- if not group['ports']:continue
- target=unary_union([byid[i]['g'] for i in group['pour_ids']]+[byid[p['id']]['g'] for p in group['ports']]);cx=sum(p['x'] for p in group['ports'])/group['port_count'];cy=sum(p['y'] for p in group['ports'])/group['port_count']
- candidates=set()
- for p in group['ports']:
-  for ix in range(-32,33):
-   for iy in range(-32,33):candidates.add((round(p['x']+ix*.1,4),round(p['y']+iy*.1,4)))
- chosen=None
- for x,y in sorted(candidates,key=lambda p:(p[0]-cx)**2+(p[1]-cy)**2):
-  center=Point(x,y)
-  if not boundary.contains(center) or any(obstacles[int(k)].intersects(center) for k in tree.query(center)):continue
-  annulus=center.buffer(.225,quad_segs=64).difference(center.buffer(.15,quad_segs=64))
-  if annulus.intersection(target).area<.005 or annulus.intersection(main).area<.005:continue
-  if any(math.hypot(x-v['x'],y-v['y'])<.6 for v in plans):continue
-  chosen={'name':f'VG{len(plans)+1}','x':x,'y':y,'joins_ports':[p['label'] for p in group['ports']],'hole_diameter':.3,'outer_diameter':.45,'layers':['top','inner1','inner2','bottom']};break
- if chosen:plans.append(chosen)
- else:unresolved.append([p['label'] for p in group['ports']])
-out={'status':'DIAGNOSTIC_CANDIDATES','vias':plans,'unresolved_groups':unresolved,'hardware_accepted':False};(a.directory/'stitch-plan.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))
-rows=['import React,{Children,cloneElement} from "react";','import Board from "./ground-coverage";','export default()=>{const base=Board();return cloneElement(base,{},...Children.toArray(base.props.children),']
-for p in plans:rows.append('<via name='+json.dumps(p['name'])+' pcbX={'+str(p['x'])+'} pcbY={'+str(p['y'])+'} holeDiameter="0.3mm" outerDiameter="0.45mm" fromLayer="top" toLayer="bottom" connectsTo="net.GND" tented="both_sides"/>,')
-rows.append(');};');(a.r/'studies/ground-stitched.tsx').write_text('\n'.join(rows)+'\n')
-s=(a.r/'scripts/build_ground_coverage.tsx').read_text().replace('../studies/ground-coverage','../studies/ground-stitched').replace("out='dist/ground-coverage'","out='dist/ground-stitched'");(a.r/'scripts/build_ground_stitched.tsx').write_text(s)
+from local_routing_context import Context
+from local_copper_router import solve
+R=Path(__file__).resolve().parents[1];import sys;E=R/sys.argv[1];raw=gzip.decompress((E/'before-ground-restoration.circuit.json.gz').read_bytes());sha=hashlib.sha256(raw).hexdigest()
+ground=json.loads((E/'before-ground-islands.json').read_text());assert ground['input_sha256']==sha
+with tempfile.TemporaryDirectory(prefix='ground-stitch-')as td:
+ p=Path(td)/'circuit.json';p.write_bytes(raw);c=Context(p,sha)
+main=set(ground['groups'][0]['pour_ids'])
+def plane_of(layer):
+ gs=[]
+ for q in c.j:
+  if q['type']=='pcb_copper_pour'and q['layer']==layer and q['pcb_copper_pour_id']in main:
+   b=q['brep_shape'];gs.append(Polygon([(v['x'],v['y'])for v in b['outer_ring']['vertices']],[[(v['x'],v['y'])for v in h['vertices']]for h in b.get('inner_rings',[])]))
+ return unary_union(gs)
+planes={l:plane_of(l)for l in['inner1','inner2']}
+for q in c.j:
+ if q['type']=='pcb_hole':c.objects.append({'id':q['pcb_hole_id'],'kind':'wire','net':'NPTH_CLEARANCE','layers':{'top','inner1','inner2','bottom'},'g':Point(q['x'],q['y']).buffer(q['hole_diameter']/2+.08)})
+for q in c.objects:
+ if q['kind']=='via':q['g']=q['g'].buffer(.005)
+# One stitch per stranded island: try each of its pads, inner1 then inner2 main GND, growing radius.
+islands=[[tuple((p['label'].split('.pin')[0],int(p['label'].split('.pin')[1])))for p in g['ports']]for g in ground['groups'][1:]if g['ports']]
+paths=[];attempts=[];sources=[]
+for isl in islands:
+ route=None
+ for plane in['inner1','inner2']:
+  for width,radius in[(.25,3),(.2,4),(.15,6),(.15,10)]:
+   for src in isl:
+    assert c.port_nets[src]=={'GND'};q=c.ports[src]
+    try:route=solve(c.objects,'GND',q,(*q[:2],plane),[q[2],plane],1,width=width,bounds=(q[0]-radius,q[1]-radius,q[0]+radius,min(47.5,q[1]+radius)),step=.05,goal_is_plane=True,plane_geometry=planes[plane],via_obstacles=[{**o,'net':'VIA_PAD_KEEP_OUT'}if o['kind']=='pad'and o['net']=='GND'else o for o in c.objects]);break
+    except RuntimeError as e:attempts.append({'source':src,'plane':plane,'width_mm':width,'reason':str(e)})
+   if route:break
+  if route:break
+ if route is None:continue
+ assert sum(v['route_type']=='via'for v in route)==1;sources.append(src)
+ paths.append({'net':'GND','connection':f'.{src[0]} > .pin{src[1]}','source':src,'island':isl,'plane':plane,'width_mm':width,'route':route});c.emit(route,'GND','new-ground-'+str(len(paths)))
+out={'status':'UNAPPLIED_GROUND_RESTORATION_REQUIRES_NATIVE_AND_ALL_OLD_CHECKS','feedback_input_sha256':sha,'paths':paths,'connections':[q['connection']for q in paths],'attempts':attempts,'incomplete':len(paths)!=len(islands),'net':'GND','source_or_enable_added':False,'hardware_accepted':False}
+(E/'ground-plan.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps({'islands':islands,'paths':len(paths),'failed_islands':[i for i in islands if not any(p['island']==i for p in paths)]}))
