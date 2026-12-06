@@ -69,9 +69,9 @@
       "points": 357,
       "last_simulated_time_s": 0.00457381715,
       "requested_stop_s": 0.15,
-      "actual_charger_ADC_or_startup_accepted": false,
       "last_available_input_V": 0.237838492,
-      "last_available_ILIM_V": 0.00299358858
+      "last_available_ILIM_V": 0.00299358858,
+      "actual_charger_ADC_or_startup_accepted": false
     },
     {
       "name": "low_Cout_5V",
@@ -229,9 +229,9 @@
       "points": 17562,
       "last_simulated_time_s": 0.04,
       "requested_stop_s": 0.04,
-      "actual_charger_ADC_or_startup_accepted": false,
       "last_available_input_V": 1.76666395,
-      "last_available_ILIM_V": 0.0449367716
+      "last_available_ILIM_V": 0.0449367716,
+      "actual_charger_ADC_or_startup_accepted": false
     }
   ],
   "no_BQ25798_converter_or_ADC_model": true,

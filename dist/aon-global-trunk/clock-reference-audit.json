@@ -1,0 +1,140 @@
+{
+  "status": "GEOMETRIC_REFERENCE_DEFICIENCIES_IDENTIFIED",
+  "input_sha256": "cb66427b15b542b92a988536ad2510cf7cf4ba17f39a0f04f7ebb3e9d7efc901",
+  "adjacency_assumption": "top->inner1,bottom->inner2 in the actual four-layer board",
+  "main_ground_ports": 346,
+  "eligible_ground_vias_attached_to_main_pours": 86,
+  "by_layer": {
+    "top": {
+      "wire_mm": 25.155588901330496,
+      "without_adjacent_main_GND_mm": 2.3314125937879813,
+      "without_adjacent_main_GND_outside_own_transition_disks_mm": 2.3314125937879813
+    },
+    "bottom": {
+      "wire_mm": 0,
+      "without_adjacent_main_GND_mm": 0,
+      "without_adjacent_main_GND_outside_own_transition_disks_mm": 0
+    }
+  },
+  "paths": [
+    {
+      "net": "AUDIO_XTI",
+      "segments": [
+        {
+          "index": 0,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 3.6999759999999995,
+          "centerline_over_connected_adjacent_GND_mm": 3.6999759999999995,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        }
+      ]
+    },
+    {
+      "net": "AUDIO_XTI",
+      "segments": [
+        {
+          "index": 0,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 6.099278981146541,
+          "centerline_over_connected_adjacent_GND_mm": 5.358568949587768,
+          "centerline_without_connected_adjacent_GND_mm": 0.7407100315587722,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.7407100315587722,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.11962700180191503,
+          "other_net_adjacent_projection_mm": {}
+        }
+      ]
+    },
+    {
+      "net": "AUDIO_XTI",
+      "segments": [
+        {
+          "index": 0,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 2.6414805199786273,
+          "centerline_over_connected_adjacent_GND_mm": 1.8627006627012834,
+          "centerline_without_connected_adjacent_GND_mm": 0.7787798572773439,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.7787798572773439,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.11681210244658465,
+          "other_net_adjacent_projection_mm": {}
+        }
+      ]
+    },
+    {
+      "net": "AUDIO_XTO",
+      "segments": [
+        {
+          "index": 0,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 3.6999759999999995,
+          "centerline_over_connected_adjacent_GND_mm": 3.6446614025586257,
+          "centerline_without_connected_adjacent_GND_mm": 0.05531459744137379,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.05531459744137379,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.017134171795810588,
+          "other_net_adjacent_projection_mm": {}
+        }
+      ]
+    },
+    {
+      "net": "AUDIO_XTO",
+      "segments": [
+        {
+          "index": 0,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 1.62788205960997,
+          "centerline_over_connected_adjacent_GND_mm": 1.62788205960997,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 1,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 4.750489079016601,
+          "centerline_over_connected_adjacent_GND_mm": 4.750489079016601,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        }
+      ]
+    },
+    {
+      "net": "AUDIO_XTO",
+      "segments": [
+        {
+          "index": 0,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 2.636506261578758,
+          "centerline_over_connected_adjacent_GND_mm": 1.8798981540682664,
+          "centerline_without_connected_adjacent_GND_mm": 0.7566081075104913,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.7566081075104913,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.11349121612657319,
+          "other_net_adjacent_projection_mm": {}
+        }
+      ]
+    }
+  ],
+  "transitions": [],
+  "field_extraction": false,
+  "oscillator_startup_load_frequency_or_hardware_accepted": false,
+  "limits": [
+    "Exact native pour polygons including holes are used; island pours excluded from GND reference",
+    "Centerline and copper-sweep projection do not prove RF return current, impedance or useful plane width",
+    "Own transition disks of radius.45mm are reported separately to distinguish intentional signal-via antipads; this is an engineering diagnostic exclusion, not a qualified permitted return interruption",
+    "Nearby net-tagged ground via is included only if its annulus touches a main GND pour; distance is not a pass/fail return-inductance criterion",
+    "Adjacent connected ground projection is only a geometric diagnostic; resonator startup, drive and frequency require independent qualification",
+    "Projection does not establish crystal load capacitance, ESR, drive, startup or clock accuracy"
+  ],
+  "next": "Qualify crystal loop/ground return, actual load capacitance, ESR, drive, startup margin and frequency before treating this routing as an accepted oscillator."
+}

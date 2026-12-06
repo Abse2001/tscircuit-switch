@@ -1,0 +1,155 @@
+{
+  "status": "UNAPPLIED_AON_TRUNK_REQUIRES_NATIVE_AND_ALL_PRESERVATION_CHECKS",
+  "baseline_sha256": "4e3fa9959d523a8a80e58b17eaeee4364f7614ff13c2fc5da7d3b0da0a94067b",
+  "paths": [
+    {
+      "net": "AON_3V3",
+      "source": [
+        "C934",
+        1
+      ],
+      "destination": [
+        "R1903",
+        1
+      ],
+      "connection": ".C934 > .pin1",
+      "width_mm": 0.4,
+      "route": [
+        {
+          "route_type": "wire",
+          "x": -21,
+          "y": -42.999998,
+          "layer": "top",
+          "width": 0.4
+        },
+        {
+          "route_type": "wire",
+          "x": -112,
+          "y": -43,
+          "layer": "top",
+          "width": 0.4
+        },
+        {
+          "route_type": "wire",
+          "x": -113.4,
+          "y": -18.2,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -112.7,
+          "y": 44.5,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -112,
+          "y": 46,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": -80,
+          "y": 46,
+          "layer": "top",
+          "width": 0.4
+        },
+        {
+          "route_type": "wire",
+          "x": -40,
+          "y": 46,
+          "layer": "top",
+          "width": 0.4
+        },
+        {
+          "route_type": "wire",
+          "x": -2,
+          "y": 46,
+          "layer": "top",
+          "width": 0.4
+        },
+        {
+          "route_type": "wire",
+          "x": 4.1,
+          "y": 46.1,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 8.1,
+          "y": 46.1,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 10.0,
+          "y": 45.6,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 10.4,
+          "y": 45.1,
+          "width": 0.4,
+          "layer": "top"
+        },
+        {
+          "route_type": "wire",
+          "x": 10.432816,
+          "y": 45,
+          "width": 0.4,
+          "layer": "top"
+        }
+      ]
+    }
+  ],
+  "attempts": [],
+  "waypoints": [
+    [
+      -21,
+      -42.999998,
+      "top"
+    ],
+    [
+      -112,
+      -43,
+      "top"
+    ],
+    [
+      -112,
+      46,
+      "top"
+    ],
+    [
+      -80,
+      46,
+      "top"
+    ],
+    [
+      -40,
+      46,
+      "top"
+    ],
+    [
+      -2,
+      46,
+      "top"
+    ],
+    [
+      10.432816,
+      45,
+      "top"
+    ]
+  ],
+  "unrouted": false,
+  "RF_same_layer_added_edge_spacing_mm": 1.25,
+  "RF_adjacent_reference_margin_preservation_mm": 0.4,
+  "source_regulator_or_enable_added": false,
+  "hardware_accepted": false
+}

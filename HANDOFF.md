@@ -1,3 +1,29 @@
+# Latest GitHub checkpoint review — 2026-12-06
+
+This commit saves the latest validated routing candidate; it is **not an all-specification pass or permission to manufacture**. Latest native: `dist/aon-global-trunk/circuit.json`, SHA256 `cb66427b15b542b92a988536ad2510cf7cf4ba17f39a0f04f7ebb3e9d7efc901`. Result: **555 tracks, 607 vias, 264 unresolved port findings**. All 21 AON pads now connect physically; existing 551 tracks and 604 barrels are preserved. See the detailed chapter below and [checkpoint evidence](evidence/power/aon-global-trunk/README.md).
+
+Pre-push candidate check suite, TypeScript, planner hash replay and script syntax all pass. The isolated charger-reference SPICE/DC screen was rerun; [pre-push results](evidence/power/aon-global-trunk/pre-push-review.json) retain its limits. The 11 SPICE cases reproduce nine solved and two explicitly unaccepted cases (slow-ramp convergence failure; current-limited branch with gmin stepping and insufficient startup voltage). Simulation process exit zero does **not** mean all cases passed. Existing supplier model was not modified to force a pass. The simulation is an isolated reference fixture, not a simulation of the complete carrier or charger. Full-specification/simulation acceptance remains false.
+
+Open order gates include 264 unresolved port findings, isolated copper cleanup, qualified global power rails/startup/protection/charging and load budgets, both-module mating/current/boot/electrical validation, USB impedance/timing/eye/enable/BSP, actual RGB bridge/panel power and folded-ribbon/enclosure mechanics, exact J30/U62 CAD, and complete fabrication/hardware acceptance. All 295 available placed meshes load; missing exact models remain missing. Keep unqualified circuits default-disabled. No order, payment, merge, site or registry publication. **GitHub only. Goal remains ACTIVE.**
+
+---
+
+# AON supply trees joined — goal ACTIVE, not order-ready
+
+Working engineering source `studies/aon-global-trunk.tsx`, flags `GROUND_REPAIR=1 CHANNEL_PULLUP=1`. Native `dist/aon-global-trunk/circuit.json` SHA256 **cb66427b15b542b92a988536ad2510cf7cf4ba17f39a0f04f7ebb3e9d7efc901**. **555 tracks / 607 full-stack0.45/0.30 mm vias /264 unresolved port findings**. [Scope, native plot, rejected stages, limits and reproduction](evidence/power/aon-global-trunk/README.md). Prior USB-tuned4e3fa995 native remains immutable. Root/receipts stay1.0.17; no registry/site release.
+
+A0.4 mm top-layer perimeter trunk C934.1→R1903.1 joins the existing15/6 MCU/PD AON trees into one independently verified21-pad component. Trunk length303.009754 mm, zero trunk vias. Three0.25 mm GND fanouts/0.45pad0.30drill vias restore14 pads stranded by outer-pour regeneration: C933.2(-18.920116,-38.4), SW617.2(-107.899994,-38.54), R1904.2(6.132816,45.5). No source/regulator/firmware/enable added; startup/back-power/current allocation remains unqualified.
+
+All551 old tracks and604 old barrel geometries/bindings/settings, parts/pads/poses/logicalnets/CAD/holes/board settings remain exact. Both inner main GND polygon sets have zero symmetric difference from baseline. All346 GND and72 CTRL pads connect. Native/typecheck/independent hard geometry pass;193 selected nets/1013 ports pass. Old supply/control partitions, USB wire balance and RF reference metrics preserved; four module return annuli remain full on both inner planes. Outer/inner/plane drill findings0; all ten NPTH checked for new copper. Trunk minimum reserved-signal edge gap9.479903 mm, NPTH gap2.000050 mm; new via-pad edge gap0.154998 mm. All295 actual meshes load,0 failures; exactJ30/U62 remain missing.
+
+The long trunk needs actual power acceptance. Wire-only scenarios:35µm20°C0.373135Ω; hypothetical18µm125°C1.024934Ω (51.25mV at hypothetical50mA), excluding old branches/source/return/contacts/caps/transients. Not a fabrication minimum/current/thermal rating. AON source and current/load/startup budget remain open; the isolated REF3312 study is uninstalled. Warnings69style/440isolatedpour/1courtyard unchanged;264 unresolved findings remain.
+
+A separate same-net phase initially dropped19 local AON tracks/12 vias and was rejected. Final adapter extends existing AON/GND phases, preserving all old routes. Frozen before-ground candidate bd0254457d67146ba86af8d7410ffed18553963a3c142635855b40f18ccc99e7 and rejected plans document feedback. Final native report's via field label was normalized to0 trunk/3 GND vias; raw report retained, circuit unchanged.
+
+Next qualify actual AON source/load/voltage-drop/startup, protected charging/input and global system rails; continue both-module current/boot/mating/electrical checks, USB timing/field/eye and enable+BSP, actual RGB bridge/display power/folded ribbons/enclosure, remaining routing/exact CAD/fullDFM. Existing default-disabled circuits unchanged. No order/payment/merge. Nothing currently needed from user.
+
+---
+
 # Charger series-reference alternative — goal ACTIVE, carrier unchanged
 
 Carrier remains `015719d`, `studies/usb-length-tuning.tsx`, native SHA256 **4e3fa9959d523a8a80e58b17eaeee4364f7614ff13c2fc5da7d3b0da0a94067b**,551tracks/604vias/264findings, nominalPCBwiremismatch0. No carrier/source/routing/power/enable/model changes. New isolated, unrouted `studies/charger-series-reference.tsx` is **not installed or accepted startup**. [Scope, actual meshes, conditional DC corners, model failures, faults and reproduction](evidence/power/charger-series-reference/README.md).

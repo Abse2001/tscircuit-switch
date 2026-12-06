@@ -1,0 +1,27 @@
+{
+  "scope": "Pre-push engineering checkpoint; not complete product specification or hardware acceptance",
+  "carrier_native_sha256": "cb66427b15b542b92a988536ad2510cf7cf4ba17f39a0f04f7ebb3e9d7efc901",
+  "checks": {
+    "candidate_suite": "PASS exit 0",
+    "typescript": "PASS exit 0",
+    "planner_replay": "PASS both exact hashes",
+    "script_syntax": "PASS",
+    "native_build": "PASS retained geometry; no rerender after metadata-only correction"
+  },
+  "startup_reference_simulation": {
+    "case_status_counts": {
+      "NOMINAL_MODEL_SOLVED_NOT_HARDWARE_ACCEPTANCE": 9,
+      "MODEL_RUN_NOT_ACCEPTED_CONVERGENCE_FAILURE": 2
+    },
+    "all_cases_pass": false,
+    "unaccepted_cases": [
+      "slow_5p2V",
+      "branch_limited_1mA_5V"
+    ],
+    "unchanged_numeric_results": true,
+    "scope": "isolated uninstalled REF3312 reference, not full carrier or charger"
+  },
+  "all_product_specs_pass": false,
+  "order_ready": false,
+  "destination": "GitHub only; no registry or site release"
+}

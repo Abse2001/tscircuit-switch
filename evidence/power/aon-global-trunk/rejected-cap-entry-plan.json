@@ -1,0 +1,74 @@
+{
+  "status": "UNAPPLIED_AON_TRUNK_REQUIRES_NATIVE_AND_ALL_PRESERVATION_CHECKS",
+  "baseline_sha256": "4e3fa9959d523a8a80e58b17eaeee4364f7614ff13c2fc5da7d3b0da0a94067b",
+  "paths": [],
+  "attempts": [
+    {
+      "leg": 5,
+      "layers": [
+        "top"
+      ],
+      "reason": "No bounded route AON_3V3: 5608 nodes, 0.9s"
+    },
+    {
+      "leg": 5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "reason": "No bounded route AON_3V3: 22693 nodes, 3.4s"
+    },
+    {
+      "leg": 5,
+      "layers": [
+        "top",
+        "inner1",
+        "inner2",
+        "bottom"
+      ],
+      "reason": "No bounded route AON_3V3: 73846 nodes, 8.1s"
+    }
+  ],
+  "waypoints": [
+    [
+      -21,
+      -42.999998,
+      "top"
+    ],
+    [
+      -112,
+      -43,
+      "top"
+    ],
+    [
+      -112,
+      46,
+      "top"
+    ],
+    [
+      -80,
+      46,
+      "top"
+    ],
+    [
+      -40,
+      46,
+      "top"
+    ],
+    [
+      -2,
+      46,
+      "top"
+    ],
+    [
+      1.500024,
+      41.5,
+      "top"
+    ]
+  ],
+  "unrouted": true,
+  "RF_same_layer_added_edge_spacing_mm": 1.25,
+  "RF_adjacent_reference_margin_preservation_mm": 0.4,
+  "source_regulator_or_enable_added": false,
+  "hardware_accepted": false
+}
