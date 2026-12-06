@@ -1,3 +1,17 @@
+# Autonomous input enable/bias study — goal ACTIVE
+
+Carrier remains c74ca56: **547 tracks / 574 vias / 280 findings**, native SHA256 **af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155**. No carrier source, routing, component or power connection changed. Root/registry stays 1.0.17.
+
+New isolated `studies/pd-input-enable.tsx` has 17 supplier parts/43 pads. Native schematic/PCB and typecheck pass; all 17 actual fixture meshes load from five assets, including a newly bundled true TLV431 mesh. Native PCB SHA256 **31772e17b6edef908c2528b7bd16a7018ebd3c7ad95b30813c7bd7b7647db6bb**. [Source, conditional bounds, images, rejected stages and reproduction](evidence/usb-pd/input-enable/README.md).
+
+The raw-input-biased TLV431 reference lets the PD controller inhibit through eFuse OVLO without an already-running charger/MCU. A scaled EN divider provides conditional quasistatic sequencing margins. 262144 corner cases pass with explicit, unqualified ST off-leakage and reference-error allowances. This is not a full startup/transient/protection qualification. The first 16-part network exceeded the modeled pin ceiling and was rejected; the current 14k/100k feedback has more headroom than an intermediate 16.27k stage. AUXOFF/FLT_N labels match this exact eFuse variant. Images were inspected and label clipping corrected.
+
+Critical remaining issue: while PD asserts OVLO low, the eFuse cannot supply independent OVLO cutoff. Do not integrate this study as complete protection. Next examine a qualified low-voltage inverter driving EN, preserving OVLO for a separate voltage divider/monitor, or an independent fault gate. SN74AUP1G04 is only an unimported candidate; check real low-voltage thresholds/drive, reference decoupling/stability, startup/power-down and exact supplier geometry before using it. Also complete real current/inrush limits, transients/discharge, downstream capacitance, source policy and compact routing. The fixture's nominal ~0.538A ILM is not a 100mA USB allowance. The bias/leakage assumptions require qualification; unknowns are not accepted zero loads.
+
+Carrier CAD stays 295 previously loaded meshes, exact J30/U62 missing, folded ribbons unverified. Both-module electrical/mating/boot, global supplies, display bridge/bias, USB SI and mechanics remain open. No order-ready claim. Nothing currently needed from the user; independent work remains. No order/payment/merge/site or registry release.
+
+---
+
 # USB return stitches and input-eFuse recovery — goal ACTIVE
 
 Current carrier source `studies/audio-transition-returns.tsx`, `GROUND_REPAIR=1 CHANNEL_PULLUP=1`; native `dist/audio-transition-returns/circuit.json`, SHA256 **af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155**. **547 tracks / 574 full-stack 0.45/0.30 mm vias / 280 findings**. Parent remote `72dfd61c799ef726c73646fa21f3a9afec833d84`. Root/registry stays 1.0.17. [Return evidence and reproduction](evidence/controller/audio-transition-returns/README.md).

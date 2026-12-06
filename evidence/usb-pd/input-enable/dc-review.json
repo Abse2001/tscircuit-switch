@@ -1,0 +1,87 @@
+{
+  "status": "CONDITIONAL_DC_CORNERS_PASS_UNVERIFIED_ALLOWANCES_REMAIN",
+  "input_sha256": "31772e17b6edef908c2528b7bd16a7018ebd3c7ad95b30813c7bd7b7647db6bb",
+  "source_sha256": "3f3f012959f6c5be510c483440eeb3bcadcd2c375cfee2419a8e8f1b4878d5ac",
+  "native_parts": 17,
+  "native_pads": 43,
+  "corner_cases": 262144,
+  "resistor_tolerance": 0.01,
+  "raw_VBUS_hypothesis_V": [
+    4.1,
+    22
+  ],
+  "unverified_ST_open_drain_off_leakage_hypothesis_A": [
+    0,
+    1e-05
+  ],
+  "unverified_reference_current_and_voltage_allowance_V": 0.01,
+  "reference_input_current_envelope_hypothesis_A": [
+    0,
+    9e-07
+  ],
+  "ranges": {
+    "bias_V": [
+      1.3703594059405944,
+      1.4698320606060604
+    ],
+    "EN_on_V": [
+      1.2425810374713,
+      1.3395223455474492
+    ],
+    "OVLO_off_V": [
+      1.3224147059405944,
+      1.4703067606060605
+    ],
+    "cathode_A": [
+      0.0002108136105776336,
+      0.004409547195172435
+    ],
+    "bias_resistor_W": [
+      0.0003643239619452159,
+      0.02286600424672597
+    ],
+    "earliest_EN_rise_bias_V": [
+      1.2979674257425742,
+      1.304699898989899
+    ],
+    "latest_EN_fall_bias_V": [
+      1.1804793069306931,
+      1.1867837373737375
+    ],
+    "OVLO_margin_when_EN_rises_V": [
+      0.02702272574257414,
+      0.08217459898989898
+    ],
+    "OVLO_margin_until_EN_falls_V": [
+      0.016534606930693085,
+      0.0712584373737375
+    ]
+  },
+  "checks": {
+    "steady_bias_within_OVLO_1p5V_recommended_ceiling": true,
+    "EN_asserts_above_worst_rising_threshold": true,
+    "unasserted_PD_keeps_OVLO_off": true,
+    "no_quasistatic_startup_enable_window": true,
+    "EN_disables_before_OVLO_can_release_on_brownout": true,
+    "cathode_above_100uA_recommended_min": true,
+    "cathode_below_15mA_recommended_max": true
+  },
+  "PD_asserted_low_hypothesis_V": [
+    0,
+    0.4
+  ],
+  "nominal_ILIM_formula_A": 0.537741935483871,
+  "ILIM_is_USB_contract_limit": false,
+  "nominal_10nF_output_slew_V_per_ms": 0.2,
+  "unknown_downstream_capacitance_and_load_not_accepted": true,
+  "regulation_stability_load_transient_and_all_state_behavior_accepted": false,
+  "independent_OVLO_when_PD_asserts_low": false,
+  "carrier_installed": false,
+  "order_ready": false,
+  "hardware_accepted": false,
+  "primary_sources": {
+    "eFuse": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+    "reference": "https://www.ti.com/lit/ds/symlink/tlv431a.pdf",
+    "PD": "https://www.st.com/resource/en/datasheet/stusb4500.pdf"
+  }
+}
