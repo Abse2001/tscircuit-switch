@@ -1,0 +1,391 @@
+{
+  "status": "GEOMETRIC_REFERENCE_DEFICIENCIES_IDENTIFIED",
+  "input_sha256": "af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155",
+  "adjacency_assumption": "top->inner1,bottom->inner2 in the actual four-layer board",
+  "main_ground_ports": 346,
+  "eligible_ground_vias_attached_to_main_pours": 76,
+  "by_layer": {
+    "top": {
+      "wire_mm": 14.437301160417407,
+      "without_adjacent_main_GND_mm": 5.736908274321416,
+      "without_adjacent_main_GND_outside_own_transition_disks_mm": 2.2435879509339296
+    },
+    "bottom": {
+      "wire_mm": 16.44956577109462,
+      "without_adjacent_main_GND_mm": 3.7273258304865515,
+      "without_adjacent_main_GND_outside_own_transition_disks_mm": 0.3123282135092929
+    }
+  },
+  "paths": [
+    {
+      "net": "CTRL_USB_N",
+      "segments": [
+        {
+          "index": 0,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.6749370017068259,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.6749370017068259,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.22493857276927953,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.07533507139704758,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 5,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 5.040089284923433,
+          "centerline_over_connected_adjacent_GND_mm": 4.167614231860196,
+          "centerline_without_connected_adjacent_GND_mm": 0.8724750530632366,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.02552329583472182,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.10724829406890764,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 10,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 4.816505049292069,
+          "centerline_over_connected_adjacent_GND_mm": 4.0441865181908705,
+          "centerline_without_connected_adjacent_GND_mm": 0.7723185311011987,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.34832616191974974,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.08493063016160429,
+          "other_net_adjacent_projection_mm": {}
+        }
+      ]
+    },
+    {
+      "net": "CTRL_USB_P",
+      "segments": [
+        {
+          "index": 0,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.8249370000024246,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.8249370000024246,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.8249370000024246,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.09032332842900857,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 1,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.2499999999999994,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.2499999999999994,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.18961926885643382,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.026719720340592775,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 2,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.39051248379533277,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.39051248379533277,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.04632323480614785,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 7,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 4.7605146780574055,
+          "centerline_over_connected_adjacent_GND_mm": 4.135832148132827,
+          "centerline_without_connected_adjacent_GND_mm": 0.6246825299245788,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.20100606894683964,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.06327930085837108,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 8,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 0.5522680508593629,
+          "centerline_over_connected_adjacent_GND_mm": 0.016622573948702084,
+          "centerline_without_connected_adjacent_GND_mm": 0.5356454769106608,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.08579884872773146,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.05500744374438247,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 13,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 2.3769728648009436,
+          "centerline_over_connected_adjacent_GND_mm": 1.9536918238271848,
+          "centerline_without_connected_adjacent_GND_mm": 0.4232810409737587,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.04618696523806655,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 14,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 1.2715553034988298,
+          "centerline_over_connected_adjacent_GND_mm": 1.2715553034988298,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        }
+      ]
+    },
+    {
+      "net": "CTRL_SWITCH_USB_N",
+      "segments": [
+        {
+          "index": 0,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.6486608434736912,
+          "centerline_over_connected_adjacent_GND_mm": 0.0,
+          "centerline_without_connected_adjacent_GND_mm": 0.6486608434736912,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.19899575160169877,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.07270745557373398,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 5,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 3.080584360149872,
+          "centerline_over_connected_adjacent_GND_mm": 2.2329851302685175,
+          "centerline_without_connected_adjacent_GND_mm": 0.8475992298813545,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.09235777060293197,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 10,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.7603453162872764,
+          "centerline_over_connected_adjacent_GND_mm": 0.3373586486957654,
+          "centerline_without_connected_adjacent_GND_mm": 0.42298666759151093,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.04619995900666907,
+          "other_net_adjacent_projection_mm": {}
+        }
+      ]
+    },
+    {
+      "net": "CTRL_SWITCH_USB_P",
+      "segments": [
+        {
+          "index": 0,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.6150291780525537,
+          "centerline_over_connected_adjacent_GND_mm": 0.191983670646745,
+          "centerline_without_connected_adjacent_GND_mm": 0.42304550740580876,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.04619601733324038,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 5,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 1.5652475842498537,
+          "centerline_over_connected_adjacent_GND_mm": 1.142137265964761,
+          "centerline_without_connected_adjacent_GND_mm": 0.4231103182850925,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0461926245335929,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 6,
+          "layer": "bottom",
+          "adjacent_layer": "inner2",
+          "length_mm": 1.4508618128546902,
+          "centerline_over_connected_adjacent_GND_mm": 1.027048590433062,
+          "centerline_without_connected_adjacent_GND_mm": 0.4238132224216282,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.046178758383567525,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 11,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.6184658438426489,
+          "centerline_over_connected_adjacent_GND_mm": 0.014657995392549595,
+          "centerline_without_connected_adjacent_GND_mm": 0.6038078484500993,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.15434984596357718,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.06009041755809447,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 12,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 1.0547511554864484,
+          "centerline_over_connected_adjacent_GND_mm": 0.7523298056656829,
+          "centerline_without_connected_adjacent_GND_mm": 0.3024213498207657,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.3024213498207657,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.025226227219906642,
+          "other_net_adjacent_projection_mm": {}
+        },
+        {
+          "index": 13,
+          "layer": "top",
+          "adjacent_layer": "inner1",
+          "length_mm": 0.1346291201783622,
+          "centerline_over_connected_adjacent_GND_mm": 0.1346291201783622,
+          "centerline_without_connected_adjacent_GND_mm": 0.0,
+          "without_adjacent_GND_outside_own_transition_disks_mm": 0.0,
+          "copper_sweep_outside_adjacent_GND_mm2": 0.0,
+          "other_net_adjacent_projection_mm": {}
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "net": "CTRL_USB_N",
+      "signal_via_xy": [
+        1.4,
+        -13.9
+      ],
+      "from": "top",
+      "to": "bottom",
+      "nearest_main_pour_attached_GND_via": "pcb_via_17",
+      "ground_via_xy": [
+        0.8,
+        -11.700000000000001
+      ],
+      "center_distance_mm": 2.280350850198275,
+      "return_inductance_or_transition_accepted": false
+    },
+    {
+      "net": "CTRL_USB_N",
+      "signal_via_xy": [
+        5.45,
+        -10.9
+      ],
+      "from": "bottom",
+      "to": "top",
+      "nearest_main_pour_attached_GND_via": "pcb_via_19",
+      "ground_via_xy": [
+        6.3500000000000005,
+        -10
+      ],
+      "center_distance_mm": 1.2727922061357861,
+      "return_inductance_or_transition_accepted": false
+    },
+    {
+      "net": "CTRL_USB_P",
+      "signal_via_xy": [
+        1.45,
+        -13.3
+      ],
+      "from": "top",
+      "to": "bottom",
+      "nearest_main_pour_attached_GND_via": "pcb_via_17",
+      "ground_via_xy": [
+        0.8,
+        -11.700000000000001
+      ],
+      "center_distance_mm": 1.726991603917054,
+      "return_inductance_or_transition_accepted": false
+    },
+    {
+      "net": "CTRL_USB_P",
+      "signal_via_xy": [
+        5.85,
+        -10.45
+      ],
+      "from": "bottom",
+      "to": "top",
+      "nearest_main_pour_attached_GND_via": "pcb_via_19",
+      "ground_via_xy": [
+        6.3500000000000005,
+        -10
+      ],
+      "center_distance_mm": 0.6726812023536857,
+      "return_inductance_or_transition_accepted": false
+    },
+    {
+      "net": "CTRL_SWITCH_USB_N",
+      "signal_via_xy": [
+        8.5,
+        -14.95
+      ],
+      "from": "top",
+      "to": "bottom",
+      "nearest_main_pour_attached_GND_via": "pcb_via_21",
+      "ground_via_xy": [
+        7.45,
+        -14.450000000000001
+      ],
+      "center_distance_mm": 1.1629703349612999,
+      "return_inductance_or_transition_accepted": false
+    },
+    {
+      "net": "CTRL_SWITCH_USB_N",
+      "signal_via_xy": [
+        11,
+        -13.15
+      ],
+      "from": "bottom",
+      "to": "top",
+      "nearest_main_pour_attached_GND_via": "pcb_via_7",
+      "ground_via_xy": [
+        9.955,
+        -13.135
+      ],
+      "center_distance_mm": 1.045107649957649,
+      "return_inductance_or_transition_accepted": false
+    },
+    {
+      "net": "CTRL_SWITCH_USB_P",
+      "signal_via_xy": [
+        8.5,
+        -13.4
+      ],
+      "from": "top",
+      "to": "bottom",
+      "nearest_main_pour_attached_GND_via": "pcb_via_20",
+      "ground_via_xy": [
+        8.5,
+        -12.75
+      ],
+      "center_distance_mm": 0.6500000000000004,
+      "return_inductance_or_transition_accepted": false
+    },
+    {
+      "net": "CTRL_SWITCH_USB_P",
+      "signal_via_xy": [
+        11.35,
+        -12.65
+      ],
+      "from": "bottom",
+      "to": "top",
+      "nearest_main_pour_attached_GND_via": "pcb_via_8",
+      "ground_via_xy": [
+        11.8,
+        -14
+      ],
+      "center_distance_mm": 1.4230249470757708,
+      "return_inductance_or_transition_accepted": false
+    }
+  ],
+  "field_extraction": false,
+  "USB_impedance_return_or_hardware_accepted": false,
+  "limits": [
+    "Exact native pour polygons including holes are used; island pours excluded from GND reference",
+    "Centerline and copper-sweep projection do not prove RF return current, impedance or useful plane width",
+    "Own transition disks of radius.45mm are reported separately to distinguish intentional signal-via antipads; this is an engineering diagnostic exclusion, not a qualified permitted return interruption",
+    "Nearby net-tagged ground via is included only if its annulus touches a main GND pour; distance is not a pass/fail return-inductance criterion",
+    "No assumed ground reference through the inner2power plane; coplanar and remote-reference effects require extraction",
+    "Projection does not establish differential coupling, common-mode behavior or a chosen fabricator stack"
+  ],
+  "next": "Joint coupled routing/termination placement with real adjacent ground and transition returns; do not manufacture this connectivity candidate as accepted USB."
+}

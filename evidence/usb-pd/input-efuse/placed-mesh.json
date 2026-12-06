@@ -1,0 +1,33 @@
+{
+  "status": "PASS_EXACT_SUPPLIER_SINGLE_PART_MESH_LOAD_ONLY",
+  "input_sha256": "76cff60f9e0c359d4def2b85e0a3af3d2550f52f6a9daf9062327fb9d397c437",
+  "mpn": "TPS259470ARPWR",
+  "jlcpcb": "C3662799",
+  "pad_count": 10,
+  "exact_470A_variant_pin_functions": {
+    "1": "EN",
+    "2": "OVLO",
+    "3": "AUXOFF",
+    "4": "N_FLT",
+    "5": "IN",
+    "6": "OUT",
+    "7": "DVDT",
+    "8": "GND",
+    "9": "ILM",
+    "10": "ITIMER"
+  },
+  "generic_library_PG_PGTH_aliases_do_not_define_this_variant": true,
+  "asset": {
+    "uuid": "262834a5342148ebb2da8f3848ec58ce",
+    "path": "mechanical/supplier-models/262834a5342148ebb2da8f3848ec58ce.obj",
+    "source_url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C3662799.obj?uuid=262834a5342148ebb2da8f3848ec58ce&cachebust_origin=",
+    "sha256": "906e299ffa34a390c458b5664c2ac7e88431eb1c7f51fc33e0b5053284d4f138"
+  },
+  "vertices": 1727,
+  "triangles": 3500,
+  "actual_placed_meshes_loaded": 1,
+  "carrier_mesh_count_changed": false,
+  "manufacturer_land_pattern_dimensions_accepted": false,
+  "carrier_installed": false,
+  "power_and_hardware_accepted": false
+}

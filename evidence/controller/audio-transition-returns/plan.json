@@ -1,0 +1,278 @@
+{
+  "status": "ADDITIVE_RETURN_PLAN_REQUIRES_NATIVE_GROUND_AND_REFERENCE_CHECKS",
+  "baseline_sha256": "fd00443059e12ffc1c8f71aa37ce668c2bf0765c86c8ce9e886d7f8fc8aeed94",
+  "existing_vias_fully_attached_to_both_inner_main_GND_pours": 14,
+  "ground_vias": [
+    {
+      "x": 15.49417719,
+      "y": -5.19652415,
+      "target_signal_xy_mm": [
+        14.744177194669515,
+        -4.44652414761694
+      ],
+      "previous_nearest_mm": 2.235598518378657,
+      "new_nearest_mm": 1.0606601701630538
+    },
+    {
+      "x": -1.26830641,
+      "y": -0.36589078,
+      "target_signal_xy_mm": [
+        -0.21830640595160178,
+        0.03410922044955689
+      ],
+      "previous_nearest_mm": 1.7677794230643753,
+      "new_nearest_mm": 1.1236102566554302
+    },
+    {
+      "x": 0.66830641,
+      "y": 1.01589078,
+      "target_signal_xy_mm": [
+        0.6183064059516018,
+        0.36589077955044313
+      ],
+      "previous_nearest_mm": 1.7029256916818722,
+      "new_nearest_mm": 0.6519202412789956
+    },
+    {
+      "x": 26.85,
+      "y": -3.05,
+      "target_signal_xy_mm": [
+        27.2,
+        -3.6
+      ],
+      "previous_nearest_mm": 1.315294643796598,
+      "new_nearest_mm": 0.651920240520264
+    }
+  ],
+  "signals": [
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "node": 3,
+      "xy_mm": [
+        27.2,
+        -3.6
+      ],
+      "before": {
+        "xy_mm": [
+          25.89999999999999,
+          -3.7999999999999976
+        ],
+        "distance_mm": 1.315294643796598
+      },
+      "planned_after": {
+        "xy_mm": [
+          26.85,
+          -3.05
+        ],
+        "distance_mm": 0.651920240520264
+      }
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "node": 11,
+      "xy_mm": [
+        14.855822805330487,
+        -3.55347585238306
+      ],
+      "before": {
+        "xy_mm": [
+          16.599999999999998,
+          -3.199999999999999
+        ],
+        "distance_mm": 1.7796345873867303
+      },
+      "planned_after": {
+        "xy_mm": [
+          15.49417719,
+          -5.19652415
+        ],
+        "distance_mm": 1.7626979402974063
+      }
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "node": 20,
+      "xy_mm": [
+        0.6183064059516018,
+        0.36589077955044313
+      ],
+      "before": {
+        "xy_mm": [
+          -0.2999999999999998,
+          1.7999999999999998
+        ],
+        "distance_mm": 1.7029256916818722
+      },
+      "planned_after": {
+        "xy_mm": [
+          0.66830641,
+          1.01589078
+        ],
+        "distance_mm": 0.6519202412789956
+      }
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "node": 43,
+      "xy_mm": [
+        -3.7125,
+        19.25
+      ],
+      "before": {
+        "xy_mm": [
+          -3.549999999999999,
+          17.64999999999999
+        ],
+        "distance_mm": 1.6082307825682318
+      },
+      "planned_after": {
+        "xy_mm": [
+          -3.549999999999999,
+          17.64999999999999
+        ],
+        "distance_mm": 1.6082307825682318
+      }
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_P_0",
+      "node": 3,
+      "xy_mm": [
+        27.3,
+        -6.5
+      ],
+      "before": {
+        "xy_mm": [
+          27.599999999999994,
+          -7.1000000000000005
+        ],
+        "distance_mm": 0.6708203932499345
+      },
+      "planned_after": {
+        "xy_mm": [
+          27.599999999999994,
+          -7.1000000000000005
+        ],
+        "distance_mm": 0.6708203932499345
+      }
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_P_0",
+      "node": 12,
+      "xy_mm": [
+        14.744177194669515,
+        -4.44652414761694
+      ],
+      "before": {
+        "xy_mm": [
+          16.599999999999998,
+          -3.199999999999999
+        ],
+        "distance_mm": 2.235598518378657
+      },
+      "planned_after": {
+        "xy_mm": [
+          15.49417719,
+          -5.19652415
+        ],
+        "distance_mm": 1.0606601701630538
+      }
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_P_0",
+      "node": 28,
+      "xy_mm": [
+        -0.21830640595160178,
+        0.03410922044955689
+      ],
+      "before": {
+        "xy_mm": [
+          -0.2999999999999998,
+          1.7999999999999998
+        ],
+        "distance_mm": 1.7677794230643753
+      },
+      "planned_after": {
+        "xy_mm": [
+          -1.26830641,
+          -0.36589078
+        ],
+        "distance_mm": 1.1236102566554302
+      }
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_P_0",
+      "node": 46,
+      "xy_mm": [
+        -3.5625,
+        18.3
+      ],
+      "before": {
+        "xy_mm": [
+          -3.549999999999999,
+          17.64999999999999
+        ],
+        "distance_mm": 0.6501201811973014
+      },
+      "planned_after": {
+        "xy_mm": [
+          -3.549999999999999,
+          17.64999999999999
+        ],
+        "distance_mm": 0.6501201811973014
+      }
+    }
+  ],
+  "trials": [
+    {
+      "track": "upstream_pair_USB_PORT3_P_0",
+      "node": 12,
+      "sites_checked": 1422,
+      "improved": true
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "node": 11,
+      "sites_checked": 3489,
+      "improved": false
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_P_0",
+      "node": 28,
+      "sites_checked": 1582,
+      "improved": true
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "node": 20,
+      "sites_checked": 539,
+      "improved": true
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "node": 43,
+      "sites_checked": 2869,
+      "improved": false
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_N_0",
+      "node": 3,
+      "sites_checked": 535,
+      "improved": true
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_P_0",
+      "node": 3,
+      "sites_checked": 421,
+      "improved": false
+    },
+    {
+      "track": "upstream_pair_USB_PORT3_P_0",
+      "node": 46,
+      "sites_checked": 377,
+      "improved": false
+    }
+  ],
+  "distance_is_SI_acceptance_criterion": false,
+  "order_ready": false,
+  "hardware_accepted": false
+}

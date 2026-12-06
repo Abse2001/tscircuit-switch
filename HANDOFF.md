@@ -1,3 +1,15 @@
+# USB return stitches and input-eFuse recovery — goal ACTIVE
+
+Current carrier source `studies/audio-transition-returns.tsx`, `GROUND_REPAIR=1 CHANNEL_PULLUP=1`; native `dist/audio-transition-returns/circuit.json`, SHA256 **af41f22f079d2ff669e2639a6dcae289601350752f866f579335f9f760d2f155**. **547 tracks / 574 full-stack 0.45/0.30 mm vias / 280 findings**. Parent remote `72dfd61c799ef726c73646fa21f3a9afec833d84`. Root/registry stays 1.0.17. [Return evidence and reproduction](evidence/controller/audio-transition-returns/README.md).
+
+Four additive ground stitches improve several actual USB return distances while all 547 tracks, all 570 previous barrels, and all original parts/pads/poses/logical/CAD/board records remain exact (pour annotations excluded). Native/typecheck/independent checks pass; all 188 selected nets/984 pads, 346 GND and 72 CTRL supply pads connect. All four new annuli fully attach to both inner main GND pours. Maximum nearest eligible return distance decreases 2.2356 to 1.7627 mm, a geometric measurement only. Prior lateral/centreline coverage and old USB/clock metrics are preserved. Warnings: 65 style, 415 isolated-pour (416 before), one courtyard, 280 findings. Floating GND groups 265 to 264; CTRL stays 26. No USB SI/90-ohm/eye/return-inductance or hardware acceptance.
+
+Restored TPS259470ARPWR/C3662799 from the exact public supplier library, with private raw payload retained outside the repo. Its separate single-part CAD fixture builds ten pads and actually loads the supplier OBJ (1727 vertices/3500 triangles); no part is installed on the carrier. Pin3 AUXOFF and pin4 FLT are checked for this 470A variant despite generic PG/PGTH library aliases. [Import, mesh and next power work](evidence/usb-pd/input-efuse/README.md). The manufacturer land pattern, current/inrush/transient/thermal behavior and autonomous STUSB4500-controlled enable/OVLO circuit remain unqualified. No raw-VBUS or charging path is added by this fixture.
+
+Carrier CAD stays at its previously verified 295 meshes; exact J30/U62 and folded display ribbons are still missing/unverified. Continue actual input-power/startup circuit development and missing global supplies, USB transition/impedance closure, both-module electrical/mating/boot qualification and display/mechanics. Nothing currently needed from the user. Not order-ready. No order/payment/merge/site or registry release.
+
+---
+
 # USB lateral reference milestone — goal ACTIVE, not order-ready
 
 Current source `studies/audio-reference-margin.tsx`, `GROUND_REPAIR=1 CHANNEL_PULLUP=1`. Native `dist/audio-reference-margin/circuit.json`, SHA256 **fd00443059e12ffc1c8f71aa37ce668c2bf0765c86c8ce9e886d7f8fc8aeed94**. **547 tracks / 570 full-stack 0.45/0.30 mm vias / 280 findings**. [Checks, exact six-hole rework, plot and reproduction](evidence/controller/audio-reference-margin/README.md). Parent remote checkpoint: `057c0ec8146865b5c8243583d453b66882f28257`. Root/registry remains 1.0.17.
