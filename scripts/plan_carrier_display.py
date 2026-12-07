@@ -1,0 +1,216 @@
+"""Carrier display: ICN6211 DSI-to-RGB bridge (U230) and TPS65150 panel bias (U231) routing on carrier-display-parts.
+
+Jobs, in order (each one a bounded A* search against every copper object placed so far, then an independent check):
+  1. DSI1 (J2 module pins, top) -> U230 (bottom): 10 single-ended 0.15 mm lines, top/bottom, inner2 only if needed.
+  2. RGB bus, sync and straps U230/R23xx -> J120 (bottom).
+  3. Bias and bridge local nets (tree per net, pin to nearest connected pin).
+  4. Pin-to-capacitor ties on GND/CTRL_3V3, then a via drop from every GND pad to the inner1 plane and every
+     CTRL_3V3 pad to the inner2 plane (no via in pad: the drop is a stub plus a 0.30/0.45 via).
+  5. SYS_5V feed of U232/C2309 from the nearest SYS_5V copper (phase 124).
+Phases: CTRL_3V3 -> ctrl-3v3-final-escape (80), SYS_5V -> system-local-5v (124), LCD_VCOM -> relocated-display-vcom
+(68), the rest -> aon-local-ground-restoration (127). Routes are cached in order (DISPLAY_CACHE) so a rerun replays
+the jobs that already succeeded; every replayed route is checked again.
+"""
+from pathlib import Path
+import json,hashlib,math,os,sys,time
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from local_routing_context import Context
+from local_copper_router import solve as route1
+from shapely.geometry import LineString,Point,Polygon,box
+from shapely.ops import unary_union
+import display_bridge_netlist as N
+R=Path(__file__).resolve().parents[1];D=R/'dist/carrier-display-parts';E=R/'evidence/routing/carrier-display';RB=R/'dist/carrier-hdmi/circuit.json'
+raw=(D/'circuit.json').read_bytes();sha=hashlib.sha256(raw).hexdigest();c=Context(D/'circuit.json',sha)
+NEW=set(N.P)
+# J120.7 carries the joined LCD_DVDD/CTRL_3V3 net: plan it (and C2307.1) as CTRL_3V3
+for k,v in list(c.port_nets.items()):
+ if 'LCD_DVDD' in v:
+  c.port_nets[k]={'CTRL_3V3'}
+  for o in c.objects:
+   if o['kind']=='pad'and o['g'].distance(Point(c.ports[k][:2]))<1e-6:o['net']='CTRL_3V3'
+rf={'USB_HOST_N','USB_HOST_P','HUB_UPSTREAM_N','HUB_UPSTREAM_P','CTRL_USB_N','CTRL_USB_P','CTRL_SWITCH_USB_N','CTRL_SWITCH_USB_P','AUDIO_USB_N','AUDIO_USB_P','USB_PORT3_N','USB_PORT3_P','USB_PORT2_N','USB_PORT2_P','USB_PORT7_N','USB_PORT7_P','AUDIO_XTI','AUDIO_XTO','HUB_XTAL1','HUB_XTAL2','CTRL_XIN','CTRL_XOUT','CTRL_XTAL_OUT'}
+SLOW_HDMI=('HDMI_DDC_','HDMI_HPD','HDMI_CEC','HDMI_PORT_5V')
+RF_EXTRA=.30
+def reserve(route,net):
+ for a,b in zip(route,route[1:]):
+  if a['route_type']==b['route_type']=='wire'and a['layer']==b['layer']and a['layer']in['top','bottom']and(a['x'],a['y'])!=(b['x'],b['y']):
+   L=LineString([(a['x'],a['y']),(b['x'],b['y'])]);w=max(a['width'],b['width'])/2
+   c.objects.append({'id':'RF-reservation','kind':'wire','net':'GND_REFERENCE_RESERVATION','layers':{'inner1'if a['layer']=='top'else'inner2'},'g':L.buffer(w+.48)})
+   c.objects.append({'id':'RF-same-layer-spacing','kind':'wire','net':'RF_SPACING_RESERVATION','layers':{a['layer']},'g':L.buffer(w+RF_EXTRA)})
+for t in c.j:
+ if t['type']!='pcb_trace':continue
+ n=c.trace_nets[t['pcb_trace_id']]
+ if not(n in rf or n.startswith(('MICROSD_','HDMI_','PCIE_','NVME_REFCLK','DSI_')))or n.startswith(SLOW_HDMI):continue
+ reserve(t['route'],n)
+for o in c.objects:
+ if o['kind']=='via':o['g']=o['g'].buffer(.005)
+for q in c.j:
+ if q['type']=='pcb_hole':c.objects.append({'id':q['pcb_hole_id'],'kind':'wire','net':'NPTH_CLEARANCE_RESERVATION','layers':{'top','inner1','inner2','bottom'},'g':Point(q['x'],q['y']).buffer(q['hole_diameter']/2+.08)})
+# HDMI_DDC_SDA (top, along the west face of the J2 column) and HDMI_DDC_SCL (via between the J2 columns beside DSI1_D3)
+# block the DSI1 escapes: their tails are ripped here and re-laid after the DSI lines under the same trace ids
+OLD={t['pcb_trace_id']:t for t in c.j if t['type']=='pcb_trace'}
+# PD_SDA (bottom, x -21.6 from y -15.1 to 9.8) closes the last bottom-layer exit of the J2 pocket (the PCIe lanes on
+# top, their inner1 reference reservation and NVME_REFCLK_P on inner2 fence the other layers): its middle is re-laid too
+RELAY={'saved_phase_null_66_0':((-25.3,-2.9,'bottom'),None),'saved_phase_null_65_0':((-21.3,5.4,'inner2'),None),'saved_phase_null_52_1':((-21.6,-15.1,'bottom'),(-21.6,9.8,'bottom'))}
+relay_prefix={};relay_suffix={}
+strip=lambda q:{k:v for k,v in q.items()if k not in('start_pcb_port_id','end_pcb_port_id','copper_pour_id','is_inside_copper_pour')}
+for tid,(keep,tail) in RELAY.items():
+ r=OLD[tid]['route'];at=lambda p_,first:[i for i,q in enumerate(r)if q['route_type']=='wire'and q['layer']==p_[2]and abs(q['x']-p_[0])<.06 and abs(q['y']-p_[1])<.06][0 if first else -1]
+ i=at(keep,False);relay_prefix[tid]=[strip(q)for q in r[:i+1]]
+ j=at(tail,True)if tail else None;relay_suffix[tid]=[strip(q)for q in r[j:]]if tail else[]
+ c.objects=[o for o in c.objects if str(o['id']).split(':')[0]!=tid]
+ net=c.trace_nets[tid]
+ns={x['source_net_id']:x['name']for x in c.j if x['type']=='source_net'}
+def pour_union(layer,net):
+ gs=[]
+ for x in c.j:
+  if x['type']=='pcb_copper_pour'and x['layer']==layer and ns.get(x.get('source_net_id'))==net:
+   b=x['brep_shape'];g=Polygon([(v['x'],v['y'])for v in b['outer_ring']['vertices']],[[(v['x'],v['y'])for v in r['vertices']]for r in b.get('inner_rings',[])])
+   gs.append(g.buffer(0))
+ return unary_union(gs)
+PLANE={'GND':('inner1',pour_union('inner1','GND')),'CTRL_3V3':('inner2',pour_union('inner2','CTRL_3V3'))}
+def wire(q,l,w):return{'route_type':'wire','x':round(q[0],6),'y':round(q[1],6),'width':w,'layer':l}
+def gapfor(o,l,w):return w/2+(.126 if o['kind']=='via'and l in['inner1','inner2']else .121 if o['kind']=='via'else .12001)
+def check(route,net,objs):
+ bad=[]
+ for u,v in zip(route,route[1:]):
+  if u['route_type']==v['route_type']=='wire'and u['layer']==v['layer']:
+   g=LineString([(u['x'],u['y']),(v['x'],v['y'])])if(u['x'],u['y'])!=(v['x'],v['y'])else Point(u['x'],u['y'])
+   for o in objs:
+    if o['net']!=net and u['layer']in o['layers']and g.distance(o['g'])<gapfor(o,u['layer'],max(u['width'],v['width']))-1e-9:bad.append((u['layer'],o['id'],o['net'],round(u['x'],2),round(u['y'],2),round(v['x'],2),round(v['y'],2)));break
+ for q in route:
+  if q['route_type']=='via':
+   p=Point(q['x'],q['y'])
+   for o in objs:
+    if o['kind']=='pad':need=.22501 if o['net']==net else .37501
+    elif o['kind']=='via':
+     if o['net']==net and p.distance(o['g'].centroid)<1e-6:continue
+     need=.376
+    elif o['net']==net:continue
+    else:need=.35001 if{'inner1','inner2'}&o['layers']else .34501
+    if p.distance(o['g'])<need-1e-9:bad.append(('via',o['id'],o['net'],round(q['x'],2),round(q['y'],2)));break
+ return bad
+plen=lambda r:sum(math.dist((u['x'],u['y']),(v['x'],v['y']))for u,v in zip(r,r[1:])if u['route_type']==v['route_type']=='wire'and u['layer']==v['layer'])
+def objs_of(route,net,tag):
+ out=[]
+ for q,r in zip(route,route[1:]+[None]):
+  if q['route_type']=='via':out.append({'id':tag,'kind':'via','net':net,'layers':{'top','inner1','inner2','bottom'},'g':Point(q['x'],q['y']).buffer(.225)})
+  elif r and r['route_type']=='wire'and q['layer']==r['layer']and(q['x'],q['y'])!=(r['x'],r['y']):out.append({'id':tag,'kind':'wire','net':net,'layers':{q['layer']},'g':LineString([(q['x'],q['y']),(r['x'],r['y'])]).buffer(q['width']/2)})
+ return out
+def net_of(k):v=c.port_nets[k];assert len(v)==1,(k,v);return next(iter(v))
+def P(comp,pin):x,y,l=c.ports[(comp,pin)];return(x,y,l)
+def conn(k):return f'.{k[0]} > .pin{k[1]}'
+def phase_of(net):return{'CTRL_3V3':'ctrl-3v3-final-escape','SYS_5V':'system-local-5v','LCD_VCOM':'relocated-display-vcom'}.get(net,'aon-local-ground-restoration')
+WIDTH={'LCD_BIAS_SW':.5,'LCD_BIAS_VIN':.5,'LCD_AVDD':.4,'SYS_5V':.4,'LCD_VGH':.3,'LCD_VGL':.3,'LCD_VGH_CPI':.3,'LCD_VGH_PUMP':.3,'LCD_VGL_PUMP':.3,'LCD_BIAS_DRVP':.3,'LCD_BIAS_DRVN':.3,'LCD_VCOM':.3,'GND':.3,'CTRL_3V3':.3,'LCD_BRIDGE_VCORE':.3}
+def width(net):return WIDTH.get(net,.15)
+# ---------------------------------------------------------------- jobs --------------------------------------------
+ports_of={}
+for k,v in c.port_nets.items():
+ for n in v:ports_of.setdefault(n,[]).append(k)
+DSI=[f'DSI1_{l}_{s}'for l in('D0','D1','CLK','D2','D3')for s in('P','N')]
+def j2(net):return next(k for k in ports_of[net]if k[0]=='J2')
+def newpin(net):return next(k for k in ports_of[net]if k[0]in NEW)
+jobs=[]   # (kind, net, start_port, goal) goal: port key or ('plane',)
+for n in DSI:jobs.append(('sig',n,j2(n),newpin(n)))
+for tid in RELAY:jobs.append(('relay',c.trace_nets[tid],tid,None))
+# RGB/sync/straps: the J120 pad to the bridge or strap pin; order from the J120 west end to keep the fan-in planar
+lcd=sorted({n for k,v in c.port_nets.items()if k[0]=='J120'for n in v if n.startswith('LCD_')and n not in('LCD_VCOM','LCD_DVDD','LCD_AVDD','LCD_VGH','LCD_VGL','LCD_RESET_N')},key=lambda n:c.ports[next(k for k in ports_of[n]if k[0]=='J120')][0])
+lcd=[n for n in lcd if any(k[0]in NEW for k in ports_of[n])]
+for n in lcd:jobs.append(('sig',n,next(k for k in ports_of[n]if k[0]=='J120'),newpin(n)))
+# multi-pin local nets: every pin joins the tree (start = the unconnected pin nearest the tree)
+TREES=['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VGL','LCD_VGH','LCD_VCOM','LCD_RESET_N',
+ 'LCD_BIAS_FB','LCD_BIAS_FBN','LCD_BIAS_FBP','LCD_BIAS_REF','LCD_VCOM_SET','LCD_BIAS_COMP','LCD_BIAS_DLY1','LCD_BIAS_DLY2','LCD_BIAS_ADJ','LCD_BIAS_FDLY',
+ 'LCD_BRIDGE_EN','LCD_BRIDGE_SCL','LCD_BRIDGE_SDA','LCD_BRIDGE_VCORE']
+for n in TREES:jobs.append(('tree',n,None,None))
+# plane nets: decoupling capacitor -> pin ties first, then a drop per pad
+TIES=[('J120',7,'C2307',1),('C2301',1,'U230',3),('C2302',1,'U230',12),('C2303',1,'U230',24),('C2301',2,'U230',8),('C2302',2,'U230',13)]
+for a,ap,b,bp in TIES:jobs.append(('tie',net_of((a,ap)),(a,ap),(b,bp)))
+assert all(net_of((a,ap))==net_of((b,bp))for a,ap,b,bp in TIES)
+tied={(b,bp)for a,ap,b,bp in TIES}
+for net in('GND','CTRL_3V3'):
+ for k in sorted(ports_of[net]):
+  if(k[0]in NEW or k==('J120',7))and k not in tied:jobs.append(('drop',net,k,None))
+jobs.append(('sys',None,None,None))
+# ---------------------------------------------------------------- run ---------------------------------------------
+CACHE=Path(os.environ.get('DISPLAY_CACHE',str(E/'route-cache.json')))
+cache=json.loads(CACHE.read_text())if CACHE.exists()else[]
+def emit(route,net,tag):c.objects.extend(objs_of(route,net,tag))
+paths=[];tree_done={};failures=[];replacements=[]
+def expand(r,w):
+ out=[]
+ for q in r:
+  if q['route_type']=='via':
+   if not(out and out[-1]['route_type']=='wire'and out[-1]['layer']==q['from_layer']and(out[-1]['x'],out[-1]['y'])==(q['x'],q['y'])):out.append(wire((q['x'],q['y']),q['from_layer'],w))
+   out+=[q,wire((q['x'],q['y']),q['to_layer'],w)]
+  elif not(out and out[-1]['route_type']=='wire'and out[-1]['layer']==q['layer']and(out[-1]['x'],out[-1]['y'])==(q['x'],q['y'])and out[-2:-1]and out[-2]['route_type']=='via'):out.append(q)
+ return out
+for tid,pre in relay_prefix.items():emit(pre,c.trace_nets[tid],tid);emit(relay_suffix[tid],c.trace_nets[tid],tid+'-tail')
+def add(net,route,start,kind):
+ bad=check(route,net,[o for o in c.objects if not(net in('GND','CTRL_3V3')and o['net']=='GND_REFERENCE_RESERVATION'and False)])
+ assert not bad,(net,start,bad[:4])
+ emit(route,net,f'display-{net}-{len(paths)}')
+ paths.append({'net':net,'connection':conn(start),'width_mm':route[0]['width'],'kind':kind,'phase':phase_of(net),'route':route})
+ALL=['top','inner1','inner2','bottom'];TB=['top','bottom'];TBI=['top','inner2','bottom']
+def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900):
+ key=json.dumps([net,[round(v,4)if isinstance(v,float)else v for v in a],b if b is None else[round(v,4)if isinstance(v,float)else v for v in b]])
+ i=len(paths)
+ if i<len(cache)and cache[i]['key']==key:return cache[i]['route']
+ t=time.monotonic()
+ if plane:r=route1(c.objects,net,a,(a[0],a[1],plane[0]),layers,maxvias,width=width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=plane[1],max_nodes=3_000_000,max_seconds=secs)
+ else:r=route1(c.objects,net,a,b,layers,maxvias,width=width(net),bounds=bounds,step=step,max_nodes=12_000_000,max_seconds=secs)
+ del cache[i:];cache.append({'key':key,'route':r});CACHE.parent.mkdir(parents=True,exist_ok=True);CACHE.write_text(json.dumps(cache))
+ return r
+def around(*pts,m=4.):xs=[p[0]for p in pts];ys=[p[1]for p in pts];return(min(xs)-m,min(ys)-m,max(xs)+m,max(ys)+m)
+BIG=(-34.,-40.,45.,15.)
+STOP=os.environ.get('DISPLAY_STOP')
+for job in jobs:
+ kind,net,s,g=job
+ if STOP and len(paths)>=int(STOP):break
+ try:
+  if kind=='sig':
+   a,b=P(*s),P(*g)
+   if net.startswith('DSI'):r=None;tries=[(TB,2,BIG,.1),(TBI,4,BIG,.1)]
+   else:tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
+   for li,(layers,mv,bd,st)in enumerate(tries):
+    try:r=search(net,a,b,layers,mv,bd,st);break
+    except RuntimeError as e:
+     print('retry',net,e,flush=True)
+     if li==len(tries)-1:raise
+   add(net,r,s,'dsi'if net.startswith('DSI')else'signal')
+  elif kind=='relay':
+   tid=s;pre=relay_prefix[tid];w=min(q['width']for q in OLD[tid]['route']if q.get('width'));a=(pre[-1]['x'],pre[-1]['y'],pre[-1]['layer']);e_=(relay_suffix[tid]or OLD[tid]['route'][-1:])[0];b=(e_['x'],e_['y'],e_['layer'])
+   WIDTH[net]=w;r=search(net,a,b,['top','inner2','bottom'],4,(-32.,-18.,-12.,8.)if not relay_suffix[tid]else(-32.,-20.,0.,14.),.05 if not relay_suffix[tid]else .1)
+   bad=check(r,net,c.objects);assert not bad,(net,bad[:4]);emit(r,net,'relay-'+tid)
+   full=pre+expand(r,w)[1:]+(relay_suffix[tid][1:]if relay_suffix[tid]else[]);replacements.append({'replaces_track':tid,'net':net,'width_mm':w,'route':full,'old_length_mm':round(plen(OLD[tid]['route']),3),'length_mm':round(plen(full),3),'old_vias':sum(q['route_type']=='via'for q in OLD[tid]['route']),'vias':sum(q['route_type']=='via'for q in full)})
+   print('relay',net,replacements[-1]['old_length_mm'],'->',replacements[-1]['length_mm'],flush=True);continue
+  elif kind=='tie':
+   a,b=P(*s),P(*g);r=search(net,a,b,TB,2,around(a,b,m=3),.05);add(net,r,s,'power')
+  elif kind=='tree':
+   pins=sorted([k for k in ports_of[net]if k!=('J120',6)],key=lambda k:(k[0]not in('U231','U230'),k));done=[pins[0]];left=pins[1:]
+   while left:
+    k=min(left,key=lambda k:min(math.dist(c.ports[k][:2],c.ports[d][:2])for d in done));d=min(done,key=lambda d:math.dist(c.ports[k][:2],c.ports[d][:2]))
+    a,b=P(*k),P(*d)
+    try:r=search(net,a,b,TB if net!='LCD_VCOM'else TBI,2,around(a,b,m=4),.05)
+    except RuntimeError:r=search(net,a,b,TBI,4,around(a,b,m=8),.05)
+    add(net,r,k,'power'if width(net)>.15 else'signal');done.append(k);left.remove(k)
+  elif kind=='drop':
+   a=P(*s);pl=PLANE[net];layers=[a[2],pl[0]]
+   r=search(net,a,None,layers,1,around(a,m=2.5),.05,plane=pl,secs=120);add(net,r,s,'drop')
+  elif kind=='sys':
+   for k in[('U232',5),('C2309',1)]:
+    a=P(*k);src=[q for q in ports_of['SYS_5V']if q[0]not in NEW]
+    q=min(src,key=lambda q:math.dist(c.ports[q][:2],a[:2]))
+    if k==('C2309',1):q=('U232',5)
+    b=P(*q);r=search('SYS_5V',a,b,TB,2,around(a,b,m=4),.05);add('SYS_5V',r,k,'power')
+  print('ok',len(paths),kind,net,s,flush=True)
+ except(RuntimeError,AssertionError)as e:
+  print('FAIL',kind,net,s,g,str(e)[:300],flush=True);failures.append({'job':[kind,net,list(s)if s else None,list(g)if g else None],'error':str(e)[:400]})
+  if os.environ.get('DISPLAY_KEEP_GOING')!='1':break
+report={}
+for p_ in paths:report.setdefault(p_['net'],{'length_mm':0,'vias':0});report[p_['net']]['length_mm']=round(report[p_['net']]['length_mm']+plen(p_['route']),3);report[p_['net']]['vias']+=sum(q['route_type']=='via'for q in p_['route'])
+GRP={'ctrl-3v3-final-escape':'ctrl','system-local-5v':'sys','aon-local-ground-restoration':'host','relocated-display-vcom':'vcom'}
+groups={g:{'connections':sorted({p_['connection']for p_ in paths if GRP[p_['phase']]==g}),'paths':[p_ for p_ in paths if GRP[p_['phase']]==g]}for g in GRP.values()}
+out={'status':'UNAPPLIED_CARRIER_DISPLAY_REQUIRES_NATIVE_AND_ALL_CHECKS','baseline_sha256':sha,'replay_baseline_sha256':hashlib.sha256(RB.read_bytes()).hexdigest(),
+ 'groups':groups,'replacements':replacements,'report':report,'failures':failures,'incomplete':bool(failures)or len(paths)==0 or bool(STOP),'jobs':len(jobs),'paths':len(paths)}
+E.mkdir(parents=True,exist_ok=True);(E/('routing-plan.json'if not failures and not STOP else'routing-plan.partial.json')).write_text(json.dumps(out,indent=1)+'\n')
+print('written',len(paths),'paths',len(failures),'failures',flush=True)

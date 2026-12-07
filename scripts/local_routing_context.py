@@ -20,7 +20,7 @@ def pad_shape(p):
     if typ in ['rect','pill_hole_with_rect_pad']:
         w=p.get('width',p.get('rect_pad_width'));h=p.get('height',p.get('rect_pad_height'));g=box(-w/2,-h/2,w/2,h/2)
     elif typ=='circle':g=Point(0,0).buffer(p.get('outer_diameter',2*p.get('radius',0))/2,quad_segs=128)
-    elif typ=='pill':g=pill(p.get('width',p.get('outer_width')),p.get('height',p.get('outer_height')))
+    elif typ in ['pill','rotated_pill']:g=pill(p.get('width',p.get('outer_width')),p.get('height',p.get('outer_height')))
     else:raise ValueError(typ)
     if p['type']=='pcb_plated_hole':
         if 'hole_diameter' in p:g=g.difference(Point(0,0).buffer(p['hole_diameter']/2,quad_segs=128))
