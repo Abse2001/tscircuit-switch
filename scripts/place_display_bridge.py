@@ -18,7 +18,7 @@ for q in c.j:
  if q['type']=='pcb_courtyard_rect'and q['layer']=='bottom':cy.append(box(q['center']['x']-q['width']/2,q['center']['y']-q['height']/2,q['center']['x']+q['width']/2,q['center']['y']+q['height']/2))
 for q in c.j:
  if q['type']=='pcb_hole':obs.append(Point(q['x'],q['y']).buffer(q['hole_diameter']/2+.3))
-RES=[box(-6,-28.6,21,-26.9),box(4,-26.9,21.5,-21.2)]   # J120 fan-in strip and the DSI1 corridor under U230's DSI pins stay free for routing
+RES=[box(-6,-28.6,21,-26.9)]   # J120 fan-in strip stays free for routing (the DSI1 corridor is added once U230 is placed)
 def world(part,x,y,rot):
  out={}
  for pin,lx,ly,w,h in N.pads(part):
@@ -46,7 +46,7 @@ for name in FIRST+[k for k in N.P if k not in FIRST]:
   rad=r*.25;n=max(1,int(2*math.pi*rad/.25))
   for i in range(n):
    x=round(tx+rad*math.cos(2*math.pi*i/n)*1,2);y=round(ty+rad*math.sin(2*math.pi*i/n),2)
-   for rot in (0,90,180,270):
+   for rot in ((270,) if name=='U230' else (0,90,180,270)):   # U230: DSI side west (toward J2), R side south (toward J120)
     p=world(part,x,y,rot);cg=court(part,x,y,rot)
     if legal(p,cg):
      cost=rad if anc[0]=='xy' else min(math.dist(pinpos[anc],q[:2]) for q in p.values())
@@ -56,6 +56,10 @@ for name in FIRST+[k for k in N.P if k not in FIRST]:
  _,x,y,rot,p,cg=best;placed[name]={'part':part,'x':x,'y':y,'rot':rot,'pads':{str(k):[round(v[0],4),round(v[1],4)]for k,v in p.items()}}
  outl.append(cg.buffer(.05))
  for k,v in p.items():pinpos[(name,k)]=v[:2]
+ if name=='U230':
+  # DSI1 corridor: the band west of U230's DSI pins, from x 4 down to the J120 strip, stays free of parts
+  xp=min(p[k][0]for k in range(14,24));ys=[p[k][1]for k in range(14,24)]
+  RES+=[box(4,-26.9,xp-.45,max(ys)+.6)]
  print(name,part,x,y,rot,round(best[0],2),flush=True)
 out=Path(R/'evidence/display/bridge-bias');out.mkdir(parents=True,exist_ok=True)
 (out/'placement.json').write_text(json.dumps({'baseline_sha256':sha,'side':'bottom','placement':placed},indent=1)+'\n')
