@@ -1,4 +1,15 @@
-# Selected screen — 5 December 2026
+# Selected screen — 7 December 2026
+
+The user chose a native **MIPI DSI** panel plugged into the carrier, with no bridge chip: **Focus LCDs E70GA-I-MW800-CB**.
+- 7" IPS, 1024×600, 4-lane DSI (EK79007).
+- GT911 capacitive touch.
+- 3.3 V and 1.8 V logic supplies.
+- 330 mA backlight.
+- Hirose FH12 30-pin (0.5 mm) display connector and 8-pin (1.0 mm) touch connector, both stocked by JLCPCB.
+
+See [evidence/display/dsi-panel/README.md](evidence/display/dsi-panel/README.md). The EastRising RGB selection below is superseded. Its J120 (50-pin RGB) and J121 (10-pin touch) are to be replaced on the carrier.
+
+# Superseded: selected screen — 5 December 2026
 
 The user selected **EastRising ER-TFT070-6, 7-inch 1024×600 RGB, with ER-TPC070-6 capacitive touch**. This supersedes the provisional 6.95-inch DSI panel and all previous screen alternatives.
 

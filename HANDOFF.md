@@ -9,7 +9,8 @@ Latest native: `dist/carrier-hdmi/circuit.json`, SHA256 **00b3ae4bdbc8f58281e1ba
 - **Re-laid:** DDC_SCL, DDC_SDA and HPD, under their own ids. CEC and +5 V are new.
 - No ground stitch was needed. The full check suite passes.
 - **Open:** impedance and loss, reference crossings (inner1 PCIE_CLKREQ_N, bottom MODULE_3V3), and the floating pour slivers in the meanders.
-- **Next:** pending user decisions: DSI panel vs ICN6211, hub unused ports, HUB_ATTACH_ENABLE, charging.
+- **Display decided (7 Dec):** native DSI panel Focus LCDs E70GA-I-MW800-CB, no bridge ([evidence/display/dsi-panel](evidence/display/dsi-panel/README.md)). Next carrier work: replace J120/J121 with FH12-30S-0.5SH (C506793) and FH12-8S-1SH (C596711), route DSI1 J2→J120 with skew compensation, add panel 1.8 V/3.3 V, RESET/STBYB and touch I2C, and re-size the backlight to 330 mA.
+- **Still pending user decisions:** hub unused ports, HUB_ATTACH_ENABLE, charging.
 
 [Details](evidence/routing/carrier-hdmi/README.md).
 
