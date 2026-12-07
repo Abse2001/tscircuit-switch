@@ -175,13 +175,12 @@ stub_u={}
 # inside (x 15.55, down to y -26.4), D0_N outside (x 15.15, down to y -26.0), so neither crosses the other
 for n,(xt,yt)in{'DSI1_D0_P':(15.55,-26.4),'DSI1_D0_N':(15.15,-26.0)}.items():
  x,y,_=P(*newpin(n));stub_u[n]=[wire((x,y),'bottom',.15),wire((xt,y),'bottom',.15),wire((xt,yt),'bottom',.15)]
-for n in DSI:
- if n in stub_u:continue
- k=newpin(n);x,y,_=P(*k)
- for xe in [round(11.5+.1*i,1)for i in range(0,int((x-.6-11.5)/.1)+1)]:
-  r=[wire((x,y),'bottom',.15),wire((xe,y),'bottom',.15)]
-  others=[o for m,rr in stub_u.items()for o in objs_of(rr,m,'ustub-'+m)]
-  if not check(r,n,c.objects+others):stub_u[n]=r;break
+# the other eight stubs form a staircase: the top one (D3_N) ends at x 11.0 and each lower one 0.45 mm further west, so
+# every stub end can be reached from the north or west without crossing another stub, while a line coming up from
+# the south runs into the longer stubs below it (D2_N curled up from the south around D2_P's end otherwise)
+col=sorted((n for n in DSI if n not in stub_u),key=lambda n:-P(*newpin(n))[1])
+for i,n in enumerate(col):
+ x,y,_=P(*newpin(n));stub_u[n]=[wire((x,y),'bottom',.15),wire((round(11.0-.45*i,2),y),'bottom',.15)]
 for n,r in stub_u.items():
  others=[o for m,rr in stub_u.items()if m!=n for o in objs_of(rr,m,'ustub-'+m)]
  bad=check(r,n,c.objects+others);assert not bad,('U230 stub',n,bad[:3])
