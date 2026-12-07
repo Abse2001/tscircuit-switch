@@ -4,11 +4,13 @@ Optional via_obstacles separates new-route reference shadows from physical via
 clearance checks. Callers must retain all physical copper and old return-path
 reservations, then independently check each new signal transition/reference.
 Omitting it preserves the previous search behavior.
+Optional via_wire_gap overrides the via-centre to foreign-wire-copper distance (e.g. .351 keeps the 0.30 mm drill
+0.20 mm from track copper); omitted, the previous .345/.350 limits apply.
 """
 import time,math,heapq,json
 from shapely.geometry import Point,LineString
 from shapely.strtree import STRtree
-def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,via_obstacles=None,max_nodes=600000,max_seconds=70):
+def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,via_obstacles=None,max_nodes=600000,max_seconds=70,via_wire_gap=None):
  STEP=step;X0,Y0,X1,Y1=bounds;NX=round((X1-X0)/STEP)+1;NY=round((Y1-Y0)/STEP)+1
  def wire(x,y,l):return {'route_type':'wire','x':x,'y':y,'width':width,'layer':l}
  def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':.45,'via_hole_diameter':.3}
@@ -33,7 +35,7 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
    if o['kind']=='pad':need=.22501 if o['net']==n else .37501
    elif o['kind']=='via':need=.376 # geometric distance to existing annulus -> center spacing .60
    elif o['net']==n:continue
-   else:need=.35001 if {'inner1','inner2'}&o['layers'] else .34501
+   else:need=via_wire_gap if via_wire_gap else .35001 if {'inner1','inner2'}&o['layers'] else .34501
    if q.distance(o['g'])<need:ok=False;break
   vc[key]=ok;return ok
  def h(i,k,l):

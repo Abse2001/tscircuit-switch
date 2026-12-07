@@ -35,22 +35,28 @@ V3='CTRL_3V3'
 LANES=2
 DSI=['DSI1_D0_P','DSI1_D0_N','DSI1_D1_P','DSI1_D1_N','DSI1_CLK_P','DSI1_CLK_N','DSI1_D2_P','DSI1_D2_N','DSI1_D3_P','DSI1_D3_N']
 DATA_PINS=[29,30,31,32,33,34,36,37,38,39,41,42,43,44,45,46,47,48,1,2,4,5,6,7]   # ICN6211 DATA0..DATA23
-RGB=[f'LCD_B{i}'for i in range(8)]+[f'LCD_G{i}'for i in range(8)]+[f'LCD_R{i}'for i in range(8)]
+# Red and blue are swapped at the bridge: DATA0..7 drive the panel's R0..R7 and DATA16..23 its B0..B7, and the driver
+# swaps them back (devicetree `blue-and-red-swap` in the upstream chipone-icn6211 driver; confirm the target kernel has it). With the swap the bridge's
+# pin ring, read counter-clockwise on the board, runs B7..B0 G7..G0 R7..R0 DE VSYNC HSYNC, the order of J120's pads,
+# so the fan-out between them needs no crossings; without it the colour groups cross each other.
+RGB=[f'LCD_R{i}'for i in range(8)]+[f'LCD_G{i}'for i in range(8)]+[f'LCD_B{i}'for i in range(8)]
 icn={3:V3,12:V3,24:V3,35:'GND',49:'GND',8:'GND',13:'GND',40:'LCD_BRIDGE_VCORE',11:'LCD_BRIDGE_EN',9:'LCD_BRIDGE_SCL',10:'LCD_BRIDGE_SDA',
  25:'LCD_DCLK',26:'LCD_HSYNC',27:'LCD_VSYNC',28:'LCD_DE',**{14+i:n for i,n in enumerate(DSI[:LANES*2+2])},**dict(zip(DATA_PINS,RGB))}
 tps={1:'LCD_BIAS_FB',2:'LCD_BIAS_DLY1',3:'LCD_BIAS_DLY2',4:'LCD_BIAS_VIN',5:'LCD_BIAS_SW',6:'LCD_BIAS_SW',7:'GND',8:'GND',9:'LCD_AVDD',10:'LCD_VCOM',
  11:'LCD_VCOM_SET',12:'LCD_BIAS_FBP',13:'LCD_BIAS_VIN',14:'LCD_BIAS_ADJ',15:'LCD_VGH',16:'LCD_VGH_CPI',17:'LCD_BIAS_DRVP',18:'LCD_BIAS_DRVN',19:'GND',
  20:'LCD_BIAS_REF',21:'LCD_BIAS_FBN',22:'LCD_BIAS_COMP',24:'LCD_BIAS_FDLY',25:'GND'}
 # name -> (part, {pin: net}, placement anchor: ('xy',x,y) or (component,pin))
-P={'U230':('ICN6211',icn,('xy',19.25,-22.5)),   # 1.2 mm east of the first legal spot: the DSI pins clear the CTRL_RUN via pair at x 14.4
- 'U231':('TPS65150',tps,('xy',31.,-22.)),
- 'U232':('TPS2051B',{5:'SYS_5V',4:V3,1:'LCD_BIAS_VIN',2:'GND'},('xy',37.,-27.)),
+# U230 sits east of J120 (rotation 180: DSI face north, RGB faces west/south/east) so the 24 RGB lines fan out on the
+# bottom layer over J120 without crossings (see the red/blue swap note above); the bias cluster moves east of it
+P={'U230':('ICN6211',icn,('xy',27.,-22.8)),   # north face 0.8 mm below the CTRL_BTN_B_N inner1 line's via limit
+ 'U231':('TPS65150',tps,('xy',50.,-24.)),
+ 'U232':('TPS2051B',{5:'SYS_5V',4:V3,1:'LCD_BIAS_VIN',2:'GND'},('xy',46.,-31.)),
  'L230':('L4u7',{1:'LCD_BIAS_VIN',2:'LCD_BIAS_SW'},('U231',5)),
  'D230':('SS14',{2:'LCD_BIAS_SW',1:'LCD_AVDD'},('U231',6)),
  'D231':('BAT54S',{1:'LCD_VGL',3:'LCD_VGL_PUMP',2:'GND'},('U231',18)),
  'D232':('BAT54S',{1:'LCD_AVDD',3:'LCD_VGH_PUMP',2:'LCD_VGH_CPI'},('U231',17)),
  'C2301':('C100n',{1:V3,2:'GND'},('U230',3)),'C2302':('C100n',{1:V3,2:'GND'},('U230',12)),'C2303':('C100n',{1:V3,2:'GND'},('U230',24)),
- 'C2304':('C10u',{1:V3,2:'GND'},('U230',12)),'C2305':('C1u',{1:'LCD_BRIDGE_VCORE',2:'GND'},('U230',40)),
+ 'C2304':('C10u',{1:V3,2:'GND'},('U230',12)),'C2305':('C1u',{1:'LCD_BRIDGE_VCORE',2:'GND'},('xy',35.,-24.5)),
  'R2301':('R100k',{1:V3,2:'LCD_BRIDGE_EN'},('U230',11)),'C2306':('C1u',{1:'LCD_BRIDGE_EN',2:'GND'},('U230',11)),
  'R2302':('R10k',{1:V3,2:'LCD_BRIDGE_SCL'},('U230',9)),'R2303':('R10k',{1:V3,2:'LCD_BRIDGE_SDA'},('U230',10)),
  'C2307':('C1u',{1:'LCD_DVDD',2:'GND'},('J120',7)),'R2304':('R10k',{1:V3,2:'LCD_MODE'},('J120',8)),'R2305':('R10k',{1:V3,2:'LCD_DITHB'},('J120',47)),

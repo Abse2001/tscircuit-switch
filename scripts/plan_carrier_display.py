@@ -51,7 +51,11 @@ for q in c.j:
 OLD={t['pcb_trace_id']:t for t in c.j if t['type']=='pcb_trace'}
 # PD_SDA (bottom, x -21.6 from y -15.1 to 9.8) closes the last bottom-layer exit of the J2 pocket (the PCIe lanes on
 # top, their inner1 reference reservation and NVME_REFCLK_P on inner2 fence the other layers): its middle is re-laid too
-RELAY={'saved_phase_null_66_0':((-25.3,-2.9,'bottom'),None),'saved_phase_null_52_1':((-21.6,-15.1,'bottom'),(-21.6,9.8,'bottom'))}
+RELAY={'saved_phase_null_66_0':((-25.3,-2.9,'bottom'),None),'saved_phase_null_52_1':((-21.6,-15.1,'bottom'),(-21.6,9.8,'bottom')),
+ # POWER_BUTTON_N's inner2 diagonal (31.9,-12.4)->(5.9,-38.3) crosses U230's DSI vias and the RGB fan: re-laid last
+ 'saved_phase_null_34_2':((31.88,-12.36,'bottom'),(-10.13,-38.34,'top'))}
+LATE_RELAY={'saved_phase_null_34_2'}
+RELAY_BOUNDS={'saved_phase_null_66_0':((-32.,-18.,-12.,8.),.05),'saved_phase_null_52_1':((-32.,-20.,0.,14.),.1),'saved_phase_null_34_2':((-14.,-42.,60.,-8.),.1)}
 relay_prefix={};relay_suffix={}
 strip=lambda q:{k:v for k,v in q.items()if k not in('start_pcb_port_id','end_pcb_port_id','copper_pour_id','is_inside_copper_pour')}
 for tid,(keep,tail) in RELAY.items():
@@ -88,7 +92,7 @@ def check(route,net,objs):
      if o['net']==net and p.distance(o['g'].centroid)<1e-6:continue
      need=.376
     elif o['net']==net:continue
-    else:need=.35001 if{'inner1','inner2'}&o['layers']else .34501
+    else:need=.351   # 0.30 mm drill edge 0.20 mm from foreign track copper (JLCPCB), every layer
     if p.distance(o['g'])<need-1e-9:bad.append(('via',o['id'],o['net'],round(q['x'],2),round(q['y'],2)));break
  return bad
 plen=lambda r:sum(math.dist((u['x'],u['y']),(v['x'],v['y']))for u,v in zip(r,r[1:])if u['route_type']==v['route_type']=='wire'and u['layer']==v['layer'])
@@ -108,36 +112,53 @@ def width(net):return WIDTH.get(net,.15)
 ports_of={}
 for k,v in c.port_nets.items():
  for n in v:ports_of.setdefault(n,[]).append(k)
-# D0 turns south at U230; the other stubs form a staircase routed top-first (CLK_N first, see below)
-DSI=['DSI1_D0_P','DSI1_D0_N','DSI1_CLK_N','DSI1_CLK_P','DSI1_D1_N','DSI1_D1_P']   # two data lanes (see display_bridge_netlist.LANES)
+# DSI1 routing order (two data lanes, see display_bridge_netlist.LANES)
+DSI=['DSI1_D0_P','DSI1_D0_N','DSI1_CLK_N','DSI1_CLK_P','DSI1_D1_N','DSI1_D1_P']
 def j2(net):return next(k for k in ports_of[net]if k[0]=='J2')
 def newpin(net):return next(k for k in ports_of[net]if k[0]in NEW)
-jobs=[]   # (kind, net, start_port, goal) goal: port key or ('plane',)
+def jpad(net):return next(k for k in ports_of[net]if k[0]=='J120')
+jobs=[]   # (kind, net, start_port, goal) goal: port key or None
 for n in DSI:jobs.append(('sig',n,j2(n),newpin(n)))
-for tid in RELAY:jobs.append(('relay',c.trace_nets[tid],tid,None))
-# RGB/sync/straps: the J120 pad to the bridge or strap pin; order from the J120 west end to keep the fan-in planar
-lcd=sorted({n for k,v in c.port_nets.items()if k[0]=='J120'for n in v if n.startswith('LCD_')and n not in('LCD_VCOM','LCD_DVDD','LCD_AVDD','LCD_VGH','LCD_VGL','LCD_RESET_N')},key=lambda n:c.ports[next(k for k in ports_of[n]if k[0]=='J120')][0])
-lcd=[n for n in lcd if any(k[0]in NEW for k in ports_of[n])]
-for n in lcd[::-1]:jobs.append(('sig',n,next(k for k in ports_of[n]if k[0]=='J120'),newpin(n)))   # east to west
+for tid in RELAY:
+ if tid not in LATE_RELAY:jobs.append(('relay',c.trace_nets[tid],tid,None))
+# J120 ground pads drop to inner1 before the fan-out passes their pad ends; U230's exposed pad joins GND pins 13 (corner,
+# no drop of its own: top-side pads and vias crowd its corner) and 8 (fixed drop) straight across (no via in pad)
+for k in sorted(ports_of['GND']):
+ if k[0]=='J120':jobs.append(('drop','GND',k,None))
+jobs.append(('tie','GND',('U230',49),('U230',13)));jobs.append(('tie','GND',('U230',49),('U230',8)))
+# RGB fan-out, J120 west to east. With the bridge's red/blue swap (display_bridge_netlist) U230's ring, read
+# counter-clockwise, is B7..B0 (west face, then the south face's west end), G7..G0, R7 (south face), R6..R0 (east
+# face), DCLK: the order of J120's pads, so each line is laid just outside the one before and none crosses. The sync
+# lines (J120's west end, U230's east face) and the straps (to resistors south of J120) leave the bottom layer.
+lcd_all=sorted({n for k,v in c.port_nets.items()if k[0]=='J120'for n in v if n.startswith('LCD_')},key=lambda n:c.ports[jpad(n)][0])
+FAN=[n for n in lcd_all if n[4]in'RGB'and n[5:].isdigit()]+['LCD_DCLK']
+SYNC=['LCD_DE','LCD_VSYNC','LCD_HSYNC'];STRAP=['LCD_MODE','LCD_LR','LCD_UD','LCD_DITHB']
+lcd=STRAP[:1]+FAN+SYNC+STRAP[1:]
+assert set(lcd)<=set(lcd_all)and len(FAN)==25,FAN
+for n in lcd:jobs.append(('sig',n,jpad(n),newpin(n)))
+jobs.append(('vcore','LCD_BRIDGE_VCORE',('U230',40),('C2305',1)))
 # multi-pin local nets: every pin joins the tree (start = the unconnected pin nearest the tree)
 TREES=['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VGL','LCD_VGH','LCD_VCOM','LCD_RESET_N',
  'LCD_BIAS_FB','LCD_BIAS_FBN','LCD_BIAS_FBP','LCD_BIAS_REF','LCD_VCOM_SET','LCD_BIAS_COMP','LCD_BIAS_DLY1','LCD_BIAS_DLY2','LCD_BIAS_ADJ','LCD_BIAS_FDLY',
- 'LCD_BRIDGE_EN','LCD_BRIDGE_SCL','LCD_BRIDGE_SDA','LCD_BRIDGE_VCORE']
+ 'LCD_BRIDGE_EN','LCD_BRIDGE_SCL','LCD_BRIDGE_SDA']
 for n in TREES:jobs.append(('tree',n,None,None))
-# plane nets: decoupling capacitor -> pin ties first, then a drop per pad
-TIES=[('J120',7,'C2307',1),('C2301',1,'U230',3),('C2302',1,'U230',12),('C2303',1,'U230',24),('C2301',2,'U230',8),('C2302',2,'U230',13)]
+# plane nets: J120.7 (LCD_DVDD) to its capacitor, then a drop per pad. U230's power pins inside the fan-out have fixed
+# drops (below); its decoupling capacitors drop to the planes beside it
+TIES=[('J120',7,'C2307',1)]
 for a,ap,b,bp in TIES:jobs.append(('tie',net_of((a,ap)),(a,ap),(b,bp)))
 assert all(net_of((a,ap))==net_of((b,bp))for a,ap,b,bp in TIES)
 tied={(b,bp)for a,ap,b,bp in TIES}
+FIXED_DROP={('U230',3):[(-1,0)],('U230',8):[(-1,0)],('U230',12):[(-1,0),(-.7071,.7071)],('U230',35):[(1,0)],('U230',24):[(0,1),(.7071,.7071)]}
 for net in('GND','CTRL_3V3'):
  for k in sorted(ports_of[net]):
-  if(k[0]in NEW or k==('J120',7))and k not in tied:jobs.append(('drop',net,k,None))
+  if(k[0]in NEW or k==('J120',7))and k not in tied and k not in FIXED_DROP and k not in(('U230',49),('U230',13)):jobs.append(('drop',net,k,None))
 jobs.append(('sys',None,None,None))
+for tid in LATE_RELAY:jobs.append(('relay',c.trace_nets[tid],tid,None))
 # ---------------------------------------------------------------- run ---------------------------------------------
 CACHE=Path(os.environ.get('DISPLAY_CACHE',str(E/'route-cache.json')))
 cache=json.loads(CACHE.read_text())if CACHE.exists()else[]
 def emit(route,net,tag):c.objects.extend(objs_of(route,net,tag))
-paths=[];tree_done={};failures=[];replacements=[]
+paths=[];tree_done={};failures=[];replacements=[];SI=[0]   # SI: index of the next cached search
 def expand(r,w):
  out=[]
  for q in r:
@@ -162,42 +183,51 @@ for n,r in esc_route.items():
  others=[o for m,rr in esc_route.items()if m!=n for o in objs_of(rr,m,'esc-'+m)]
  bad=check(r,n,c.objects+others);assert not bad,('DSI escape',n,bad[:3])
 for n,r in esc_route.items():emit(r,n,'esc-'+n)
-# U230 side: its DSI pins sit at 0.4 mm pitch on the west face, and lines searched one by one hug that face and wall
-# off the remaining pins, so each pin gets a fixed bottom stub that ends in a via to inner2: the DSI lines arrive on
-# inner2 and leave the bottom layer between J120 and U230 to the RGB fan-out. The search ends at the stub via.
 def rev(r):return[({**q,'from_layer':q['to_layer'],'to_layer':q['from_layer']}if q['route_type']=='via'else q)for q in r[::-1]]
-def stub(pts,end):return[wire(q,'bottom',.15)for q in pts]+[via(end,'bottom','inner2'),wire(end,'inner2',.15)]
+def stub(pts,end,to='inner2',w=.15):return[wire(q,'bottom',w)for q in pts]+[via(end,'bottom',to),wire(end,to,w)]
+fixed_paths=[]
+# U230 power pins and VCORE sit between RGB pins: each gets a straight stub out of the face to a via (GND -> inner1,
+# CTRL_3V3 -> inner2, VCORE -> inner2 and on to C2305), shortest that clears; the RGB lines then pass either side
+def place_fixed(k,net,to,dirs):
+ x,y,_=P(*k)
+ for d in[round(.7+.05*i,2)for i in range(30)]:
+  for ux,uy in dirs:
+   e=(round(x+ux*d,3),round(y+uy*d,3));r=stub([(x,y),e],e,to,.2)
+   if net in PLANE and not PLANE[net][1].covers(Point(e).buffer(.225)):continue
+   if not check(r,net,c.objects):emit(r,net,'ufix-%s-%d'%k);return r
+ raise AssertionError(('no fixed escape',k))
+for k,dirs in FIXED_DROP.items():
+ net=net_of(k);r=place_fixed(k,net,PLANE[net][0],dirs)
+ fixed_paths.append({'net':net,'connection':conn(k),'width_mm':.2,'kind':'drop','phase':phase_of(net),'route':r})
+vcore_stub=place_fixed(('U230',40),'LCD_BRIDGE_VCORE','inner2',[(0,-1)])
+print('U230 fixed',{k:(r[-1]['x'],r[-1]['y'])for k,r in [*zip(FIXED_DROP,[p_['route']for p_ in fixed_paths]),(('U230',40),vcore_stub)]},flush=True)
+paths.extend(fixed_paths)
+# DSI face (north, 0.4 mm pitch): each pin gets a stub north to a via onto inner2, in two staggered rows between the pad
+# ends and the CTRL_BTN_B_N inner1 line (y -18.2); positions found by a small backtracking search over clear candidates
 stub_u={}
-# the CTRL_RUN via pair at x 14.4 (y -24.23/-25.04) is in line with the D0 pins: that pair turns south first, D0_P
-# inside (x 15.55, down to a via at y -26.8), D0_N outside (x 15.15, down to y -26.0, then a jog to its via at
-# (15.0,-26.15), 0.55 mm clear of D0_P's vertical); the two vias are 0.85 mm apart
-x,y,_=P(*newpin('DSI1_D0_P'));stub_u['DSI1_D0_P']=stub([(x,y),(15.55,y),(15.55,-26.8)],(15.55,-26.8))
-x,y,_=P(*newpin('DSI1_D0_N'));stub_u['DSI1_D0_N']=stub([(x,y),(15.15,y),(15.15,-26.0),(15.0,-26.15)],(15.0,-26.15))
-# the other four stubs form a staircase that faces the way the lines arrive (from the south / south-west): the top
-# stub (CLK_N) reaches furthest west and each lower one stops 0.75 mm further east (via-to-via 0.85 mm); each end jogs
-# 0.05 mm down so the stub above passes its via 0.45 mm clear. Routed top-first, reaching an end from the north or
-# west would cross another stub. The base x is the westmost position at which all four stubs clear the board.
-col=sorted((n for n in DSI if n not in stub_u),key=lambda n:-P(*newpin(n))[1])
-for base in[round(7.0+.05*i,2)for i in range(0,140)]:
- trial={}
- for i,n in enumerate(col):
-  x,y,_=P(*newpin(n));xe=round(base+.75*i,2);trial[n]=stub([(x,y),(xe+.05,y),(xe,y-.05)],(xe,y-.05))
- objs=c.objects+[o for m,rr in stub_u.items()for o in objs_of(rr,m,'ustub-'+m)]
- if all(not check(r,n,objs+[o for m,rr in trial.items()if m!=n for o in objs_of(rr,m,'ustub-'+m)])for n,r in trial.items()):break
-else:raise AssertionError('no clear DSI stub staircase')
-stub_u.update(trial)
-for n in DSI:
- assert n in stub_u,('no U230 stub',n);r=stub_u[n]
- others=[o for m,rr in stub_u.items()if m!=n for o in objs_of(rr,m,'ustub-'+m)]+[o for m,rr in esc_route.items()for o in objs_of(rr,m,'esc-'+m)]
- bad=check(r,n,c.objects+others);assert not bad,('U230 stub',n,bad[:3])
+dsi_w2e=sorted(DSI,key=lambda n:P(*newpin(n))[0])
+def fan(i):
+ if i==len(dsi_w2e):return True
+ n=dsi_w2e[i];x,y,_=P(*newpin(n))
+ others=[o for m,rr in stub_u.items()for o in objs_of(rr,m,'ustub-'+m)]
+ for vy in(round(y+.64,2),-18.62):
+  for dx in sorted([round(.05*j,2)for j in range(-24,25)],key=abs):
+   v=(round(x+dx,2),vy);knee=(x,round(max(y+.3,vy-abs(dx)),3))
+   pts=[(x,y),knee,v]if abs(dx)>1e-9 else[(x,y),v];r=stub(pts,v)
+   if check(r,n,c.objects+others):continue
+   stub_u[n]=r
+   if fan(i+1):return True
+   del stub_u[n]
+ return False
+assert fan(0),'no clear DSI stub fan'
 for n,r in stub_u.items():emit(r,n,'ustub-'+n)
-print('U230 stubs',{n:(r[-1]['x'],r[-1]['y'])for n,r in stub_u.items()},flush=True)
+print('U230 DSI stubs',{n:(r[-1]['x'],r[-1]['y'])for n,r in stub_u.items()},flush=True)
 # J120 side: its pads are 1.8 mm long at 0.5 mm pitch, so a line leaves only from a pad end, and lines searched one by
 # one sealed the neighbouring ends. Each signal/strap pad gets a fixed stub north, 1 mm past the pad end; the search
-# starts at the stub end. Lines are routed east to west (R side first, beside U230's south face).
+# starts at the stub end.
 stub_j={}
 for n in lcd:
- k=next(q for q in ports_of[n]if q[0]=='J120');x,y,_=P(*k);stub_j[n]=[wire((x,y),'bottom',.15),wire((x,-27.4),'bottom',.15)]
+ k=jpad(n);x,y,_=P(*k);stub_j[n]=[wire((x,y),'bottom',.15),wire((x,-27.4),'bottom',.15)]
 for n,r in stub_j.items():
  others=[o for m,rr in stub_j.items()if m!=n for o in objs_of(rr,m,'jstub-'+m)]
  bad=check(r,n,c.objects+others);assert not bad,('J120 stub',n,bad[:3])
@@ -210,12 +240,12 @@ def add(net,route,start,kind):
 ALL=['top','inner1','inner2','bottom'];TB=['top','bottom'];TBI=['top','inner2','bottom']
 def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900):
  key=json.dumps([net,[round(v,4)if isinstance(v,float)else v for v in a],b if b is None else[round(v,4)if isinstance(v,float)else v for v in b]])
- i=len(paths)
- if i<len(cache)and cache[i]['key']==key:return cache[i]['route']
+ i=SI[0]
+ if i<len(cache)and cache[i]['key']==key:SI[0]+=1;return cache[i]['route']
  t=time.monotonic()
- if plane:r=route1(c.objects,net,a,(a[0],a[1],plane[0]),layers,maxvias,width=width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=plane[1],max_nodes=3_000_000,max_seconds=secs)
- else:r=route1(c.objects,net,a,b,layers,maxvias,width=width(net),bounds=bounds,step=step,max_nodes=12_000_000,max_seconds=secs)
- del cache[i:];cache.append({'key':key,'route':r});CACHE.parent.mkdir(parents=True,exist_ok=True);CACHE.write_text(json.dumps(cache))
+ if plane:r=route1(c.objects,net,a,(a[0],a[1],plane[0]),layers,maxvias,width=width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=plane[1],max_nodes=3_000_000,max_seconds=secs,via_wire_gap=.351)
+ else:r=route1(c.objects,net,a,b,layers,maxvias,width=width(net),bounds=bounds,step=step,max_nodes=12_000_000,max_seconds=secs,via_wire_gap=.351)
+ del cache[i:];cache.append({'key':key,'route':r});SI[0]+=1;CACHE.parent.mkdir(parents=True,exist_ok=True);CACHE.write_text(json.dumps(cache))
  return r
 def around(*pts,m=4.):xs=[p[0]for p in pts];ys=[p[1]for p in pts];return(min(xs)-m,min(ys)-m,max(xs)+m,max(ys)+m)
 BIG=(-34.,-40.,45.,15.)
@@ -232,7 +262,9 @@ for job in jobs:
     except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1)
     add(net,pre+r[1:]+rev(su)[1:],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
    sj=stub_j[net];a=(sj[-1]['x'],sj[-1]['y'],'bottom')
-   tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
+   if net in SYNC:tries=[(TBI,4,around(a,b,m=6),.1),(TBI,6,around(a,b,m=8),.05)]
+   elif net in STRAP:tries=[(['bottom'],0,around(a,b,m=3),.05),(TBI,4,around(a,b,m=6),.05)]
+   else:tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
    for li,(layers,mv,bd,st)in enumerate(tries):
     try:r=search(net,a,b,layers,mv,bd,st);break
     except RuntimeError as e:
@@ -241,10 +273,13 @@ for job in jobs:
    add(net,sj+r[1:],s,'signal')
   elif kind=='relay':
    tid=s;pre=relay_prefix[tid];w=min(q['width']for q in OLD[tid]['route']if q.get('width'));a=(pre[-1]['x'],pre[-1]['y'],pre[-1]['layer']);e_=(relay_suffix[tid]or OLD[tid]['route'][-1:])[0];b=(e_['x'],e_['y'],e_['layer'])
-   WIDTH[net]=w;r=search(net,a,b,['top','inner2','bottom'],4,(-32.,-18.,-12.,8.)if not relay_suffix[tid]else(-32.,-20.,0.,14.),.05 if not relay_suffix[tid]else .1)
+   WIDTH[net]=w;bd,st=RELAY_BOUNDS[tid];r=search(net,a,b,['top','inner2','bottom'],4,bd,st)
    bad=check(r,net,c.objects);assert not bad,(net,bad[:4]);emit(r,net,'relay-'+tid)
    full=pre+expand(r,w)[1:]+(relay_suffix[tid][1:]if relay_suffix[tid]else[]);replacements.append({'replaces_track':tid,'net':net,'width_mm':w,'route':full,'old_length_mm':round(plen(OLD[tid]['route']),3),'length_mm':round(plen(full),3),'old_vias':sum(q['route_type']=='via'for q in OLD[tid]['route']),'vias':sum(q['route_type']=='via'for q in full)})
    print('relay',net,replacements[-1]['old_length_mm'],'->',replacements[-1]['length_mm'],flush=True);continue
+  elif kind=='vcore':
+   v=(vcore_stub[-1]['x'],vcore_stub[-1]['y'],'inner2');b=P(*g);r=search(net,v,b,['inner2','bottom'],1,around(v,b,m=3),.05)
+   add(net,vcore_stub+r[1:],s,'power')
   elif kind=='tie':
    a,b=P(*s),P(*g);r=search(net,a,b,TB,2,around(a,b,m=3),.05);add(net,r,s,'power')
   elif kind=='tree':
