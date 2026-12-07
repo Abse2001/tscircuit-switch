@@ -108,7 +108,9 @@ def width(net):return WIDTH.get(net,.15)
 ports_of={}
 for k,v in c.port_nets.items():
  for n in v:ports_of.setdefault(n,[]).append(k)
-DSI=[f'DSI1_{l}_{s}'for l in('D0','D1','CLK','D2','D3')for s in('P','N')]
+# D0 turns south at U230; the other stub ends form a column at x 11.5 that lines mostly reach from the north-west,
+# so they go top-down (D3_N first): a later line only has to pass outside lines already routed
+DSI=['DSI1_D0_P','DSI1_D0_N','DSI1_D3_N','DSI1_D3_P','DSI1_D2_N','DSI1_D2_P','DSI1_CLK_N','DSI1_CLK_P','DSI1_D1_N','DSI1_D1_P']
 def j2(net):return next(k for k in ports_of[net]if k[0]=='J2')
 def newpin(net):return next(k for k in ports_of[net]if k[0]in NEW)
 jobs=[]   # (kind, net, start_port, goal) goal: port key or ('plane',)
