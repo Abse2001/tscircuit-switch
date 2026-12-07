@@ -9,7 +9,7 @@ Latest native: `dist/carrier-hdmi/circuit.json`, SHA256 **00b3ae4bdbc8f58281e1ba
 - **Re-laid:** DDC_SCL, DDC_SDA and HPD, under their own ids. CEC and +5 V are new.
 - No ground stitch was needed. The full check suite passes.
 - **Open:** impedance and loss, reference crossings (inner1 PCIE_CLKREQ_N, bottom MODULE_3V3), and the floating pour slivers in the meanders.
-- **Display decided (7 Dec):** native DSI panel Focus LCDs E70GA-I-MW800-CB, no bridge ([evidence/display/dsi-panel](evidence/display/dsi-panel/README.md)). Next carrier work: replace J120/J121 with FH12-30S-0.5SH (C506793) and FH12-8S-1SH (C596711), route DSI1 J2→J120 with skew compensation, add panel 1.8 V/3.3 V, RESET/STBYB and touch I2C, and re-size the backlight to 330 mA.
+- **Display decided (7 Dec):** BuyDisplay ER-TFT070-6 RGB panel (budget $10-15) driven from module DSI1 through an ICN6211 DSI-to-RGB bridge on the carrier. The Focus DSI panel pick was withdrawn on price. ICN6211/LT9211 have 0 JLC stock, so the bridge must be sourced before an order. Next carrier work: ICN6211 circuit (1.8 V, clock, I2C/EN) on DSI1, RGB bus to J120, and the panel bias rails (AVDD/VGH/VGL/VCOM).
 - **Still pending user decisions:** hub unused ports, HUB_ATTACH_ENABLE, charging.
 
 [Details](evidence/routing/carrier-hdmi/README.md).

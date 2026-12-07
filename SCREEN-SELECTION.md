@@ -1,4 +1,16 @@
-# Selected screen — 7 December 2026
+# Screen decision — 7 December 2026 (final for now)
+
+The user's constraints are a **BuyDisplay** panel at **$10-15**.
+- BuyDisplay's only 7" DSI parts are over budget or do not fit:
+  - ER-TFTV070A3-1 is 800×480 with a Pi-style adapter board;
+  - ER-TFT080-3 is 8" and 114.6 mm tall.
+- The Focus LCDs E70GA-I-MW800-CB DSI pick ([evidence/display/dsi-panel](evidence/display/dsi-panel/README.md), about $104) is therefore **withdrawn** and kept only as a reference.
+
+**Selected:** BuyDisplay **ER-TFT070-6**, 1024×600 RGB, $15.53 bare panel; the capacitive touch option adds $7.69. Details are in the section below.
+- The display is driven from the module's DSI1 through a **DSI-to-RGB bridge on the carrier**. ICN6211 (JLC C246085, about $1.48) is the preferred bridge.
+- JLCPCB shows **0 stock** for ICN6211 and LT9211 (search receipts in the dsi-panel folder, 7 Dec 2026). The bridge must be secured by JLC global sourcing, pre-order or consignment before an order.
+
+# Withdrawn: Focus LCDs DSI pick — 7 December 2026
 
 The user chose a native **MIPI DSI** panel plugged into the carrier, with no bridge chip: **Focus LCDs E70GA-I-MW800-CB**.
 - 7" IPS, 1024×600, 4-lane DSI (EK79007).
@@ -9,7 +21,7 @@ The user chose a native **MIPI DSI** panel plugged into the carrier, with no bri
 
 See [evidence/display/dsi-panel/README.md](evidence/display/dsi-panel/README.md). The EastRising RGB selection below is superseded. Its J120 (50-pin RGB) and J121 (10-pin touch) are to be replaced on the carrier.
 
-# Superseded: selected screen — 5 December 2026
+# Selected screen — 5 December 2026 (re-selected 7 December)
 
 The user selected **EastRising ER-TFT070-6, 7-inch 1024×600 RGB, with ER-TPC070-6 capacitive touch**. This supersedes the provisional 6.95-inch DSI panel and all previous screen alternatives.
 
