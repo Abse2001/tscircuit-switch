@@ -214,7 +214,7 @@ for job in jobs:
     pre=esc_route[net];v=(pre[-1]['x'],pre[-1]['y'],'bottom');su=stub_u[net];e=(su[-1]['x'],su[-1]['y'],'bottom')
     try:r=search(net,v,e,['bottom','inner2','top'],3,BIG,.1)
     except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1)
-    add(net,pre+r[1:]+[su[0]],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
+    add(net,pre+r[1:]+su[-2::-1],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
    else:tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
    for li,(layers,mv,bd,st)in enumerate(tries):
     try:r=search(net,a,b,layers,mv,bd,st);break
