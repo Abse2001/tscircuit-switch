@@ -38,7 +38,7 @@ tps={1:'LCD_BIAS_FB',2:'LCD_BIAS_DLY1',3:'LCD_BIAS_DLY2',4:'LCD_BIAS_VIN',5:'LCD
  11:'LCD_VCOM_SET',12:'LCD_BIAS_FBP',13:'LCD_BIAS_VIN',14:'LCD_BIAS_ADJ',15:'LCD_VGH',16:'LCD_VGH_CPI',17:'LCD_BIAS_DRVP',18:'LCD_BIAS_DRVN',19:'GND',
  20:'LCD_BIAS_REF',21:'LCD_BIAS_FBN',22:'LCD_BIAS_COMP',24:'LCD_BIAS_FDLY',25:'GND'}
 # name -> (part, {pin: net}, placement anchor: ('xy',x,y) or (component,pin))
-P={'U230':('ICN6211',icn,('xy',18.,-17.5)),
+P={'U230':('ICN6211',icn,('xy',19.25,-22.5)),   # 1.2 mm east of the first legal spot: the DSI pins clear the CTRL_RUN via pair at x 14.4
  'U231':('TPS65150',tps,('xy',31.,-22.)),
  'U232':('TPS2051B',{5:'SYS_5V',4:V3,1:'LCD_BIAS_VIN',2:'GND'},('xy',37.,-27.)),
  'L230':('L4u7',{1:'LCD_BIAS_VIN',2:'LCD_BIAS_SW'},('U231',5)),
