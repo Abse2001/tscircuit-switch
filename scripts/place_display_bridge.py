@@ -18,7 +18,7 @@ for q in c.j:
  if q['type']=='pcb_courtyard_rect'and q['layer']=='bottom':cy.append(box(q['center']['x']-q['width']/2,q['center']['y']-q['height']/2,q['center']['x']+q['width']/2,q['center']['y']+q['height']/2))
 for q in c.j:
  if q['type']=='pcb_hole':obs.append(Point(q['x'],q['y']).buffer(q['hole_diameter']/2+.3))
-RES=[box(-6,-28.6,21,-26.9)]   # J120 fan-in strip stays free for routing
+RES=[box(-6,-28.6,21,-26.9),box(4,-26.9,21.5,-21.2)]   # J120 fan-in strip and the DSI1 corridor under U230's DSI pins stay free for routing
 def world(part,x,y,rot):
  out={}
  for pin,lx,ly,w,h in N.pads(part):
