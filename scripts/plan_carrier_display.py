@@ -70,6 +70,7 @@ def pour_union(layer,net):
  return unary_union(gs)
 PLANE={'GND':('inner1',pour_union('inner1','GND')),'CTRL_3V3':('inner2',pour_union('inner2','CTRL_3V3'))}
 def wire(q,l,w):return{'route_type':'wire','x':round(q[0],6),'y':round(q[1],6),'width':w,'layer':l}
+def via(q,f,t):return{'route_type':'via','x':round(q[0],6),'y':round(q[1],6),'from_layer':f,'to_layer':t,'via_diameter':.45,'via_hole_diameter':.3}
 def gapfor(o,l,w):return w/2+(.126 if o['kind']=='via'and l in['inner1','inner2']else .121 if o['kind']=='via'else .12001)
 def check(route,net,objs):
  bad=[]
@@ -145,6 +146,25 @@ def expand(r,w):
   elif not(out and out[-1]['route_type']=='wire'and out[-1]['layer']==q['layer']and(out[-1]['x'],out[-1]['y'])==(q['x'],q['y'])and out[-2:-1]and out[-2]['route_type']=='via'):out.append(q)
  return out
 for tid,pre in relay_prefix.items():emit(pre,c.trace_nets[tid],tid);emit(relay_suffix[tid],c.trace_nets[tid],tid+'-tail')
+# DSI1 escapes are fixed, not searched: adjacent J2 pads (0.4 mm pitch) box each other in when each line picks its own
+# exit. The inner2 HDMI lanes run west from J2 at 1.2 mm pitch, so through vias sit in the bands between them
+# (y -7.0, -8.2, -9.4, -10.6) or below them (-11.8). West-column pads: a top stub west, then a via, alternating
+# x -25.5 / -26.4 in each band so no stub passes within 0.42 mm of another line's via. D3 (east column): stubs west
+# into the column gap, N via at (-22.6,-11.25) (clear of the HDMI_CLK escape's inner1
+# reservation), P jogs to (-23.4,-11.8).
+SLOT={'DSI1_D0_N':(-25.5,-7.0),'DSI1_D0_P':(-25.5,-8.2),'DSI1_D1_N':(-26.4,-8.2),'DSI1_D1_P':(-25.5,-9.4),'DSI1_CLK_N':(-26.4,-9.4),
+ 'DSI1_CLK_P':(-25.5,-10.6),'DSI1_D2_N':(-26.4,-10.6),'DSI1_D2_P':(-25.5,-11.8)}
+ESC={}
+for n,v in SLOT.items():
+ x,y,_=P(*j2(n));knee=(v[0]+.3,y)if v[0]>-26 else(v[0],y)
+ ESC[n]=([(x,y),knee,v]if knee!=v else[(x,y),v],v)
+(xn,yn,_),(xp,yp,_)=P(*j2('DSI1_D3_N')),P(*j2('DSI1_D3_P'))
+ESC['DSI1_D3_N']=([(xn,yn),(-22.3,yn),(-22.6,-11.25)],(-22.6,-11.25));ESC['DSI1_D3_P']=([(xp,yp),(-21.9,yp),(-22.2,-11.8),(-23.4,-11.8)],(-23.4,-11.8))
+esc_route={n:[wire(q,'top',.15)for q in pts]+[via(v,'top','bottom'),wire(v,'bottom',.15)]for n,(pts,v)in ESC.items()}
+for n,r in esc_route.items():
+ others=[o for m,rr in esc_route.items()if m!=n for o in objs_of(rr,m,'esc-'+m)]
+ bad=check(r,n,c.objects+others);assert not bad,('DSI escape',n,bad[:3])
+for n,r in esc_route.items():emit(r,n,'esc-'+n)
 def add(net,route,start,kind):
  bad=check(route,net,[o for o in c.objects if not(net in('GND','CTRL_3V3')and o['net']=='GND_REFERENCE_RESERVATION'and False)])
  assert not bad,(net,start,bad[:4])
@@ -169,7 +189,11 @@ for job in jobs:
  try:
   if kind=='sig':
    a,b=P(*s),P(*g)
-   if net.startswith('DSI'):r=None;tries=[(TB,2,BIG,.1),(TBI,4,BIG,.1)]
+   if net.startswith('DSI'):
+    pre=esc_route[net];v=(pre[-1]['x'],pre[-1]['y'],'bottom')
+    try:r=search(net,v,b,['bottom','inner2','top'],3,BIG,.1)
+    except RuntimeError as e:print('retry',net,e,flush=True);r=search(net,v,b,['bottom','inner2','top'],5,BIG,.1)
+    add(net,pre+r[1:],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
    else:tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
    for li,(layers,mv,bd,st)in enumerate(tries):
     try:r=search(net,a,b,layers,mv,bd,st);break
