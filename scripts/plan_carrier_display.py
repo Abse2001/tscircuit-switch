@@ -165,6 +165,27 @@ for n,r in esc_route.items():
  others=[o for m,rr in esc_route.items()if m!=n for o in objs_of(rr,m,'esc-'+m)]
  bad=check(r,n,c.objects+others);assert not bad,('DSI escape',n,bad[:3])
 for n,r in esc_route.items():emit(r,n,'esc-'+n)
+# U230 side: its DSI pins sit at 0.4 mm pitch on the west face, and lines searched one by one hug that face and wall
+# off the remaining pins. Each pin gets a straight stub west, as long as it stays clear (x 11.5 at most), so the
+# bundle leaves the face in pin order; the search ends at the stub end.
+stub_u={}
+# the CTRL_RUN via pair at x 14.4 (y -24.23/-25.04) is in line with the D0 pins: that pair turns south first, D0_P
+# inside (x 15.55, down to y -26.4), D0_N outside (x 15.15, down to y -26.0), so neither crosses the other
+for n,(xt,yt)in{'DSI1_D0_P':(15.55,-26.4),'DSI1_D0_N':(15.15,-26.0)}.items():
+ x,y,_=P(*newpin(n));stub_u[n]=[wire((x,y),'bottom',.15),wire((xt,y),'bottom',.15),wire((xt,yt),'bottom',.15)]
+for n in DSI:
+ if n in stub_u:continue
+ k=newpin(n);x,y,_=P(*k)
+ for xe in [round(11.5+.1*i,1)for i in range(0,int((x-.6-11.5)/.1)+1)]:
+  r=[wire((x,y),'bottom',.15),wire((xe,y),'bottom',.15)]
+  others=[o for m,rr in stub_u.items()for o in objs_of(rr,m,'ustub-'+m)]
+  if not check(r,n,c.objects+others):stub_u[n]=r;break
+for n,r in stub_u.items():
+ others=[o for m,rr in stub_u.items()if m!=n for o in objs_of(rr,m,'ustub-'+m)]
+ bad=check(r,n,c.objects+others);assert not bad,('U230 stub',n,bad[:3])
+ assert n in stub_u,('no U230 stub',n)
+for n,r in stub_u.items():emit(r,n,'ustub-'+n)
+print('U230 stubs',{n:r[-1]['x']for n,r in stub_u.items()},flush=True)
 def add(net,route,start,kind):
  bad=check(route,net,[o for o in c.objects if not(net in('GND','CTRL_3V3')and o['net']=='GND_REFERENCE_RESERVATION'and False)])
  assert not bad,(net,start,bad[:4])
@@ -190,10 +211,10 @@ for job in jobs:
   if kind=='sig':
    a,b=P(*s),P(*g)
    if net.startswith('DSI'):
-    pre=esc_route[net];v=(pre[-1]['x'],pre[-1]['y'],'bottom')
-    try:r=search(net,v,b,['bottom','inner2','top'],3,BIG,.1)
-    except RuntimeError as e:print('retry',net,e,flush=True);r=search(net,v,b,['bottom','inner2','top'],5,BIG,.1)
-    add(net,pre+r[1:],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
+    pre=esc_route[net];v=(pre[-1]['x'],pre[-1]['y'],'bottom');su=stub_u[net];e=(su[-1]['x'],su[-1]['y'],'bottom')
+    try:r=search(net,v,e,['bottom','inner2','top'],3,BIG,.1)
+    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1)
+    add(net,pre+r[1:]+[su[0]],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
    else:tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
    for li,(layers,mv,bd,st)in enumerate(tries):
     try:r=search(net,a,b,layers,mv,bd,st);break
