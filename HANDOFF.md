@@ -1,6 +1,19 @@
-# Hub USB_PORT2 → U113 and USB_PORT7 → U97 connected; 218 → 202 findings (2026-12-06)
+# Carrier fix 1: PCIe REFCLK J2→J30 and module USB OTG ID → GND; 202 → 192 findings (2026-12-07)
 
-**Design rule (all future work):** minimum via 0.30 mm drill / 0.40 mm pad; the house standard is 0.30/0.45 and all 662 vias use it. Gate: `scripts/check_via_sizes.py <dist dir>`, run by `check_hub_usb_ports.sh`.
+**Design rule (all future work):** minimum via 0.30 mm drill / 0.40 mm pad; the house standard is 0.30/0.45 and all 668 vias use it. Gate: `scripts/check_via_sizes.py <dist dir>`, run by the check scripts.
+
+Latest native: `dist/carrier-refclk/circuit.json`, SHA256 **544e8708dd8ff0daab78cf4fad173aa434574892f1668e145bd53bf162073321**, **576 tracks / 668 vias / 192 unresolved port findings**. Source `studies/carrier-refclk.tsx` on top of `hub-usb-ports`.
+- **Netlist change:** J30 REFCLK pins 55/53 are joined to the module's PCIE_REFCLK_P/N (J2 pins 110/112), and the module's USB OTG ID (J2 pin 101) is joined to GND. The joins are three source traces appended at the end of the board. NVME_PEDET stays unconnected.
+- The refclk pair is routed as a 0.15/0.15 mm coupled pair, 71.6/70.5 mm, from escape via pairs at both connectors, on inner2 and bottom.
+- No ground stitch was needed; J2 pin 101 reaches the top GND pour. The full check suite passes.
+- Open: impedance, about 1.1 mm P−N mismatch, and reference continuity of the inner2 section.
+- Next: carrier fix 2, HDMI. Route the module TMDS pairs to J80 with an ESD array, a current-limited 5 V, CEC, and the module skew compensated.
+
+[Details](evidence/routing/carrier-refclk/README.md).
+
+---
+
+# Hub USB_PORT2 → U113 and USB_PORT7 → U97 connected; 218 → 202 findings (2026-12-06)
 
 Latest native: `dist/hub-usb-ports/circuit.json`, SHA256 **cd18c2584a3208081acec88411049fa6447a860f51bf6c2eb4086c6d81109a08**, **574 tracks / 662 vias / 202 unresolved port findings**. Source `studies/hub-usb-ports.tsx` on top of `pcie-pairs`. No netlist change.
 - Both pairs are routed as coupled 0.15/0.15 mm pairs from via pairs inside the hub's pin rows:
