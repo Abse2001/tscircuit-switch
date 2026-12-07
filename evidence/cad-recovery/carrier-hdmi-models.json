@@ -1,0 +1,36 @@
+{
+ "scope": "CAD models of the parts added by carrier-hdmi; geometry load check only, no mechanical fit acceptance",
+ "added_components": [
+  "U220",
+  "U221",
+  "U222",
+  "C2220"
+ ],
+ "assets": [
+  {
+   "part": "C2987068",
+   "component": "ESD7104MUTAG",
+   "supplier_url": "https://modules.easyeda.com/3dmodel/c621c5ebf1564e4cb1736da0647d163e",
+   "sha256": "acc1a655bff0e28ba4094e4bc82ce306a9dfa3e58cf7455019da6a68cbd6ba8f",
+   "vertices": 912,
+   "faces": 1808,
+   "bounds": {
+    "min": [
+     -0.51,
+     -1.25,
+     0.0
+    ],
+    "max": [
+     0.51,
+     1.25,
+     0.51
+    ]
+   },
+   "status": "Downloaded for carrier-hdmi; finite nonempty supplier mesh"
+  }
+ ],
+ "reused_assets": {
+  "U222": "C24593 TPS2051BDBVR, uuid 460193f9bf2d42e58cf3c2f675b07dc6 (already verified)",
+  "C2220": "C1525, uuid 32fe2cf9314f444ca2785a33c2db7189 (already verified)"
+ }
+}

@@ -8,7 +8,7 @@ Omitting it preserves the previous search behavior.
 import time,math,heapq,json
 from shapely.geometry import Point,LineString
 from shapely.strtree import STRtree
-def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,via_obstacles=None):
+def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,via_obstacles=None,max_nodes=600000,max_seconds=70):
  STEP=step;X0,Y0,X1,Y1=bounds;NX=round((X1-X0)/STEP)+1;NY=round((Y1-Y0)/STEP)+1
  def wire(x,y,l):return {'route_type':'wire','x':x,'y':y,'width':width,'layer':l}
  def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':.45,'via_hole_diameter':.3}
@@ -50,7 +50,7 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
   if g>cost[s]+1e-9:continue
   i,k,l,vias=s;expanded+=1;q=xy(i,k)
   if l==goal[2] and ((goal_is_plane and (plane_geometry is None or plane_geometry.covers(Point(*q).buffer(.225)))) or (not goal_is_plane and math.dist(q,goal[:2])<.10001 and edge(q,tuple(goal[:2]),l))):winner=s;break
-  if expanded>600000 or time.monotonic()-begin>70:break
+  if expanded>max_nodes or time.monotonic()-begin>max_seconds:break
   for di,dj in [(1,0),(-1,0),(0,1),(0,-1),(1,1),(1,-1),(-1,1),(-1,-1)]:
    ii,kk=i+di,k+dj
    if not (0<=ii<NX and 0<=kk<NY) or not valid_point(ii,kk,l):continue

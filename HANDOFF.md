@@ -1,6 +1,21 @@
-# Carrier fix 1: PCIe REFCLK J2→J30 and module USB OTG ID → GND; 202 → 192 findings (2026-12-07)
+# Carrier fix 2: HDMI TMDS J2→ESD→J80, CEC, +5 V switch; 192 → 154 findings (2026-12-07)
 
-**Design rule (all future work):** minimum via 0.30 mm drill / 0.40 mm pad; the house standard is 0.30/0.45 and all 668 vias use it. Gate: `scripts/check_via_sizes.py <dist dir>`, run by the check scripts.
+**Design rule (all future work):** minimum via 0.30 mm drill / 0.40 mm pad; the house standard is 0.30/0.45 and all 694 vias use it. Gate: `scripts/check_via_sizes.py <dist dir>`, run by the check scripts.
+
+Latest native: `dist/carrier-hdmi/circuit.json`, SHA256 **00b3ae4bdbc8f58281e1ba44f134767ce8d1ee05921a2a57273fa929e6ba3d23**, **613 tracks / 694 vias / 154 unresolved port findings**. Source `studies/carrier-hdmi.tsx` on top of `carrier-refclk`.
+- **Netlist change:** J80's TMDS and CEC pins are joined to the module's HDMI_* nets. The joins are nine source traces appended at the end of the board.
+- **Added parts:** U220/U221 ESD7104MUTAG flow-through TVS arrays behind J80, and U222 TPS2051B (SYS_5V → J80 +5 V) with C2220.
+- **TMDS:** four 0.15/0.15 mm pairs on inner2, 89–103 mm. Meanders add the module's lane offsets (D2 +13.66, D0 +9.05, D1 +2.73 mm against CLK), so the totals match. P−N is ≤ 0.3 mm.
+- **Re-laid:** DDC_SCL, DDC_SDA and HPD, under their own ids. CEC and +5 V are new.
+- No ground stitch was needed. The full check suite passes.
+- **Open:** impedance and loss, reference crossings (inner1 PCIE_CLKREQ_N, bottom MODULE_3V3), and the floating pour slivers in the meanders.
+- **Next:** pending user decisions: DSI panel vs ICN6211, hub unused ports, HUB_ATTACH_ENABLE, charging.
+
+[Details](evidence/routing/carrier-hdmi/README.md).
+
+---
+
+# Carrier fix 1: PCIe REFCLK J2→J30 and module USB OTG ID → GND; 202 → 192 findings (2026-12-07)
 
 Latest native: `dist/carrier-refclk/circuit.json`, SHA256 **544e8708dd8ff0daab78cf4fad173aa434574892f1668e145bd53bf162073321**, **576 tracks / 668 vias / 192 unresolved port findings**. Source `studies/carrier-refclk.tsx` on top of `hub-usb-ports`.
 - **Netlist change:** J30 REFCLK pins 55/53 are joined to the module's PCIE_REFCLK_P/N (J2 pins 110/112), and the module's USB OTG ID (J2 pin 101) is joined to GND. The joins are three source traces appended at the end of the board. NVME_PEDET stays unconnected.

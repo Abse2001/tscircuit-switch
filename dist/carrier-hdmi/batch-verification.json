@@ -1,0 +1,194 @@
+{
+  "status": "PASS_CARRIER_HDMI_CONNECTIVITY_AND_PRESERVATION_NOT_SI_POWER_OR_HARDWARE_ACCEPTANCE",
+  "input_sha256": "00b3ae4bdbc8f58281e1ba44f134767ce8d1ee05921a2a57273fa929e6ba3d23",
+  "tracks": 613,
+  "vias": 694,
+  "remaining_findings": 154,
+  "previous_findings": 192,
+  "ports_connected": [
+    "J2.HDMI0_CEC_151",
+    "J2.HDMI0_CLK_N_190",
+    "J2.HDMI0_CLK_P_188",
+    "J2.HDMI0_TX0_N_184",
+    "J2.HDMI0_TX0_P_182",
+    "J2.HDMI0_TX1_N_178",
+    "J2.HDMI0_TX1_P_176",
+    "J2.HDMI0_TX2_N_172",
+    "J2.HDMI0_TX2_P_170",
+    "J80.CEC",
+    "J80.TMDS_Clock_NEG",
+    "J80.TMDS_Clock_POS",
+    "J80.TMDS_DATA0_NEG",
+    "J80.TMDS_DATA0_POS",
+    "J80.TMDS_DATA1_NEG",
+    "J80.TMDS_DATA1_POS",
+    "J80.TMDS_DATA2_NEG",
+    "J80.TMDS_DATA2_POS",
+    "J80.V5"
+  ],
+  "netlist_joins": [
+    ".J80 > .imported_pcb_port_1 to net.HDMI_D2_P",
+    ".J80 > .imported_pcb_port_10 to net.HDMI_CLK_P",
+    ".J80 > .imported_pcb_port_12 to net.HDMI_CLK_N",
+    ".J80 > .imported_pcb_port_13 to net.HDMI_CEC",
+    ".J80 > .imported_pcb_port_3 to net.HDMI_D2_N",
+    ".J80 > .imported_pcb_port_4 to net.HDMI_D1_P",
+    ".J80 > .imported_pcb_port_6 to net.HDMI_D1_N",
+    ".J80 > .imported_pcb_port_7 to net.HDMI_D0_P",
+    ".J80 > .imported_pcb_port_9 to net.HDMI_D0_N"
+  ],
+  "added_components": [
+    "C2220",
+    "U220",
+    "U221",
+    "U222"
+  ],
+  "connected_nets_ports": {
+    "HDMI_D2_P": 4,
+    "HDMI_D2_N": 4,
+    "HDMI_D1_P": 4,
+    "HDMI_D1_N": 4,
+    "HDMI_D0_P": 4,
+    "HDMI_D0_N": 4,
+    "HDMI_CLK_P": 4,
+    "HDMI_CLK_N": 4,
+    "HDMI_CEC": 2,
+    "HDMI_DDC_SCL": 2,
+    "HDMI_DDC_SDA": 2,
+    "HDMI_HPD": 2,
+    "HDMI_PORT_5V": 2,
+    "SYS_5V": "24 ports, 7 islands as before; U222/C2220 on C150's island"
+  },
+  "old_tracks_exact": 573,
+  "relaid_existing_tracks": [
+    "saved_phase_null_65_0",
+    "saved_phase_null_66_0",
+    "saved_phase_null_67_0"
+  ],
+  "removed_barrels_of_relaid_tracks": [
+    [
+      "saved_phase_null_65_0",
+      -22.05,
+      9.55
+    ],
+    [
+      "saved_phase_null_65_0",
+      -22.05,
+      13.95
+    ],
+    [
+      "saved_phase_null_65_0",
+      -22.011,
+      -12.716
+    ],
+    [
+      "saved_phase_null_65_0",
+      -8.517,
+      29.934
+    ],
+    [
+      "saved_phase_null_66_0",
+      -24.509,
+      -12.672
+    ],
+    [
+      "saved_phase_null_66_0",
+      -7.223,
+      34.047
+    ],
+    [
+      "saved_phase_null_67_0",
+      -22.45,
+      6.8
+    ],
+    [
+      "saved_phase_null_67_0",
+      -6.61,
+      34.305
+    ]
+  ],
+  "other_old_barrels_preserved": true,
+  "ground_connected_pads": 353,
+  "CTRL_connected_pads": 72,
+  "inner_GND_removed_outside_new_copper_mm2": {
+    "inner1": 0.012891967372180763,
+    "inner2": 3.9142895253254846
+  },
+  "inner_GND_pockets_cut_off_by_new_copper": [
+    {
+      "layer": "inner1",
+      "area_mm2": 0.0129,
+      "bounds": [
+        2.55,
+        35.07,
+        2.8,
+        35.32
+      ]
+    },
+    {
+      "layer": "inner2",
+      "area_mm2": 2.4194,
+      "bounds": [
+        -20.5,
+        6.0,
+        -19.5,
+        10.29
+      ]
+    },
+    {
+      "layer": "inner2",
+      "area_mm2": 1.4949,
+      "bounds": [
+        -13.7,
+        22.69,
+        -11.33,
+        25.3
+      ]
+    }
+  ],
+  "tmds": {
+    "HDMI_D2": {
+      "carrier_length_mm": 103.156,
+      "P_minus_N_mm": -0.0961,
+      "amplitude_mm": 2.8729,
+      "module_plus_carrier_minus_CLK_mm": 0.0
+    },
+    "HDMI_D1": {
+      "carrier_length_mm": 92.226,
+      "P_minus_N_mm": -0.0961,
+      "amplitude_mm": 1.2838,
+      "module_plus_carrier_minus_CLK_mm": 0.0
+    },
+    "HDMI_D0": {
+      "carrier_length_mm": 98.546,
+      "P_minus_N_mm": -0.3019,
+      "amplitude_mm": 0.9111,
+      "module_plus_carrier_minus_CLK_mm": 0.0
+    },
+    "HDMI_CLK": {
+      "carrier_length_mm": 89.496,
+      "P_minus_N_mm": -0.0961,
+      "amplitude_mm": 0.0,
+      "module_plus_carrier_minus_CLK_mm": 0.0
+    }
+  },
+  "slow_and_power_lengths_mm": {
+    "HDMI_CEC": 43.282,
+    "HDMI_DDC_SCL": 55.133,
+    "HDMI_DDC_SDA": 55.773,
+    "HDMI_HPD": 44.784,
+    "HDMI_PORT_5V": 18.66
+  },
+  "impedance_skew_accepted": false,
+  "warnings": {
+    "routing": {
+      "pcb_port_not_connected_error": 154,
+      "pcb_trace_style_warning": 87,
+      "pcb_copper_pour_isolated_warning": 563
+    },
+    "placement": {
+      "pcb_component_missing_courtyard_warning": 1
+    }
+  },
+  "order_ready": false
+}

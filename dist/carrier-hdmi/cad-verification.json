@@ -1,0 +1,45 @@
+{
+  "moved_R501_model_bounds": {
+    "name": "R501",
+    "lo": [
+      -14.5,
+      10.95001270000007,
+      0.8
+    ],
+    "hi": [
+      -13.5,
+      11.45001270000007,
+      1.1600000000000001
+    ]
+  },
+  "moved_R501_model_AABB_overlaps": [],
+  "status": "PASS",
+  "input_sha256": "00b3ae4bdbc8f58281e1ba44f134767ce8d1ee05921a2a57273fa929e6ba3d23",
+  "actual_placed_meshes_loaded": 299,
+  "added_component_meshes_loaded": [
+    "C2220",
+    "U220",
+    "U221",
+    "U222"
+  ],
+  "failed_mesh_loads": 0,
+  "missing_exact_models": [
+    "J30",
+    "U62"
+  ],
+  "moved_meshes": [
+    {
+      "name": "R501",
+      "vertices": 289,
+      "triangles": 590,
+      "all_vertices_match_expected_rigid_transform": true,
+      "maximum_allowed_vertex_error_mm": 0.00002
+    }
+  ],
+  "other_existing_cad_records_unchanged": true,
+  "all_unlisted_CAD_records_exact": true,
+  "bottom_component_cavity_fit_accepted": false,
+  "power_operation_accepted": false,
+  "folded_display_cable_fit_accepted": false,
+  "hardware_accepted": false
+}

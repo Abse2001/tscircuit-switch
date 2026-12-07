@@ -1,0 +1,67 @@
+{
+  "input_sha256": "00b3ae4bdbc8f58281e1ba44f134767ce8d1ee05921a2a57273fa929e6ba3d23",
+  "scope": "Independent diagnostic of HDMI_D1_N pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 3,
+  "rail_vias": 2,
+  "contacts": 72,
+  "rail_ports": 4,
+  "rail_port_components": 1,
+  "main_component_ports": 4,
+  "disconnected_rail_ports": 0,
+  "groups": [
+    {
+      "ports": [
+        {
+          "id": "pcb_port_5",
+          "kind": "port",
+          "label": "J80.pin6",
+          "layers": [
+            "top"
+          ],
+          "x": -11.999996,
+          "y": 36.27009685
+        },
+        {
+          "id": "pcb_port_921",
+          "kind": "port",
+          "label": "J2.pin78",
+          "layers": [
+            "top"
+          ],
+          "x": -21.5,
+          "y": -7.9
+        },
+        {
+          "id": "pcb_port_1542",
+          "kind": "port",
+          "label": "U220.pin5",
+          "layers": [
+            "top"
+          ],
+          "x": -12.250002,
+          "y": 32.419635
+        },
+        {
+          "id": "pcb_port_1540",
+          "kind": "port",
+          "label": "U220.pin6",
+          "layers": [
+            "top"
+          ],
+          "x": -12.250002,
+          "y": 33.180364999999995
+        }
+      ],
+      "port_count": 4,
+      "pour_ids": [],
+      "pour_count": 0,
+      "total_pour_area_mm2": 0
+    }
+  ],
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
