@@ -31397,8 +31397,7 @@
       "20"
     ],
     "source_component_id": "source_component_302",
-    "subcircuit_id": "subcircuit_source_group_0",
-    "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net232"
+    "subcircuit_id": "subcircuit_source_group_0"
   },
   {
     "type": "source_port",
@@ -31411,8 +31410,7 @@
       "21"
     ],
     "source_component_id": "source_component_302",
-    "subcircuit_id": "subcircuit_source_group_0",
-    "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net230"
+    "subcircuit_id": "subcircuit_source_group_0"
   },
   {
     "type": "source_port",
@@ -31425,8 +31423,7 @@
       "22"
     ],
     "source_component_id": "source_component_302",
-    "subcircuit_id": "subcircuit_source_group_0",
-    "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net233"
+    "subcircuit_id": "subcircuit_source_group_0"
   },
   {
     "type": "source_port",
@@ -31439,8 +31436,7 @@
       "23"
     ],
     "source_component_id": "source_component_302",
-    "subcircuit_id": "subcircuit_source_group_0",
-    "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net231"
+    "subcircuit_id": "subcircuit_source_group_0"
   },
   {
     "type": "source_port",
@@ -65809,58 +65805,6 @@
     "type": "source_trace",
     "source_trace_id": "source_trace_2274",
     "connected_source_port_ids": [
-      "source_port_1582"
-    ],
-    "connected_source_net_ids": [
-      "source_net_232"
-    ],
-    "subcircuit_id": "subcircuit_source_group_0",
-    "display_name": ".U230 > .pin20 to net.DSI1_D2_P",
-    "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net232"
-  },
-  {
-    "type": "source_trace",
-    "source_trace_id": "source_trace_2275",
-    "connected_source_port_ids": [
-      "source_port_1583"
-    ],
-    "connected_source_net_ids": [
-      "source_net_230"
-    ],
-    "subcircuit_id": "subcircuit_source_group_0",
-    "display_name": ".U230 > .pin21 to net.DSI1_D2_N",
-    "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net230"
-  },
-  {
-    "type": "source_trace",
-    "source_trace_id": "source_trace_2276",
-    "connected_source_port_ids": [
-      "source_port_1584"
-    ],
-    "connected_source_net_ids": [
-      "source_net_233"
-    ],
-    "subcircuit_id": "subcircuit_source_group_0",
-    "display_name": ".U230 > .pin22 to net.DSI1_D3_P",
-    "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net233"
-  },
-  {
-    "type": "source_trace",
-    "source_trace_id": "source_trace_2277",
-    "connected_source_port_ids": [
-      "source_port_1585"
-    ],
-    "connected_source_net_ids": [
-      "source_net_231"
-    ],
-    "subcircuit_id": "subcircuit_source_group_0",
-    "display_name": ".U230 > .pin23 to net.DSI1_D3_N",
-    "subcircuit_connectivity_map_key": "unnamedsubcircuitsubcircuit_source_group_0_connectivity_net231"
-  },
-  {
-    "type": "source_trace",
-    "source_trace_id": "source_trace_2278",
-    "connected_source_port_ids": [
       "source_port_1591"
     ],
     "connected_source_net_ids": [
@@ -65872,7 +65816,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2279",
+    "source_trace_id": "source_trace_2275",
     "connected_source_port_ids": [
       "source_port_1592"
     ],
@@ -65885,7 +65829,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2280",
+    "source_trace_id": "source_trace_2276",
     "connected_source_port_ids": [
       "source_port_1593"
     ],
@@ -65898,7 +65842,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2281",
+    "source_trace_id": "source_trace_2277",
     "connected_source_port_ids": [
       "source_port_1594"
     ],
@@ -65911,7 +65855,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2282",
+    "source_trace_id": "source_trace_2278",
     "connected_source_port_ids": [
       "source_port_1595"
     ],
@@ -65924,7 +65868,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2283",
+    "source_trace_id": "source_trace_2279",
     "connected_source_port_ids": [
       "source_port_1596"
     ],
@@ -65937,7 +65881,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2284",
+    "source_trace_id": "source_trace_2280",
     "connected_source_port_ids": [
       "source_port_1598"
     ],
@@ -65950,7 +65894,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2285",
+    "source_trace_id": "source_trace_2281",
     "connected_source_port_ids": [
       "source_port_1599"
     ],
@@ -65963,7 +65907,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2286",
+    "source_trace_id": "source_trace_2282",
     "connected_source_port_ids": [
       "source_port_1600"
     ],
@@ -65976,7 +65920,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2287",
+    "source_trace_id": "source_trace_2283",
     "connected_source_port_ids": [
       "source_port_1601"
     ],
@@ -65989,7 +65933,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2288",
+    "source_trace_id": "source_trace_2284",
     "connected_source_port_ids": [
       "source_port_1603"
     ],
@@ -66002,7 +65946,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2289",
+    "source_trace_id": "source_trace_2285",
     "connected_source_port_ids": [
       "source_port_1604"
     ],
@@ -66015,7 +65959,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2290",
+    "source_trace_id": "source_trace_2286",
     "connected_source_port_ids": [
       "source_port_1605"
     ],
@@ -66028,7 +65972,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2291",
+    "source_trace_id": "source_trace_2287",
     "connected_source_port_ids": [
       "source_port_1606"
     ],
@@ -66041,7 +65985,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2292",
+    "source_trace_id": "source_trace_2288",
     "connected_source_port_ids": [
       "source_port_1607"
     ],
@@ -66054,7 +65998,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2293",
+    "source_trace_id": "source_trace_2289",
     "connected_source_port_ids": [
       "source_port_1608"
     ],
@@ -66067,7 +66011,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2294",
+    "source_trace_id": "source_trace_2290",
     "connected_source_port_ids": [
       "source_port_1609"
     ],
@@ -66080,7 +66024,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2295",
+    "source_trace_id": "source_trace_2291",
     "connected_source_port_ids": [
       "source_port_1610"
     ],
@@ -66093,7 +66037,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2296",
+    "source_trace_id": "source_trace_2292",
     "connected_source_port_ids": [
       "source_port_1563"
     ],
@@ -66106,7 +66050,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2297",
+    "source_trace_id": "source_trace_2293",
     "connected_source_port_ids": [
       "source_port_1564"
     ],
@@ -66119,7 +66063,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2298",
+    "source_trace_id": "source_trace_2294",
     "connected_source_port_ids": [
       "source_port_1566"
     ],
@@ -66132,7 +66076,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2299",
+    "source_trace_id": "source_trace_2295",
     "connected_source_port_ids": [
       "source_port_1567"
     ],
@@ -66145,7 +66089,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2300",
+    "source_trace_id": "source_trace_2296",
     "connected_source_port_ids": [
       "source_port_1568"
     ],
@@ -66158,7 +66102,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2301",
+    "source_trace_id": "source_trace_2297",
     "connected_source_port_ids": [
       "source_port_1569"
     ],
@@ -66171,7 +66115,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2302",
+    "source_trace_id": "source_trace_2298",
     "connected_source_port_ids": [
       "source_port_1612"
     ],
@@ -66184,7 +66128,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2303",
+    "source_trace_id": "source_trace_2299",
     "connected_source_port_ids": [
       "source_port_1613"
     ],
@@ -66197,7 +66141,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2304",
+    "source_trace_id": "source_trace_2300",
     "connected_source_port_ids": [
       "source_port_1614"
     ],
@@ -66210,7 +66154,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2305",
+    "source_trace_id": "source_trace_2301",
     "connected_source_port_ids": [
       "source_port_1615"
     ],
@@ -66223,7 +66167,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2306",
+    "source_trace_id": "source_trace_2302",
     "connected_source_port_ids": [
       "source_port_1616"
     ],
@@ -66236,7 +66180,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2307",
+    "source_trace_id": "source_trace_2303",
     "connected_source_port_ids": [
       "source_port_1617"
     ],
@@ -66249,7 +66193,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2308",
+    "source_trace_id": "source_trace_2304",
     "connected_source_port_ids": [
       "source_port_1618"
     ],
@@ -66262,7 +66206,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2309",
+    "source_trace_id": "source_trace_2305",
     "connected_source_port_ids": [
       "source_port_1619"
     ],
@@ -66275,7 +66219,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2310",
+    "source_trace_id": "source_trace_2306",
     "connected_source_port_ids": [
       "source_port_1620"
     ],
@@ -66288,7 +66232,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2311",
+    "source_trace_id": "source_trace_2307",
     "connected_source_port_ids": [
       "source_port_1621"
     ],
@@ -66301,7 +66245,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2312",
+    "source_trace_id": "source_trace_2308",
     "connected_source_port_ids": [
       "source_port_1622"
     ],
@@ -66314,7 +66258,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2313",
+    "source_trace_id": "source_trace_2309",
     "connected_source_port_ids": [
       "source_port_1623"
     ],
@@ -66327,7 +66271,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2314",
+    "source_trace_id": "source_trace_2310",
     "connected_source_port_ids": [
       "source_port_1624"
     ],
@@ -66340,7 +66284,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2315",
+    "source_trace_id": "source_trace_2311",
     "connected_source_port_ids": [
       "source_port_1625"
     ],
@@ -66353,7 +66297,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2316",
+    "source_trace_id": "source_trace_2312",
     "connected_source_port_ids": [
       "source_port_1626"
     ],
@@ -66366,7 +66310,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2317",
+    "source_trace_id": "source_trace_2313",
     "connected_source_port_ids": [
       "source_port_1627"
     ],
@@ -66379,7 +66323,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2318",
+    "source_trace_id": "source_trace_2314",
     "connected_source_port_ids": [
       "source_port_1628"
     ],
@@ -66392,7 +66336,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2319",
+    "source_trace_id": "source_trace_2315",
     "connected_source_port_ids": [
       "source_port_1629"
     ],
@@ -66405,7 +66349,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2320",
+    "source_trace_id": "source_trace_2316",
     "connected_source_port_ids": [
       "source_port_1630"
     ],
@@ -66418,7 +66362,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2321",
+    "source_trace_id": "source_trace_2317",
     "connected_source_port_ids": [
       "source_port_1631"
     ],
@@ -66431,7 +66375,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2322",
+    "source_trace_id": "source_trace_2318",
     "connected_source_port_ids": [
       "source_port_1632"
     ],
@@ -66444,7 +66388,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2323",
+    "source_trace_id": "source_trace_2319",
     "connected_source_port_ids": [
       "source_port_1633"
     ],
@@ -66457,7 +66401,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2324",
+    "source_trace_id": "source_trace_2320",
     "connected_source_port_ids": [
       "source_port_1635"
     ],
@@ -66470,7 +66414,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2325",
+    "source_trace_id": "source_trace_2321",
     "connected_source_port_ids": [
       "source_port_1636"
     ],
@@ -66483,7 +66427,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2326",
+    "source_trace_id": "source_trace_2322",
     "connected_source_port_ids": [
       "source_port_1641"
     ],
@@ -66496,7 +66440,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2327",
+    "source_trace_id": "source_trace_2323",
     "connected_source_port_ids": [
       "source_port_1640"
     ],
@@ -66509,7 +66453,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2328",
+    "source_trace_id": "source_trace_2324",
     "connected_source_port_ids": [
       "source_port_1637"
     ],
@@ -66522,7 +66466,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2329",
+    "source_trace_id": "source_trace_2325",
     "connected_source_port_ids": [
       "source_port_1638"
     ],
@@ -66535,7 +66479,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2330",
+    "source_trace_id": "source_trace_2326",
     "connected_source_port_ids": [
       "source_port_1642"
     ],
@@ -66548,7 +66492,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2331",
+    "source_trace_id": "source_trace_2327",
     "connected_source_port_ids": [
       "source_port_1643"
     ],
@@ -66561,7 +66505,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2332",
+    "source_trace_id": "source_trace_2328",
     "connected_source_port_ids": [
       "source_port_1645"
     ],
@@ -66574,7 +66518,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2333",
+    "source_trace_id": "source_trace_2329",
     "connected_source_port_ids": [
       "source_port_1644"
     ],
@@ -66587,7 +66531,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2334",
+    "source_trace_id": "source_trace_2330",
     "connected_source_port_ids": [
       "source_port_1646"
     ],
@@ -66600,7 +66544,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2335",
+    "source_trace_id": "source_trace_2331",
     "connected_source_port_ids": [
       "source_port_1648"
     ],
@@ -66613,7 +66557,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2336",
+    "source_trace_id": "source_trace_2332",
     "connected_source_port_ids": [
       "source_port_1647"
     ],
@@ -66626,7 +66570,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2337",
+    "source_trace_id": "source_trace_2333",
     "connected_source_port_ids": [
       "source_port_1649"
     ],
@@ -66639,7 +66583,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2338",
+    "source_trace_id": "source_trace_2334",
     "connected_source_port_ids": [
       "source_port_1651"
     ],
@@ -66652,7 +66596,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2339",
+    "source_trace_id": "source_trace_2335",
     "connected_source_port_ids": [
       "source_port_1650"
     ],
@@ -66665,7 +66609,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2340",
+    "source_trace_id": "source_trace_2336",
     "connected_source_port_ids": [
       "source_port_1652"
     ],
@@ -66678,7 +66622,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2341",
+    "source_trace_id": "source_trace_2337",
     "connected_source_port_ids": [
       "source_port_1653"
     ],
@@ -66691,7 +66635,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2342",
+    "source_trace_id": "source_trace_2338",
     "connected_source_port_ids": [
       "source_port_1654"
     ],
@@ -66704,7 +66648,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2343",
+    "source_trace_id": "source_trace_2339",
     "connected_source_port_ids": [
       "source_port_1655"
     ],
@@ -66717,7 +66661,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2344",
+    "source_trace_id": "source_trace_2340",
     "connected_source_port_ids": [
       "source_port_1656"
     ],
@@ -66730,7 +66674,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2345",
+    "source_trace_id": "source_trace_2341",
     "connected_source_port_ids": [
       "source_port_1657"
     ],
@@ -66743,7 +66687,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2346",
+    "source_trace_id": "source_trace_2342",
     "connected_source_port_ids": [
       "source_port_1658"
     ],
@@ -66756,7 +66700,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2347",
+    "source_trace_id": "source_trace_2343",
     "connected_source_port_ids": [
       "source_port_1659"
     ],
@@ -66769,7 +66713,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2348",
+    "source_trace_id": "source_trace_2344",
     "connected_source_port_ids": [
       "source_port_1660"
     ],
@@ -66782,7 +66726,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2349",
+    "source_trace_id": "source_trace_2345",
     "connected_source_port_ids": [
       "source_port_1661"
     ],
@@ -66795,7 +66739,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2350",
+    "source_trace_id": "source_trace_2346",
     "connected_source_port_ids": [
       "source_port_1662"
     ],
@@ -66808,7 +66752,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2351",
+    "source_trace_id": "source_trace_2347",
     "connected_source_port_ids": [
       "source_port_1663"
     ],
@@ -66821,7 +66765,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2352",
+    "source_trace_id": "source_trace_2348",
     "connected_source_port_ids": [
       "source_port_1664"
     ],
@@ -66834,7 +66778,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2353",
+    "source_trace_id": "source_trace_2349",
     "connected_source_port_ids": [
       "source_port_1665"
     ],
@@ -66847,7 +66791,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2354",
+    "source_trace_id": "source_trace_2350",
     "connected_source_port_ids": [
       "source_port_1666"
     ],
@@ -66860,7 +66804,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2355",
+    "source_trace_id": "source_trace_2351",
     "connected_source_port_ids": [
       "source_port_1667"
     ],
@@ -66873,7 +66817,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2356",
+    "source_trace_id": "source_trace_2352",
     "connected_source_port_ids": [
       "source_port_1668"
     ],
@@ -66886,7 +66830,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2357",
+    "source_trace_id": "source_trace_2353",
     "connected_source_port_ids": [
       "source_port_1669"
     ],
@@ -66899,7 +66843,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2358",
+    "source_trace_id": "source_trace_2354",
     "connected_source_port_ids": [
       "source_port_1670"
     ],
@@ -66912,7 +66856,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2359",
+    "source_trace_id": "source_trace_2355",
     "connected_source_port_ids": [
       "source_port_1671"
     ],
@@ -66925,7 +66869,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2360",
+    "source_trace_id": "source_trace_2356",
     "connected_source_port_ids": [
       "source_port_1672"
     ],
@@ -66938,7 +66882,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2361",
+    "source_trace_id": "source_trace_2357",
     "connected_source_port_ids": [
       "source_port_1673"
     ],
@@ -66951,7 +66895,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2362",
+    "source_trace_id": "source_trace_2358",
     "connected_source_port_ids": [
       "source_port_1674"
     ],
@@ -66964,7 +66908,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2363",
+    "source_trace_id": "source_trace_2359",
     "connected_source_port_ids": [
       "source_port_1675"
     ],
@@ -66977,7 +66921,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2364",
+    "source_trace_id": "source_trace_2360",
     "connected_source_port_ids": [
       "source_port_1676"
     ],
@@ -66990,7 +66934,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2365",
+    "source_trace_id": "source_trace_2361",
     "connected_source_port_ids": [
       "source_port_1677"
     ],
@@ -67003,7 +66947,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2366",
+    "source_trace_id": "source_trace_2362",
     "connected_source_port_ids": [
       "source_port_1678"
     ],
@@ -67016,7 +66960,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2367",
+    "source_trace_id": "source_trace_2363",
     "connected_source_port_ids": [
       "source_port_1679"
     ],
@@ -67029,7 +66973,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2368",
+    "source_trace_id": "source_trace_2364",
     "connected_source_port_ids": [
       "source_port_1680"
     ],
@@ -67042,7 +66986,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2369",
+    "source_trace_id": "source_trace_2365",
     "connected_source_port_ids": [
       "source_port_1681"
     ],
@@ -67055,7 +66999,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2370",
+    "source_trace_id": "source_trace_2366",
     "connected_source_port_ids": [
       "source_port_1682"
     ],
@@ -67068,7 +67012,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2371",
+    "source_trace_id": "source_trace_2367",
     "connected_source_port_ids": [
       "source_port_1683"
     ],
@@ -67081,7 +67025,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2372",
+    "source_trace_id": "source_trace_2368",
     "connected_source_port_ids": [
       "source_port_1684"
     ],
@@ -67094,7 +67038,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2373",
+    "source_trace_id": "source_trace_2369",
     "connected_source_port_ids": [
       "source_port_1685"
     ],
@@ -67107,7 +67051,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2374",
+    "source_trace_id": "source_trace_2370",
     "connected_source_port_ids": [
       "source_port_1686"
     ],
@@ -67120,7 +67064,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2375",
+    "source_trace_id": "source_trace_2371",
     "connected_source_port_ids": [
       "source_port_1687"
     ],
@@ -67133,7 +67077,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2376",
+    "source_trace_id": "source_trace_2372",
     "connected_source_port_ids": [
       "source_port_1688"
     ],
@@ -67146,7 +67090,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2377",
+    "source_trace_id": "source_trace_2373",
     "connected_source_port_ids": [
       "source_port_1689"
     ],
@@ -67159,7 +67103,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2378",
+    "source_trace_id": "source_trace_2374",
     "connected_source_port_ids": [
       "source_port_1690"
     ],
@@ -67172,7 +67116,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2379",
+    "source_trace_id": "source_trace_2375",
     "connected_source_port_ids": [
       "source_port_1691"
     ],
@@ -67185,7 +67129,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2380",
+    "source_trace_id": "source_trace_2376",
     "connected_source_port_ids": [
       "source_port_1692"
     ],
@@ -67198,7 +67142,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2381",
+    "source_trace_id": "source_trace_2377",
     "connected_source_port_ids": [
       "source_port_1693"
     ],
@@ -67211,7 +67155,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2382",
+    "source_trace_id": "source_trace_2378",
     "connected_source_port_ids": [
       "source_port_1694"
     ],
@@ -67224,7 +67168,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2383",
+    "source_trace_id": "source_trace_2379",
     "connected_source_port_ids": [
       "source_port_1695"
     ],
@@ -67237,7 +67181,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2384",
+    "source_trace_id": "source_trace_2380",
     "connected_source_port_ids": [
       "source_port_1696"
     ],
@@ -67250,7 +67194,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2385",
+    "source_trace_id": "source_trace_2381",
     "connected_source_port_ids": [
       "source_port_1697"
     ],
@@ -67263,7 +67207,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2386",
+    "source_trace_id": "source_trace_2382",
     "connected_source_port_ids": [
       "source_port_1698"
     ],
@@ -67276,7 +67220,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2387",
+    "source_trace_id": "source_trace_2383",
     "connected_source_port_ids": [
       "source_port_1699"
     ],
@@ -67289,7 +67233,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2388",
+    "source_trace_id": "source_trace_2384",
     "connected_source_port_ids": [
       "source_port_1700"
     ],
@@ -67302,7 +67246,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2389",
+    "source_trace_id": "source_trace_2385",
     "connected_source_port_ids": [
       "source_port_1701"
     ],
@@ -67315,7 +67259,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2390",
+    "source_trace_id": "source_trace_2386",
     "connected_source_port_ids": [
       "source_port_1702"
     ],
@@ -67328,7 +67272,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2391",
+    "source_trace_id": "source_trace_2387",
     "connected_source_port_ids": [
       "source_port_1703"
     ],
@@ -67341,7 +67285,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2392",
+    "source_trace_id": "source_trace_2388",
     "connected_source_port_ids": [
       "source_port_1704"
     ],
@@ -67354,7 +67298,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2393",
+    "source_trace_id": "source_trace_2389",
     "connected_source_port_ids": [
       "source_port_1705"
     ],
@@ -67367,7 +67311,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2394",
+    "source_trace_id": "source_trace_2390",
     "connected_source_port_ids": [
       "source_port_1706"
     ],
@@ -67380,7 +67324,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2395",
+    "source_trace_id": "source_trace_2391",
     "connected_source_port_ids": [
       "source_port_1707"
     ],
@@ -67393,7 +67337,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2396",
+    "source_trace_id": "source_trace_2392",
     "connected_source_port_ids": [
       "source_port_1708"
     ],
@@ -67406,7 +67350,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2397",
+    "source_trace_id": "source_trace_2393",
     "connected_source_port_ids": [
       "source_port_1709"
     ],
@@ -67419,7 +67363,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2398",
+    "source_trace_id": "source_trace_2394",
     "connected_source_port_ids": [
       "source_port_1710"
     ],
@@ -67432,7 +67376,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2399",
+    "source_trace_id": "source_trace_2395",
     "connected_source_port_ids": [
       "source_port_1711"
     ],
@@ -67445,7 +67389,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2400",
+    "source_trace_id": "source_trace_2396",
     "connected_source_port_ids": [
       "source_port_1712"
     ],
@@ -67458,7 +67402,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2401",
+    "source_trace_id": "source_trace_2397",
     "connected_source_port_ids": [
       "source_port_1713"
     ],
@@ -67471,7 +67415,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2402",
+    "source_trace_id": "source_trace_2398",
     "connected_source_port_ids": [
       "source_port_1714"
     ],
@@ -67484,7 +67428,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2403",
+    "source_trace_id": "source_trace_2399",
     "connected_source_port_ids": [
       "source_port_1715"
     ],
@@ -67497,7 +67441,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2404",
+    "source_trace_id": "source_trace_2400",
     "connected_source_port_ids": [
       "source_port_1716"
     ],
@@ -67510,7 +67454,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2405",
+    "source_trace_id": "source_trace_2401",
     "connected_source_port_ids": [
       "source_port_1717"
     ],
@@ -67523,7 +67467,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2406",
+    "source_trace_id": "source_trace_2402",
     "connected_source_port_ids": [
       "source_port_1718"
     ],
@@ -67536,7 +67480,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2407",
+    "source_trace_id": "source_trace_2403",
     "connected_source_port_ids": [
       "source_port_1719"
     ],
@@ -67549,7 +67493,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2408",
+    "source_trace_id": "source_trace_2404",
     "connected_source_port_ids": [
       "source_port_1720"
     ],
@@ -67562,7 +67506,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2409",
+    "source_trace_id": "source_trace_2405",
     "connected_source_port_ids": [
       "source_port_1721"
     ],
@@ -67575,7 +67519,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2410",
+    "source_trace_id": "source_trace_2406",
     "connected_source_port_ids": [
       "source_port_1722"
     ],
@@ -67588,7 +67532,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2411",
+    "source_trace_id": "source_trace_2407",
     "connected_source_port_ids": [
       "source_port_1723"
     ],
@@ -67601,7 +67545,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2412",
+    "source_trace_id": "source_trace_2408",
     "connected_source_port_ids": [
       "source_port_1724"
     ],
@@ -67614,7 +67558,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2413",
+    "source_trace_id": "source_trace_2409",
     "connected_source_port_ids": [
       "source_port_1725"
     ],
@@ -67627,7 +67571,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2414",
+    "source_trace_id": "source_trace_2410",
     "connected_source_port_ids": [
       "source_port_1726"
     ],
@@ -67640,7 +67584,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2415",
+    "source_trace_id": "source_trace_2411",
     "connected_source_port_ids": [
       "source_port_1727"
     ],
@@ -67653,7 +67597,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2416",
+    "source_trace_id": "source_trace_2412",
     "connected_source_port_ids": [
       "source_port_1728"
     ],
@@ -67666,7 +67610,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2417",
+    "source_trace_id": "source_trace_2413",
     "connected_source_port_ids": [
       "source_port_1729"
     ],
@@ -67679,7 +67623,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2418",
+    "source_trace_id": "source_trace_2414",
     "connected_source_port_ids": [
       "source_port_1730"
     ],
@@ -67692,7 +67636,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2419",
+    "source_trace_id": "source_trace_2415",
     "connected_source_port_ids": [
       "source_port_1731"
     ],
@@ -67705,7 +67649,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2420",
+    "source_trace_id": "source_trace_2416",
     "connected_source_port_ids": [
       "source_port_1732"
     ],
@@ -67718,7 +67662,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2421",
+    "source_trace_id": "source_trace_2417",
     "connected_source_port_ids": [
       "source_port_1733"
     ],
@@ -67731,7 +67675,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2422",
+    "source_trace_id": "source_trace_2418",
     "connected_source_port_ids": [
       "source_port_1734"
     ],
@@ -67744,7 +67688,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2423",
+    "source_trace_id": "source_trace_2419",
     "connected_source_port_ids": [
       "source_port_1735"
     ],
@@ -67757,7 +67701,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2424",
+    "source_trace_id": "source_trace_2420",
     "connected_source_port_ids": [
       "source_port_1736"
     ],
@@ -67770,7 +67714,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2425",
+    "source_trace_id": "source_trace_2421",
     "connected_source_port_ids": [
       "source_port_1737"
     ],
@@ -67783,7 +67727,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2426",
+    "source_trace_id": "source_trace_2422",
     "connected_source_port_ids": [
       "source_port_1738"
     ],
@@ -67796,7 +67740,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2427",
+    "source_trace_id": "source_trace_2423",
     "connected_source_port_ids": [
       "source_port_1739"
     ],
@@ -67809,7 +67753,7 @@
   },
   {
     "type": "source_trace",
-    "source_trace_id": "source_trace_2428",
+    "source_trace_id": "source_trace_2424",
     "connected_source_port_ids": [
       "source_port_1253"
     ],
@@ -1013647,54 +1013591,6 @@
   {
     "type": "pcb_port_not_connected_error",
     "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_173",
-    "message": "Port [U230.DA2P] is not connected to net [DSI1_D2_P] by a PCB trace.",
-    "error_type": "pcb_port_not_connected_error",
-    "pcb_port_ids": [
-      "pcb_port_1582"
-    ],
-    "pcb_component_ids": [
-      "pcb_component_342"
-    ]
-  },
-  {
-    "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_174",
-    "message": "Port [U230.DA2N] is not connected to net [DSI1_D2_N] by a PCB trace.",
-    "error_type": "pcb_port_not_connected_error",
-    "pcb_port_ids": [
-      "pcb_port_1583"
-    ],
-    "pcb_component_ids": [
-      "pcb_component_342"
-    ]
-  },
-  {
-    "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_175",
-    "message": "Port [U230.DA3P] is not connected to net [DSI1_D3_P] by a PCB trace.",
-    "error_type": "pcb_port_not_connected_error",
-    "pcb_port_ids": [
-      "pcb_port_1584"
-    ],
-    "pcb_component_ids": [
-      "pcb_component_342"
-    ]
-  },
-  {
-    "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_176",
-    "message": "Port [U230.DA3N] is not connected to net [DSI1_D3_N] by a PCB trace.",
-    "error_type": "pcb_port_not_connected_error",
-    "pcb_port_ids": [
-      "pcb_port_1585"
-    ],
-    "pcb_component_ids": [
-      "pcb_component_342"
-    ]
-  },
-  {
-    "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_177",
     "message": "Port [U230.DATA0] is not connected to net [LCD_B0] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013706,7 +1013602,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_178",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_174",
     "message": "Port [U230.DATA1] is not connected to net [LCD_B1] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013718,7 +1013614,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_179",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_175",
     "message": "Port [U230.DATA2] is not connected to net [LCD_B2] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013730,7 +1013626,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_180",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_176",
     "message": "Port [U230.DATA3] is not connected to net [LCD_B3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013742,7 +1013638,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_181",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_177",
     "message": "Port [U230.DATA4] is not connected to net [LCD_B4] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013754,7 +1013650,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_182",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_178",
     "message": "Port [U230.DATA5] is not connected to net [LCD_B5] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013766,7 +1013662,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_183",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_179",
     "message": "Port [U230.DATA6] is not connected to net [LCD_B6] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013778,7 +1013674,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_184",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_180",
     "message": "Port [U230.DATA7] is not connected to net [LCD_B7] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013790,7 +1013686,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_185",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_181",
     "message": "Port [U230.DATA8] is not connected to net [LCD_G0] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013802,7 +1013698,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_186",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_182",
     "message": "Port [U230.DATA9] is not connected to net [LCD_G1] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013814,7 +1013710,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_187",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_183",
     "message": "Port [U230.DATA10] is not connected to net [LCD_G2] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013826,7 +1013722,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_188",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_184",
     "message": "Port [U230.DATA11] is not connected to net [LCD_G3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013838,7 +1013734,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_189",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_185",
     "message": "Port [U230.DATA12] is not connected to net [LCD_G4] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013850,7 +1013746,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_190",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_186",
     "message": "Port [U230.DATA13] is not connected to net [LCD_G5] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013862,7 +1013758,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_191",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_187",
     "message": "Port [U230.DATA14] is not connected to net [LCD_G6] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013874,7 +1013770,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_192",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_188",
     "message": "Port [U230.DATA15] is not connected to net [LCD_G7] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013886,7 +1013782,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_193",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_189",
     "message": "Port [U230.DATA16] is not connected to net [LCD_R0] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013898,7 +1013794,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_194",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_190",
     "message": "Port [U230.DATA17] is not connected to net [LCD_R1] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013910,7 +1013806,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_195",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_191",
     "message": "Port [U230.DATA18] is not connected to net [LCD_R2] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013922,7 +1013818,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_196",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_192",
     "message": "Port [U230.DATA19] is not connected to net [LCD_R3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013934,7 +1013830,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_197",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_193",
     "message": "Port [U230.DATA20] is not connected to net [LCD_R4] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013946,7 +1013842,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_198",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_194",
     "message": "Port [U230.DATA21] is not connected to net [LCD_R5] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013958,7 +1013854,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_199",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_195",
     "message": "Port [U230.DATA22] is not connected to net [LCD_R6] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013970,7 +1013866,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_200",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_196",
     "message": "Port [U230.DATA23] is not connected to net [LCD_R7] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013982,7 +1013878,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_201",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_197",
     "message": "Port [U231.FB] is not connected to net [LCD_BIAS_FB] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1013994,7 +1013890,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_202",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_198",
     "message": "Port [U231.DLY1] is not connected to net [LCD_BIAS_DLY1] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014006,7 +1013902,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_203",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_199",
     "message": "Port [U231.DLY2] is not connected to net [LCD_BIAS_DLY2] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014018,7 +1013914,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_204",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_200",
     "message": "Port [U231.VIN] is not connected to net [LCD_BIAS_VIN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014030,7 +1013926,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_205",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_201",
     "message": "Port [U231.SW1] is not connected to net [LCD_BIAS_SW] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014042,7 +1013938,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_206",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_202",
     "message": "Port [U231.SW2] is not connected to net [LCD_BIAS_SW] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014054,7 +1013950,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_207",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_203",
     "message": "Port [U231.SUP] is not connected to net [LCD_AVDD] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014066,7 +1013962,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_208",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_204",
     "message": "Port [U231.VCOM] is not connected to net [LCD_VCOM] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014078,7 +1013974,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_209",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_205",
     "message": "Port [U231.IN] is not connected to net [LCD_VCOM_SET] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014090,7 +1013986,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_210",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_206",
     "message": "Port [U231.FBP] is not connected to net [LCD_BIAS_FBP] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014102,7 +1013998,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_211",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_207",
     "message": "Port [U231.CTRL] is not connected to net [LCD_BIAS_VIN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014114,7 +1014010,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_212",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_208",
     "message": "Port [U231.ADJ] is not connected to net [LCD_BIAS_ADJ] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014126,7 +1014022,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_213",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_209",
     "message": "Port [U231.VGH] is not connected to net [LCD_VGH] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014138,7 +1014034,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_214",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_210",
     "message": "Port [U231.CPI] is not connected to net [LCD_VGH_CPI] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014150,7 +1014046,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_215",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_211",
     "message": "Port [U231.DRVP] is not connected to net [LCD_BIAS_DRVP] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014162,7 +1014058,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_216",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_212",
     "message": "Port [U231.DRVN] is not connected to net [LCD_BIAS_DRVN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014174,7 +1014070,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_217",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_213",
     "message": "Port [U231.REF] is not connected to net [LCD_BIAS_REF] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014186,7 +1014082,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_218",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_214",
     "message": "Port [U231.FBN] is not connected to net [LCD_BIAS_FBN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014198,7 +1014094,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_219",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_215",
     "message": "Port [U231.COMP] is not connected to net [LCD_BIAS_COMP] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014210,7 +1014106,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_220",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_216",
     "message": "Port [U231.FDLY] is not connected to net [LCD_BIAS_FDLY] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014222,7 +1014118,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_221",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_217",
     "message": "Port [U232.IN] is not connected to net [SYS_5V] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014234,7 +1014130,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_222",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_218",
     "message": "Port [U232.EN] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014246,7 +1014142,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_223",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_219",
     "message": "Port [U232.OUT] is not connected to net [LCD_BIAS_VIN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014258,7 +1014154,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_224",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_220",
     "message": "Port [L230.pin1] is not connected to net [LCD_BIAS_VIN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014270,7 +1014166,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_225",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_221",
     "message": "Port [L230.pin2] is not connected to net [LCD_BIAS_SW] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014282,7 +1014178,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_226",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_222",
     "message": "Port [D230.anode] is not connected to net [LCD_BIAS_SW] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014294,7 +1014190,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_227",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_223",
     "message": "Port [D230.cathode] is not connected to net [LCD_AVDD] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014306,7 +1014202,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_228",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_224",
     "message": "Port [D231.A1] is not connected to net [LCD_VGL] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014318,7 +1014214,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_229",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_225",
     "message": "Port [D231.A] is not connected to net [LCD_VGL_PUMP] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014330,7 +1014226,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_230",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_226",
     "message": "Port [D232.A1] is not connected to net [LCD_AVDD] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014342,7 +1014238,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_231",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_227",
     "message": "Port [D232.A] is not connected to net [LCD_VGH_PUMP] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014354,7 +1014250,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_232",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_228",
     "message": "Port [D232.K2] is not connected to net [LCD_VGH_CPI] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014366,7 +1014262,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_233",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_229",
     "message": "Port [C2301.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014378,7 +1014274,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_234",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_230",
     "message": "Port [C2302.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014390,7 +1014286,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_235",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_231",
     "message": "Port [C2303.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014402,7 +1014298,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_236",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_232",
     "message": "Port [C2304.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014414,7 +1014310,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_237",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_233",
     "message": "Port [C2305.pin1] is not connected to net [LCD_BRIDGE_VCORE] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014426,7 +1014322,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_238",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_234",
     "message": "Port [R2301.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014438,7 +1014334,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_239",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_235",
     "message": "Port [R2301.pin2] is not connected to net [LCD_BRIDGE_EN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014450,7 +1014346,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_240",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_236",
     "message": "Port [C2306.pin1] is not connected to net [LCD_BRIDGE_EN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014462,7 +1014358,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_241",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_237",
     "message": "Port [R2302.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014474,7 +1014370,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_242",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_238",
     "message": "Port [R2302.pin2] is not connected to net [LCD_BRIDGE_SCL] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014486,7 +1014382,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_243",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_239",
     "message": "Port [R2303.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014498,7 +1014394,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_244",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_240",
     "message": "Port [R2303.pin2] is not connected to net [LCD_BRIDGE_SDA] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014510,7 +1014406,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_245",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_241",
     "message": "Port [C2307.pin1] is not connected to net [LCD_DVDD] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014522,7 +1014418,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_246",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_242",
     "message": "Port [R2304.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014534,7 +1014430,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_247",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_243",
     "message": "Port [R2304.pin2] is not connected to net [LCD_MODE] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014546,7 +1014442,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_248",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_244",
     "message": "Port [R2305.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014558,7 +1014454,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_249",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_245",
     "message": "Port [R2305.pin2] is not connected to net [LCD_DITHB] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014570,7 +1014466,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_250",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_246",
     "message": "Port [R2306.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014582,7 +1014478,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_251",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_247",
     "message": "Port [R2306.pin2] is not connected to net [LCD_LR] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014594,7 +1014490,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_252",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_248",
     "message": "Port [R2307.pin1] is not connected to net [LCD_UD] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014606,7 +1014502,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_253",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_249",
     "message": "Port [R2308.pin1] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014618,7 +1014514,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_254",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_250",
     "message": "Port [R2308.pin2] is not connected to net [LCD_RESET_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014630,7 +1014526,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_255",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_251",
     "message": "Port [C2308.pin1] is not connected to net [LCD_RESET_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014642,7 +1014538,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_256",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_252",
     "message": "Port [C2309.pin1] is not connected to net [SYS_5V] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014654,7 +1014550,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_257",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_253",
     "message": "Port [C2310.pin1] is not connected to net [LCD_BIAS_VIN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014666,7 +1014562,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_258",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_254",
     "message": "Port [C2311.pin1] is not connected to net [LCD_BIAS_VIN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014678,7 +1014574,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_259",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_255",
     "message": "Port [C2312.pin1] is not connected to net [LCD_AVDD] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014690,7 +1014586,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_260",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_256",
     "message": "Port [C2313.pin1] is not connected to net [LCD_AVDD] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014702,7 +1014598,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_261",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_257",
     "message": "Port [C2314.pin1] is not connected to net [LCD_AVDD] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014714,7 +1014610,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_262",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_258",
     "message": "Port [C2314.pin2] is not connected to net [LCD_BIAS_FB] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014726,7 +1014622,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_263",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_259",
     "message": "Port [R2311.pin1] is not connected to net [LCD_AVDD] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014738,7 +1014634,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_264",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_260",
     "message": "Port [R2311.pin2] is not connected to net [LCD_BIAS_FB] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014750,7 +1014646,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_265",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_261",
     "message": "Port [R2312.pin1] is not connected to net [LCD_BIAS_FB] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014762,7 +1014658,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_266",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_262",
     "message": "Port [C2315.pin1] is not connected to net [LCD_AVDD] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014774,7 +1014670,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_267",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_263",
     "message": "Port [C2316.pin1] is not connected to net [LCD_BIAS_COMP] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014786,7 +1014682,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_268",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_264",
     "message": "Port [C2317.pin1] is not connected to net [LCD_BIAS_DLY1] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014798,7 +1014694,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_269",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_265",
     "message": "Port [C2318.pin1] is not connected to net [LCD_BIAS_DLY2] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014810,7 +1014706,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_270",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_266",
     "message": "Port [C2319.pin1] is not connected to net [LCD_BIAS_ADJ] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014822,7 +1014718,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_271",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_267",
     "message": "Port [C2320.pin1] is not connected to net [LCD_BIAS_FDLY] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014834,7 +1014730,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_272",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_268",
     "message": "Port [C2320.pin2] is not connected to net [LCD_BIAS_VIN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014846,7 +1014742,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_273",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_269",
     "message": "Port [C2321.pin1] is not connected to net [LCD_BIAS_REF] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014858,7 +1014754,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_274",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_270",
     "message": "Port [C2322.pin1] is not connected to net [LCD_BIAS_DRVN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014870,7 +1014766,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_275",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_271",
     "message": "Port [C2322.pin2] is not connected to net [LCD_VGL_PUMP] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014882,7 +1014778,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_276",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_272",
     "message": "Port [C2323.pin1] is not connected to net [LCD_VGL] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014894,7 +1014790,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_277",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_273",
     "message": "Port [R2313.pin1] is not connected to net [LCD_VGL] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014906,7 +1014802,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_278",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_274",
     "message": "Port [R2313.pin2] is not connected to net [LCD_BIAS_FBN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014918,7 +1014814,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_279",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_275",
     "message": "Port [R2314.pin1] is not connected to net [LCD_BIAS_FBN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014930,7 +1014826,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_280",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_276",
     "message": "Port [R2314.pin2] is not connected to net [LCD_BIAS_REF] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014942,7 +1014838,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_281",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_277",
     "message": "Port [C2324.pin1] is not connected to net [LCD_BIAS_DRVP] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014954,7 +1014850,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_282",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_278",
     "message": "Port [C2324.pin2] is not connected to net [LCD_VGH_PUMP] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014966,7 +1014862,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_283",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_279",
     "message": "Port [C2325.pin1] is not connected to net [LCD_VGH_CPI] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014978,7 +1014874,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_284",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_280",
     "message": "Port [R2315.pin1] is not connected to net [LCD_VGH_CPI] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1014990,7 +1014886,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_285",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_281",
     "message": "Port [R2315.pin2] is not connected to net [LCD_BIAS_FBP] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1015002,7 +1014898,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_286",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_282",
     "message": "Port [R2316.pin1] is not connected to net [LCD_BIAS_FBP] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1015014,7 +1014910,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_287",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_283",
     "message": "Port [C2326.pin1] is not connected to net [LCD_VGH] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1015026,7 +1014922,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_288",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_284",
     "message": "Port [R2317.pin1] is not connected to net [LCD_AVDD] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1015038,7 +1014934,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_289",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_285",
     "message": "Port [R2317.pin2] is not connected to net [LCD_VCOM_SET] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1015050,7 +1014946,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_290",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_286",
     "message": "Port [R2318.pin1] is not connected to net [LCD_VCOM_SET] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1015062,7 +1014958,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_291",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_287",
     "message": "Port [C2327.pin1] is not connected to net [LCD_VCOM_SET] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1015074,7 +1014970,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_292",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_288",
     "message": "Port [C2328.pin1] is not connected to net [LCD_VCOM] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1015086,7 +1014982,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_293",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_289",
     "message": "Port [J120.LCD_DVDD] is not connected to net [CTRL_3V3] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [

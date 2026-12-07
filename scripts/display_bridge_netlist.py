@@ -29,11 +29,15 @@ LIB={'ICN6211':('../imports/display/C246085','ICN6211','imports/display/C246085.
  'R330k':('../imports/display/C25778','A_0402WGF3303TCE','imports/display/C25778.tsx','C25778'),
  'R180k':('../imports/display/C25760','A_0402WGF1803TCE','imports/display/C25760.tsx','C25760')}
 V3='CTRL_3V3'
+# Two DSI1 data lanes (D0, D1) plus the clock: 800x480 at ~33 MHz x 24 bpp is ~800 Mbps, ~400-480 Mbps per lane with
+# packet overhead (ICN6211: up to 1 Gbps per lane; data-lanes = <1 2> in the device tree). U230 pins 20-23 (D2/D3) and
+# the module's DSI1_D2/D3 pins stay unconnected: ten lines did not fit out of the J2 pocket with one-at-a-time routing.
+LANES=2
 DSI=['DSI1_D0_P','DSI1_D0_N','DSI1_D1_P','DSI1_D1_N','DSI1_CLK_P','DSI1_CLK_N','DSI1_D2_P','DSI1_D2_N','DSI1_D3_P','DSI1_D3_N']
 DATA_PINS=[29,30,31,32,33,34,36,37,38,39,41,42,43,44,45,46,47,48,1,2,4,5,6,7]   # ICN6211 DATA0..DATA23
 RGB=[f'LCD_B{i}'for i in range(8)]+[f'LCD_G{i}'for i in range(8)]+[f'LCD_R{i}'for i in range(8)]
 icn={3:V3,12:V3,24:V3,35:'GND',49:'GND',8:'GND',13:'GND',40:'LCD_BRIDGE_VCORE',11:'LCD_BRIDGE_EN',9:'LCD_BRIDGE_SCL',10:'LCD_BRIDGE_SDA',
- 25:'LCD_DCLK',26:'LCD_HSYNC',27:'LCD_VSYNC',28:'LCD_DE',**{14+i:n for i,n in enumerate(DSI)},**dict(zip(DATA_PINS,RGB))}
+ 25:'LCD_DCLK',26:'LCD_HSYNC',27:'LCD_VSYNC',28:'LCD_DE',**{14+i:n for i,n in enumerate(DSI[:LANES*2+2])},**dict(zip(DATA_PINS,RGB))}
 tps={1:'LCD_BIAS_FB',2:'LCD_BIAS_DLY1',3:'LCD_BIAS_DLY2',4:'LCD_BIAS_VIN',5:'LCD_BIAS_SW',6:'LCD_BIAS_SW',7:'GND',8:'GND',9:'LCD_AVDD',10:'LCD_VCOM',
  11:'LCD_VCOM_SET',12:'LCD_BIAS_FBP',13:'LCD_BIAS_VIN',14:'LCD_BIAS_ADJ',15:'LCD_VGH',16:'LCD_VGH_CPI',17:'LCD_BIAS_DRVP',18:'LCD_BIAS_DRVN',19:'GND',
  20:'LCD_BIAS_REF',21:'LCD_BIAS_FBN',22:'LCD_BIAS_COMP',24:'LCD_BIAS_FDLY',25:'GND'}

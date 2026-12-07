@@ -46,12 +46,12 @@ for o in c.objects:
  if o['kind']=='via':o['g']=o['g'].buffer(.005)
 for q in c.j:
  if q['type']=='pcb_hole':c.objects.append({'id':q['pcb_hole_id'],'kind':'wire','net':'NPTH_CLEARANCE_RESERVATION','layers':{'top','inner1','inner2','bottom'},'g':Point(q['x'],q['y']).buffer(q['hole_diameter']/2+.08)})
-# HDMI_DDC_SDA (top, along the west face of the J2 column) and HDMI_DDC_SCL (via between the J2 columns beside DSI1_D3)
-# block the DSI1 escapes: their tails are ripped here and re-laid after the DSI lines under the same trace ids
+# HDMI_DDC_SDA (top, along the west face of the J2 column) blocks the DSI1 escapes: its tail is ripped here and re-laid
+# after the DSI lines under the same trace id
 OLD={t['pcb_trace_id']:t for t in c.j if t['type']=='pcb_trace'}
 # PD_SDA (bottom, x -21.6 from y -15.1 to 9.8) closes the last bottom-layer exit of the J2 pocket (the PCIe lanes on
 # top, their inner1 reference reservation and NVME_REFCLK_P on inner2 fence the other layers): its middle is re-laid too
-RELAY={'saved_phase_null_66_0':((-25.3,-2.9,'bottom'),None),'saved_phase_null_65_0':((-21.3,5.4,'inner2'),None),'saved_phase_null_52_1':((-21.6,-15.1,'bottom'),(-21.6,9.8,'bottom'))}
+RELAY={'saved_phase_null_66_0':((-25.3,-2.9,'bottom'),None),'saved_phase_null_52_1':((-21.6,-15.1,'bottom'),(-21.6,9.8,'bottom'))}
 relay_prefix={};relay_suffix={}
 strip=lambda q:{k:v for k,v in q.items()if k not in('start_pcb_port_id','end_pcb_port_id','copper_pour_id','is_inside_copper_pour')}
 for tid,(keep,tail) in RELAY.items():
@@ -108,9 +108,8 @@ def width(net):return WIDTH.get(net,.15)
 ports_of={}
 for k,v in c.port_nets.items():
  for n in v:ports_of.setdefault(n,[]).append(k)
-# D0 turns south at U230; the other stub ends form a column at x 11.5 that lines mostly reach from the north-west,
-# so they go top-down (D3_N first): a later line only has to pass outside lines already routed
-DSI=['DSI1_D0_P','DSI1_D0_N','DSI1_D3_N','DSI1_D3_P','DSI1_D2_N','DSI1_D2_P','DSI1_CLK_N','DSI1_CLK_P','DSI1_D1_N','DSI1_D1_P']
+# D0 turns south at U230; the other stubs form a staircase routed top-first (CLK_N first, see below)
+DSI=['DSI1_D0_P','DSI1_D0_N','DSI1_CLK_N','DSI1_CLK_P','DSI1_D1_N','DSI1_D1_P']   # two data lanes (see display_bridge_netlist.LANES)
 def j2(net):return next(k for k in ports_of[net]if k[0]=='J2')
 def newpin(net):return next(k for k in ports_of[net]if k[0]in NEW)
 jobs=[]   # (kind, net, start_port, goal) goal: port key or ('plane',)
@@ -150,18 +149,14 @@ def expand(r,w):
 for tid,pre in relay_prefix.items():emit(pre,c.trace_nets[tid],tid);emit(relay_suffix[tid],c.trace_nets[tid],tid+'-tail')
 # DSI1 escapes are fixed, not searched: adjacent J2 pads (0.4 mm pitch) box each other in when each line picks its own
 # exit. The inner2 HDMI lanes run west from J2 at 1.2 mm pitch, so through vias sit in the bands between them
-# (y -7.0, -8.2, -9.4, -10.6) or below them (-11.8). West-column pads: a top stub west, then a via, alternating
-# x -25.5 / -26.4 in each band so no stub passes within 0.42 mm of another line's via. D3 (east column): stubs west
-# into the column gap, N via at (-22.6,-11.25) (clear of the HDMI_CLK escape's inner1
-# reservation), P jogs to (-23.4,-11.8).
+# (y -7.0, -8.2, -9.4, -10.6). Each DSI pad (all in the west column): a top stub west, then a via, alternating
+# x -25.5 / -26.4 in each band so no stub passes within 0.42 mm of another line's via.
 SLOT={'DSI1_D0_N':(-25.5,-7.0),'DSI1_D0_P':(-25.5,-8.2),'DSI1_D1_N':(-26.4,-8.2),'DSI1_D1_P':(-25.5,-9.4),'DSI1_CLK_N':(-26.4,-9.4),
- 'DSI1_CLK_P':(-25.5,-10.6),'DSI1_D2_N':(-26.4,-10.6),'DSI1_D2_P':(-25.5,-11.8)}
+ 'DSI1_CLK_P':(-25.5,-10.6)}
 ESC={}
 for n,v in SLOT.items():
  x,y,_=P(*j2(n));knee=(v[0]+.3,y)if v[0]>-26 else(v[0],y)
  ESC[n]=([(x,y),knee,v]if knee!=v else[(x,y),v],v)
-(xn,yn,_),(xp,yp,_)=P(*j2('DSI1_D3_N')),P(*j2('DSI1_D3_P'))
-ESC['DSI1_D3_N']=([(xn,yn),(-22.3,yn),(-22.6,-11.25)],(-22.6,-11.25));ESC['DSI1_D3_P']=([(xp,yp),(-21.9,yp),(-22.2,-11.8),(-23.4,-11.8)],(-23.4,-11.8))
 esc_route={n:[wire(q,'top',.15)for q in pts]+[via(v,'top','bottom'),wire(v,'bottom',.15)]for n,(pts,v)in ESC.items()}
 for n,r in esc_route.items():
  others=[o for m,rr in esc_route.items()if m!=n for o in objs_of(rr,m,'esc-'+m)]
@@ -176,9 +171,9 @@ stub_u={}
 for n,(xt,yt)in{'DSI1_D0_P':(15.55,-26.4),'DSI1_D0_N':(15.15,-26.0)}.items():
  x,y,_=P(*newpin(n));stub_u[n]=[wire((x,y),'bottom',.15),wire((xt,y),'bottom',.15),wire((xt,yt),'bottom',.15)]
 # the other eight stubs form a staircase that faces the way the lines arrive (from the south / south-west, along the
-# bottom corridor above J120): the top stub (D3_N) reaches furthest west and each lower one stops 0.45 mm further
+# bottom corridor above J120): the top stub (CLK_N) reaches furthest west and each lower one stops 0.45 mm further
 # east. Routed top-first, each line rises from the south beside the previous one; reaching an end from the north or
-# west would cross another stub. (A staircase leaning the other way let D3_P run along its outer edge and seal the
+# west would cross another stub. (A staircase leaning the other way let a line run along its outer edge and seal the
 # ends below it.) The base x is the westmost position at which all eight stubs clear the board.
 col=sorted((n for n in DSI if n not in stub_u),key=lambda n:-P(*newpin(n))[1])
 for base in[round(7.0+.05*i,2)for i in range(0,113)]:
