@@ -118,7 +118,7 @@ for tid in RELAY:jobs.append(('relay',c.trace_nets[tid],tid,None))
 # RGB/sync/straps: the J120 pad to the bridge or strap pin; order from the J120 west end to keep the fan-in planar
 lcd=sorted({n for k,v in c.port_nets.items()if k[0]=='J120'for n in v if n.startswith('LCD_')and n not in('LCD_VCOM','LCD_DVDD','LCD_AVDD','LCD_VGH','LCD_VGL','LCD_RESET_N')},key=lambda n:c.ports[next(k for k in ports_of[n]if k[0]=='J120')][0])
 lcd=[n for n in lcd if any(k[0]in NEW for k in ports_of[n])]
-for n in lcd:jobs.append(('sig',n,next(k for k in ports_of[n]if k[0]=='J120'),newpin(n)))
+for n in lcd[::-1]:jobs.append(('sig',n,next(k for k in ports_of[n]if k[0]=='J120'),newpin(n)))   # east to west
 # multi-pin local nets: every pin joins the tree (start = the unconnected pin nearest the tree)
 TREES=['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VGL','LCD_VGH','LCD_VCOM','LCD_RESET_N',
  'LCD_BIAS_FB','LCD_BIAS_FBN','LCD_BIAS_FBP','LCD_BIAS_REF','LCD_VCOM_SET','LCD_BIAS_COMP','LCD_BIAS_DLY1','LCD_BIAS_DLY2','LCD_BIAS_ADJ','LCD_BIAS_FDLY',
@@ -163,33 +163,45 @@ for n,r in esc_route.items():
  bad=check(r,n,c.objects+others);assert not bad,('DSI escape',n,bad[:3])
 for n,r in esc_route.items():emit(r,n,'esc-'+n)
 # U230 side: its DSI pins sit at 0.4 mm pitch on the west face, and lines searched one by one hug that face and wall
-# off the remaining pins. Each pin gets a straight stub west, as long as it stays clear (x 11.5 at most), so the
-# bundle leaves the face in pin order; the search ends at the stub end.
+# off the remaining pins, so each pin gets a fixed bottom stub that ends in a via to inner2: the DSI lines arrive on
+# inner2 and leave the bottom layer between J120 and U230 to the RGB fan-out. The search ends at the stub via.
+def rev(r):return[({**q,'from_layer':q['to_layer'],'to_layer':q['from_layer']}if q['route_type']=='via'else q)for q in r[::-1]]
+def stub(pts,end):return[wire(q,'bottom',.15)for q in pts]+[via(end,'bottom','inner2'),wire(end,'inner2',.15)]
 stub_u={}
 # the CTRL_RUN via pair at x 14.4 (y -24.23/-25.04) is in line with the D0 pins: that pair turns south first, D0_P
-# inside (x 15.55, down to y -26.4), D0_N outside (x 15.15, down to y -26.0), so neither crosses the other
-for n,(xt,yt)in{'DSI1_D0_P':(15.55,-26.4),'DSI1_D0_N':(15.15,-26.0)}.items():
- x,y,_=P(*newpin(n));stub_u[n]=[wire((x,y),'bottom',.15),wire((xt,y),'bottom',.15),wire((xt,yt),'bottom',.15)]
-# the other eight stubs form a staircase that faces the way the lines arrive (from the south / south-west, along the
-# bottom corridor above J120): the top stub (CLK_N) reaches furthest west and each lower one stops 0.45 mm further
-# east. Routed top-first, each line rises from the south beside the previous one; reaching an end from the north or
-# west would cross another stub. (A staircase leaning the other way let a line run along its outer edge and seal the
-# ends below it.) The base x is the westmost position at which all eight stubs clear the board.
+# inside (x 15.55, down to a via at y -26.8), D0_N outside (x 15.15, down to y -26.0, then a jog to its via at
+# (15.0,-26.15), 0.55 mm clear of D0_P's vertical); the two vias are 0.85 mm apart
+x,y,_=P(*newpin('DSI1_D0_P'));stub_u['DSI1_D0_P']=stub([(x,y),(15.55,y),(15.55,-26.8)],(15.55,-26.8))
+x,y,_=P(*newpin('DSI1_D0_N'));stub_u['DSI1_D0_N']=stub([(x,y),(15.15,y),(15.15,-26.0),(15.0,-26.15)],(15.0,-26.15))
+# the other four stubs form a staircase that faces the way the lines arrive (from the south / south-west): the top
+# stub (CLK_N) reaches furthest west and each lower one stops 0.75 mm further east (via-to-via 0.85 mm); each end jogs
+# 0.05 mm down so the stub above passes its via 0.45 mm clear. Routed top-first, reaching an end from the north or
+# west would cross another stub. The base x is the westmost position at which all four stubs clear the board.
 col=sorted((n for n in DSI if n not in stub_u),key=lambda n:-P(*newpin(n))[1])
-for base in[round(7.0+.05*i,2)for i in range(0,113)]:
+for base in[round(7.0+.05*i,2)for i in range(0,140)]:
  trial={}
  for i,n in enumerate(col):
-  x,y,_=P(*newpin(n));trial[n]=[wire((x,y),'bottom',.15),wire((round(base+.45*i,2),y),'bottom',.15)]
+  x,y,_=P(*newpin(n));xe=round(base+.75*i,2);trial[n]=stub([(x,y),(xe+.05,y),(xe,y-.05)],(xe,y-.05))
  objs=c.objects+[o for m,rr in stub_u.items()for o in objs_of(rr,m,'ustub-'+m)]
  if all(not check(r,n,objs+[o for m,rr in trial.items()if m!=n for o in objs_of(rr,m,'ustub-'+m)])for n,r in trial.items()):break
 else:raise AssertionError('no clear DSI stub staircase')
 stub_u.update(trial)
-for n,r in stub_u.items():
- others=[o for m,rr in stub_u.items()if m!=n for o in objs_of(rr,m,'ustub-'+m)]
+for n in DSI:
+ assert n in stub_u,('no U230 stub',n);r=stub_u[n]
+ others=[o for m,rr in stub_u.items()if m!=n for o in objs_of(rr,m,'ustub-'+m)]+[o for m,rr in esc_route.items()for o in objs_of(rr,m,'esc-'+m)]
  bad=check(r,n,c.objects+others);assert not bad,('U230 stub',n,bad[:3])
- assert n in stub_u,('no U230 stub',n)
 for n,r in stub_u.items():emit(r,n,'ustub-'+n)
-print('U230 stubs',{n:r[-1]['x']for n,r in stub_u.items()},flush=True)
+print('U230 stubs',{n:(r[-1]['x'],r[-1]['y'])for n,r in stub_u.items()},flush=True)
+# J120 side: its pads are 1.8 mm long at 0.5 mm pitch, so a line leaves only from a pad end, and lines searched one by
+# one sealed the neighbouring ends. Each signal/strap pad gets a fixed stub north, 1 mm past the pad end; the search
+# starts at the stub end. Lines are routed east to west (R side first, beside U230's south face).
+stub_j={}
+for n in lcd:
+ k=next(q for q in ports_of[n]if q[0]=='J120');x,y,_=P(*k);stub_j[n]=[wire((x,y),'bottom',.15),wire((x,-27.4),'bottom',.15)]
+for n,r in stub_j.items():
+ others=[o for m,rr in stub_j.items()if m!=n for o in objs_of(rr,m,'jstub-'+m)]
+ bad=check(r,n,c.objects+others);assert not bad,('J120 stub',n,bad[:3])
+for n,r in stub_j.items():emit(r,n,'jstub-'+n)
 def add(net,route,start,kind):
  bad=check(route,net,[o for o in c.objects if not(net in('GND','CTRL_3V3')and o['net']=='GND_REFERENCE_RESERVATION'and False)])
  assert not bad,(net,start,bad[:4])
@@ -215,17 +227,18 @@ for job in jobs:
   if kind=='sig':
    a,b=P(*s),P(*g)
    if net.startswith('DSI'):
-    pre=esc_route[net];v=(pre[-1]['x'],pre[-1]['y'],'bottom');su=stub_u[net];e=(su[-1]['x'],su[-1]['y'],'bottom')
+    pre=esc_route[net];v=(pre[-1]['x'],pre[-1]['y'],'bottom');su=stub_u[net];e=(su[-1]['x'],su[-1]['y'],'inner2')
     try:r=search(net,v,e,['bottom','inner2','top'],3,BIG,.1)
     except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1)
-    add(net,pre+r[1:]+su[-2::-1],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
-   else:tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
+    add(net,pre+r[1:]+rev(su)[1:],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
+   sj=stub_j[net];a=(sj[-1]['x'],sj[-1]['y'],'bottom')
+   tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
    for li,(layers,mv,bd,st)in enumerate(tries):
     try:r=search(net,a,b,layers,mv,bd,st);break
     except RuntimeError as e:
      print('retry',net,e,flush=True)
      if li==len(tries)-1:raise
-   add(net,r,s,'dsi'if net.startswith('DSI')else'signal')
+   add(net,sj+r[1:],s,'signal')
   elif kind=='relay':
    tid=s;pre=relay_prefix[tid];w=min(q['width']for q in OLD[tid]['route']if q.get('width'));a=(pre[-1]['x'],pre[-1]['y'],pre[-1]['layer']);e_=(relay_suffix[tid]or OLD[tid]['route'][-1:])[0];b=(e_['x'],e_['y'],e_['layer'])
    WIDTH[net]=w;r=search(net,a,b,['top','inner2','bottom'],4,(-32.,-18.,-12.,8.)if not relay_suffix[tid]else(-32.,-20.,0.,14.),.05 if not relay_suffix[tid]else .1)
