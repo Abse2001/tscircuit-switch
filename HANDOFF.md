@@ -1,5 +1,7 @@
 # Hub USB_PORT2 → U113 and USB_PORT7 → U97 connected; 218 → 202 findings (2026-12-06)
 
+**Design rule (all future work):** minimum via 0.30 mm drill / 0.40 mm pad; the house standard is 0.30/0.45 and all 662 vias use it. Gate: `scripts/check_via_sizes.py <dist dir>`, run by `check_hub_usb_ports.sh`.
+
 Latest native: `dist/hub-usb-ports/circuit.json`, SHA256 **cd18c2584a3208081acec88411049fa6447a860f51bf6c2eb4086c6d81109a08**, **574 tracks / 662 vias / 202 unresolved port findings**. Source `studies/hub-usb-ports.tsx` on top of `pcie-pairs`. No netlist change.
 - Both pairs are routed as coupled 0.15/0.15 mm pairs from via pairs inside the hub's pin rows:
   - USB_PORT2: 66/68 mm, 3 layer changes, including inner1/inner2 sections.

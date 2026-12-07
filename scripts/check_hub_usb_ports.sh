@@ -25,4 +25,5 @@ done
 node scripts/verify_module_usb_cad.mjs "$d"
 "$switch_python" scripts/assess_module_usb_returns.py "$d" native-assessment.json evidence/routing/hub-usb-ports
 for n in USB_C_SHIELD USB_C_INPUT_VBUS SPEAKER_L_P SPEAKER_L_N SPEAKER_R_P SPEAKER_R_N PCIE_HOST_RX_P PCIE_HOST_RX_N PCIE_HOST_TX_P PCIE_HOST_TX_N CTRL_BTN_DPAD_LEFT_N CTRL_BTN_LEFT_STICK_CLICK_N USB_PORT2_P USB_PORT2_N USB_PORT7_P USB_PORT7_N HUB_RBIAS HUB_STRAP_47 HUB_STRAP_50 USB_PORT4_OVERCURRENT_N USB_PORT4_POWER_EN CTRL_BTN_VOLUME_DOWN_N; do "$switch_python" scripts/analyze_haptic_supply_islands.py "$d" "$n" "$n-islands.json"; done
+"$switch_python" scripts/check_via_sizes.py "$d"
 "$switch_python" scripts/verify_hub_usb_ports.py
