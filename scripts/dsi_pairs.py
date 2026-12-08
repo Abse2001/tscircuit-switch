@@ -35,7 +35,7 @@ POCKET_FENCE=[{'id':'dsi-pocket-fence','kind':'wire','net':'DSI_FENCE','layers':
 # stepped one pair pitch per lane: each lane comes down to its lead at 45 degrees, nested outside the one before
 # stepped about one pair pitch (1.2 mm with the reference-plane reservations) per lane: each lane comes down to its
 # lead at 45 degrees, nested outside the one before; the leads start 0.2 mm lower per lane to keep that pitch
-BAND={'DSI1_D0':[box(6.,-40.,33.,-34.2)],'DSI1_D1':[box(6.,-47.,31.72,-35.4)],'DSI1_CLK':[box(6.,-47.,31.22,-36.6)],
+BAND={'DSI1_D0':[box(6.,-47.,33.,-34.2)],'DSI1_D1':[box(6.,-47.,31.72,-35.4)],'DSI1_CLK':[box(6.,-47.,31.22,-36.6)],
  'DSI1_D2':[box(6.,-47.,30.72,-37.8)]}
 YG_GATED={'DSI1_D1':-38.8,'DSI1_CLK':-39.0,'DSI1_D2':-39.2}
 GATE_TOP=-12.4
