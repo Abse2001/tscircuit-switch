@@ -170,6 +170,11 @@ for n in lcd:
 # rails VGL and VGH before the charge-pump drive nets (DRVN and DRVP pass either side of D231 and D232)
 SMALL=['LCD_BIAS_REF','LCD_BIAS_FB','LCD_BIAS_DLY2','LCD_BIAS_DLY1','LCD_VCOM_SET','LCD_BIAS_FBP','LCD_BIAS_FBN','LCD_BIAS_COMP','LCD_BIAS_ADJ','LCD_BIAS_FDLY']
 TREES=SMALL+['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGL','LCD_VGH','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VCOM']
+# the boost output (D230's cathode to U231's AVDD pin) first and short: a 0.3 mm bottom link (0.4 cannot pass between
+# the pins), kept out of rip-up; the AVDD tree grows from it
+PRELINK={'LCD_AVDD':[(('D230',1),('U231',9))]}
+for n_,ls_ in PRELINK.items():
+ for a_,b_ in ls_:jobs.append(('link',n_,a_,b_))
 for n in TREES:jobs.append(('tree',n,None,None))
 # plane nets: J120.7 (LCD_DVDD) to its capacitor, then a drop per pad. U230's power pins inside the fan-out have fixed
 # drops (below); its decoupling capacitors drop to the planes beside it
@@ -429,6 +434,7 @@ for job in jobs:
    a,b=P(*s),P(*g);r=search(net,a,b,TB,2,around(a,b,m=3),.05);add(net,r,s,'power')
   elif kind=='tree':
    pins=sorted([k for k in ports_of[net]if k not in(('J120',6),('J120',46))],key=lambda k:(k[0]not in('U231','U230'),k));done=[pins[0]];left=pins[1:]
+   if net in PRELINK:done=sorted({q for l_ in PRELINK[net]for q in l_});left=[k for k in pins if k not in done]
    PV=lambda k:VIRT.get(k)or P(*k)
    while left:
     k=min(left,key=lambda k:min(math.dist(PV(k)[:2],PV(d)[:2])for d in done));d=min(done,key=lambda d:math.dist(PV(k)[:2],PV(d)[:2]))
@@ -465,6 +471,10 @@ for job in jobs:
       paths[:]=[p_ for p_ in paths if not(p_['net']==v and p_ in TREE_PATHS)]
       print('rip',v,'for',net,k,d,flush=True);jobs.append(('tree',v,None,None))
     add(net,r,k,'power'if width(net)>.15 else'signal');TREE_PATHS.append(paths[-1]);done.append(k);left.remove(k)
+  elif kind=='link':
+   a,b=P(*s),P(*g);r=search(net,a,b,['bottom'],0,around(a,b,m=2),.05,w=.3,tag='link')
+   bad=check(r,net,c.objects);assert not bad,(net,bad[:3]);emit(r,net,'link-%s-%d'%(net,len(paths)))
+   paths.append({'net':net,'connection':conn(s),'width_mm':.3,'kind':'power','phase':phase_of(net),'route':r})
   elif kind=='drop':
    a=P(*s);pl=PLANE[net];layers=[a[2],pl[0]]
    jw=.2 if s[0]=='J120'else None   # J120 pads: 0.2 mm (pad width) between the comb stubs
