@@ -69,6 +69,9 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
     ss=(i,k,ll,vias+1);ng=g+.7
     if ng>=cost.get(ss,1e100)-1e-9:continue
     cost[ss]=ng;prev[ss]=s;heapq.heappush(queue,(ng+h(i,k,ll),counter,ng,ss));counter+=1
+ if winner is None and expanded==0:
+  near=sorted({(o['kind'],o['net'],str(o.get('id'))[:40]) for o in layobs.get(start[2],[]) if Point(*start[:2]).distance(o['g'])<width/2+.3})
+  raise RuntimeError(f'No bounded route {n}: start blocked at {start[:3]} near {near[:8]}')
  if winner is None:raise RuntimeError(f'No bounded route {n}: {expanded} nodes, {time.monotonic()-begin:.1f}s')
  if goal_is_plane:goal=(*xy(winner[0],winner[1]),goal[2])
  states=[];s=winner

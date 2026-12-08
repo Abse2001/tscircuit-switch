@@ -63,6 +63,8 @@ tps={1:'LCD_BIAS_FB',2:'GND',3:'LCD_BIAS_VIN',4:'LCD_BIAS_VIN',5:'LCD_BIAS_SW',6
 bl={1:'SYS_5V',2:'LCD_BL_PWM',3:'LCD_BL_SW',4:'GND',5:'LCD_BL_COMP',6:'LCD_LED_K'}
 # name -> (part, {pin: net}, placement anchor: ('xy',x,y) or (component,pin))
 # bias boost stage in U231's pin order (north row, east to west: FB, GND, VIN, VIN, SW, SW, GND, GND, AVDD, VCOM...):
+# U231's west side: the VCOM_SET divider (R2317/R2318/C2327) in the pocket over pins 10-12 under the AVDD feed, the FBP
+# divider (R2315/R2316) on U231's west edge, the rest where they routed before the bias stage moved west.
 # backlight boost (U233, L231, D232) east of J120 beside the SYS_5V source (U71's input caps), on empty board: LED_A
 # and LED_K run back to J120's west pins on the bottom under J120. L230 VIN pad east over pins 3-4 and SW pad over pins 5-6, D230 west of it (anode at L230's SW pad, cathode/AVDD
 # west), so VIN, SW and AVDD reach their pins on top without crossing (the DSI lanes under this strip leave no room
@@ -72,20 +74,20 @@ P={'J120':('FPC30',panel,('xy',32.,-45.)),
  'U232':('TPS2051B',{5:'SYS_5V',4:V3,1:'LCD_BIAS_VIN',2:'GND'},('xy',22.5,-33.5)),
  'L230':('L4u7',{1:'LCD_BIAS_VIN',2:'LCD_BIAS_SW'},('xy',14.6,-33.6,180)),
  'D230':('SS14',{2:'LCD_BIAS_SW',1:'LCD_AVDD'},('xy',7.45,-33.6,0)),
- 'D231':('BAT54S',{1:'LCD_VGL',3:'LCD_VGL_PUMP',2:'GND'},('U231',18)),
+ 'D231':('BAT54S',{1:'LCD_VGL',3:'LCD_VGL_PUMP',2:'GND'},('xy',6.01,-43.37,270)),
  'C2309':('C100n',{1:'SYS_5V',2:'GND'},('U232',5)),'C2310':('C22u',{1:'LCD_BIAS_VIN',2:'GND'},('xy',20.3,-33.6)),
  'C2311':('C100n',{1:'LCD_BIAS_VIN',2:'GND'},('U231',4)),
  'C2312':('C22u',{1:'LCD_AVDD',2:'GND'},('D230',1)),'C2313':('C22u',{1:'LCD_AVDD',2:'GND'},('D230',1)),
  'R2311':('R348k',{1:'LCD_AVDD',2:'LCD_BIAS_FB'},('xy',17.3,-40.2)),'R2312':('R47k',{1:'LCD_BIAS_FB',2:'GND'},('xy',17.3,-41.6)),
  'C2314':('C10p',{1:'LCD_AVDD',2:'LCD_BIAS_FB'},('xy',18.6,-40.2)),
- 'R2319':('R4k7',{1:'LCD_BIAS_COMP',2:'LCD_BIAS_COMP_RC'},('U231',22)),'C2316':('C2n2',{1:'LCD_BIAS_COMP_RC',2:'GND'},('U231',22)),
- 'C2321':('C220n',{1:'LCD_BIAS_REF',2:'GND'},('U231',20)),
- 'C2322':('C220n50',{1:'LCD_BIAS_DRVN',2:'LCD_VGL_PUMP'},('U231',18)),'C2323':('C220n50',{1:'LCD_VGL',2:'GND'},('D231',1)),
- 'R2313':('R499k',{1:'LCD_VGL',2:'LCD_BIAS_FBN'},('U231',21)),'R2314':('R100k',{1:'LCD_BIAS_FBN',2:'LCD_BIAS_REF'},('U231',21)),
- 'C2324':('C220n50',{1:'LCD_VGH_C1P',2:'LCD_VGH_C1N'},('U231',16)),'C2326':('C220n50',{1:'LCD_VGH',2:'GND'},('U231',13)),
- 'R2315':('R205k',{1:'LCD_VGH',2:'LCD_BIAS_FBP'},('U231',12)),'R2316':('R15k',{1:'LCD_BIAS_FBP',2:'GND'},('U231',12)),
- 'R2317':('R200k',{1:'LCD_AVDD',2:'LCD_VCOM_SET'},('U231',11)),'R2318':('R100k',{1:'LCD_VCOM_SET',2:'GND'},('U231',11)),
- 'C2327':('C1n',{1:'LCD_VCOM_SET',2:'GND'},('U231',11)),'C2328':('C1u',{1:'LCD_VCOM',2:'GND'},('U231',10)),
+ 'R2319':('R4k7',{1:'LCD_BIAS_COMP',2:'LCD_BIAS_COMP_RC'},('xy',14.21,-46.12,0)),'C2316':('C2n2',{1:'LCD_BIAS_COMP_RC',2:'GND'},('xy',16.98,-44.87,90)),
+ 'C2321':('C220n',{1:'LCD_BIAS_REF',2:'GND'},('xy',12.47,-46.57,90)),
+ 'C2322':('C220n50',{1:'LCD_BIAS_DRVN',2:'LCD_VGL_PUMP'},('xy',9.76,-46.68,0)),'C2323':('C220n50',{1:'LCD_VGL',2:'GND'},('xy',3.2,-43.87,90)),
+ 'R2313':('R499k',{1:'LCD_VGL',2:'LCD_BIAS_FBN'},('xy',16.41,-46.89,0)),'R2314':('R100k',{1:'LCD_BIAS_FBN',2:'LCD_BIAS_REF'},('xy',17.61,-42.89,0)),
+ 'C2324':('C220n50',{1:'LCD_VGH_C1P',2:'LCD_VGH_C1N'},('xy',4.0,-46.7)),'C2326':('C220n50',{1:'LCD_VGH',2:'GND'},('xy',1.24,-45.37,90)),
+ 'R2315':('R205k',{1:'LCD_VGH',2:'LCD_BIAS_FBP'},('xy',7.2,-40.25,90)),'R2316':('R15k',{1:'LCD_BIAS_FBP',2:'GND'},('xy',5.6,-39.92,180)),
+ 'R2317':('R200k',{1:'LCD_AVDD',2:'LCD_VCOM_SET'},('xy',9.68,-36.3,270)),'R2318':('R100k',{1:'LCD_VCOM_SET',2:'GND'},('xy',8.53,-36.35,90)),
+ 'C2327':('C1n',{1:'LCD_VCOM_SET',2:'GND'},('xy',7.38,-36.4,90)),'C2328':('C1u',{1:'LCD_VCOM',2:'GND'},('xy',0.62,-41.35,0)),
  'U233':('TPS61165',bl,('xy',46.8,-41.0,0)),
  'L231':('L22u',{1:'SYS_5V',2:'LCD_BL_SW'},('xy',52.2,-37.0,270)),
  'D232':('SS14',{2:'LCD_BL_SW',1:'LCD_LED_A'},('xy',52.0,-42.8,180)),
