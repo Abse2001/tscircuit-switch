@@ -32,7 +32,9 @@ TURN={'DSI1_D0':(-46.,-8.0,-41.9,-6.8),'DSI1_D1':(-46.,-9.25,-41.9,-8.0),'DSI1_C
 POCKET_FENCE=[{'id':'dsi-pocket-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','bottom'},'g':box(-41.,-6.65,-25.0,-6.55)}]
 # the lanes run due south through the gate from y -12.4 (between NVME_REFCLK's vias, moved to x -28.2, and HDMI_DDC_SDA's
 # bottom run): side fences from there down to each lane's gate (search only)
-BAND={'DSI1_D0':[box(6.,-40.,33.,-34.2)]}
+# stepped one pair pitch per lane: each lane comes down to its lead at 45 degrees, nested outside the one before
+BAND={'DSI1_D0':[box(6.,-40.,33.,-34.2)],'DSI1_D1':[box(6.,-40.,31.54,-35.02)],'DSI1_CLK':[box(6.,-40.,30.86,-35.84)],
+ 'DSI1_D2':[box(6.,-40.,30.18,-36.66)]}
 GATE_TOP=-12.4
 # hand-laid pocket rows: row y, layer change x, 45-degree bundle line x+y=K (outermost D0 clears the HDMI via column at
 # (-23.4,-10.3) by 0.18 mm)
