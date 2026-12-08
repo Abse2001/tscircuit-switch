@@ -50,13 +50,16 @@ RELAY={
  'saved_phase_null_4_17':((-15.77,-15.56,'bottom'),(-80.21,-15.56,'bottom')),
  # CTRL_BTN_MINUS_N: its inner2 diagonal from (-33.7,-18.6) to (-73.4,21.1) crosses the only inner2-free ground west
  # of the HDMI lanes, where the DSI pairs change layer: re-laid between the same two points after the DSI lanes
- 'saved_phase_null_4_14':((-33.71,-18.57,'inner2'),(-73.42,21.14,'inner2'))}
+ 'saved_phase_null_4_14':((-33.71,-18.57,'inner2'),(-73.42,21.14,'inner2')),
+ # PCIE_PERST_N: its top run from J2 down to y -7.7 and west to a via at x -45.3 caps the strip the outermost DSI
+ # pair takes west of J2: re-laid (via included) from J2's pin stub to its inner2 run after the DSI lanes
+ 'saved_phase_null_42_0':((-25.08,5.7,'top'),(-45.65,-7.66,'inner2'))}
 # HDMI_DDC_SDA's new way to pin 99 (the column's south end, which the DSI corridors wrap round): east into the gap
 # between J2's pad columns to a via below the HDMI lane vias, then on the bottom under the west column north to its
 # kept via: fixed end, searched bottom run (relay goal), routed before the DSI lanes
 RELAY_GOAL={'saved_phase_null_66_0':((-22.4,-12.7,'bottom'),lambda w:[via((-22.4,-12.7),'bottom','top'),wire((-22.4,-12.7),'top',w),wire((-22.8,-12.3),'top',w),wire((-24.58,-12.3),'top',w)])}
-RELAY_BOUNDS={'saved_phase_null_4_14':((-76.,-22.,-30.,24.),.1),'saved_phase_null_4_17':((-84.,-42.,-10.,-8.),.1),'saved_phase_null_52_1':((-32.,-20.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-13.,-22.,-2.),.05)}
-RELAY_LAYERS={'saved_phase_null_4_14':['inner2','bottom','top'],'saved_phase_null_4_17':['bottom','top','inner2'],'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom']}
+RELAY_BOUNDS={'saved_phase_null_42_0':((-50.,-14.,-22.,10.),.1),'saved_phase_null_4_14':((-76.,-22.,-30.,24.),.1),'saved_phase_null_4_17':((-84.,-42.,-10.,-8.),.1),'saved_phase_null_52_1':((-32.,-20.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-13.,-22.,-2.),.05)}
+RELAY_LAYERS={'saved_phase_null_42_0':['top','inner2','bottom'],'saved_phase_null_4_14':['inner2','bottom','top'],'saved_phase_null_4_17':['bottom','top','inner2'],'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom']}
 for t in c.j:
  if t['type']!='pcb_trace':continue
  n=c.trace_nets[t['pcb_trace_id']]
