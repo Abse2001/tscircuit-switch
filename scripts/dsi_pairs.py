@@ -33,8 +33,11 @@ POCKET_FENCE=[{'id':'dsi-pocket-fence','kind':'wire','net':'DSI_FENCE','layers':
 # the lanes run due south through the gate from y -12.4 (between NVME_REFCLK's vias, moved to x -28.2, and HDMI_DDC_SDA's
 # bottom run): side fences from there down to each lane's gate (search only)
 # stepped one pair pitch per lane: each lane comes down to its lead at 45 degrees, nested outside the one before
-BAND={'DSI1_D0':[box(6.,-40.,33.,-34.2)],'DSI1_D1':[box(6.,-47.,31.54,-35.02)],'DSI1_CLK':[box(6.,-47.,30.86,-35.84)],
- 'DSI1_D2':[box(6.,-47.,30.18,-36.66)]}
+# stepped about one pair pitch (1.2 mm with the reference-plane reservations) per lane: each lane comes down to its
+# lead at 45 degrees, nested outside the one before; the leads start 0.2 mm lower per lane to keep that pitch
+BAND={'DSI1_D0':[box(6.,-40.,33.,-34.2)],'DSI1_D1':[box(6.,-47.,31.72,-35.4)],'DSI1_CLK':[box(6.,-47.,31.22,-36.6)],
+ 'DSI1_D2':[box(6.,-47.,30.72,-37.8)]}
+YG_GATED={'DSI1_D1':-38.8,'DSI1_CLK':-39.0,'DSI1_D2':-39.2}
 GATE_TOP=-12.4
 # hand-laid pocket rows: row y, layer change x, 45-degree bundle line x+y=K (outermost D0 clears the HDMI via column at
 # (-23.4,-10.3) by 0.18 mm)
@@ -118,7 +121,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   assert abs(jp[0]-jn[0])<1e-6 and jn[1]>jp[1],('J2 pads',lane)
   head=lane_head(lane)
   xc=round((kp[0]+kn[0])/2,1);   # on the corridor grid (0.1 mm): no stub jog at the corridor's end
-  yg=YG.get(lane,-38.6);tail=[(xc,yg+1.0),(xc,yg)]   # 1 mm straight lead into the crossover
+  yg=YG.get(lane,YG_GATED.get(lane,-38.6));tail=[(xc,yg+1.0),(xc,yg)]   # 1 mm straight lead into the crossover
   pair='PAIR_'+lane
   # the corridor reaches its end from the north only (fence west, east and south of the lead, search only)
   gx,gy=xc,yg+1.0
@@ -140,11 +143,11 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     # the lanes leave their gates in gate order: none passes under a gate west of its own (the outer lanes drop there)
     if any(GATES[l][0]<ax for l in GATES):fb.append({'id':'dsi-gate-west','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(-50.,-30.,ax-.48,ay-1.2)})
     # the bundle passes east of the NPTH south of the gates (-23.6,-24) as one: lane k (gates counted from the east)
-    # keeps k pitches west of the first lane's line there
-    k_=sum(GATES[l][0]>ax for l in GATES)
-    fb.append({'id':'dsi-hole-side','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(-30.,-27.,-19.975-(2*W+GAP+SPACING)*k_,-21.)})
+    # keeps to its pitch from the first lane's line there
+    # (the first lane far enough east for the others to pass inside the hole at their pitch; they follow it)
+    if not any(GATES[l][0]>ax for l in GATES):fb.append({'id':'dsi-hole-side','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(-30.,-27.,-18.8,-21.)})
     ww=[{'id':'dsi-wall','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':w_}for w_ in walls]
-    m2=cached(json.dumps(['dsi-b16',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]+([['walls',len(walls)]]if walls else[])),lambda:run(objs+fence+fb+ww,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
+    m2=cached(json.dumps(['dsi-b17',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]+([['walls',len(walls)]]if walls else[])),lambda:run(objs+fence+fb+ww,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
     mid=m1+m2
    else:mid=cached(json.dumps(['dsi-c13',lane,head[-1],tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*head[-1],'top'),(*tail[0],'bottom'),mv,no_via))
    centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
