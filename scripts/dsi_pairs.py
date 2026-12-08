@@ -84,7 +84,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    pad=jp if net==Pn else jn
    route=[wire(pad[:2],'top')]
    for i,g in enumerate(groups):
-    off=LineString(g['coords']).offset_curve(sign*OFF,join_style='mitre',mitre_limit=3);assert off.geom_type=='LineString'
+    off=LineString(g['coords']).offset_curve(sign*OFF,quad_segs=2,join_style='round');assert off.geom_type=='LineString'
     route+=[wire(p,g['layer'])for p in off.coords]
     if i<len(fields):
      f=fields[i];a=normal(*g['coords'][-2:]);b=normal(*groups[i+1]['coords'][:2]);d=(a[0]+b[0],a[1]+b[1]);L=math.hypot(*d);fn=(d[0]/L,d[1]/L)
