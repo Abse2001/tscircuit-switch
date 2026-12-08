@@ -33,6 +33,9 @@ POCKET_FENCE=[{'id':'dsi-pocket-fence','kind':'wire','net':'DSI_FENCE','layers':
 # the lanes run due south through the gate from y -12.4 (between NVME_REFCLK's vias, moved to x -28.2, and HDMI_DDC_SDA's
 # bottom run): side fences from there down to each lane's gate (search only)
 GATE_TOP=-12.4
+# hand-laid pocket rows: row y, layer change x, 45-degree bundle line x+y=K (outermost D0 clears the HDMI via column at
+# (-23.4,-10.3) by 0.18 mm)
+HAND={'DSI1_D0':(-7.7,-42.9,-34.6),'DSI1_D1':(-8.9,-42.3,-35.76),'DSI1_CLK':(-10.1,-42.9,-36.92),'DSI1_D2':(-11.1,-42.3,-38.08)}
 # each lane's place in the bottom gate between NVME_REFCLK's vias and HDMI_DDC_SDA's via south of J2
 GATES=json.loads(os.environ.get('DSI_GATES','{"DSI1_D2":[-25.85,-14.3],"DSI1_CLK":[-25.0,-14.3],"DSI1_D1":[-24.15,-14.3],"DSI1_D0":[-23.3,-14.3]}'))
 W=.15;GAP=.15;OFF=(W+GAP)/2;FIELD=.32;SPACING=.25
@@ -66,7 +69,18 @@ def plan(c,check,objs_of,cache,SI,CACHE):
  def lane_head(lane):
   jp=P(pin(lane+'_P','J2'));jn=P(pin(lane+'_N','J2'));yc=(jp[1]+jn[1])/2
   return [(jp[0]-.36,yc),(jp[0]-.87,yc)]if jp[0]<-23 else[(jp[0]+.36,yc),(jp[0]+.87,yc)]
+ def hand_a(lane):
+  # J2's pocket, laid out by hand (a search takes the first lane's shortest way and boxes in the rest): top row west
+  # from J2, the layer change past the HDMI runs (staggered), bottom row back east, a 45-degree bundle into the
+  # lane's column and due south through the gate. Every lane 0.82 mm from the next (pair pitch with 0.25 spacing).
+  y,vx,K=HAND[lane];gx,gy=GATES[lane];head=lane_head(lane);hx,hy=head[-1];w=lambda x_,y_,l:{'route_type':'wire','x':x_,'y':y_,'width':2*W+GAP,'layer':l}
+  r=[w(hx,hy,'top')]
+  if abs(hy-y)>1e-9:r.append(w(hx-abs(hy-y),y,'top'))
+  r+=[w(vx,y,'top'),{'route_type':'via','x':vx,'y':y,'from_layer':'top','to_layer':'bottom','via_diameter':.45,'via_hole_diameter':.3},w(vx,y,'bottom'),
+   w(K-y,y,'bottom'),w(gx,K-gx,'bottom'),w(gx,gy,'bottom')]
+  return r
  def part_a(lane,no_via):
+  if lane in HAND and not no_via:return hand_a(lane)
   # J2 -> the lane's place in the bottom gate south of J2 (west to east in J120's order): a 1 mm lead due south
   # through the gate, reached from the north
   k_=(lane,json.dumps(no_via))
