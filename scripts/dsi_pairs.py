@@ -214,7 +214,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    if not any(bad.values()):break
    pts=[(b_[3],b_[4])for v_ in bad.values()for b_ in v_ if b_[0]=='via']+[(b_[3],b_[4])for v_ in bad.values()for b_ in v_ if b_[0]!='via']
    near=[(f['x'],f['y'])for f in fields if any(math.dist((f['x'],f['y']),q)<2.0 for q in pts)]
-   print('dsi retry',lane,'excluding via sites',near,flush=True)
+   print('dsi retry',lane,'excluding via sites',near,{k:v[:3]for k,v in bad.items()},flush=True)
    if not near:break
    no_via+=near
   if any(bad.values()):raise AssertionError(('DSI pair geometry',lane,{k:v[:4]for k,v in bad.items()}))
