@@ -18,6 +18,11 @@ import sys,json,math,os,time
 from shapely.geometry import LineString,Point,box
 from shapely.ops import unary_union
 from paired_corridor_router import solve as corridor
+# no layer change in J2's pocket east of the HDMI lanes' inner2 runs (they leave no room for a via pair): the pairs
+# run west on top past x -41.9, change layer there and come back east on the bottom
+NO_VIA_ZONE=box(-41.9,-13.,-19.,6.)
+# each lane's place in the bottom gate between NVME_REFCLK's vias and HDMI_DDC_SDA's via south of J2
+GATES=json.loads(os.environ.get('DSI_GATES','{"DSI1_D2":[-25.9,-14.3],"DSI1_CLK":[-25.0,-14.3],"DSI1_D1":[-24.1,-14.3],"DSI1_D0":[-23.2,-14.3]}'))
 W=.15;GAP=.15;OFF=(W+GAP)/2;FIELD=.32;SPACING=.30
 LANES=['DSI1_D2','DSI1_CLK','DSI1_D1','DSI1_D0','DSI1_D3']
 J120Y=-41.055   # north edge of J120's signal pads
@@ -54,13 +59,25 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   # lane is searched again
   no_via=[]
   for attempt in range(int(os.environ.get('DSI_ATTEMPTS','6'))):
-   key=json.dumps(['dsi-corridor10',lane,head[-1],tail[0],FIELD,[list(map(lambda v:round(v,2),q))for q in no_via]])
+   key=json.dumps(['dsi-corridor12',lane,GATES.get(lane),head[-1],tail[0],FIELD,[list(map(lambda v:round(v,2),q))for q in no_via]])
    i=SI[0]
    if i<len(cache)and cache[i]['key']==key:mid=cache[i]['route'];SI[0]+=1
    else:
     t=time.monotonic()
-    mid=corridor(objs,pair,(*head[-1],'top'),(*tail[0],'bottom'),['top','bottom','inner2'],int(os.environ.get('DSI_MAXV','6')),width=2*W+GAP,
-     bounds=(-40.,-47.,46.,12.),step=.1,max_nodes=20_000_000,max_seconds=int(os.environ.get('DSI_SECS','1500')),straight_vias=True,field=FIELD,via_cost=3.,straight_before=8,smooth='keep_vias',via_gap=.1275,max_turn=90,reverse_vias=True,no_via=unary_union([Point(q).buffer(.8)for q in no_via])if no_via else None)
+    nv=unary_union([Point(q).buffer(.8)for q in no_via]+[NO_VIA_ZONE])
+    run=lambda o_,a_,b_,mv:corridor(o_,pair,a_,b_,['top','bottom','inner2'],mv,width=2*W+GAP,
+     bounds=(-50.,-47.,46.,12.),step=.1,max_nodes=20_000_000,max_seconds=int(os.environ.get('DSI_SECS','1500')),straight_vias=True,field=FIELD,via_cost=3.,straight_before=8,smooth='keep_vias',via_gap=.1275,max_turn=90,reverse_vias=True,via_dir=True,turn_cost=.02,no_via=nv)
+    if lane in GATES:
+     # through the bottom gate south of J2 at the lane's own place (west to east in J120's order): a 1 mm lead
+     # due south through the gate, reached from the north and left southwards
+     gx,gy=GATES[lane]
+     fa=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':g_}for g_ in
+      (box(gx-.75,gy-1.2,gx-.65,gy+.4),box(gx+.65,gy-1.2,gx+.75,gy+.4),box(gx-.75,gy-1.3,gx+.75,gy-1.2))]
+     fb=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(gx-.75,gy-.5,gx+.75,gy-.4)}]
+     m1=run(objs+fa,(*head[-1],'top'),(gx,gy,'bottom'),int(os.environ.get('DSI_MAXV','6')))
+     m2=run(objs+fb,(gx,gy-1.,'bottom'),(*tail[0],'bottom'),int(os.environ.get('DSI_MAXV','6'))-sum(q['route_type']=='via'for q in m1))
+     mid=m1+m2
+    else:mid=run(objs,(*head[-1],'top'),(*tail[0],'bottom'),int(os.environ.get('DSI_MAXV','6')))
     del cache[i:];cache.append({'key':key,'route':mid});SI[0]+=1;CACHE.write_text(json.dumps(cache))
    centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
    # a layer change straight on into another at the same point is one via pair
@@ -145,6 +162,6 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    'crossover_at_J120':bool(sideP>0)}
   print('dsi',lane,report[lane],flush=True)
  if os.environ.get('DSI_DUMP'):   # debug: the copper around J2's pocket, for a picture
-  import pickle;W_=box(-60,-40,10,10);pickle.dump([(o['kind'],o['net'],sorted(o['layers']),o['g'])for o in c.objects if o['g'].intersects(W_)],open(os.environ['DSI_DUMP'],'wb'));sys.exit(0)
+  import pickle;W_=box(-60,-30,0,10);pickle.dump([(o['kind'],o['net'],sorted(o['layers']),o['g'])for o in c.objects if o['g'].intersects(W_)],open(os.environ['DSI_DUMP'],'wb'));sys.exit(0)
  for lane in json.loads(os.environ.get('DSI_LANES',json.dumps(LANES))):route_lane(lane)
  return{'paths':paths,'report':report,'reservations':[]}
