@@ -82,8 +82,8 @@ RELAY_GOAL={'saved_phase_null_66_0':((-22.4,-12.7,'bottom'),lambda w:[via((-22.4
 # HDMI_DDC_SDA's bottom run keeps east of x -23.15 below y -4 (north between the HDMI via columns): the DSI gate
 # south of J2 needs all the bottom between NVME_REFCLK's vias and the HDMI vias (search only)
 RELAY_FENCE={'saved_phase_null_66_0':[{'id':'ddc-fence','kind':'wire','net':'DSI_FENCE','layers':{'bottom'},'g':box(-26.5,-13.5,-23.25,-4.0)},
- # and west of x -22.8 down to y -12.3: DSI1_D3's south via between J2's columns
- {'id':'ddc-fence-d3','kind':'wire','net':'DSI_FENCE','layers':{'bottom'},'g':box(-22.82,-12.3,-21.0,-4.0)}]}
+ # and west of x -22.8 from y -10.8 (below the HDMI vias) down to y -12.3: DSI1_D3's south via between J2's columns
+ {'id':'ddc-fence-d3','kind':'wire','net':'DSI_FENCE','layers':{'bottom'},'g':box(-22.82,-12.3,-21.0,-10.8)}]}
 RELAY_BOUNDS={'saved_phase_null_65_0':((-27.,-14.,-17.,8.),.05),'saved_phase_null_3_16':((-30.,-20.,-12.,-9.),.1),'saved_phase_null_34_2':((-14.,-46.,46.,-8.),.1),'saved_phase_null_42_0':((-50.,-14.,-22.,10.),.1),'saved_phase_null_4_14':((-76.,-22.,-30.,24.),.1),'saved_phase_null_4_17':((-84.,-42.,-10.,-8.),.1),'saved_phase_null_52_1':((-32.,-40.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-13.,-22.,-2.),.05)}
 RELAY_LAYERS={'saved_phase_null_65_0':['inner2','top','bottom','inner1'],'saved_phase_null_3_16':['top','bottom','inner1','inner2'],'saved_phase_null_34_2':['inner2','inner1','bottom','top'],'saved_phase_null_42_0':['top','inner2','bottom'],'saved_phase_null_4_14':['inner2','bottom','top'],'saved_phase_null_4_17':['bottom','top','inner2'],'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom']}
 for t in c.j:
@@ -245,7 +245,7 @@ while JI[0]+1<len(jobs):
    e_=(relay_suffix[tid]or OLD[tid]['route'][-1:])[0];b=(e_['x'],e_['y'],e_['layer'])
    WIDTH[net]=w;bd,st=RELAY_BOUNDS[tid]
    if tid in RELAY_GOAL:b=RELAY_GOAL[tid][0]
-   r=search(net,a,b,RELAY_LAYERS[tid],4 if len(RELAY_LAYERS[tid])>1 else 0,bd,st,extra=RELAY_FENCE.get(tid,()),tag='-f2'if tid in RELAY_FENCE else'')
+   r=search(net,a,b,RELAY_LAYERS[tid],4 if len(RELAY_LAYERS[tid])>1 else 0,bd,st,extra=RELAY_FENCE.get(tid,()),tag='-f3'if tid in RELAY_FENCE else'')
    if tid in RELAY_GOAL:r=r+RELAY_GOAL[tid][1](w)
    bad=check(r,net,c.objects);assert not bad,(net,bad[:4]);emit(r,net,'relay-'+tid)
    full=pre+expand(r,w)[1:]+(relay_suffix[tid][1:]if relay_suffix[tid]else[])
