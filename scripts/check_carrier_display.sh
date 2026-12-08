@@ -14,7 +14,12 @@ node scripts/check_routing_candidate.mjs "$d"
 for n in DSI1_D0_P DSI1_D0_N DSI1_D1_P DSI1_D1_N DSI1_D2_P DSI1_D2_N DSI1_D3_P DSI1_D3_N DSI1_CLK_P DSI1_CLK_N \
  LCD_RESET_N LCD_BL_PWM LCD_AVDD LCD_VGH LCD_VGL LCD_VCOM LCD_LED_A LCD_LED_K LCD_BIAS_SW LCD_BIAS_VIN LCD_BL_SW \
  HDMI_DDC_SCL HDMI_DDC_SDA CTRL_BTN_HOME_N PD_SDA CTRL_BTN_DPAD_UP_N CTRL_BTN_MINUS_N PCIE_PERST_N POWER_BUTTON_N \
- CTRL_BTN_DPAD_LEFT_N SYS_5V; do
+ CTRL_BTN_DPAD_LEFT_N; do
  "$switch_python" scripts/analyze_haptic_supply_islands.py "$d" "$n" "$n-islands.json" | tail -1 | grep -qx 'OUTSIDE MAIN: \[\]' || { echo "split: $n"; exit 1; }
 done
+# SYS_5V's open islands (U15, U222, U110, U20, U21 feeds) predate the panel: they must match dist/carrier-hdmi's exactly
+a=$("$switch_python" scripts/analyze_haptic_supply_islands.py dist/carrier-hdmi SYS_5V SYS_5V-islands.json | tail -1)
+b=$("$switch_python" scripts/analyze_haptic_supply_islands.py "$d" SYS_5V SYS_5V-islands.json | tail -1)
+git checkout -q dist/carrier-hdmi 2>/dev/null || true
+[ "$a" = "$b" ] || { echo "SYS_5V islands changed: $b"; exit 1; }
 echo CARRIER_DISPLAY_CHECKS_PASS
