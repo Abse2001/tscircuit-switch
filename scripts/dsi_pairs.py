@@ -24,7 +24,9 @@ from shapely.ops import unary_union
 from paired_corridor_router import solve as corridor
 # no layer change in J2's pocket east of the HDMI lanes' inner2 runs (they leave no room for a via pair): the pairs
 # run west on top past x -41.9, change layer there and come back east on the bottom
-NO_VIA_ZONE=box(-41.9,-13.,-19.,6.)
+NO_VIA_ZONE=box(-41.9,-13.,-19.,30.)
+# the pocket's north side for the first halves (search only): the pairs leave J2 westwards, not north along it
+POCKET_FENCE=[{'id':'dsi-pocket-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','bottom'},'g':box(-41.,-6.65,-25.0,-6.55)}]
 # each lane's place in the bottom gate between NVME_REFCLK's vias and HDMI_DDC_SDA's via south of J2
 GATES=json.loads(os.environ.get('DSI_GATES','{"DSI1_D2":[-25.9,-14.3],"DSI1_CLK":[-25.0,-14.3],"DSI1_D1":[-24.1,-14.3],"DSI1_D0":[-23.2,-14.3]}'))
 W=.15;GAP=.15;OFF=(W+GAP)/2;FIELD=.32;SPACING=.25
@@ -66,7 +68,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   head=lane_head(lane);gx,gy=GATES[lane]
   fa=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':g_}for g_ in
    (box(gx-.75,gy-1.2,gx-.65,gy+.4),box(gx+.65,gy-1.2,gx+.75,gy+.4),box(gx-.75,gy-1.3,gx+.75,gy-1.2))]
-  m=cached(json.dumps(['dsi-a13',lane,GATES[lane],head[-1],FIELD,no_via]),lambda:run(own(lane)+fa,'PAIR_'+lane,(*head[-1],'top'),(gx,gy,'bottom'),int(os.environ.get('DSI_MAXV','6')),no_via))
+  m=cached(json.dumps(['dsi-a14',lane,GATES[lane],head[-1],FIELD,no_via]),lambda:run(own(lane)+fa+POCKET_FENCE,'PAIR_'+lane,(*head[-1],'top'),(gx,gy,'bottom'),int(os.environ.get('DSI_MAXV','6')),no_via))
   memo[k_]=m;return m
  def hold(lane,m):
   # stand-in for a lane's first half while the others are planned: its two lines with their pair spacing and
