@@ -144,7 +144,7 @@ lcd_all=sorted({n for k,v in c.port_nets.items()if k[0]=='J120'for n in v if n.s
 FAN=[n for n in lcd_all if n[4]in'RGB'and n[5:].isdigit()]+['LCD_DCLK']
 SYNC=['LCD_DE','LCD_VSYNC','LCD_HSYNC'];STRAP=['LCD_MODE','LCD_LR','LCD_UD','LCD_DITHB']
 assert len(FAN)==25 and set(lcd_all)==set(FAN+SYNC+STRAP+['LCD_VGH','LCD_VGL','LCD_AVDD','LCD_RESET_N','LCD_VCOM','LCD_LED_A','LCD_LED_K']),lcd_all
-lcd=SYNC+STRAP
+lcd=['LCD_MODE','LCD_HSYNC','LCD_VSYNC','LCD_DE']+STRAP[1:]   # west end: MODE (west) first, then the sync lines east to west
 for n in lcd:jobs.append(('sig',n,jpad(n),newpin(n)))
 jobs.append(('vcore','LCD_BRIDGE_VCORE',('U230',40),('C2305',1)))
 # multi-pin local nets: every pin joins the tree (start = the unconnected pin nearest the tree)
@@ -319,6 +319,8 @@ for n,r in stub_e.items():paths.append({'net':n,'connection':conn(jpad(n)),'widt
 # sync and VCORE vias): they reach U230's east face round the bundle's north side
 FAN_IN2={'id':'fan-inner2-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'inner2'},
  'g':unary_union([LineString([(q['x'],q['y'])for q in r]).buffer(.45)for r in fan_r.values()])}
+# ... nor south of it (under J120, its strap/rail vias and U230's sync and VCORE vias, which they would wall in)
+DSI_SOUTH={'id':'dsi-inner2-south-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'inner2'},'g':box(-30.,-45.,40.,-25.8)}
 print('RGB bundle fixed:',len(fan_r),'lines',round(sum(plen(r)for r in fan_r.values()),1),'mm',flush=True)
 def add(net,route,start,kind):
  bad=check(route,net,[o for o in c.objects if not(net in('GND','CTRL_3V3')and o['net']=='GND_REFERENCE_RESERVATION'and False)])
@@ -346,8 +348,8 @@ for job in jobs:
    a,b=P(*s),P(*g)
    if net.startswith('DSI'):
     pre=esc_route[net];v=(pre[-1]['x'],pre[-1]['y'],'bottom');su=stub_u[net];e=(su[-1]['x'],su[-1]['y'],'inner2')
-    try:r=search(net,v,e,['bottom','inner2','top'],3,BIG,.1,extra=[FAN_IN2],tag='+r90b')
-    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1,extra=[FAN_IN2],tag='+r90b')
+    try:r=search(net,v,e,['bottom','inner2','top'],3,BIG,.1,extra=[FAN_IN2,DSI_SOUTH],tag='+r90c')
+    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1,extra=[FAN_IN2,DSI_SOUTH],tag='+r90c')
     add(net,pre+r[1:]+rev(su)[1:],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
    if net in SYNC:   # from J120's pad end to the fixed via at U230
     sj=stub_j[net];su=stub_s[net];a=(sj[-1]['x'],sj[-1]['y'],'bottom');b=(su[-1]['x'],su[-1]['y'],'inner2')
