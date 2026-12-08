@@ -265,16 +265,16 @@ for job in jobs:
    if net in SYNC:tries=[(TBI,4,around(a,b,m=6),.1),(TBI,6,around(a,b,m=8),.05)]
    elif net in STRAP:tries=[(['bottom'],0,around(a,b,m=3),.05),(TBI,4,around(a,b,m=6),.05)]
    else:tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
-   # all fan lines stack into one bundle east of J120, so a line must clear every comb tip east of it by 0.28 mm per
-   # tip still to come (a temporary keep-out column over each, bottom layer only); without it a line runs east low
+   # all fan lines stack into one bundle east of J120, so a line must clear every comb tip east of it by 0.33 mm per
+   # tip still to come (the rising bundle's slope is ~0.66: 0.33 mm vertical keeps 0.275 mm between line centres) (a temporary keep-out column over each, bottom layer only); without it a line runs east low
    # and seals the next tips
    ko=[]
    if net in FAN:
     i=FAN.index(net)
     for j in range(i+1,len(FAN)):
-     xj=P(*jpad(FAN[j]))[0];ko.append({'id':'fan-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':LineString([(xj,-28.4),(xj,-27.4+.28*(j-i)-.195)])})
+     xj=P(*jpad(FAN[j]))[0];ko.append({'id':'fan-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':LineString([(xj,-28.4),(xj,-27.4+.33*(j-i)-.195)])})
    for li,(layers,mv,bd,st)in enumerate(tries):
-    try:r=search(net,a,b,layers,mv,bd,st,extra=ko,tag='+ko'if ko else'');break
+    try:r=search(net,a,b,layers,mv,bd,st,extra=ko,tag='+ko33'if ko else'');break
     except RuntimeError as e:
      print('retry',net,e,flush=True)
      if li==len(tries)-1:raise
