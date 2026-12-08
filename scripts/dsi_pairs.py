@@ -41,7 +41,7 @@ YG_GATED={'DSI1_D1':-38.8,'DSI1_CLK':-39.0,'DSI1_D2':-39.2}
 GATE_TOP=-12.4
 # hand-laid pocket rows: row y, layer change x, 45-degree bundle line x+y=K (outermost D0 clears the HDMI via column at
 # (-23.4,-10.3) by 0.18 mm)
-HAND={'DSI1_D0':(-7.7,-42.9,-34.6),'DSI1_D1':(-8.9,-42.3,-35.76),'DSI1_CLK':(-10.1,-42.9,-36.92),'DSI1_D2':(-11.3,-42.3,-38.08)}
+HAND={'DSI1_D0':(-7.7,-42.9,-34.6),'DSI1_D1':(-8.9,-42.3,-35.76),'DSI1_CLK':(-10.1,-42.9,-36.92),'DSI1_D2':(-11.1,-43.5,-38.08)}
 # each lane's place in the bottom gate between NVME_REFCLK's vias and HDMI_DDC_SDA's via south of J2
 GATES=json.loads(os.environ.get('DSI_GATES','{"DSI1_D2":[-25.85,-14.3],"DSI1_CLK":[-25.0,-14.3],"DSI1_D1":[-24.15,-14.3],"DSI1_D0":[-23.3,-14.3]}'))
 W=.15;GAP=.15;OFF=(W+GAP)/2;FIELD=.32;SPACING=.25
