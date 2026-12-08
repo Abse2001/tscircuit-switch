@@ -32,6 +32,7 @@ TURN={'DSI1_D0':(-46.,-8.0,-41.9,-6.8),'DSI1_D1':(-46.,-9.25,-41.9,-8.0),'DSI1_C
 POCKET_FENCE=[{'id':'dsi-pocket-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','bottom'},'g':box(-41.,-6.65,-25.0,-6.55)}]
 # the lanes run due south through the gate from y -12.4 (between NVME_REFCLK's vias, moved to x -28.2, and HDMI_DDC_SDA's
 # bottom run): side fences from there down to each lane's gate (search only)
+BAND={'DSI1_D0':[box(6.,-40.,33.,-34.2)]}
 GATE_TOP=-12.4
 # hand-laid pocket rows: row y, layer change x, 45-degree bundle line x+y=K (outermost D0 clears the HDMI via column at
 # (-23.4,-10.3) by 0.18 mm)
@@ -117,7 +118,10 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   # the corridor reaches its end from the north only (fence west, east and south of the lead, search only)
   gx,gy=xc,yg+1.0
   fence=[{'id':'dsi-goal-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':g_}for g_ in
-   (box(gx-.75,yg-.2,gx-.65,gy+.4),box(gx+.65,yg-.2,gx+.75,gy+.4),box(gx-.75,yg-.3,gx+.75,yg-.2))]
+   (box(gx-.75,yg-.2,gx-.65,gy+.1),box(gx+.65,yg-.2,gx+.75,gy+.1),box(gx-.75,yg-.3,gx+.75,yg-.2))]
+  # the first lane keeps north of a band west of J120 and comes down to it at 45 degrees: the lanes nested south of it
+  # then reach their (more westerly) leads higher up, not along rows below it that would leave no room at the pads
+  fence=fence+[{'id':'dsi-band','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':g_}for g_ in BAND.get(lane,())]
   # a via pair whose legs do not clear (a corridor turning hard at a layer change) excludes that via site and the
   # lane is searched again
   no_via=[]
@@ -128,7 +132,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     # second half from the gate, left southwards, to J120
     m1=part_a(lane,no_via);ax,ay=GATES[lane]
     fb=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(ax-.75,ay-.5,ax+.75,ay-.4)}]
-    m2=cached(json.dumps(['dsi-b13',lane,GATES[lane],tail[0],FIELD,no_via]),lambda:run(objs+fence+fb,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
+    m2=cached(json.dumps(['dsi-b14',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]),lambda:run(objs+fence+fb,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
     mid=m1+m2
    else:mid=cached(json.dumps(['dsi-c13',lane,head[-1],tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*head[-1],'top'),(*tail[0],'bottom'),mv,no_via))
    centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
