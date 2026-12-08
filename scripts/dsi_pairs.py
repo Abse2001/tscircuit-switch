@@ -14,7 +14,7 @@ the module or the panel). J120's lane-separating ground pads drop south to tente
 
 Order: the inner lane first (D2 at J2's south end turns inside the others), then CLK, D1, D0, then D3 (east column).
 """
-import json,math,os,time
+import sys,json,math,os,time
 from shapely.geometry import LineString,Point,box
 from shapely.ops import unary_union
 from paired_corridor_router import solve as corridor
@@ -144,5 +144,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   report[lane]={'P_mm':round(plen(legs[Pn]),3),'N_mm':round(plen(legs[Nn]),3),'P_minus_N_mm':round(plen(legs[Pn])-plen(legs[Nn]),3),'layer_changes':len(fields)+1,
    'crossover_at_J120':bool(sideP>0)}
   print('dsi',lane,report[lane],flush=True)
+ if os.environ.get('DSI_DUMP'):   # debug: the copper around J2's pocket, for a picture
+  import pickle;W_=box(-60,-40,10,10);pickle.dump([(o['kind'],o['net'],sorted(o['layers']),o['g'])for o in c.objects if o['g'].intersects(W_)],open(os.environ['DSI_DUMP'],'wb'));sys.exit(0)
  for lane in json.loads(os.environ.get('DSI_LANES',json.dumps(LANES))):route_lane(lane)
  return{'paths':paths,'report':report,'reservations':[]}

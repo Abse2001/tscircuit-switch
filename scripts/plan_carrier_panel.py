@@ -42,13 +42,16 @@ RELAY={
  'saved_phase_null_66_0':((-25.3,-2.9,'bottom'),None),
  # PD_SDA: its bottom run down x -21.6 beside J2 closes the only bottom-layer way east out of J2's pocket (the PCIe
  # lanes on top and the refclk on inner2 fence the other layers): re-laid between the same two points
- 'saved_phase_null_52_1':((-21.6,-15.1,'bottom'),(-21.6,9.8,'bottom'))}
+ 'saved_phase_null_52_1':((-21.6,-15.1,'bottom'),(-21.6,9.8,'bottom')),
+ # CTRL_BTN_DPAD_UP_N: its bottom run along y -15.56 from x -15.8 to -80.2 closes the bottom-layer way south out of
+ # J2's pocket (the DSI pairs' only way to J120): re-laid between the same two points after the DSI lanes
+ 'saved_phase_null_4_17':((-15.77,-15.56,'bottom'),(-80.21,-15.56,'bottom'))}
 # HDMI_DDC_SDA's new way to pin 99 (the column's south end, which the DSI corridors wrap round): east into the gap
 # between J2's pad columns to a via below the HDMI lane vias, then on the bottom under the west column north to its
 # kept via: fixed end, searched bottom run (relay goal), routed before the DSI lanes
 RELAY_GOAL={'saved_phase_null_66_0':((-23.4,-11.7,'bottom'),lambda w:[via((-23.4,-11.7),'bottom','top'),wire((-23.4,-11.7),'top',w),wire((-24.0,-12.3),'top',w),wire((-24.58,-12.3),'top',w)])}
-RELAY_BOUNDS={'saved_phase_null_52_1':((-32.,-20.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-12.5,-22.5,-2.),.05)}
-RELAY_LAYERS={'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom']}
+RELAY_BOUNDS={'saved_phase_null_4_17':((-84.,-42.,-10.,-8.),.1),'saved_phase_null_52_1':((-32.,-20.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-12.5,-22.5,-2.),.05)}
+RELAY_LAYERS={'saved_phase_null_4_17':['bottom','top','inner2'],'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom']}
 for t in c.j:
  if t['type']!='pcb_trace':continue
  n=c.trace_nets[t['pcb_trace_id']]
