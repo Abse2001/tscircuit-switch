@@ -252,7 +252,8 @@ stub_s={'LCD_DE':bstub([P('U230',28)[:2],(28.0,-26.1),(27.95,-26.55)]),'LCD_VSYN
 # J120's signal pads west of DCLK are left only from their north ends: a line leaving south runs under the housing
 # and round the connector's end, outside every line still to come from the north. GND drops may go south (a short
 # stub to a tented via under the housing): the strip carries the GND net so only they pass
-for x0_,x1_ in((-5.6,-2.95),(-2.45,-1.6),(0.13,13.0))   # gap at J120.6: the old LCD_VCOM trace leaves south there:c.objects.append({'id':'J120-south-keepout','kind':'wire','net':'GND','layers':{'bottom'},'g':box(x0_,-31.0,x1_,-30.21)})
+# gap at J120.6: the old LCD_VCOM trace leaves south there
+for x0_,x1_ in((-5.6,-2.95),(-2.45,-1.6),(0.13,13.0)):c.objects.append({'id':'J120-south-keepout','kind':'wire','net':'GND','layers':{'bottom'},'g':box(x0_,-31.0,x1_,-30.21)})
 # the sync pads (between them) drop south to vias under the housing: north of them the crystal's top-side pads and the
 # MCU's vias leave no via site, and a line climbing past them seals its neighbours
 stub_js={'LCD_DE':bstub([P(*jpad('LCD_DE'))[:2],(-1.2,-30.3),(-1.15,-30.7)]),'LCD_VSYNC':bstub([P(*jpad('LCD_VSYNC'))[:2],(-0.7,-31.2)]),
