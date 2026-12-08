@@ -224,9 +224,8 @@ def fan(i):
 assert fan(0),'no clear DSI stub fan'
 for n,r in stub_u.items():emit(r,n,'ustub-'+n)
 print('U230 DSI stubs',{n:(r[-1]['x'],r[-1]['y'])for n,r in stub_u.items()},flush=True)
-# J120 side: its pads are 1.8 mm long at 0.5 mm pitch, so a line leaves only from a pad end, and lines searched one by
-# one sealed the neighbouring ends. Each signal/strap pad gets a fixed stub north, 1 mm past the pad end; the search
-# starts at the stub end.
+# J120 side: its pads are 1.8 mm long at 0.5 mm pitch; each line leaves from its pad's north end (a stub to the pad
+# end, where the search starts). The fan keep-out columns below keep each line clear of the pad ends still to come.
 # no copper runs under U230 between its pad ends and the exposed pad, except GND (the exposed-pad ties)
 UC=P('U230',49)[:2]
 c.objects.append({'id':'U230-body-keepout','kind':'wire','net':'GND','layers':{'bottom'},'g':box(UC[0]-2.45,UC[1]-2.45,UC[0]+2.45,UC[1]+2.45)})
@@ -257,7 +256,7 @@ print('U230 sync stubs',{n:(r[-1]['x'],r[-1]['y'])for n,r in stub_s.items()},flu
 c.objects.append({'id':'J120-south-keepout','kind':'wire','net':'GND','layers':{'bottom'},'g':box(-5.6,-31.0,19.6,-30.21)})
 stub_j={}
 for n in lcd:
- k=jpad(n);x,y,_=P(*k);stub_j[n]=[wire((x,y),'bottom',.15),wire((x,-27.4),'bottom',.15)]
+ k=jpad(n);x,y,_=P(*k);stub_j[n]=[wire((x,y),'bottom',.15),wire((x,-28.35),'bottom',.15)]
 for n,r in stub_j.items():
  others=[o for m,rr in stub_j.items()if m!=n for o in objs_of(rr,m,'jstub-'+m)]
  bad=check(r,n,c.objects+others);assert not bad,('J120 stub',n,bad[:3])
@@ -296,20 +295,21 @@ for job in jobs:
     su=stub_s[net];b=(su[-1]['x'],su[-1]['y'],'inner2');tries=[(TBI,4,around(a,b,m=6),.1),(TBI,6,around(a,b,m=8),.05)]
    elif net in STRAP:tries=[(['bottom'],0,around(a,b,m=3),.05),(TBI,4,around(a,b,m=6),.05)]
    else:tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
-   # all fan lines stack into one bundle east of J120, so a line must clear every comb tip east of it by 0.33 mm per
-   # tip still to come (the rising bundle's slope is ~0.66: 0.33 mm vertical keeps 0.275 mm between line centres) (a temporary keep-out column over each, bottom layer only); without it a line runs east low
+   # all fan lines stack into one bundle east of J120, so a line must clear every pad end east of it by 0.36 mm per
+   # pad still to come (the rising bundle's slope is ~0.72: 0.36 mm vertical keeps 0.29 mm between line centres, room
+   # for the 0.05 mm search grid over the 0.27 mm minimum) (a temporary keep-out column over each, bottom layer only); without it a line runs east low
    # and seals the next tips
    ko=[]
    if net in FAN:
     i=FAN.index(net)
     for j in range(i+1,len(FAN)):
-     xj=P(*jpad(FAN[j]))[0];ko.append({'id':'fan-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':LineString([(xj,-28.4),(xj,-27.4+.33*(j-i)-.195)])})
+     xj=P(*jpad(FAN[j]))[0];ko.append({'id':'fan-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':LineString([(xj,-28.4),(xj,-28.3+.36*(j-i)-.195)])})
      # and at U230 the same in front of every later pin: a block out of the face, 0.1 mm either side (wider closes
      # the gap beside the fixed drop vias), so a line arrives level with its own pin and cannot sweep across the pins still to be reached
-     k=newpin(FAN[j]);x,y,_=P(*k);nx,ny=face_normal(k);e=.4+max(.05,.33*(j-i)-.195)
+     k=newpin(FAN[j]);x,y,_=P(*k);nx,ny=face_normal(k);e=.4+max(.05,.36*(j-i)-.195)
      ko.append({'id':'fan-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':LineString([(x+nx*.4,y+ny*.4),(x+nx*e,y+ny*e)]).buffer(.1,cap_style=2)})
    for li,(layers,mv,bd,st)in enumerate(tries):
-    try:r=search(net,a,b,layers,mv,bd,st,extra=ko,tag='+ko33d'if ko else'');break
+    try:r=search(net,a,b,layers,mv,bd,st,extra=ko,tag='+ko36'if ko else'');break
     except RuntimeError as e:
      print('retry',net,e,flush=True)
      if li==len(tries)-1:raise
