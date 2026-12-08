@@ -101,13 +101,14 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   memo[k_]=m;return m
  def hold(lane,m):
   # stand-in for a lane's first half while the others are planned: its two lines with their pair spacing and
-  # reference reservations, and its real vias
+  # reference reservations, and its real vias (the spacing less the check's own clearance: the lane's own check,
+  # line against the others' spacing reservations, keeps the full spacing)
   c.objects[:]=[o for o in c.objects if o.get('tmp')!=lane]
   for u,v in zip(m,m[1:]):
    if u['route_type']==v['route_type']=='wire'and u['layer']==v['layer']and(u['x'],u['y'])!=(v['x'],v['y']):
     g=LineString([(u['x'],u['y']),(v['x'],v['y'])])
     for L_ in(u['layer'],{'top':'inner1','bottom':'inner2','inner2':'bottom'}[u['layer']]):
-     c.objects.append({'id':'dsi-hold','kind':'wire','net':'DSI_HOLD_'+lane,'layers':{L_},'g':g.buffer(OFF+W/2+SPACING),'tmp':lane})
+     c.objects.append({'id':'dsi-hold','kind':'wire','net':'DSI_HOLD_'+lane,'layers':{L_},'g':g.buffer(OFF+W/2+SPACING-.1),'tmp':lane})
   for i,q in enumerate(m):
    if q['route_type']!='via':continue
    back=next((r for r in reversed(m[:i])if r['route_type']=='wire'and(r['x'],r['y'])!=(q['x'],q['y'])),None)
