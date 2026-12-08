@@ -69,12 +69,16 @@ RELAY={
  # POWER_BUTTON_N: its inner2 diagonal from (31.9,-12.4) to (-10.1,-38.3) cuts across the DSI lanes' rows west of J120
  # on the one layer the lanes can take past SPEAKER_L_N's bottom run: re-laid between its two vias after the DSI lanes
  'saved_phase_null_34_2':((31.88,-12.36,'inner2'),(-10.13,-38.34,'inner2')),
- # HDMI_DDC_SCL: its via at (-22.3,-11.1) between J2's columns takes DSI1_D3's only layer change out of the east
- # column: re-laid from its inner2 run north of J2 to its pin after the DSI lanes
- 'saved_phase_null_65_0':((-21.3,5.4,'inner2'),None),
  # CTRL_BTN_DPAD_LEFT_N: its bottom hop under the PCIe lanes at y -13.8 crosses DSI1_D3's way south from J2: re-laid
  # from its top run west of J2 to its top run east of the hop after the DSI lanes
- 'saved_phase_null_3_16':((-23.0,-13.83,'top'),(-15.05,-13.85,'top'))}
+ 'saved_phase_null_3_16':((-23.0,-13.83,'top'),(-15.05,-13.85,'top')),
+ # HDMI_DDC_SCL: its via at (-22.3,-11.1) between J2's columns takes DSI1_D3's only layer change out of the east
+ # column: re-laid from its inner2 run north of J2 to its pin after the DSI lanes
+ 'saved_phase_null_65_0':((-21.3,5.4,'inner2'),None)}
+
+# CTRL_BTN_DPAD_LEFT_N: its kept top run along y -13.83 sits 0.15 mm inside the PCIe lanes' extra (planner, not fab)
+# spacing, where no search can start: a stub due north out of it first; it is re-laid before HDMI_DDC_SCL, which then finds its own way past it
+RELAY_START={'saved_phase_null_3_16':lambda w:[wire((-23.0,-13.83),'top',w),wire((-23.0,-13.3),'top',w)]}
 # HDMI_DDC_SDA's new way to pin 99 (the column's south end, which the DSI corridors wrap round): east into the gap
 # between J2's pad columns to a via below the HDMI lane vias (west of DSI1_D3's vias, north of the pocket lanes'
 # diagonals), then on the bottom between the columns north to its kept via: fixed end, searched bottom run (relay
@@ -83,7 +87,7 @@ RELAY_GOAL={'saved_phase_null_66_0':((-23.05,-11.3,'bottom'),lambda w:[via((-23.
 # HDMI_DDC_SDA's bottom run keeps east of x -23.15 below y -4 (north between the HDMI via columns): the DSI gate
 # south of J2 needs all the bottom between NVME_REFCLK's vias and the HDMI vias (search only)
 RELAY_FENCE={'saved_phase_null_66_0':[{'id':'ddc-fence','kind':'wire','net':'DSI_FENCE','layers':{'bottom'},'g':box(-26.5,-13.5,-23.25,-4.0)}]}
-RELAY_BOUNDS={'saved_phase_null_65_0':((-27.,-14.,-17.,8.),.05),'saved_phase_null_3_16':((-30.,-20.,-12.,-9.),.1),'saved_phase_null_34_2':((-14.,-46.,46.,-8.),.1),'saved_phase_null_42_0':((-50.,-14.,-22.,10.),.1),'saved_phase_null_4_14':((-76.,-22.,-30.,24.),.1),'saved_phase_null_4_17':((-84.,-42.,-10.,-8.),.1),'saved_phase_null_52_1':((-32.,-40.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-13.,-22.,-2.),.05)}
+RELAY_BOUNDS={'saved_phase_null_65_0':((-50.,-14.5,-17.,8.),.05),'saved_phase_null_3_16':((-30.,-20.,-12.,-9.),.1),'saved_phase_null_34_2':((-14.,-46.,46.,-8.),.1),'saved_phase_null_42_0':((-50.,-14.,-22.,10.),.1),'saved_phase_null_4_14':((-76.,-22.,-30.,24.),.1),'saved_phase_null_4_17':((-84.,-42.,-10.,-8.),.1),'saved_phase_null_52_1':((-32.,-40.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-13.,-22.,-2.),.05)}
 RELAY_LAYERS={'saved_phase_null_65_0':['inner2','top','bottom','inner1'],'saved_phase_null_3_16':['top','bottom','inner1','inner2'],'saved_phase_null_34_2':['inner2','inner1','bottom','top'],'saved_phase_null_42_0':['top','inner2','bottom'],'saved_phase_null_4_14':['inner2','bottom','top'],'saved_phase_null_4_17':['bottom','top','inner2'],'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom']}
 for t in c.j:
  if t['type']!='pcb_trace':continue
@@ -244,9 +248,15 @@ while JI[0]+1<len(jobs):
    e_=(relay_suffix[tid]or OLD[tid]['route'][-1:])[0];b=(e_['x'],e_['y'],e_['layer'])
    WIDTH[net]=w;bd,st=RELAY_BOUNDS[tid]
    if tid in RELAY_GOAL:b=RELAY_GOAL[tid][0]
-   r=search(net,a,b,RELAY_LAYERS[tid],4 if len(RELAY_LAYERS[tid])>1 else 0,bd,st,extra=RELAY_FENCE.get(tid,()),tag='-f4'if tid in RELAY_FENCE else'')
+   if os.environ.get('RELAY_DUMP')==tid:   # debug: the copper this relay's search sees, for a picture
+    import pickle;pickle.dump([(o['kind'],o['net'],sorted(o['layers']),o['g'])for o in c.objects if o['g'].intersects(box(*bd))],open(os.environ['RELAY_DUMP_FILE'],'wb'));print('relay dump',a,b,flush=True)
+   stub=RELAY_START[tid](w)if tid in RELAY_START else[]
+   if stub:a=(stub[-1]['x'],stub[-1]['y'],stub[-1]['layer'])
+   r=stub+search(net,a,b,RELAY_LAYERS[tid],4 if len(RELAY_LAYERS[tid])>1 else 0,bd,st,extra=RELAY_FENCE.get(tid,()),tag='-f4'if tid in RELAY_FENCE else'')
    if tid in RELAY_GOAL:r=r+RELAY_GOAL[tid][1](w)
-   bad=check(r,net,c.objects);assert not bad,(net,bad[:4]);emit(r,net,'relay-'+tid)
+   # a stub leaves the kept run at right angles: checked against all copper but the RF spacing the kept run sits in
+   bad=(check(stub,net,[o for o in c.objects if o['net']!='RF_SPACING_RESERVATION'])if stub else[])+check(r[max(len(stub)-1,0):],net,c.objects)
+   assert not bad,(net,bad[:4]);emit(r,net,'relay-'+tid)
    full=pre+expand(r,w)[1:]+(relay_suffix[tid][1:]if relay_suffix[tid]else[])
    replacements.append({'replaces_track':tid,'net':net,'width_mm':w,'route':full,'old_length_mm':round(plen(OLD[tid]['route']),3),'length_mm':round(plen(full),3),'old_vias':sum(q['route_type']=='via'for q in OLD[tid]['route']),'vias':sum(q['route_type']=='via'for q in full)})
    print('relay',net,replacements[-1]['old_length_mm'],'->',replacements[-1]['length_mm'],flush=True);continue
