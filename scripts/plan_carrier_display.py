@@ -59,10 +59,10 @@ RELAY={'saved_phase_null_66_0':((-25.3,-2.9,'bottom'),None),'saved_phase_null_52
  # ... and its west branch, whose inner1 hop under CTRL_BOOT_BUTTON is inside the bundle too
  'saved_phase_null_61_2':((9.9,-26.93,'top'),(1.8,-21.43,'top')),
  # CTRL_BTN_HOME_N's via (14.3,-31.0) and the old LCD_VCOM trace (y -31.37) box in J120's east pads from the south
- 'saved_phase_null_4_2':((10.83,-30.96,'inner1'),(19.78,-36.49,'top')),'saved_phase_null_68_0':((-1.48,-31.37,'bottom'),(17.31,-30.29,'bottom'))}
+ 'saved_phase_null_4_2':((10.83,-30.96,'inner1'),(19.78,-36.49,'top')),'saved_phase_null_68_0':((-2.7,-30.15,'bottom'),(17.31,-30.29,'bottom'))}
 LATE_RELAY={'saved_phase_null_34_2'}
 RELAY_BOUNDS={'saved_phase_null_66_0':((-32.,-18.,-12.,8.),.05),'saved_phase_null_52_1':((-32.,-20.,0.,14.),.1),'saved_phase_null_34_2':((-14.,-42.,60.,-8.),.1),'saved_phase_null_61_3':((-14.,-42.,40.,-8.),.1),'saved_phase_null_61_2':((-14.,-42.,40.,-8.),.1),
- 'saved_phase_null_4_2':((0.,-42.,40.,-20.),.1),'saved_phase_null_68_0':((-6.,-36.,22.,-29.),.05)}
+ 'saved_phase_null_4_2':((0.,-42.,40.,-20.),.1),'saved_phase_null_68_0':((-6.,-37.,22.,-29.),.05)}
 RELAY_LAYERS={'saved_phase_null_4_2':['inner1','top','inner2','bottom']}
 relay_prefix={};relay_suffix={}
 strip=lambda q:{k:v for k,v in q.items()if k not in('start_pcb_port_id','end_pcb_port_id','copper_pour_id','is_inside_copper_pour')}
@@ -145,8 +145,10 @@ FAN=[n for n in lcd_all if n[4]in'RGB'and n[5:].isdigit()]+['LCD_DCLK']
 SYNC=['LCD_DE','LCD_VSYNC','LCD_HSYNC'];STRAP=['LCD_MODE','LCD_LR','LCD_UD','LCD_DITHB']
 assert len(FAN)==25 and set(lcd_all)==set(FAN+SYNC+STRAP+['LCD_VGH','LCD_VGL','LCD_AVDD','LCD_RESET_N','LCD_VCOM','LCD_LED_A','LCD_LED_K']),lcd_all
 lcd=['LCD_MODE','LCD_HSYNC','LCD_VSYNC','LCD_DE']+STRAP[1:]   # west end: MODE (west) first, then the sync lines east to west
-for n in lcd:jobs.append(('sig',n,jpad(n),newpin(n)))
+# VCORE first: its inner2 run from the via west of U230 south to C2305 is the one way out of the bundle's middle; the
+# sync lines and rails then pass south of it
 jobs.append(('vcore','LCD_BRIDGE_VCORE',('U230',40),('C2305',1)))
+for n in lcd:jobs.append(('sig',n,jpad(n),newpin(n)))
 # multi-pin local nets: every pin joins the tree (start = the unconnected pin nearest the tree)
 TREES=['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VGL','LCD_VGH','LCD_VCOM','LCD_RESET_N',
  'LCD_BIAS_FB','LCD_BIAS_FBN','LCD_BIAS_FBP','LCD_BIAS_REF','LCD_VCOM_SET','LCD_BIAS_COMP','LCD_BIAS_DLY1','LCD_BIAS_DLY2','LCD_BIAS_ADJ','LCD_BIAS_FDLY',
@@ -250,7 +252,11 @@ stub_s={'LCD_DE':bstub([P('U230',28)[:2],(28.0,-26.1),(27.95,-26.55)]),'LCD_VSYN
 # J120's signal pads west of DCLK are left only from their north ends: a line leaving south runs under the housing
 # and round the connector's end, outside every line still to come from the north. GND drops may go south (a short
 # stub to a tented via under the housing): the strip carries the GND net so only they pass
-c.objects.append({'id':'J120-south-keepout','kind':'wire','net':'GND','layers':{'bottom'},'g':box(-5.6,-31.0,13.0,-30.21)})
+for x0_,x1_ in((-5.6,-1.6),(0.13,13.0)):c.objects.append({'id':'J120-south-keepout','kind':'wire','net':'GND','layers':{'bottom'},'g':box(x0_,-31.0,x1_,-30.21)})
+# the sync pads (between them) drop south to vias under the housing: north of them the crystal's top-side pads and the
+# MCU's vias leave no via site, and a line climbing past them seals its neighbours
+stub_js={'LCD_DE':bstub([P(*jpad('LCD_DE'))[:2],(-1.2,-30.3),(-1.15,-30.7)]),'LCD_VSYNC':bstub([P(*jpad('LCD_VSYNC'))[:2],(-0.7,-31.2)]),
+ 'LCD_HSYNC':bstub([P(*jpad('LCD_HSYNC'))[:2],(-0.2,-30.3),(-0.25,-30.7)])}
 # J120's east pads (straps and panel rails) sit under the RGB bundle (DCLK, north; the top-side USB_PORT7_VBUS line
 # and switch pads leave no via room there): each gets a fixed stub south to a via under the housing, in staggered
 # rows (positions by a small backtracking search). The old LCD_VCOM trace and CTRL_BTN_HOME_N's via there are re-laid
@@ -274,7 +280,7 @@ VIRT={jpad(n):(r[-1]['x'],r[-1]['y'],'inner2')for n,r in stub_e.items()}
 print('J120 east vias',{n:(r[-1]['x'],r[-1]['y'])for n,r in stub_e.items()},flush=True)
 # MODE and the sync lines (west end): a plain stub to the pad's north end, where the search starts (the crystal and
 # the MCU's vias above them leave no fixed via site)
-stub_j={n:[wire(P(*jpad(n))[:2],'bottom',.15),wire((P(*jpad(n))[0],-28.35),'bottom',.15)]for n in['LCD_MODE']+SYNC}
+stub_j={n:[wire(P(*jpad(n))[:2],'bottom',.15),wire((P(*jpad(n))[0],-28.35),'bottom',.15)]for n in['LCD_MODE']}
 # RGB bundle (fixed): each line leaves its J120 pad's north end at slope 0.73 (0.295 mm between neighbours at the
 # 0.5 mm pad pitch; 0.75 would pass 0.38 mm from CTRL_CORE_1V1's via), turns east into its row (rows 0.30 mm apart, B7 at y -19.95: north of it are the LDO ground vias
 # and CTRL_BTN_PLUS_N), and from x 19.6 each group bends at 45 degrees to its face: B7..B2 up to rows north of U230 and
@@ -304,7 +310,7 @@ def fan_route(i,n):
  return[wire(q,'bottom',.15)for q in out]
 fan_r={n:fan_route(i,n)for i,n in enumerate(FAN)}
 FIXED={**{n:r for n,r in fan_r.items()},**{n+'@u':r for n,r in stub_s.items()},
- **{n+'@m':r for n,r in stub_j.items()}}
+ **{n+'@m':r for n,r in stub_j.items()},**{n+'@j':r for n,r in stub_js.items()}}
 bad_any=[]
 for key,r in FIXED.items():
  n=key.split('@')[0];others=[o for m,rr in FIXED.items()if m!=key and m.split('@')[0]!=n for o in objs_of(rr,m.split('@')[0],'fx-'+m)]
@@ -319,8 +325,9 @@ for n,r in stub_e.items():paths.append({'net':n,'connection':conn(jpad(n)),'widt
 # sync and VCORE vias): they reach U230's east face round the bundle's north side
 FAN_IN2={'id':'fan-inner2-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'inner2'},
  'g':unary_union([LineString([(q['x'],q['y'])for q in r]).buffer(.45)for r in fan_r.values()])}
-# ... nor south of it (under J120, its strap/rail vias and U230's sync and VCORE vias, which they would wall in)
-DSI_SOUTH={'id':'dsi-inner2-south-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'inner2'},'g':box(-30.,-45.,40.,-25.8)}
+# ... nor just south of it (under J120, its strap/rail and sync vias and U230's sync and VCORE vias, which they would
+# wall in): they may pass below y -34 and come up east of x 32
+DSI_SOUTH={'id':'dsi-inner2-south-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'inner2'},'g':box(-30.,-34.,32.,-25.8)}
 print('RGB bundle fixed:',len(fan_r),'lines',round(sum(plen(r)for r in fan_r.values()),1),'mm',flush=True)
 def add(net,route,start,kind):
  bad=check(route,net,[o for o in c.objects if not(net in('GND','CTRL_3V3')and o['net']=='GND_REFERENCE_RESERVATION'and False)])
@@ -351,10 +358,10 @@ for job in jobs:
     try:r=search(net,v,e,['bottom','inner2','top'],3,BIG,.1,extra=[FAN_IN2,DSI_SOUTH],tag='+r90c')
     except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1,extra=[FAN_IN2,DSI_SOUTH],tag='+r90c')
     add(net,pre+r[1:]+rev(su)[1:],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
-   if net in SYNC:   # from J120's pad end to the fixed via at U230
-    sj=stub_j[net];su=stub_s[net];a=(sj[-1]['x'],sj[-1]['y'],'bottom');b=(su[-1]['x'],su[-1]['y'],'inner2')
-    try:r=search(net,a,b,TBI,3,around(a,b,m=5),.05)
-    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,a,b,TBI,5,around(a,b,m=9),.05)
+   if net in SYNC:   # inner2 between the fixed vias under J120 and at U230
+    sj=stub_js[net];su=stub_s[net];a=(sj[-1]['x'],sj[-1]['y'],'inner2');b=(su[-1]['x'],su[-1]['y'],'inner2')
+    try:r=search(net,a,b,['inner2'],0,around(a,b,m=5),.05)
+    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,a,b,TBI,4,around(a,b,m=9),.05)
     add(net,sj+r[1:]+rev(su)[1:],s,'signal')
    elif net in stub_e:   # straps from their J120 via
     a=VIRT[s];r=search(net,a,b,TBI,3,around(a,b,m=4),.05);add(net,r,g,'signal')
