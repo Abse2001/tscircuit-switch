@@ -254,6 +254,9 @@ print('U230 sync stubs',{n:(r[-1]['x'],r[-1]['y'])for n,r in stub_s.items()},flu
 # connector's end, outside every line still to come from the north. GND drops may go south (a short stub to a tented
 # via under the housing): the strip carries the GND net so only they pass
 c.objects.append({'id':'J120-south-keepout','kind':'wire','net':'GND','layers':{'bottom'},'g':box(-5.6,-31.0,19.6,-30.21)})
+# the RGB bundle's envelope (J120's west end rising at the bundle's slope to U230's west face): lines searched before
+# the fan (DSI) may cross it on inner2 but put no via in it. A pad-kind object on no layer: only via checks see it
+FANZONE={'id':'fan-via-keepout','kind':'pad','net':'FAN_VIA_KEEPOUT','layers':set(),'g':Polygon([(-.2,-27.3),(19.6,-27.3),(23.6,-25.8),(23.6,-18.9),(12.8,-18.9)])}
 stub_j={}
 for n in lcd:
  k=jpad(n);x,y,_=P(*k);stub_j[n]=[wire((x,y),'bottom',.15),wire((x,-28.35),'bottom',.15)]
@@ -287,8 +290,8 @@ for job in jobs:
    a,b=P(*s),P(*g)
    if net.startswith('DSI'):
     pre=esc_route[net];v=(pre[-1]['x'],pre[-1]['y'],'bottom');su=stub_u[net];e=(su[-1]['x'],su[-1]['y'],'inner2')
-    try:r=search(net,v,e,['bottom','inner2','top'],3,BIG,.1)
-    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1)
+    try:r=search(net,v,e,['bottom','inner2','top'],3,BIG,.1,extra=[FANZONE],tag='+fz')
+    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1,extra=[FANZONE],tag='+fz')
     add(net,pre+r[1:]+rev(su)[1:],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
    sj=stub_j[net];a=(sj[-1]['x'],sj[-1]['y'],'bottom')
    if net in SYNC:
