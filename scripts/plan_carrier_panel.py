@@ -68,7 +68,13 @@ RELAY={
  'saved_phase_null_42_0':((-25.08,5.7,'top'),(-45.65,-7.66,'inner2')),
  # POWER_BUTTON_N: its inner2 diagonal from (31.9,-12.4) to (-10.1,-38.3) cuts across the DSI lanes' rows west of J120
  # on the one layer the lanes can take past SPEAKER_L_N's bottom run: re-laid between its two vias after the DSI lanes
- 'saved_phase_null_34_2':((31.88,-12.36,'inner2'),(-10.13,-38.34,'inner2'))}
+ 'saved_phase_null_34_2':((31.88,-12.36,'inner2'),(-10.13,-38.34,'inner2')),
+ # HDMI_DDC_SCL: its via at (-22.3,-11.1) between J2's columns takes DSI1_D3's only layer change out of the east
+ # column: re-laid from its inner2 run north of J2 to its pin after the DSI lanes
+ 'saved_phase_null_65_0':((-21.3,5.4,'inner2'),None),
+ # CTRL_BTN_DPAD_LEFT_N: its bottom hop under the PCIe lanes at y -13.8 crosses DSI1_D3's way south from J2: re-laid
+ # from its top run west of J2 to its top run east of the hop after the DSI lanes
+ 'saved_phase_null_3_16':((-23.0,-13.83,'top'),(-15.05,-13.85,'top'))}
 # HDMI_DDC_SDA's new way to pin 99 (the column's south end, which the DSI corridors wrap round): east into the gap
 # between J2's pad columns to a via below the HDMI lane vias, then on the bottom under the west column north to its
 # kept via: fixed end, searched bottom run (relay goal), routed before the DSI lanes
@@ -76,8 +82,8 @@ RELAY_GOAL={'saved_phase_null_66_0':((-22.4,-12.7,'bottom'),lambda w:[via((-22.4
 # HDMI_DDC_SDA's bottom run keeps east of x -23.15 below y -4 (north between the HDMI via columns): the DSI gate
 # south of J2 needs all the bottom between NVME_REFCLK's vias and the HDMI vias (search only)
 RELAY_FENCE={'saved_phase_null_66_0':[{'id':'ddc-fence','kind':'wire','net':'DSI_FENCE','layers':{'bottom'},'g':box(-26.5,-13.5,-23.25,-4.0)}]}
-RELAY_BOUNDS={'saved_phase_null_34_2':((-14.,-46.,46.,-8.),.1),'saved_phase_null_42_0':((-50.,-14.,-22.,10.),.1),'saved_phase_null_4_14':((-76.,-22.,-30.,24.),.1),'saved_phase_null_4_17':((-84.,-42.,-10.,-8.),.1),'saved_phase_null_52_1':((-32.,-40.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-13.,-22.,-2.),.05)}
-RELAY_LAYERS={'saved_phase_null_34_2':['inner2','inner1','bottom','top'],'saved_phase_null_42_0':['top','inner2','bottom'],'saved_phase_null_4_14':['inner2','bottom','top'],'saved_phase_null_4_17':['bottom','top','inner2'],'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom']}
+RELAY_BOUNDS={'saved_phase_null_65_0':((-27.,-14.,-17.,8.),.05),'saved_phase_null_3_16':((-30.,-20.,-12.,-9.),.1),'saved_phase_null_34_2':((-14.,-46.,46.,-8.),.1),'saved_phase_null_42_0':((-50.,-14.,-22.,10.),.1),'saved_phase_null_4_14':((-76.,-22.,-30.,24.),.1),'saved_phase_null_4_17':((-84.,-42.,-10.,-8.),.1),'saved_phase_null_52_1':((-32.,-40.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-13.,-22.,-2.),.05)}
+RELAY_LAYERS={'saved_phase_null_65_0':['inner2','top','bottom','inner1'],'saved_phase_null_3_16':['top','bottom','inner1','inner2'],'saved_phase_null_34_2':['inner2','inner1','bottom','top'],'saved_phase_null_42_0':['top','inner2','bottom'],'saved_phase_null_4_14':['inner2','bottom','top'],'saved_phase_null_4_17':['bottom','top','inner2'],'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom']}
 for t in c.j:
  if t['type']!='pcb_trace':continue
  n=c.trace_nets[t['pcb_trace_id']]

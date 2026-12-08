@@ -37,11 +37,16 @@ POCKET_FENCE=[{'id':'dsi-pocket-fence','kind':'wire','net':'DSI_FENCE','layers':
 # lead at 45 degrees, nested outside the one before; the leads start 0.2 mm lower per lane to keep that pitch
 BAND={'DSI1_D0':[box(6.,-47.,33.,-34.2)],'DSI1_D1':[box(6.,-47.,31.72,-35.4)],'DSI1_CLK':[box(6.,-47.,31.22,-36.6)],
  'DSI1_D2':[box(6.,-47.,30.72,-37.8)]}
-YG_GATED={'DSI1_D1':-38.8,'DSI1_CLK':-39.0,'DSI1_D2':-39.2,'DSI1_D3':-39.4}
+YG_GATED={'DSI1_D1':-38.8,'DSI1_CLK':-39.0,'DSI1_D2':-39.2,'DSI1_D3':-39.6}
 GATE_TOP=-12.4
 # hand-laid pocket rows: row y, layer change x, 45-degree bundle line x+y=K (outermost D0 clears the HDMI via column at
-# (-23.4,-10.3) by 0.18 mm)
-HAND={'DSI1_D0':(-7.7,-42.9,-34.6),'DSI1_D1':(-8.9,-42.3,-35.76),'DSI1_CLK':(-10.1,-42.9,-36.92),'DSI1_D2':(-11.18,-43.5,-38.08)}
+# (-23.4,-10.3) by 0.18 mm; the diagonals 1 mm west of the column of HDMI vias leave D3 its layer change)
+HAND={'DSI1_D0':(-7.7,-42.9,-35.6),'DSI1_D1':(-8.9,-42.3,-36.76),'DSI1_CLK':(-10.1,-42.9,-37.92),'DSI1_D2':(-11.18,-43.5,-39.08)}
+# D3 (J2's east column, hemmed in by the PCIe lanes on top): west out of its pads, a layer change between J2's columns
+# (east of the bundle's diagonals) and back east on the bottom under its pads; it crosses the bundle on top west of
+# J120 and runs into its pads on top (the one reversal leaves P on the west: no crossover)
+D3_HAND=(-22.45,-20.6)   # layer change x, bottom run's east end
+TOP_END={'DSI1_D3'}
 # each lane's place in the bottom gate between NVME_REFCLK's vias and HDMI_DDC_SDA's via south of J2
 GATES=json.loads(os.environ.get('DSI_GATES','{"DSI1_D2":[-25.85,-14.3],"DSI1_CLK":[-25.0,-14.3],"DSI1_D1":[-24.15,-14.3],"DSI1_D0":[-23.3,-14.3]}'))
 W=.15;GAP=.15;OFF=(W+GAP)/2;FIELD=.32;SPACING=.25
@@ -77,7 +82,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    bounds=(-50.,-47.,46.,12.),step=.1,max_nodes=20_000_000,max_seconds=int(os.environ.get('DSI_SECS','1500')),straight_vias=True,field=FIELD,via_cost=3.,straight_before=8,smooth='keep_vias',via_gap=.1275,max_turn=90,reverse_vias=True,via_dir=True,turn_cost=.02,no_via=nv)
  def lane_head(lane):
   jp=P(pin(lane+'_P','J2'));jn=P(pin(lane+'_N','J2'));yc=(jp[1]+jn[1])/2
-  return [(jp[0]-.36,yc),(jp[0]-.87,yc)]if jp[0]<-23 else[(jp[0]+.36,yc),(jp[0]+.87,yc)]
+  return [(jp[0]-.36,yc),(jp[0]-.87,yc)]if jp[0]<-23 or lane in TOP_END else[(jp[0]+.36,yc),(jp[0]+.87,yc)]
  def hand_a(lane):
   # J2's pocket, laid out by hand (a search takes the first lane's shortest way and boxes in the rest): top row west
   # from J2, the layer change past the HDMI runs (staggered), bottom row back east, a 45-degree bundle into the
@@ -154,8 +159,13 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     ww=[{'id':'dsi-wall','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':w_}for w_ in walls]
     m2=cached(json.dumps(['dsi-b17',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]+([['walls',len(walls),'hug']]if walls else[])),lambda:run(objs+fence+fb+ww,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
     mid=m1+m2
+   elif lane in TOP_END:
+    w_=lambda x_,y_,l:{'route_type':'wire','x':x_,'y':y_,'width':2*W+GAP,'layer':l};vx,ex=D3_HAND;hy=head[-1][1]
+    m1=[w_(*head[-1],'top'),w_(vx,hy,'top'),{'route_type':'via','x':vx,'y':hy,'from_layer':'top','to_layer':'bottom','via_diameter':.45,'via_hole_diameter':.3},w_(vx,hy,'bottom'),w_(ex,hy,'bottom')]
+    m2=cached(json.dumps(['dsi-d1',lane,tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(ex,hy,'bottom'),(*tail[0],'top'),mv-1,no_via))
+    mid=m1+m2
    else:mid=cached(json.dumps(['dsi-c13',lane,head[-1],tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*head[-1],'top'),(*tail[0],'bottom'),mv,no_via))
-   centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
+   centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'top'if lane in TOP_END else'bottom')]
    # a layer change straight on into another at the same point is one via pair
    cc=[]
    for q in centre:
@@ -196,7 +206,10 @@ def plan(c,check,objs_of,cache,SI,CACHE):
       f=fields[i];fn=normal(*g['coords'][-2:]);k=FIELD
       xy=(f['x']+fn[0]*sign*k,f['y']+fn[1]*sign*k);route+=[wire(xy,g['layer']),via(xy,g['layer'],groups[i+1]['layer']),wire(xy,groups[i+1]['layer'])]
     L_=groups[-1]['layer'];east=sign>0   # this line is east of the centre at the corridor's end
-    if net==Pn:
+    if lane in TOP_END:   # on top into the pads: P must arrive on the west
+     assert L_=='top'and east==(net==Nn),('top-end lane polarity',lane,net,L_,east)
+     k_=kp if net==Pn else kn;route+=[wire((k_[0],tail[1][1]-.35),'top'),wire((k_[0],J120Y),'top'),wire(k_[:2],'top')]
+    elif net==Pn:
      if east:   # crossover: P's via south-east, then south-west to the west pad
       v=(xc+.3,yg-.6);route+=[wire((xc+.15,yg-.45),L_),wire(v,L_),via(v,L_,'top'),wire(v,'top'),wire((kp[0],yg-.6-(v[0]-kp[0])),'top'),wire((kp[0],J120Y),'top'),wire(kp[:2],'top')]
      else:
