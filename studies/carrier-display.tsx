@@ -59,7 +59,8 @@ const PH:Record<number,[string,string]>={80:['ctrl-3v3-final-escape','ctrl'],124
 // planes)
 const CPLAN=JSON.parse(readFileSync('evidence/controller/ctrl-3v3-final-escape.json','utf8'));
 const C602_OLD='.C602 > .pin1';
-// saved traces re-laid by the plan (CTRL_BTN_HOME_N's top run through the panel supply area) keep their trace ids
+// saved traces re-laid by the plan (relays round the panel parts and the DSI pairs; NVME_REFCLK's layer change, replayed
+// in phase 127) keep their trace ids
 const applied:Record<string,number>={};export const replacementsApplied=()=>applied;
 const sub=(t:any)=>{const a=p?.replacements?.find((a:any)=>a.replaces_track===t.pcb_trace_id);if(a)applied[a.replaces_track]=(applied[a.replaces_track]??0)+1;return a?{...t,route:a.route}:t;};
 const run=async(paths:any[],prefix:string,input:any)=>{const s=await savedLocalFanout({paths,trace_id_prefix:prefix,net_source_trace_ids:input.connections.map((x:any)=>x.source_trace_id)})(input);let out:any[]=[];s.on('complete',(ev:any)=>{out=ev.traces;});s.start();return out;};
@@ -81,7 +82,7 @@ export default()=>{
    q.connections=q.connections.filter((c:string)=>c!==C602_OLD);q.algorithmFn=savedLocalFanout({...CPLAN,paths:CPLAN.paths.filter((x:any)=>x.connection!==C602_OLD)});
   }
   const h=PH[q.phaseIndex];
-  if(p&&e.type==='autoroutingphase'&&q.algorithmFn&&p.replacements?.some((r:any)=>r.replaces_track.startsWith(`saved_phase_null_${q.phaseIndex}_`))){
+  if(p&&e.type==='autoroutingphase'&&q.algorithmFn&&p.replacements?.some((r:any)=>r.replaces_track.startsWith(`saved_phase_null_${q.phaseIndex}_`)||r.phase===q.phaseIndex)){
    const f0=q.algorithmFn;q.algorithmFn=async(input:any)=>{const solver=await f0(input);return{on(event:string,cb:any){solver.on(event,event==='complete'?(ev:any)=>cb({...ev,traces:ev.traces.map(sub)}):cb);},start(){solver.start();},stop(){solver.stop();}};};
   }
   if(p&&e.type==='autoroutingphase'&&!q.algorithmFn&&p.replacements?.some((r:any)=>r.replaces_track.startsWith(`saved_phase_null_${q.phaseIndex}_`))){

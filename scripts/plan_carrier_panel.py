@@ -33,6 +33,17 @@ SLOW_HDMI=('HDMI_DDC_','HDMI_HPD','HDMI_CEC','HDMI_PORT_5V')
 # PCIe sideband lines are slow open-drain/reset signals: no RF spacing or reference reservations
 SLOW_PCIE=('PCIE_PERST_N','PCIE_CLKREQ_N','PCIE_WAKE_N')
 RF_EXTRA=.30
+# NVME_REFCLK's bottom -> inner2 change (both lines) moves 1.6 mm west: the bottom runs stop 1.6 mm short and the
+# inner2 runs gain a 1.6 mm straight lead (pair spacing, lengths and skew unchanged). It widens the bottom gate south
+# of J2 that the four DSI pairs share. Replayed in phase 127 under the traces' own ids.
+SHIFT={'refclk_0':-1.6,'refclk_1':-1.6};SHIFT_OLD={}
+import copy
+for t in c.j:
+ if t['type']=='pcb_trace'and t['pcb_trace_id']in SHIFT:
+  r=t['route'];SHIFT_OLD[t['pcb_trace_id']]=copy.deepcopy(r);dx=SHIFT[t['pcb_trace_id']]
+  i=next(i for i,q in enumerate(r)if q['route_type']=='via'and -30<q['x']<-25)
+  assert r[i-3]['route_type']=='wire'and r[i-3]['layer']=='bottom'and abs(r[i-3]['x']+26.7)<1e-3 and r[i+3]['layer']=='inner2',t['pcb_trace_id']
+  t['route']=r[:i-3]+[{**q,'x':round(q['x']+dx,6)}for q in r[i-3:i+4]]+[dict(r[i+3])]+r[i+4:]
 OLD={t['pcb_trace_id']:t for t in c.j if t['type']=='pcb_trace'}
 # re-laid traces: (kept prefix end, kept suffix start); None keeps nothing on that side
 RELAY={
@@ -172,6 +183,11 @@ if cache and cache[0].get('key')!='panel-v1':cache=[]
 if not cache:cache=[{'key':'panel-v1','route':[]}]
 def emit(route,net,tag):c.objects.extend(objs_of(route,net,tag))
 paths=[];failures=[];replacements=[];SI=[1]   # SI: index of the next cached search
+for tid in SHIFT:
+ t=OLD[tid];net=c.trace_nets[tid]
+ c.objects=[o for o in c.objects if str(o['id']).split(':')[0]!=tid]+objs_of(t['route'],net,tid)
+ replacements.append({'replaces_track':tid,'net':net,'phase':127,'width_mm':.15,'route':[{k:v for k,v in q.items()if k not in('start_pcb_port_id','end_pcb_port_id')}for q in t['route']],
+  'old_length_mm':round(plen(SHIFT_OLD[tid]),3),'length_mm':round(plen(t['route']),3),'old_vias':sum(q['route_type']=='via'for q in SHIFT_OLD[tid]),'vias':sum(q['route_type']=='via'for q in t['route'])})
 def expand(r,w):
  out=[]
  for q in r:

@@ -30,11 +30,11 @@ NO_VIA_ZONE=box(-41.9,-13.,-19.,30.)
 TURN={'DSI1_D0':(-46.,-8.0,-41.9,-6.8),'DSI1_D1':(-46.,-9.25,-41.9,-8.0),'DSI1_CLK':(-46.,-10.5,-41.9,-9.25),'DSI1_D2':(-46.,-11.75,-41.9,-10.5)}
 # the pocket's north side for the first halves (search only): the pairs leave J2 westwards, not north along it
 POCKET_FENCE=[{'id':'dsi-pocket-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','bottom'},'g':box(-41.,-6.65,-25.0,-6.55)}]
-# the lanes run due south through the gate from y -11.7 (between NVME_REFCLK's via at (-26.6,-12.16) and HDMI_DDC_SDA's
+# the lanes run due south through the gate from y -12.4 (between NVME_REFCLK's vias, moved to x -28.2, and HDMI_DDC_SDA's
 # bottom run): side fences from there down to each lane's gate (search only)
-GATE_TOP=-11.7
+GATE_TOP=-12.4
 # each lane's place in the bottom gate between NVME_REFCLK's vias and HDMI_DDC_SDA's via south of J2
-GATES=json.loads(os.environ.get('DSI_GATES','{"DSI1_D2":[-25.9,-14.3],"DSI1_CLK":[-25.0,-14.3],"DSI1_D1":[-24.1,-14.3],"DSI1_D0":[-23.2,-14.3]}'))
+GATES=json.loads(os.environ.get('DSI_GATES','{"DSI1_D2":[-25.85,-14.3],"DSI1_CLK":[-25.0,-14.3],"DSI1_D1":[-24.15,-14.3],"DSI1_D0":[-23.3,-14.3]}'))
 W=.15;GAP=.15;OFF=(W+GAP)/2;FIELD=.32;SPACING=.25
 LANES=['DSI1_D0','DSI1_D1','DSI1_CLK','DSI1_D2','DSI1_D3']
 J120Y=-41.055   # north edge of J120's signal pads
@@ -74,7 +74,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   head=lane_head(lane);gx,gy=GATES[lane]
   fa=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':g_}for g_ in
    (box(gx-.75,gy-1.2,gx-.65,GATE_TOP),box(gx+.65,gy-1.2,gx+.75,GATE_TOP),box(gx-.75,gy-1.3,gx+.75,gy-1.2))]
-  m=cached(json.dumps(['dsi-a16',lane,GATES[lane],head[-1],FIELD,no_via]),lambda:run(own(lane)+fa+POCKET_FENCE,'PAIR_'+lane,(*head[-1],'top'),(gx,gy,'bottom'),int(os.environ.get('DSI_MAXV','6')),no_via,box(-50.,-13.,-41.9,6.).difference(box(*TURN[lane]))))
+  m=cached(json.dumps(['dsi-a17',lane,GATES[lane],head[-1],FIELD,no_via]),lambda:run(own(lane)+fa+POCKET_FENCE,'PAIR_'+lane,(*head[-1],'top'),(gx,gy,'bottom'),int(os.environ.get('DSI_MAXV','6')),no_via,box(-50.,-13.,-41.9,6.).difference(box(*TURN[lane]))))
   memo[k_]=m;return m
  def hold(lane,m):
   # stand-in for a lane's first half while the others are planned: its two lines with their pair spacing and
