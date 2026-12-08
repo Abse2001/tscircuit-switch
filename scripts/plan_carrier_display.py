@@ -304,12 +304,12 @@ for job in jobs:
     i=FAN.index(net)
     for j in range(i+1,len(FAN)):
      xj=P(*jpad(FAN[j]))[0];ko.append({'id':'fan-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':LineString([(xj,-28.4),(xj,-27.4+.33*(j-i)-.195)])})
-     # and at U230 the same in front of every later pin: a block out of the face, half the pin pitch either side,
-     # so a line arrives level with its own pin and cannot sweep across the pins still to be reached
+     # and at U230 the same in front of every later pin: a block out of the face, 0.1 mm either side (wider closes
+     # the gap beside the fixed drop vias), so a line arrives level with its own pin and cannot sweep across the pins still to be reached
      k=newpin(FAN[j]);x,y,_=P(*k);nx,ny=face_normal(k);e=.4+max(.05,.33*(j-i)-.195)
-     ko.append({'id':'fan-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':LineString([(x+nx*.4,y+ny*.4),(x+nx*e,y+ny*e)]).buffer(.2,cap_style=2)})
+     ko.append({'id':'fan-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':LineString([(x+nx*.4,y+ny*.4),(x+nx*e,y+ny*e)]).buffer(.1,cap_style=2)})
    for li,(layers,mv,bd,st)in enumerate(tries):
-    try:r=search(net,a,b,layers,mv,bd,st,extra=ko,tag='+ko33c'if ko else'');break
+    try:r=search(net,a,b,layers,mv,bd,st,extra=ko,tag='+ko33d'if ko else'');break
     except RuntimeError as e:
      print('retry',net,e,flush=True)
      if li==len(tries)-1:raise
