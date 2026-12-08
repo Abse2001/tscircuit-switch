@@ -138,7 +138,7 @@ for net in('GND','CTRL_3V3'):
   if k[0]in NEW and k not in tied and k not in FIXED_DROP and k not in(('U230',49),('U230',8),('U230',35),('U231',25)):jobs.append(('drop',net,k,None))
 # U230's enable and I2C nets leave the north face between its decoupling capacitors and pin 12's via: routed before
 # the DSI lines, which would otherwise dive to inner2 right in front of them
-BRIDGE_CTL=['LCD_BRIDGE_EN','LCD_BRIDGE_SCL','LCD_BRIDGE_SDA']
+BRIDGE_CTL=['LCD_BRIDGE_SDA','LCD_BRIDGE_EN','LCD_BRIDGE_SCL']   # middle pin (10) first
 for n in BRIDGE_CTL:jobs.append(('tree',n,None,None))
 for n in DSI:jobs.append(('sig',n,j2(n),newpin(n)))
 for tid in RELAY:
@@ -352,13 +352,13 @@ J2_WEST={'id':'dsi-j2-west-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{
 # U231 (TPS65150, 0.65 mm pitch): every pin keeps a lane straight out from its pad's outer end, and each small-signal
 # pin a via site at the lane's end, both owned by the pin's net. Without them the wide rails routed first close over
 # the small pins (DLY2, REF, VCOM_SET, ADJ found sealed). Lanes and sites are reservations only: nothing is emitted.
-def lanes(comp,pins,length=1.0,site=.95,lw=None):
+def lanes(comp,pins,length=1.0,site=.95,lw=None,dx={}):
  out=[];cy=P(comp,max(k[1]for k in c.ports if k[0]==comp))[1]   # the exposed pad (last pin) is the centre
  for pin in pins:
   x,y,l=P(comp,pin);net=net_of((comp,pin))
   pad=next(o for o in c.objects if o['kind']=='pad'and l in o['layers']and o['g'].contains(Point(x,y)))
   x0,y0,x1,y1=pad['g'].bounds;sgn=1 if y>cy else -1;end=y1 if sgn>0 else y0
-  if lw:x0,x1=x-lw/2,x+lw/2
+  if lw:x0,x1=x+dx.get(pin,0)-lw/2,x+dx.get(pin,0)+lw/2
   foreign=unary_union([o['g']for o in c.objects if o['kind']=='pad'and o['net']!=net and l in o['layers']and o['g'].distance(Point(x,y))<3])
   g_=box(x0,min(end,end+sgn*length),x1,max(end,end+sgn*length)).difference(foreign.buffer(.25))   # never over another net's pad
   out.append({'id':f'lane-{comp}-{pin}','kind':'wire','net':net,'layers':{l},'g':g_})
@@ -366,7 +366,7 @@ def lanes(comp,pins,length=1.0,site=.95,lw=None):
  return out
 c.objects+=lanes('U231',[k[1]for k in c.ports if k[0]=='U231'and k[1]!=25 and len(c.port_nets.get(k,()))==1])
 # U230's I2C and enable pins (north face, 0.4 mm pitch: no via sites) keep 0.15 mm lanes north past the face
-c.objects+=lanes('U230',[9,10,11],length=.5,site=None,lw=.15)
+c.objects+=lanes('U230',[9,10,11],length=1.2,site=None,lw=.15,dx={11:-.05})   # EN's lane 0.45 mm from pin 12's via
 print('RGB bundle fixed:',len(fan_r),'lines',round(sum(plen(r)for r in fan_r.values()),1),'mm',flush=True)
 def add(net,route,start,kind):
  bad=check(route,net,[o for o in c.objects if not(net in('GND','CTRL_3V3')and o['net']=='GND_REFERENCE_RESERVATION'and False)])
@@ -386,8 +386,10 @@ def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=Non
 def around(*pts,m=4.):xs=[p[0]for p in pts];ys=[p[1]for p in pts];return(min(xs)-m,min(ys)-m,max(xs)+m,max(ys)+m)
 BIG=(-34.,-40.,45.,15.)
 STOP=os.environ.get('DISPLAY_STOP')
+PENDING={j[2]for j in jobs if j[0]=='drop'and j[2][0]!='J120'}   # 2-pin parts' pads awaiting their drop: a drop does not wrap round them
 for job in jobs:
  kind,net,s,g=job
+ PENDING.discard(s)if kind=='drop'else None
  if STOP and len(paths)>=int(STOP):break
  try:
   if kind=='sig':
@@ -437,7 +439,8 @@ for job in jobs:
   elif kind=='drop':
    a=P(*s);pl=PLANE[net];layers=[a[2],pl[0]]
    jw=.2 if s[0]=='J120'else None   # J120 pads: 0.2 mm (pad width) between the comb stubs
-   r=search(net,a,None,layers,1,around(a,m=2.5),.05,plane=pl,secs=120,w=jw,tag='w.2'if jw else'');add(net,r,s,'drop')
+   guard=[{'id':'pending-pad','kind':'wire','net':'PAD_GUARD','layers':{a[2]},'g':Point(P(*q)[:2]).buffer(.55)}for q in PENDING if q!=s and math.dist(P(*q)[:2],a[:2])<3]
+   r=search(net,a,None,layers,1,around(a,m=2.5),.05,plane=pl,secs=120,w=jw,extra=guard,tag=('w.2'if jw else'')+'+pp');add(net,r,s,'drop')
   elif kind=='sys':
    for k in[('U232',5),('C2309',1)]:
     a=P(*k);src=[q for q in ports_of['SYS_5V']if q[0]not in NEW]
