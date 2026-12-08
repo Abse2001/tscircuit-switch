@@ -297,7 +297,9 @@ for job in jobs:
    if net in SYNC:
     su=stub_s[net];b=(su[-1]['x'],su[-1]['y'],'inner2');tries=[(TBI,4,around(a,b,m=6),.1),(TBI,6,around(a,b,m=8),.05)]
    elif net in STRAP:tries=[(['bottom'],0,around(a,b,m=3),.05),(TBI,4,around(a,b,m=6),.05)]
-   else:tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
+   else:   # the box spans the whole bundle: the westmost lines climb to y -19.7 before turning to U230
+    fb=lambda m:(min(a[0],b[0])-m,-31.,max(a[0],b[0])+m,-17.)
+    tries=[(['bottom'],0,fb(3),.05),(TB,2,fb(5),.05),(TBI,4,fb(8),.05)]
    # all fan lines stack into one bundle east of J120, so a line must clear every pad end east of it by 0.36 mm per
    # pad still to come (the rising bundle's slope is ~0.72: 0.36 mm vertical keeps 0.29 mm between line centres, room
    # for the 0.05 mm search grid over the 0.27 mm minimum) (a temporary keep-out column over each, bottom layer only); without it a line runs east low
@@ -312,7 +314,7 @@ for job in jobs:
      k=newpin(FAN[j]);x,y,_=P(*k);nx,ny=face_normal(k);e=.4+max(.05,.36*(j-i)-.195)
      ko.append({'id':'fan-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':LineString([(x+nx*.4,y+ny*.4),(x+nx*e,y+ny*e)]).buffer(.1,cap_style=2)})
    for li,(layers,mv,bd,st)in enumerate(tries):
-    try:r=search(net,a,b,layers,mv,bd,st,extra=ko,tag='+ko36'if ko else'');break
+    try:r=search(net,a,b,layers,mv,bd,st,extra=ko+([FANZONE]if net in FAN else[]),tag='+ko36z'if ko else'');break
     except RuntimeError as e:
      print('retry',net,e,flush=True)
      if li==len(tries)-1:raise
