@@ -83,7 +83,7 @@ def pour_union(layer,net):
 PLANE={'GND':('inner1',pour_union('inner1','GND')),'CTRL_3V3':('inner2',pour_union('inner2','CTRL_3V3'))}
 def wire(q,l,w):return{'route_type':'wire','x':round(q[0],6),'y':round(q[1],6),'width':w,'layer':l}
 def via(q,f,t):return{'route_type':'via','x':round(q[0],6),'y':round(q[1],6),'from_layer':f,'to_layer':t,'via_diameter':.45,'via_hole_diameter':.3}
-def gapfor(o,l,w):return w/2+(.126 if o['kind']=='via'and l in['inner1','inner2']else .121 if o['kind']=='via'else .12001)
+def gapfor(o,l,w):return w/2+(.1265 if o['kind']=='via'else .12001)   # track copper 0.351 from a via's centre (0.20 mm to its drill), every layer
 def check(route,net,objs):
  bad=[]
  for u,v in zip(route,route[1:]):
