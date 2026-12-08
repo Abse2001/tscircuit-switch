@@ -7,7 +7,7 @@ Derived from local_copper_router.py; does not change existing single-net searche
 import time,math,heapq,json
 from shapely.geometry import Point,LineString
 from shapely.strtree import STRtree
-def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,max_nodes=600000,max_seconds=70,straight_vias=False,field=.45,via_cost=.7,straight_before=0,smooth=True,via_gap=None):
+def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,max_nodes=600000,max_seconds=70,straight_vias=False,field=.45,via_cost=.7,straight_before=0,smooth=True,via_gap=None,max_turn=None):
  STEP=step;X0,Y0,X1,Y1=bounds;NX=round((X1-X0)/STEP)+1;NY=round((Y1-Y0)/STEP)+1
  def wire(x,y,l):return {'route_type':'wire','x':x,'y':y,'width':width,'layer':l}
  def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':round(2*(field+.225),6),'via_hole_diameter':.3}
@@ -57,7 +57,13 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
   if straight_vias and prev.get(s) is not None and prev[s][:2]==(i,k):
    p1=prev[s];p2=prev.get(p1)
    if p2 is not None and p2[:2]!=(i,k):din=(i-p2[0],k-p2[1])
+  # max_turn=90: no move turns back more than 90 degrees from the move that reached s on this layer (a corridor
+  # that doubles back has no offset pair)
+  dlast=None
+  if max_turn is not None and prev.get(s) is not None and prev[s][2]==l and prev[s][:2]!=(i,k):
+   dx_,dy_=i-prev[s][0],k-prev[s][1];m_=max(abs(dx_),abs(dy_));dlast=(dx_/m_,dy_/m_)
   for di,dj in [(1,0),(-1,0),(0,1),(0,-1),(1,1),(1,-1),(-1,1),(-1,-1)]:
+   if dlast and di*dlast[0]+dj*dlast[1]<-1e-9:continue
    if din:
     # macro move: 8 steps straight on along the arrival direction
     if (di,dj)!=din:continue
