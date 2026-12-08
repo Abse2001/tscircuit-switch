@@ -58,10 +58,10 @@ D3_CLUSTER=box(6.,-41.2,31.5,-28.5).difference(box(29.6,-41.2,31.5,-36.7))
 D3_JOIN=-21.7   # the pair's centreline starts here, due east into the search's start (the lines' offsets turn with it)
 TOP_END={'DSI1_D3'}
 # length match: DSI1_D3 takes the short way (J2's east column, under the pocket lanes) and is ~47 mm shorter than the
-# other lanes; a square-wave serpentine of its centreline on its bottom run along y -30.1 (legs 1.2 mm apart, so a
+# other lanes; a square-wave serpentine of its centreline on its bottom run along y -30.1 (legs 1.2 mm apart, swing tuned to CLK's length; so a
 # pair edge 0.75 mm = 5 widths from the next leg; 0.3 mm chamfers; each up-and-down bump turns left, right, right,
 # left, so P and N stay matched) between CTRL_RUN's vias north (y -25.4) and DSI1_D0's inner2 lane south (y -33.5)
-MEANDER={'DSI1_D3':{'x0':4.4,'d':1.2,'n':8,'ytop':-26.0,'ybot':-32.8,'ch':.3}}
+MEANDER={'DSI1_D3':{'x0':4.4,'d':1.2,'n':8,'ytop':-26.8,'ybot':-32.8,'ch':.3}}
 def meander(centre,m):
  xs=[m['x0']+i*m['d']for i in range(m['n'])]
  for i,(u,v)in enumerate(zip(centre,centre[1:])):
