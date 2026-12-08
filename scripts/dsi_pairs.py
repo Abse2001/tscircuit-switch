@@ -25,6 +25,9 @@ from paired_corridor_router import solve as corridor
 # no layer change in J2's pocket east of the HDMI lanes' inner2 runs (they leave no room for a via pair): the pairs
 # run west on top past x -41.9, change layer there and come back east on the bottom
 NO_VIA_ZONE=box(-41.9,-13.,-19.,30.)
+# where each pair turns back (its layer change west of the HDMI runs), one band per pair in J2's order: the pairs
+# keep to their own rows out and back
+TURN={'DSI1_D0':(-46.,-8.0,-41.9,-6.8),'DSI1_D1':(-46.,-9.25,-41.9,-8.0),'DSI1_CLK':(-46.,-10.5,-41.9,-9.25),'DSI1_D2':(-46.,-11.75,-41.9,-10.5)}
 # the pocket's north side for the first halves (search only): the pairs leave J2 westwards, not north along it
 POCKET_FENCE=[{'id':'dsi-pocket-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','bottom'},'g':box(-41.,-6.65,-25.0,-6.55)}]
 # each lane's place in the bottom gate between NVME_REFCLK's vias and HDMI_DDC_SDA's via south of J2
@@ -53,8 +56,8 @@ def plan(c,check,objs_of,cache,SI,CACHE):
  # objects of every lane but this one: a lane's own first half (held in c.objects as a stand-in while the other
  # lanes are planned) is no obstacle to itself
  own=lambda lane:[o for o in c.objects if o.get('tmp')!=lane]
- def run(o_,pair,a_,b_,mv,no_via):
-  nv=unary_union([Point(q).buffer(.8)for q in no_via]+[NO_VIA_ZONE])
+ def run(o_,pair,a_,b_,mv,no_via,zone=None):
+  nv=unary_union([Point(q).buffer(.8)for q in no_via]+[NO_VIA_ZONE]+([zone]if zone is not None else[]))
   return corridor(o_,pair,a_,b_,['top','bottom','inner2'],mv,width=2*W+GAP,
    bounds=(-50.,-47.,46.,12.),step=.1,max_nodes=20_000_000,max_seconds=int(os.environ.get('DSI_SECS','1500')),straight_vias=True,field=FIELD,via_cost=3.,straight_before=8,smooth='keep_vias',via_gap=.1275,max_turn=90,reverse_vias=True,via_dir=True,turn_cost=.02,no_via=nv)
  def lane_head(lane):
@@ -68,7 +71,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   head=lane_head(lane);gx,gy=GATES[lane]
   fa=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':g_}for g_ in
    (box(gx-.75,gy-1.2,gx-.65,gy+.4),box(gx+.65,gy-1.2,gx+.75,gy+.4),box(gx-.75,gy-1.3,gx+.75,gy-1.2))]
-  m=cached(json.dumps(['dsi-a14',lane,GATES[lane],head[-1],FIELD,no_via]),lambda:run(own(lane)+fa+POCKET_FENCE,'PAIR_'+lane,(*head[-1],'top'),(gx,gy,'bottom'),int(os.environ.get('DSI_MAXV','6')),no_via))
+  m=cached(json.dumps(['dsi-a15',lane,GATES[lane],head[-1],FIELD,no_via]),lambda:run(own(lane)+fa+POCKET_FENCE,'PAIR_'+lane,(*head[-1],'top'),(gx,gy,'bottom'),int(os.environ.get('DSI_MAXV','6')),no_via,box(-50.,-13.,-41.9,6.).difference(box(*TURN[lane]))))
   memo[k_]=m;return m
  def hold(lane,m):
   # stand-in for a lane's first half while the others are planned: its two lines with their pair spacing and
