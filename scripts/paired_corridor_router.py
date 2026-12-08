@@ -7,7 +7,7 @@ Derived from local_copper_router.py; does not change existing single-net searche
 import time,math,heapq,json
 from shapely.geometry import Point,LineString
 from shapely.strtree import STRtree
-def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,max_nodes=600000,max_seconds=70,straight_vias=False,field=.45,via_cost=.7,straight_before=0,smooth=True,via_gap=None,max_turn=None,no_via=None):
+def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,max_nodes=600000,max_seconds=70,straight_vias=False,field=.45,via_cost=.7,straight_before=0,smooth=True,via_gap=None,max_turn=None,no_via=None,reverse_vias=False):
  STEP=step;X0,Y0,X1,Y1=bounds;NX=round((X1-X0)/STEP)+1;NY=round((Y1-Y0)/STEP)+1
  def wire(x,y,l):return {'route_type':'wire','x':x,'y':y,'width':width,'layer':l}
  def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':round(2*(field+.225),6),'via_hole_diameter':.3}
@@ -66,7 +66,7 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
    if dlast and di*dlast[0]+dj*dlast[1]<-1e-9:continue
    if din:
     # macro move: 8 steps straight on along the arrival direction
-    if (di,dj)!=din:continue
+    if (di,dj)!=din and not(reverse_vias and (di,dj)==(-din[0],-din[1])):continue   # reverse_vias: or straight back
     ii,kk=i+8*di,k+8*dj
     if not (0<=ii<NX and 0<=kk<NY) or not all(valid_point(i+z*di,k+z*dj,l)for z in range(1,9)):continue
     qq=xy(ii,kk)

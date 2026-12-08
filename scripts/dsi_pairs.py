@@ -54,13 +54,13 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   # lane is searched again
   no_via=[]
   for attempt in range(int(os.environ.get('DSI_ATTEMPTS','6'))):
-   key=json.dumps(['dsi-corridor9',lane,head[-1],tail[0],FIELD,[list(map(lambda v:round(v,2),q))for q in no_via]])
+   key=json.dumps(['dsi-corridor10',lane,head[-1],tail[0],FIELD,[list(map(lambda v:round(v,2),q))for q in no_via]])
    i=SI[0]
    if i<len(cache)and cache[i]['key']==key:mid=cache[i]['route'];SI[0]+=1
    else:
     t=time.monotonic()
     mid=corridor(objs,pair,(*head[-1],'top'),(*tail[0],'bottom'),['top','bottom','inner2'],int(os.environ.get('DSI_MAXV','6')),width=2*W+GAP,
-     bounds=(-40.,-47.,46.,12.),step=.1,max_nodes=20_000_000,max_seconds=int(os.environ.get('DSI_SECS','1500')),straight_vias=True,field=FIELD,via_cost=3.,straight_before=8,smooth='keep_vias',via_gap=.1275,max_turn=90,no_via=unary_union([Point(q).buffer(.8)for q in no_via])if no_via else None)
+     bounds=(-40.,-47.,46.,12.),step=.1,max_nodes=20_000_000,max_seconds=int(os.environ.get('DSI_SECS','1500')),straight_vias=True,field=FIELD,via_cost=3.,straight_before=8,smooth='keep_vias',via_gap=.1275,max_turn=90,reverse_vias=True,no_via=unary_union([Point(q).buffer(.8)for q in no_via])if no_via else None)
     del cache[i:];cache.append({'key':key,'route':mid});SI[0]+=1;CACHE.write_text(json.dumps(cache))
    centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
    # a layer change straight on into another at the same point is one via pair
@@ -84,18 +84,23 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    assert all(len(g['coords'])>=2 for g in groups),('short corridor group',lane)  # fields kept for the retry
    g0=groups[0]['coords'];n0=normal(g0[0],g0[1]);sideP=1 if (jp[0]-g0[0][0])*n0[0]+(jp[1]-g0[0][1])*n0[1]>0 else -1
    gl=groups[-1]['coords'];nl=normal(gl[-2],gl[-1]);assert abs(nl[0]-1)<1e-6,('corridor must end heading south',lane,nl)
+   # side of each line per group: a corridor that runs straight back out of a layer change swaps its two lines'
+   # sides there (each line keeps to its own via)
+   flips=[]
+   for i,f in enumerate(fields):
+    a=normal(*groups[i]['coords'][-2:]);b=normal(*groups[i+1]['coords'][:2]);flips.append(a[0]*b[0]+a[1]*b[1]<0)
    legs={}
-   for net,sign in((Pn,sideP),(Nn,-sideP)):
+   for net,sign0 in((Pn,sideP),(Nn,-sideP)):
     pad=jp if net==Pn else jn
-    route=[wire(pad[:2],'top')]
+    route=[wire(pad[:2],'top')];sign=sign0
     for i,g in enumerate(groups):
+     if i and flips[i-1]:sign=-sign
      off=LineString(g['coords']).offset_curve(sign*OFF,quad_segs=2,join_style='round');assert off.geom_type=='LineString'
      route+=[wire(p,g['layer'])for p in off.coords]
      if i<len(fields):
-      f=fields[i];a=normal(*g['coords'][-2:]);b=normal(*groups[i+1]['coords'][:2]);d=(a[0]+b[0],a[1]+b[1]);L=math.hypot(*d);fn=(d[0]/L,d[1]/L)
-      # along the bisector, far enough that each via keeps FIELD from the mate's line on both layers when the
-      # corridor turns at the via (FIELD / cos of half the turn)
-      k=FIELD/max(.7,fn[0]*a[0]+fn[1]*a[1])
+      # the corridor runs straight into every layer change (and straight on or straight back out of it): the via
+      # pair sits square to the arrival, FIELD either side
+      f=fields[i];fn=normal(*g['coords'][-2:]);k=FIELD
       xy=(f['x']+fn[0]*sign*k,f['y']+fn[1]*sign*k);route+=[wire(xy,g['layer']),via(xy,g['layer'],groups[i+1]['layer']),wire(xy,groups[i+1]['layer'])]
     L_=groups[-1]['layer'];east=sign>0   # this line is east of the centre at the corridor's end
     if net==Pn:
