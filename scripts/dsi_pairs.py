@@ -53,6 +53,21 @@ D3_HAND={'DSI1_D3_N':[((-21.9,-11.1),'top'),((-22.08,-11.28),'top'),((-22.35,-11
  'DSI1_D3_P':[((-21.85,-11.5),'top'),((-22.27,-11.92),'top'),((-22.35,-11.92),'top'),'via',((-21.95,-11.92),'bottom'),((-21.8,-11.77),'bottom')]}
 D3_JOIN=-21.7   # the pair's centreline starts here, due east into the search's start (the lines' offsets turn with it)
 TOP_END={'DSI1_D3'}
+# length match: DSI1_D3 takes the short way (J2's east column, under the pocket lanes) and is ~47 mm shorter than the
+# other lanes; a square-wave serpentine of its centreline on its bottom run along y -30.1 (legs 1.2 mm apart, so a
+# pair edge 0.75 mm = 5 widths from the next leg; 0.3 mm chamfers; each up-and-down bump turns left, right, right,
+# left, so P and N stay matched) between CTRL_RUN's vias north (y -25.4) and DSI1_D0's inner2 lane south (y -33.5)
+MEANDER={'DSI1_D3':{'x0':4.4,'d':1.2,'n':8,'ytop':-26.0,'ybot':-32.8,'ch':.3}}
+def meander(centre,m):
+ xs=[m['x0']+i*m['d']for i in range(m['n'])]
+ for i,(u,v)in enumerate(zip(centre,centre[1:])):
+  if u['route_type']==v['route_type']=='wire'and u['layer']==v['layer']and abs(u['y']-v['y'])<1e-3 and u['x']<xs[0]-.5 and v['x']>xs[-1]+.5:
+   Y=u['y'];yc=Y;pts=[]
+   for j,x in enumerate(xs):
+    yt=Y if j==len(xs)-1 else(m['ytop']if j%2==0 else m['ybot']);sg=1 if yt>yc else -1;ch=m['ch']
+    pts+=[(x-ch,yc),(x,yc+sg*ch),(x,yt-sg*ch),(x+ch,yt)];yc=yt
+   return centre[:i+1]+[{**u,'x':round(x,6),'y':round(y,6)}for x,y in pts]+centre[i+1:]
+ raise AssertionError(('meander: no straight run',m))
 # each lane's place in the bottom gate between NVME_REFCLK's vias and HDMI_DDC_SDA's via south of J2
 GATES=json.loads(os.environ.get('DSI_GATES','{"DSI1_D2":[-25.85,-14.3],"DSI1_CLK":[-25.0,-14.3],"DSI1_D1":[-24.15,-14.3],"DSI1_D0":[-23.3,-14.3]}'))
 W=.15;GAP=.15;OFF=(W+GAP)/2;FIELD=.32;SPACING=.25
@@ -181,6 +196,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
       continue
     cc.append(q)
    centre=cc
+   if lane in MEANDER:centre=meander(centre,MEANDER[lane])
    groups=[{'layer':'bottom'if lane in TOP_END else'top','coords':[]}];fields=[]
    for q in centre:
     if q['route_type']=='via':fields.append(q);groups.append({'layer':q['to_layer'],'coords':[]})
