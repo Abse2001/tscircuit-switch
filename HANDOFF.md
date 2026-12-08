@@ -1,3 +1,31 @@
+# Carrier MIPI DSI panel routed; 154 → 97 findings (2026-12-08)
+
+Panel: Formike KWH070KQ40-F07 7" 4-lane DSI on J120, fed from the module's DSI1. Bias comes from a TPS65105 and the backlight from a TPS61165. All 40 parts are from JLC (29 Basic) and all sit on the top side.
+
+Latest native: `dist/carrier-display/circuit.json`, SHA256 **e19a1a25fbafeeccf4e3f49ebe795d96e59a3aee556bca9389392a2d141d379f**, **730 tracks / 842 vias / 97 port findings / 0 hard errors**.
+
+- **Plan:** `evidence/routing/carrier-display/routing-plan.json`, 0 failures. It covers 5 DSI lanes (117–122 mm, P−N ≤ 0.49 mm), 11 re-laid slow tracks, the bias/backlight rails, SYS_5V feeds, LCD_RESET_N and LCD_BL_PWM.
+- **Checks:** `scripts/check_carrier_display.sh` passes:
+  - no GND/CTRL_3V3 islands;
+  - every panel net is whole;
+  - SYS_5V islands are unchanged from carrier-hdmi;
+  - vias are 0.30/0.45;
+  - 0 new drill findings.
+- **Open:**
+  - panel VDD (1.8 V label vs 3.0–3.6 V table);
+  - FPC pin-1 and fold;
+  - scan straps;
+  - backlight thermal margin;
+  - VGH headroom;
+  - touch J121 vs the panel's CTP tail;
+  - DSI impedance and skew review;
+  - Linux driver.
+- Not order-ready.
+
+[Details](evidence/routing/carrier-display/README.md).
+
+---
+
 # Carrier fix 2: HDMI TMDS J2→ESD→J80, CEC, +5 V switch; 192 → 154 findings (2026-12-07)
 
 **Design rule (all future work):** minimum via 0.30 mm drill / 0.40 mm pad; the house standard is 0.30/0.45 and all 694 vias use it. Gate: `scripts/check_via_sizes.py <dist dir>`, run by the check scripts.

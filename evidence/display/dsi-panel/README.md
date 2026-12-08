@@ -1,3 +1,5 @@
+> **Superseded (8 Dec 2026):** the carrier now uses the Formike KWH070KQ40-F07 panel. Its circuit is in `scripts/display_panel_netlist.py` and the routed result is described in `evidence/routing/carrier-display/README.md`. The Focus LCDs notes below are kept for reference.
+
 # Selected DSI panel: Focus LCDs E70GA-I-MW800-CB (7 December 2026)
 
 Selected by the user's choice of option 2 ("go with 2, pick a DSI panel"). The module has no display connector; the panel plugs into the **carrier**, fed by the module's 4-lane DSI1 on the CM4 header (RK3566 module v0.1.31 pins 175-196: `MIPI_DSI_TX1_D0..D3`, `CLK`; DSI0 is not brought out). This replaces the RGB ER-TFT070-6 panel and removes the need for a DSI-to-RGB bridge and for the RGB panel's AVDD/VGH/VGL/VCOM rails.
