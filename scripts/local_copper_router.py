@@ -5,7 +5,8 @@ clearance checks. Callers must retain all physical copper and old return-path
 reservations, then independently check each new signal transition/reference.
 Omitting it preserves the previous search behavior.
 Optional via_wire_gap overrides the via-centre to foreign-wire-copper distance (e.g. .351 keeps the 0.30 mm drill
-0.20 mm from track copper); omitted, the previous .345/.350 limits apply.
+0.20 mm from track copper), for new vias and for new track passing existing vias; omitted, the previous
+.345/.350 limits apply.
 """
 import time,math,heapq,json
 from shapely.geometry import Point,LineString
@@ -14,7 +15,8 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
  STEP=step;X0,Y0,X1,Y1=bounds;NX=round((X1-X0)/STEP)+1;NY=round((Y1-Y0)/STEP)+1
  def wire(x,y,l):return {'route_type':'wire','x':x,'y':y,'width':width,'layer':l}
  def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':.45,'via_hole_diameter':.3}
- def gap(o,l):return width/2+(.126 if o['kind']=='via' and l in ['inner1','inner2'] else .121 if o['kind']=='via' else .12001)
+ VG=via_wire_gap-.2245 if via_wire_gap else 0.   # a foreign via's drill keeps via_wire_gap from track copper on every layer
+ def gap(o,l):return width/2+(max(VG,.126 if l in ['inner1','inner2'] else .121) if o['kind']=='via' else .12001)
  QUERY=width/2+.14
  begin=time.monotonic();obs=[o for o in objects if o['net']!=n];trees={l:STRtree([o['g'] for o in obs if l in o['layers']]) for l in layers};layobs={l:[o for o in obs if l in o['layers']] for l in layers};allobs=list(objects if via_obstacles is None else via_obstacles);vt=STRtree([o['g'] for o in allobs]);wc={};ec={};vc={}
  def xy(i,k):return (round(X0+i*STEP,8),round(Y0+k*STEP,8))
