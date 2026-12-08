@@ -249,9 +249,10 @@ def sfan(i):
 assert sfan(0),'no clear sync stub fan'
 for n,r in stub_s.items():emit(r,n,'sstub-'+n)
 print('U230 sync stubs',{n:(r[-1]['x'],r[-1]['y'])for n,r in stub_s.items()},flush=True)
-# J120's pads are left only from their north ends: a line leaving south runs under the housing and round the
-# connector's end, outside every line still to come from the north
-c.objects.append({'id':'J120-south-keepout','kind':'wire','net':'J120_HOUSING','layers':{'bottom'},'g':box(-5.6,-31.0,19.6,-30.21)})
+# J120's signal pads are left only from their north ends: a line leaving south runs under the housing and round the
+# connector's end, outside every line still to come from the north. GND drops may go south (a short stub to a tented
+# via under the housing): the strip carries the GND net so only they pass
+c.objects.append({'id':'J120-south-keepout','kind':'wire','net':'GND','layers':{'bottom'},'g':box(-5.6,-31.0,19.6,-30.21)})
 stub_j={}
 for n in lcd:
  k=jpad(n);x,y,_=P(*k);stub_j[n]=[wire((x,y),'bottom',.15),wire((x,-27.4),'bottom',.15)]
