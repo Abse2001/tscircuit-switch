@@ -57,7 +57,11 @@ function fixed(traces:any[]){const hs:Record<string,any[]>={complete:[],error:[]
 const PH:Record<number,[string,string]>={80:['ctrl-3v3-final-escape','ctrl'],124:['system-local-5v','sys'],127:['aon-local-ground-restoration','host']};
 // C602's old bottom-side supply stub leaves phase 80 (its pad moves to the top; the plan joins it again through the
 // planes)
-const CPLAN=JSON.parse(readFileSync('evidence/controller/ctrl-3v3-final-escape.json','utf8'));
+// U60.22's via keeps the outer-drill repair's position (y -22.1275: 0.2 mm drill-to-track off CTRL_BTN_CAPTURE_N), which
+// the plain phase-80 replay would undo
+const ODR=JSON.parse(readFileSync('evidence/routing/outer-drill-repair/plan.json','utf8')).paths.find((a:any)=>a.replaces_track==='completed_ctrl_3v3_0');
+const CPLAN0=JSON.parse(readFileSync('evidence/controller/ctrl-3v3-final-escape.json','utf8'));
+const CPLAN={...CPLAN0,paths:CPLAN0.paths.map((x:any)=>x.connection==='.U60 > .pin22'?{...x,route:ODR.route.filter((q:any,i:number,r:any[])=>!(i>0&&q.route_type==='wire'&&r[i-1].route_type==='wire'&&q.x===r[i-1].x&&q.y===r[i-1].y&&q.layer===r[i-1].layer))}:x)};
 const C602_OLD='.C602 > .pin1';
 // saved traces re-laid by the plan (relays round the panel parts and the DSI pairs; NVME_REFCLK's layer change, replayed
 // in phase 127) keep their trace ids
