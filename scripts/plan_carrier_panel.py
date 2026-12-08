@@ -299,7 +299,7 @@ while JI[0]+1<len(jobs):
     b=P(*q);r=search('SYS_5V',a,b,TBI,4,around(a,b,m=6),.05);add('SYS_5V',r,k,'power')
   print('ok',len(paths),kind,net,s,flush=True)
  except(RuntimeError,AssertionError)as e:
-  print('FAIL',kind,net,s,g,str(e)[:300],flush=True);failures.append({'job':[kind,net,list(s)if isinstance(s,tuple)else s,list(g)if g else None],'error':str(e)[:400]})
+  import traceback;print('FAIL',kind,net,s,g,str(e)[:300]or traceback.format_exc()[-1500:],flush=True);failures.append({'job':[kind,net,list(s)if isinstance(s,tuple)else s,list(g)if g else None],'error':str(e)[:400]})
   if os.environ.get('DISPLAY_KEEP_GOING')!='1':break
 report={}
 for p_ in paths:report.setdefault(p_['net'],{'length_mm':0,'vias':0});report[p_['net']]['length_mm']=round(report[p_['net']]['length_mm']+plen(p_['route']),3);report[p_['net']]['vias']+=sum(q['route_type']=='via'for q in p_['route'])

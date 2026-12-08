@@ -168,7 +168,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     route=[wire(pad[:2],'top')];sign=sign0
     for i,g in enumerate(groups):
      if i and flips[i-1]:sign=-sign
-     off=LineString(g['coords']).offset_curve(sign*OFF,quad_segs=2,join_style='round');assert off.geom_type=='LineString'
+     off=LineString(g['coords']).simplify(1e-3).offset_curve(sign*OFF,quad_segs=2,join_style='round');assert off.geom_type=='LineString',('offset',lane,net,g['layer'],[(round(x,2),round(y,2))for x,y in g['coords']])
      route+=[wire(p,g['layer'])for p in off.coords]
      if i<len(fields):
       # the corridor runs straight into every layer change (and straight on or straight back out of it): the via
