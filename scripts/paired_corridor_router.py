@@ -7,10 +7,10 @@ Derived from local_copper_router.py; does not change existing single-net searche
 import time,math,heapq,json
 from shapely.geometry import Point,LineString
 from shapely.strtree import STRtree
-def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,max_nodes=600000,max_seconds=70,straight_vias=False):
+def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,max_nodes=600000,max_seconds=70,straight_vias=False,field=.45,via_cost=.7):
  STEP=step;X0,Y0,X1,Y1=bounds;NX=round((X1-X0)/STEP)+1;NY=round((Y1-Y0)/STEP)+1
  def wire(x,y,l):return {'route_type':'wire','x':x,'y':y,'width':width,'layer':l}
- def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':1.35,'via_hole_diameter':.3}
+ def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':round(2*(field+.225),6),'via_hole_diameter':.3}
  def gap(o,l):return width/2+(.126 if o['kind']=='via' and l in ['inner1','inner2'] else .121 if o['kind']=='via' else .12001)
  QUERY=width/2+.14
  begin=time.monotonic();obs=[o for o in objects if o['net']!=n];trees={l:STRtree([o['g'] for o in obs if l in o['layers']]) for l in layers};layobs={l:[o for o in obs if l in o['layers']] for l in layers};allobs=list(objects);vt=STRtree([o['g'] for o in allobs]);wc={};ec={};vc={}
@@ -27,12 +27,13 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
   key=(i,k)
   if key in vc:return vc[key]
   q=Point(*xy(i,k));ok=True
-  for z in vt.query(q.buffer(1.05)):
+  for z in vt.query(q.buffer(field+.6)):
    o=allobs[int(z)]
-   if o['kind']=='pad':need=.67501 if o['net']==n else .82501
-   elif o['kind']=='via':need=.82501 # full virtual field radius plus .15 copper clearance
+   # field: half the spacing of the two real vias (default .45: a 1.35 mm virtual field, .90 mm via pitch)
+   if o['kind']=='pad':need=field+(.22501 if o['net']==n else .37501)
+   elif o['kind']=='via':need=field+.37501 # full virtual field radius plus .15 copper clearance
    elif o['net']==n:continue
-   else:need=.82501
+   else:need=field+.37501
    if q.distance(o['g'])<need:ok=False;break
   vc[key]=ok;return ok
  def h(i,k,l):
@@ -77,7 +78,7 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
   if vias<maxvias and len(layers)>1 and canvia(i,k):
    for ll in layers:
     if ll==l or not valid_point(i,k,ll):continue
-    ss=(i,k,ll,vias+1);ng=g+.7
+    ss=(i,k,ll,vias+1);ng=g+via_cost
     if ng>=cost.get(ss,1e100)-1e-9:continue
     cost[ss]=ng;prev[ss]=s;heapq.heappush(queue,(ng+h(i,k,ll),counter,ng,ss));counter+=1
  if winner is None:raise RuntimeError(f'No bounded route {n}: {expanded} nodes, {time.monotonic()-begin:.1f}s')
