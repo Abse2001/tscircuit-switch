@@ -113,6 +113,9 @@ for o in c.objects:
  if o['kind']=='via':o['g']=o['g'].buffer(.005)
 for q in c.j:
  if q['type']=='pcb_hole':c.objects.append({'id':q['pcb_hole_id'],'kind':'wire','net':'NPTH_CLEARANCE_RESERVATION','layers':{'top','inner1','inner2','bottom'},'g':Point(q['x'],q['y']).buffer(q['hole_diameter']/2+.08)})
+# board edge: the build's DRC keeps copper 0.35 mm inside the outline (0.12 mm track gap + this 0.25 mm band)
+_bd=[q for q in c.j if q['type']=='pcb_board'][0];_hw,_hh=_bd['width']/2,_bd['height']/2
+c.objects.append({'id':'board-edge','kind':'wire','net':'BOARD_EDGE_RESERVATION','layers':{'top','inner1','inner2','bottom'},'g':box(-_hw-5,-_hh-5,_hw+5,_hh+5).difference(box(-_hw+.25,-_hh+.25,_hw-.25,_hh-.25))})
 strip=lambda q:{k:v for k,v in q.items()if k not in('start_pcb_port_id','end_pcb_port_id','copper_pour_id','is_inside_copper_pour')}
 relay_prefix={};relay_suffix={}
 for tid,(keep,tail) in RELAY.items():

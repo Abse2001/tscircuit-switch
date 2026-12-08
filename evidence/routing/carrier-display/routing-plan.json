@@ -9170,15 +9170,15 @@
       },
       {
        "route_type": "wire",
-       "x": 9.660002,
-       "y": -47.48,
+       "x": 7.810002,
+       "y": -46.13,
        "width": 0.3,
        "layer": "top"
       },
       {
        "route_type": "via",
-       "x": 9.660002,
-       "y": -47.48,
+       "x": 7.810002,
+       "y": -46.13,
        "from_layer": "top",
        "to_layer": "bottom",
        "via_diameter": 0.45,
@@ -9186,8 +9186,22 @@
       },
       {
        "route_type": "wire",
-       "x": 9.660002,
-       "y": -47.48,
+       "x": 7.810002,
+       "y": -46.13,
+       "width": 0.3,
+       "layer": "bottom"
+      },
+      {
+       "route_type": "wire",
+       "x": 10.910002,
+       "y": -45.98,
+       "width": 0.3,
+       "layer": "bottom"
+      },
+      {
+       "route_type": "wire",
+       "x": 11.060002,
+       "y": -45.93,
        "width": 0.3,
        "layer": "bottom"
       },
@@ -9837,15 +9851,15 @@
       },
       {
        "route_type": "wire",
-       "x": 13.16004,
-       "y": -46.94,
+       "x": 13.21004,
+       "y": -46.84,
        "width": 0.3,
        "layer": "top"
       },
       {
        "route_type": "via",
-       "x": 13.16004,
-       "y": -46.94,
+       "x": 13.21004,
+       "y": -46.84,
        "from_layer": "top",
        "to_layer": "bottom",
        "via_diameter": 0.45,
@@ -9853,22 +9867,15 @@
       },
       {
        "route_type": "wire",
-       "x": 13.16004,
-       "y": -46.94,
+       "x": 13.21004,
+       "y": -46.84,
        "width": 0.3,
        "layer": "bottom"
       },
       {
        "route_type": "wire",
-       "x": 9.81004,
-       "y": -47.99,
-       "width": 0.3,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": 9.51004,
-       "y": -47.99,
+       "x": 7.66004,
+       "y": -46.64,
        "width": 0.3,
        "layer": "bottom"
       },
@@ -14942,7 +14949,7 @@
    "vias": 2
   },
   "LCD_BIAS_DRVN": {
-   "length_mm": 5.005,
+   "length_mm": 6.072,
    "vias": 2
   },
   "LCD_VGL_PUMP": {
@@ -14962,7 +14969,7 @@
    "vias": 0
   },
   "LCD_VGL": {
-   "length_mm": 31.934,
+   "length_mm": 31.524,
    "vias": 2
   },
   "LCD_VGH": {
