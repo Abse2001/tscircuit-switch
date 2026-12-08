@@ -106,6 +106,8 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    n_=normal((back['x'],back['y']),(q['x'],q['y']))
    for s_ in(1,-1):c.objects.append({'id':'dsi-hold','kind':'via','net':'DSI_HOLD_'+lane,'layers':{'top','inner1','inner2','bottom'},'g':Point(q['x']+n_[0]*s_*FIELD,q['y']+n_[1]*s_*FIELD).buffer(.225),'tmp':lane})
  def route_lane(lane):
+  if os.environ.get('DSI_DUMP_B')==lane:   # debug: the copper as this lane's second half sees it
+   import pickle;pickle.dump([(o['kind'],o['net'],sorted(o['layers']),o['g'])for o in own(lane)if o['g'].intersects(box(-30,-46,42,-8))],open(os.environ['DSI_DUMP_FILE'],'wb'));sys.exit(0)
   Pn,Nn=lane+'_P',lane+'_N';jp,jn=P(pin(Pn,'J2')),P(pin(Nn,'J2'));kp,kn=P(pin(Pn,'J120')),P(pin(Nn,'J120'))
   assert abs(jp[0]-jn[0])<1e-6 and jn[1]>jp[1],('J2 pads',lane)
   head=lane_head(lane)
