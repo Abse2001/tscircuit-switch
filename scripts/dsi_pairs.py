@@ -58,6 +58,9 @@ def plan(c,check,objs_of,cache,SI,CACHE):
  paths=[];report={};res=[]
  YG=json.loads(os.environ.get('DSI_YG','{}'))   # per-lane corridor end heights at J120 (default -38.6)
  memo={}
+ # centrelines of the gated lanes routed so far: walls on every layer for the next ones (a later lane must not hop
+ # over an earlier one by changing layer; it nests outside it)
+ walls=[]
  def cached(key,fn):
   i=SI[0]
   if i<len(cache)and cache[i]['key']==key:SI[0]+=1;return cache[i]['route']
@@ -136,7 +139,8 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     fb=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(ax-.75,ay-.5,ax+.75,ay-.4)}]
     # the lanes leave their gates in gate order: none passes under a gate west of its own (the outer lanes drop there)
     if any(GATES[l][0]<ax for l in GATES):fb.append({'id':'dsi-gate-west','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(-50.,-30.,ax-.48,ay-1.2)})
-    m2=cached(json.dumps(['dsi-b15',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]),lambda:run(objs+fence+fb,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
+    ww=[{'id':'dsi-wall','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':w_}for w_ in walls]
+    m2=cached(json.dumps(['dsi-b15',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]+([['walls',len(walls)]]if walls else[])),lambda:run(objs+fence+fb+ww,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
     mid=m1+m2
    else:mid=cached(json.dumps(['dsi-c13',lane,head[-1],tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*head[-1],'top'),(*tail[0],'bottom'),mv,no_via))
    centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
@@ -208,6 +212,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    no_via+=near
   if any(bad.values()):raise AssertionError(('DSI pair geometry',lane,{k:v[:4]for k,v in bad.items()}))
   c.objects[:]=[o for o in c.objects if o.get('tmp')!=lane]
+  if lane in GATES:walls.append(LineString([(q['x'],q['y'])for q in m2 if q['route_type']=='wire']).buffer(.2))
   for net,route in legs.items():
    c.objects.extend(objs_of(route,net,'dsi-'+net))
    paths.append({'net':net,'connection':f'.J2 > .pin{pin(net,"J2")[1]}','width_mm':W,'kind':'dsi','route':route})
