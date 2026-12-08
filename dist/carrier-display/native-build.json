@@ -1,0 +1,21 @@
+{
+  "status": "CARRIER_DISPLAY_NATIVE_CANDIDATE_REQUIRES_ALL_INDEPENDENT_CHECKS",
+  "stage": "routed",
+  "input_sha256": "276ace2418689f50510b5538b63ecaba71b90b60e5fbcf7d38d97bd2d44b7069",
+  "tracks": 730,
+  "vias": 842,
+  "expected_tracks": 730,
+  "expected_vias": 842,
+  "new_path_vias": 148,
+  "hard_errors": [],
+  "pending_relay_findings": 0,
+  "removed_tracks": [
+    "completed_ctrl_3v3_1",
+    "saved_phase_null_68_0",
+    "saved_phase_null_6_1",
+    "saved_phase_null_6_2"
+  ],
+  "port_findings": 97,
+  "baseline_port_findings": 154,
+  "order_ready": false
+}

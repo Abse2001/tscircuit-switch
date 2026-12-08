@@ -209,6 +209,9 @@ for n_,ls_ in PRELINK.items():
 TREES=SMALL+RAILS+['LCD_BL_PWM','LCD_RESET_N']   # PWM first: J2.49 leaves west, across J2.45's (RESET_N) column
 for n in TREES:jobs.append(('tree',n,None,None))
 jobs.append(('sys',None,None,None))
+# existing parts whose only ground was a top-pour sliver that the panel's slow lines now cross: a short drop (last, after the cached jobs) of their own
+jobs.append(('drop','GND',('Y60',2),None))
+jobs.append(('drop','GND',('C609',2),None))   # C609: the nearest via room is past C602's pads (wider box below)
 if os.environ.get('DSI_ONLY')=='1':jobs=[j for j in jobs if j[0]in('dsi','relay')]
 # ---------------------------------------------------------------- run ---------------------------------------------
 CACHE=Path(os.environ.get('DISPLAY_CACHE',str(E/'route-cache.json')))
@@ -334,9 +337,9 @@ while JI[0]+1<len(jobs):
    paths.append({'net':net,'connection':conn(s),'width_mm':.3,'kind':'power','phase':phase_of(net),'route':r})
   elif kind=='drop':
    a=P(*s);pl=PLANE[net];layers=[a[2],pl[0]]
-   jw=.2 if s[0]=='J120'else None   # J120 pads: 0.2 mm out of the 0.5 mm pitch row
+   jw=.2 if s[0]=='J120'else .15 if s==('C609',2)else None   # J120 pads: 0.2 mm out of the 0.5 mm pitch row
    guard=[{'id':'pending-pad','kind':'wire','net':'PAD_GUARD','layers':{a[2]},'g':Point(P(*q)[:2]).buffer(.55)}for q in PENDING if q!=s and .8<math.dist(P(*q)[:2],a[:2])<3]
-   r=search(net,a,None,layers,1,around(a,m=2.5),.05,plane=pl,secs=120,w=jw,extra=guard,tag=('w.2'if jw else'')+'+pp');add(net,r,s,'drop')
+   r=search(net,a,None,layers,1,around(a,m=5. if s==('C609',2) else 2.5),.05,plane=pl,secs=120,w=jw,extra=guard,tag=('w.2'if jw else'')+'+pp');add(net,r,s,'drop')
   elif kind=='sys':
    src=[q for q in ports_of['SYS_5V']if q[0]not in NEW]
    for k in sorted(q for q in ports_of['SYS_5V']if q[0]in NEW):
