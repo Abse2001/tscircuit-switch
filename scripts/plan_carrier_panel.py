@@ -29,7 +29,7 @@ R=Path(__file__).resolve().parents[1];D=R/'dist/carrier-display-parts';E=R/'evid
 raw=(D/'circuit.json').read_bytes();sha=hashlib.sha256(raw).hexdigest();c=Context(D/'circuit.json',sha)
 NL=json.loads((R/'evidence/display/dsi-panel/netlist.json').read_text());NEW=set(NL['parts'])|{'C602'}
 rf={'USB_HOST_N','USB_HOST_P','HUB_UPSTREAM_N','HUB_UPSTREAM_P','CTRL_USB_N','CTRL_USB_P','CTRL_SWITCH_USB_N','CTRL_SWITCH_USB_P','AUDIO_USB_N','AUDIO_USB_P','USB_PORT3_N','USB_PORT3_P','USB_PORT2_N','USB_PORT2_P','USB_PORT7_N','USB_PORT7_P','AUDIO_XTI','AUDIO_XTO','HUB_XTAL1','HUB_XTAL2','CTRL_XIN','CTRL_XOUT','CTRL_XTAL_OUT'}
-SLOW_HDMI=('HDMI_DDC_','HDMI_HPD','HDMI_CEC','HDMI_PORT_5V')
+SLOW_HDMI=('HDMI_DDC_','HDMI_HPD','HDMI_CEC','HDMI_PORT_CEC','HDMI_PORT_5V')   # CEC (connector side too): ~400 bit/s, no RF margin
 # PCIe sideband lines are slow open-drain/reset signals: no RF spacing or reference reservations
 SLOW_PCIE=('PCIE_PERST_N','PCIE_CLKREQ_N','PCIE_WAKE_N')
 RF_EXTRA=.30
@@ -198,7 +198,7 @@ RAILS=['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_BL_SW','LCD_VGL','LCD_VGH','LCD_VCOM','
 PRELINK={'LCD_AVDD':[(('D230',1),('U231',9))]}
 for n_,ls_ in PRELINK.items():
  for a_,b_ in ls_:jobs.append(('link',n_,a_,b_))
-TREES=SMALL+RAILS+['LCD_RESET_N','LCD_BL_PWM']
+TREES=SMALL+RAILS+['LCD_BL_PWM','LCD_RESET_N']   # PWM first: J2.49 leaves west, across J2.45's (RESET_N) column
 for n in TREES:jobs.append(('tree',n,None,None))
 jobs.append(('sys',None,None,None))
 if os.environ.get('DSI_ONLY')=='1':jobs=[j for j in jobs if j[0]in('dsi','relay')]
