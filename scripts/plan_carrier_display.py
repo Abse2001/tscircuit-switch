@@ -130,6 +130,12 @@ jobs=[]   # (kind, net, start_port, goal) goal: port key or None
 # a DSI inner2 leg passing under J120 would take it
 for k in sorted(ports_of['GND']):
  if k[0]=='J120':jobs.append(('drop','GND',k,None))
+# decoupling and pull-up drops next: each a short stub to a via beside its pad, before longer nets close round them
+FIXED_DROP={('U230',3):[(0,1)],('U230',12):[(0,1),(.7071,.7071)],('U230',24):[(.7071,-.7071),(1,0)],('U230',13):[(.7071,.7071),(0,1)]}
+tied=set()
+for net in('GND','CTRL_3V3'):
+ for k in sorted(ports_of[net]):
+  if k[0]in NEW and k not in tied and k not in FIXED_DROP and k not in(('U230',49),('U230',8),('U230',35),('U231',25)):jobs.append(('drop',net,k,None))
 # U230's enable and I2C nets leave the north face between its decoupling capacitors and pin 12's via: routed before
 # the DSI lines, which would otherwise dive to inner2 right in front of them
 BRIDGE_CTL=['LCD_BRIDGE_EN','LCD_BRIDGE_SCL','LCD_BRIDGE_SDA']
@@ -163,14 +169,10 @@ TREES=['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGH_CPI','LCD_VGH_PUMP','LCD
 for n in TREES:jobs.append(('tree',n,None,None))
 # plane nets: J120.7 (LCD_DVDD) to its capacitor, then a drop per pad. U230's power pins inside the fan-out have fixed
 # drops (below); its decoupling capacitors drop to the planes beside it
-TIES=[('J120',7,'C2307',1)]
+TIES=[]
 for a,ap,b,bp in TIES:jobs.append(('tie',net_of((a,ap)),(a,ap),(b,bp)))
 assert all(net_of((a,ap))==net_of((b,bp))for a,ap,b,bp in TIES)
 tied={(b,bp)for a,ap,b,bp in TIES}
-FIXED_DROP={('U230',3):[(0,1)],('U230',12):[(0,1),(.7071,.7071)],('U230',24):[(.7071,-.7071),(1,0)],('U230',13):[(.7071,.7071),(0,1)]}
-for net in('GND','CTRL_3V3'):
- for k in sorted(ports_of[net]):
-  if(k[0]in NEW or k==('J120',7))and k not in tied and k not in FIXED_DROP and k not in(('U230',49),('U230',8),('U230',35),('U231',25)):jobs.append(('drop',net,k,None))
 jobs.append(('sys',None,None,None))
 for tid in LATE_RELAY:jobs.append(('relay',c.trace_nets[tid],tid,None))
 # ---------------------------------------------------------------- run ---------------------------------------------
@@ -210,9 +212,9 @@ fixed_paths=[]
 # pin 3's via lands in the inner2 plane's clearance void round POWER_BUTTON_N's old inner2 diagonal, which is re-laid
 # (LATE_RELAY) away from U230; the plane is poured again at build, and the build's connectivity check covers it
 NOPLANE={('U230',3)}
-def place_fixed(k,net,to,dirs):
+def place_fixed(k,net,to,dirs,dmin=.7):
  x,y,_=P(*k)
- for d in[round(.7+.05*i,2)for i in range(30)]:
+ for d in[round(dmin+.05*i,2)for i in range(30)]:
   for ux,uy in dirs:
    e=(round(x+ux*d,3),round(y+uy*d,3));r=stub([(x,y),e],e,to,.2)
    if net in PLANE and k not in NOPLANE and not PLANE[net][1].covers(Point(e).buffer(.225)):continue
@@ -260,7 +262,11 @@ stub_s={'LCD_DE':bstub([P('U230',28)[:2],(28.0,-26.1),(27.95,-26.55)]),'LCD_VSYN
 # and round the connector's end, outside every line still to come from the north. GND drops may go south (a short
 # stub to a tented via under the housing): the strip carries the GND net so only they pass
 # gap at J120.6: the old LCD_VCOM trace leaves south there
-for x0_,x1_ in((-5.6,-2.95),(-2.45,-1.6),(0.13,13.0)):c.objects.append({'id':'J120-south-keepout','kind':'wire','net':'GND','layers':{'bottom'},'g':box(x0_,-31.0,x1_,-30.21)})
+for x0_,x1_ in((-5.6,-2.95),(-1.95,-1.6),(0.13,13.0)):c.objects.append({'id':'J120-south-keepout','kind':'wire','net':'GND','layers':{'bottom'},'g':box(x0_,-31.0,x1_,-30.21)})
+# J120.7 (panel logic supply, CTRL_3V3) drops straight south through the strip's gap to a via onto the inner2 plane;
+# its capacitor C2307 drops to the planes on its own
+j7=place_fixed(('J120',7),'CTRL_3V3','inner2',[(0,-1)],dmin=2.0)
+paths.append({'net':'CTRL_3V3','connection':conn(('J120',7)),'width_mm':.2,'kind':'drop','phase':phase_of('CTRL_3V3'),'route':j7});print('J120.7 via',j7[-1]['x'],j7[-1]['y'],flush=True)
 # the sync pads (between them) drop south to vias under the housing: north of them the crystal's top-side pads and the
 # MCU's vias leave no via site, and a line climbing past them seals its neighbours
 stub_js={'LCD_DE':bstub([P(*jpad('LCD_DE'))[:2],(-1.2,-30.3),(-1.15,-30.7)]),'LCD_VSYNC':bstub([P(*jpad('LCD_VSYNC'))[:2],(-0.7,-31.2)]),
