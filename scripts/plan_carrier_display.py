@@ -130,12 +130,19 @@ jobs=[]   # (kind, net, start_port, goal) goal: port key or None
 # a DSI inner2 leg passing under J120 would take it
 for k in sorted(ports_of['GND']):
  if k[0]=='J120':jobs.append(('drop','GND',k,None))
+# U230's enable and I2C nets leave the north face between its decoupling capacitors and pin 12's via: routed before
+# the DSI lines, which would otherwise dive to inner2 right in front of them
+BRIDGE_CTL=['LCD_BRIDGE_EN','LCD_BRIDGE_SCL','LCD_BRIDGE_SDA']
+for n in BRIDGE_CTL:jobs.append(('tree',n,None,None))
 for n in DSI:jobs.append(('sig',n,j2(n),newpin(n)))
 for tid in RELAY:
  if tid not in LATE_RELAY:jobs.append(('relay',c.trace_nets[tid],tid,None))
 # U230's exposed pad joins GND pins 8 (north face) and 35 (south face) straight across (no via in pad); pin 13 (the
 # east face's north corner) has a fixed drop
 jobs.append(('tie','GND',('U230',49),('U230',8)));jobs.append(('tie','GND',('U230',49),('U230',35)))
+# U231's exposed pad likewise joins its GND pins 7 (south row) and 19 (north row): a 0.65 mm pitch leaves no via site
+# between the pins
+jobs.append(('tie','GND',('U231',25),('U231',7)));jobs.append(('tie','GND',('U231',25),('U231',19)))
 # RGB fan-out: fixed geometry (below), not searched. With the bridge's red/blue swap (display_bridge_netlist) and U230
 # at rotation 90, U230's ring read counter-clockwise is B7..B2 (north face, east to west), B1..R7 (west face, north to
 # south), R6..R0, DE, VS, HS, DCLK (south face, west to east): J120's pad order, so no line crosses another. The sync
@@ -152,7 +159,7 @@ for n in lcd:jobs.append(('sig',n,jpad(n),newpin(n)))
 # multi-pin local nets: every pin joins the tree (start = the unconnected pin nearest the tree)
 TREES=['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VGL','LCD_VGH','LCD_VCOM','LCD_RESET_N',
  'LCD_BIAS_FB','LCD_BIAS_FBN','LCD_BIAS_FBP','LCD_BIAS_REF','LCD_VCOM_SET','LCD_BIAS_COMP','LCD_BIAS_DLY1','LCD_BIAS_DLY2','LCD_BIAS_ADJ','LCD_BIAS_FDLY',
- 'LCD_BRIDGE_EN','LCD_BRIDGE_SCL','LCD_BRIDGE_SDA']
+ ]
 for n in TREES:jobs.append(('tree',n,None,None))
 # plane nets: J120.7 (LCD_DVDD) to its capacitor, then a drop per pad. U230's power pins inside the fan-out have fixed
 # drops (below); its decoupling capacitors drop to the planes beside it
@@ -163,7 +170,7 @@ tied={(b,bp)for a,ap,b,bp in TIES}
 FIXED_DROP={('U230',3):[(0,1)],('U230',12):[(0,1),(.7071,.7071)],('U230',24):[(.7071,-.7071),(1,0)],('U230',13):[(.7071,.7071),(0,1)]}
 for net in('GND','CTRL_3V3'):
  for k in sorted(ports_of[net]):
-  if(k[0]in NEW or k==('J120',7))and k not in tied and k not in FIXED_DROP and k not in(('U230',49),('U230',8),('U230',35)):jobs.append(('drop',net,k,None))
+  if(k[0]in NEW or k==('J120',7))and k not in tied and k not in FIXED_DROP and k not in(('U230',49),('U230',8),('U230',35),('U231',25)):jobs.append(('drop',net,k,None))
 jobs.append(('sys',None,None,None))
 for tid in LATE_RELAY:jobs.append(('relay',c.trace_nets[tid],tid,None))
 # ---------------------------------------------------------------- run ---------------------------------------------
@@ -329,6 +336,27 @@ FAN_IN2={'id':'fan-inner2-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'
 # ... nor just south of it (under J120, its strap/rail and sync vias and U230's sync and VCORE vias, which they would
 # wall in): they may pass below y -34 and come up east of x 32
 DSI_SOUTH={'id':'dsi-inner2-south-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'inner2'},'g':box(-30.,-34.,32.,-25.8)}
+# ... nor (with the sync lines) through the band between J120's east-pad vias and the strap resistors south of them,
+# on any layer: that is where the straps and the panel rails leave their vias
+JE_BAND={'id':'j120-east-band-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'top','inner2','bottom'},'g':box(12.4,-37.5,20.3,-30.85)}
+# ... and at J2 they leave the escape vias eastward: a line wrapping round the via grid's west side seals the next lane
+J2_WEST={'id':'dsi-j2-west-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':box(-30.,-12.,-26.8,-5.)}
+# U231 (TPS65150, 0.65 mm pitch): every pin keeps a lane straight out from its pad's outer end, and each small-signal
+# pin a via site at the lane's end, both owned by the pin's net. Without them the wide rails routed first close over
+# the small pins (DLY2, REF, VCOM_SET, ADJ found sealed). Lanes and sites are reservations only: nothing is emitted.
+def lanes(comp,pins,length=1.0,site=.95,lw=None):
+ out=[];cy=P(comp,max(k[1]for k in c.ports if k[0]==comp))[1]   # the exposed pad (last pin) is the centre
+ for pin in pins:
+  x,y,l=P(comp,pin);net=net_of((comp,pin))
+  pad=next(o for o in c.objects if o['kind']=='pad'and l in o['layers']and o['g'].contains(Point(x,y)))
+  x0,y0,x1,y1=pad['g'].bounds;sgn=1 if y>cy else -1;end=y1 if sgn>0 else y0
+  if lw:x0,x1=x-lw/2,x+lw/2
+  out.append({'id':f'lane-{comp}-{pin}','kind':'wire','net':net,'layers':{l},'g':box(x0,min(end,end+sgn*length),x1,max(end,end+sgn*length))})
+  if site and width(net)==.15 and net!='GND':out.append({'id':f'site-{comp}-{pin}','kind':'wire','net':net,'layers':set(ALL),'g':Point(x,end+sgn*site).buffer(.23)})
+ return out
+c.objects+=lanes('U231',[k[1]for k in c.ports if k[0]=='U231'and k[1]!=25])
+# U230's I2C and enable pins (north face, 0.4 mm pitch: no via sites) keep 0.15 mm lanes north past the face
+c.objects+=lanes('U230',[9,10,11],length=.5,site=None,lw=.15)
 print('RGB bundle fixed:',len(fan_r),'lines',round(sum(plen(r)for r in fan_r.values()),1),'mm',flush=True)
 def add(net,route,start,kind):
  bad=check(route,net,[o for o in c.objects if not(net in('GND','CTRL_3V3')and o['net']=='GND_REFERENCE_RESERVATION'and False)])
@@ -356,13 +384,13 @@ for job in jobs:
    a,b=P(*s),P(*g)
    if net.startswith('DSI'):
     pre=esc_route[net];v=(pre[-1]['x'],pre[-1]['y'],'bottom');su=stub_u[net];e=(su[-1]['x'],su[-1]['y'],'inner2')
-    try:r=search(net,v,e,['bottom','inner2','top'],3,BIG,.1,extra=[FAN_IN2,DSI_SOUTH],tag='+r90c')
-    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1,extra=[FAN_IN2,DSI_SOUTH],tag='+r90c')
+    try:r=search(net,v,e,['bottom','inner2','top'],3,BIG,.1,extra=[FAN_IN2,DSI_SOUTH,JE_BAND,J2_WEST],tag='+r90d')
+    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1,extra=[FAN_IN2,DSI_SOUTH,JE_BAND,J2_WEST],tag='+r90d')
     add(net,pre+r[1:]+rev(su)[1:],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
    if net in SYNC:   # inner2 between the fixed vias under J120 and at U230
     sj=stub_js[net];su=stub_s[net];a=(sj[-1]['x'],sj[-1]['y'],'inner2');b=(su[-1]['x'],su[-1]['y'],'inner2')
-    try:r=search(net,a,b,['inner2'],0,around(a,b,m=5),.05)
-    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,a,b,TBI,4,around(a,b,m=9),.05)
+    try:r=search(net,a,b,['inner2'],0,around(a,b,m=7),.05,extra=[JE_BAND],tag='+jb')
+    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,a,b,TBI,4,around(a,b,m=9),.05,extra=[JE_BAND],tag='+jb')
     add(net,sj+r[1:]+rev(su)[1:],s,'signal')
    elif net in stub_e:   # straps from their J120 via
     a=VIRT[s];r=search(net,a,b,TBI,3,around(a,b,m=4),.05);add(net,r,g,'signal')
