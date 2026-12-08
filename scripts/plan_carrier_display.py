@@ -390,6 +390,7 @@ def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=Non
 def around(*pts,m=4.):xs=[p[0]for p in pts];ys=[p[1]for p in pts];return(min(xs)-m,min(ys)-m,max(xs)+m,max(ys)+m)
 BIG=(-34.,-40.,45.,15.)
 STOP=os.environ.get('DISPLAY_STOP')
+RIPPABLE=set(TREES);RIP=[24];RIPPED={};TREE_PATHS=[]
 PENDING={j[2]for j in jobs if j[0]=='drop'and j[2][0]!='J120'}   # 2-pin parts' pads awaiting their drop: a drop does not wrap round them
 for job in jobs:
  kind,net,s,g=job
@@ -433,13 +434,31 @@ for job in jobs:
     k=min(left,key=lambda k:min(math.dist(PV(k)[:2],PV(d)[:2])for d in done));d=min(done,key=lambda d:math.dist(PV(k)[:2],PV(d)[:2]))
     a,b=PV(k),PV(d)
     print('seg',net,k,d,flush=True)
-    try:r=search(net,a,b,TBI if net=='LCD_VCOM'or'inner2'in(a[2],b[2])else TB,2,around(a,b,m=4),.05)
-    except RuntimeError:
-     try:r=search(net,a,b,TBI,4,around(a,b,m=8),.05)
+    def seg():
+     try:return search(net,a,b,TBI if net=='LCD_VCOM'or'inner2'in(a[2],b[2])else TB,2,around(a,b,m=4),.05)
      except RuntimeError:
-      if width(net)<=.3:raise
-      print('retry',net,'at 0.3 mm',flush=True);r=search(net,a,b,TBI,4,around(a,b,m=8),.05,w=.3,tag='w.3')   # wide rails: a 0.3 mm neck where 0.5 cannot reach a fine-pitch pin
-    add(net,r,k,'power'if width(net)>.15 else'signal');done.append(k);left.remove(k)
+      try:return search(net,a,b,TBI,4,around(a,b,m=8),.05)
+      except RuntimeError:
+       if width(net)<=.3:raise
+       print('retry',net,'at 0.3 mm',flush=True);return search(net,a,b,TBI,4,around(a,b,m=8),.05,w=.3,tag='w.3')   # wide rails: a 0.3 mm neck where 0.5 cannot reach a fine-pitch pin
+    # rip-up and retry: a link that cannot be found removes the bias trees crossing its corridor (most copper there
+    # first, at most three per link, each net at most twice), is routed, and the removed trees are routed again later
+    tries=0
+    while True:
+     try:r=seg();break
+     except RuntimeError:
+      if tries>=3 or RIP[0]<=0:raise
+      zone=LineString([a[:2],b[:2]]).buffer(1.2)
+      cand={}
+      for o in c.objects:
+       n_=o['net']
+       if n_ in RIPPABLE and n_!=net and RIPPED.get(n_,0)<2 and str(o['id']).startswith('display-%s-'%n_)and o['g'].intersects(zone):cand[n_]=cand.get(n_,0)+o['g'].intersection(zone).area
+      if not cand:raise
+      v=max(cand,key=cand.get);tries+=1;RIP[0]-=1;RIPPED[v]=RIPPED.get(v,0)+1
+      c.objects[:]=[o for o in c.objects if not str(o['id']).startswith('display-%s-'%v)]
+      paths[:]=[p_ for p_ in paths if not(p_['net']==v and p_ in TREE_PATHS)]
+      print('rip',v,'for',net,k,d,flush=True);jobs.append(('tree',v,None,None))
+    add(net,r,k,'power'if width(net)>.15 else'signal');TREE_PATHS.append(paths[-1]);done.append(k);left.remove(k)
   elif kind=='drop':
    a=P(*s);pl=PLANE[net];layers=[a[2],pl[0]]
    jw=.2 if s[0]=='J120'else None   # J120 pads: 0.2 mm (pad width) between the comb stubs
