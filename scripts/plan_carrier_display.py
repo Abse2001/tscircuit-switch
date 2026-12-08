@@ -225,6 +225,30 @@ print('U230 DSI stubs',{n:(r[-1]['x'],r[-1]['y'])for n,r in stub_u.items()},flus
 # J120 side: its pads are 1.8 mm long at 0.5 mm pitch, so a line leaves only from a pad end, and lines searched one by
 # one sealed the neighbouring ends. Each signal/strap pad gets a fixed stub north, 1 mm past the pad end; the search
 # starts at the stub end.
+# no copper runs under U230 between its pad ends and the exposed pad, except GND (the exposed-pad ties)
+UC=P('U230',49)[:2]
+c.objects.append({'id':'U230-body-keepout','kind':'wire','net':'GND','layers':{'bottom'},'g':box(UC[0]-2.45,UC[1]-2.45,UC[0]+2.45,UC[1]+2.45)})
+def face_normal(k):
+ x,y,_=P(*k);dx,dy=x-UC[0],y-UC[1];return(1 if dx>0 else -1,0)if abs(dx)>abs(dy)else(0,1 if dy>0 else -1)
+# sync pins (east face, between R0 and DCLK): fixed stubs east to vias onto inner2, placed before the fan so DCLK passes
+# outside them; the sync lines arrive off the bottom layer
+stub_s={}
+sync_n2s=sorted(SYNC,key=lambda n:-P(*newpin(n))[1])
+def sfan(i):
+ if i==len(sync_n2s):return True
+ n=sync_n2s[i];x,y,_=P(*newpin(n))
+ others=[o for m,rr in stub_s.items()for o in objs_of(rr,m,'sstub-'+m)]
+ for vx in(round(x+.8,2),round(x+1.45,2)):
+  for dy in sorted([round(.05*j,2)for j in range(0,13)],key=abs):   # never south of the pin: R0 enters just below DE
+   v=(vx,round(y+dy,2));knee=(round(x+.5,3),y);r=stub([(x,y),knee,v],v)
+   if check(r,n,c.objects+others):continue
+   stub_s[n]=r
+   if sfan(i+1):return True
+   del stub_s[n]
+ return False
+assert sfan(0),'no clear sync stub fan'
+for n,r in stub_s.items():emit(r,n,'sstub-'+n)
+print('U230 sync stubs',{n:(r[-1]['x'],r[-1]['y'])for n,r in stub_s.items()},flush=True)
 stub_j={}
 for n in lcd:
  k=jpad(n);x,y,_=P(*k);stub_j[n]=[wire((x,y),'bottom',.15),wire((x,-27.4),'bottom',.15)]
@@ -262,7 +286,8 @@ for job in jobs:
     except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1)
     add(net,pre+r[1:]+rev(su)[1:],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
    sj=stub_j[net];a=(sj[-1]['x'],sj[-1]['y'],'bottom')
-   if net in SYNC:tries=[(TBI,4,around(a,b,m=6),.1),(TBI,6,around(a,b,m=8),.05)]
+   if net in SYNC:
+    su=stub_s[net];b=(su[-1]['x'],su[-1]['y'],'inner2');tries=[(TBI,4,around(a,b,m=6),.1),(TBI,6,around(a,b,m=8),.05)]
    elif net in STRAP:tries=[(['bottom'],0,around(a,b,m=3),.05),(TBI,4,around(a,b,m=6),.05)]
    else:tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
    # all fan lines stack into one bundle east of J120, so a line must clear every comb tip east of it by 0.33 mm per
@@ -273,12 +298,16 @@ for job in jobs:
     i=FAN.index(net)
     for j in range(i+1,len(FAN)):
      xj=P(*jpad(FAN[j]))[0];ko.append({'id':'fan-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':LineString([(xj,-28.4),(xj,-27.4+.33*(j-i)-.195)])})
+     # and at U230 the same in front of every later pin: a bar out of the face, so a line cannot sweep across the
+     # pins still to be reached
+     k=newpin(FAN[j]);x,y,_=P(*k);nx,ny=face_normal(k);e=.4+max(.05,.33*(j-i)-.195)
+     ko.append({'id':'fan-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':LineString([(x+nx*.4,y+ny*.4),(x+nx*e,y+ny*e)])})
    for li,(layers,mv,bd,st)in enumerate(tries):
-    try:r=search(net,a,b,layers,mv,bd,st,extra=ko,tag='+ko33'if ko else'');break
+    try:r=search(net,a,b,layers,mv,bd,st,extra=ko,tag='+ko33b'if ko else'');break
     except RuntimeError as e:
      print('retry',net,e,flush=True)
      if li==len(tries)-1:raise
-   add(net,sj+r[1:],s,'signal')
+   add(net,sj+r[1:]+(rev(stub_s[net])[1:]if net in SYNC else[]),s,'signal')
   elif kind=='relay':
    tid=s;pre=relay_prefix[tid];w=min(q['width']for q in OLD[tid]['route']if q.get('width'));a=(pre[-1]['x'],pre[-1]['y'],pre[-1]['layer']);e_=(relay_suffix[tid]or OLD[tid]['route'][-1:])[0];b=(e_['x'],e_['y'],e_['layer'])
    WIDTH[net]=w;bd,st=RELAY_BOUNDS[tid];r=search(net,a,b,['top','inner2','bottom'],4,bd,st)
