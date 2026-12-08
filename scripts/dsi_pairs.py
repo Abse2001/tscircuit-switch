@@ -15,7 +15,7 @@ the module or the panel). J120's lane-separating ground pads drop south to tente
 Route: J2's pocket is fenced by the HDMI lanes' inner2 runs (no room for a via pair east of x -41.9), the PCIe lanes
 on top and NVME_REFCLK on bottom/inner2 to the south. Each pair runs west on top past the HDMI runs, changes layer
 and comes back east on the bottom to its own place in the bottom gate south of J2 (between NVME_REFCLK's vias and
-the HDMI vias), then on to J120. Order: J2 -> gate innermost first (D2, CLK, D1, D0), each held as a stand-in; then
+the HDMI vias), then on to J120. Order: J2 -> gate outermost first (D0, D1, CLK, D2), each held as a stand-in; then
 gate -> J120 east first (D0, D1, CLK, D2); then D3 (east column).
 """
 import sys,json,math,os,time
@@ -30,7 +30,7 @@ POCKET_FENCE=[{'id':'dsi-pocket-fence','kind':'wire','net':'DSI_FENCE','layers':
 # each lane's place in the bottom gate between NVME_REFCLK's vias and HDMI_DDC_SDA's via south of J2
 GATES=json.loads(os.environ.get('DSI_GATES','{"DSI1_D2":[-25.9,-14.3],"DSI1_CLK":[-25.0,-14.3],"DSI1_D1":[-24.1,-14.3],"DSI1_D0":[-23.2,-14.3]}'))
 W=.15;GAP=.15;OFF=(W+GAP)/2;FIELD=.32;SPACING=.25
-LANES=['DSI1_D2','DSI1_CLK','DSI1_D1','DSI1_D0','DSI1_D3']
+LANES=['DSI1_D0','DSI1_D1','DSI1_CLK','DSI1_D2','DSI1_D3']
 J120Y=-41.055   # north edge of J120's signal pads
 CROSS_ZONE=box(29.3,-43.,37.6,-36.4)
 def wire(q,l):return{'route_type':'wire','x':round(q[0],6),'y':round(q[1],6),'width':W,'layer':l}
@@ -196,12 +196,13 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   import pickle;W_=box(-60,-30,0,10);pickle.dump([(o['kind'],o['net'],sorted(o['layers']),o['g'])for o in c.objects if o['g'].intersects(W_)],open(os.environ['DSI_DUMP'],'wb'));sys.exit(0)
  lanes=json.loads(os.environ.get('DSI_LANES',json.dumps(LANES)))
  gated=[l for l in lanes if l in GATES]
- # J2's pocket: innermost lane first; from the gate on: east (innermost towards J120) first
+ # J2's pocket: outermost lane first (it takes the gate's east side, the inner lanes turn inside it); from the gate
+ # on: east (innermost towards J120) first
  for lane in gated:
   if os.environ.get('DSI_DUMP_AT')==lane:   # debug: the copper as this lane's first half sees it
    import pickle;W_=box(-60,-30,0,10);pickle.dump([(o['kind'],o['net'],sorted(o['layers']),o['g'])for o in own(lane)if o['g'].intersects(W_)],open(os.environ['DSI_DUMP_FILE'],'wb'));sys.exit(0)
   hold(lane,part_a(lane,[]))
- for lane in reversed(gated):route_lane(lane)
+ for lane in sorted(gated,key=lambda l:-GATES[l][0]):route_lane(lane)
  for lane in lanes:
   if lane not in GATES:route_lane(lane)
  return{'paths':paths,'report':report,'reservations':[]}
