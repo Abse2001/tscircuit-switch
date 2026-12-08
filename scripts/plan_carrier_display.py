@@ -439,8 +439,14 @@ for job in jobs:
      except RuntimeError:
       try:return search(net,a,b,TBI,4,around(a,b,m=8),.05)
       except RuntimeError:
-       if width(net)<=.3:raise
-       print('retry',net,'at 0.3 mm',flush=True);return search(net,a,b,TBI,4,around(a,b,m=8),.05,w=.3,tag='w.3')   # wide rails: a 0.3 mm neck where 0.5 cannot reach a fine-pitch pin
+       # rails: a neck (0.3, then 0.2, then 0.15 mm) where the full width cannot reach a fine-pitch pin; the
+       # necks are reported (paths' width_mm) and only the low-current rails reach 0.15
+       for nw in(.3,.2,.15):
+        if nw>=width(net)or(nw<.2 and net in('LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD')):continue
+        print('retry',net,'at',nw,'mm',flush=True)
+        try:return search(net,a,b,TBI,4,around(a,b,m=8),.05,w=nw,tag='w.3'if nw==.3 else'w%g'%nw)
+        except RuntimeError:pass
+       raise
     # rip-up and retry: a link that cannot be found removes the bias trees crossing its corridor (most copper there
     # first, at most three per link, each net at most twice), is routed, and the removed trees are routed again later
     tries=0
