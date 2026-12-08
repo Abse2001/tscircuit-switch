@@ -28,7 +28,8 @@ C602=(5.0,-22.83)
 # pad row where the panel rails and the backlight leave the west-end pins
 # DSI1_D3's column from its bottom -> top change at y -30 down to J120's west pads: east of L231's courtyard (1.5 mm clear of
 # its LCD_BL_SW pad), west of the other lanes' vias
-RES=[box(28.0,-43.0,38.0,-36.8),box(31.5,-36.8,33.4,-29.3),box(23.5,-43.2,40.5,-42.6),box(C602[0]-1.4,C602[1]-.8,C602[0]+1.6,C602[1]+.8)]
+# J120's west pins' approach (LED_A/K, VGH, VGL, 3V3, AVDD drops and vias)
+RES=[box(28.0,-43.0,38.0,-36.8),box(24.6,-41.3,29.8,-38.4),box(31.5,-36.8,33.4,-29.3),box(23.5,-43.2,40.5,-42.6),box(C602[0]-1.4,C602[1]-.8,C602[0]+1.6,C602[1]+.8)]
 def world(part,x,y,rot):
  out={}
  a=math.radians(rot)
