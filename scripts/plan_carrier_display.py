@@ -118,13 +118,15 @@ def j2(net):return next(k for k in ports_of[net]if k[0]=='J2')
 def newpin(net):return next(k for k in ports_of[net]if k[0]in NEW)
 def jpad(net):return next(k for k in ports_of[net]if k[0]=='J120')
 jobs=[]   # (kind, net, start_port, goal) goal: port key or None
+# J120 ground pads drop to inner1 first: the strip between the comb stubs is the only via site for some of them, and
+# a DSI inner2 leg passing under J120 would take it
+for k in sorted(ports_of['GND']):
+ if k[0]=='J120':jobs.append(('drop','GND',k,None))
 for n in DSI:jobs.append(('sig',n,j2(n),newpin(n)))
 for tid in RELAY:
  if tid not in LATE_RELAY:jobs.append(('relay',c.trace_nets[tid],tid,None))
-# J120 ground pads drop to inner1 before the fan-out passes their pad ends; U230's exposed pad joins GND pins 13 (corner,
-# no drop of its own: top-side pads and vias crowd its corner) and 8 (fixed drop) straight across (no via in pad)
-for k in sorted(ports_of['GND']):
- if k[0]=='J120':jobs.append(('drop','GND',k,None))
+# U230's exposed pad joins GND pins 13 (corner, no drop of its own: top-side pads and vias crowd its corner) and 8
+# (fixed drop) straight across (no via in pad)
 jobs.append(('tie','GND',('U230',49),('U230',13)));jobs.append(('tie','GND',('U230',49),('U230',8)))
 # RGB fan-out, J120 west to east. With the bridge's red/blue swap (display_bridge_netlist) U230's ring, read
 # counter-clockwise, is B7..B0 (west face, then the south face's west end), G7..G0, R7 (south face), R6..R0 (east
