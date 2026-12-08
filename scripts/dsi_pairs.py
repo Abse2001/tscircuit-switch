@@ -38,10 +38,10 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   yc=(jp[1]+jn[1])/2
   if west:head=[(jp[0]-.36,yc),(jp[0]-.87,yc)]   # leave the west column westwards
   else:head=[(jp[0]+.36,yc),(jp[0]+.87,yc)]      # east column: eastwards
-  xc=(kp[0]+kn[0])/2;yg=YG.get(lane,-38.6);tail=[(xc,yg+.6),(xc,yg)]
+  xc=(kp[0]+kn[0])/2;yg=YG.get(lane,-38.6);tail=[(xc,yg+1.0),(xc,yg)]   # 1 mm straight lead into the crossover
   pair='PAIR_'+lane
-  objs=[{**o,'net':pair}if o['net']in(Pn,Nn)else o for o in c.objects]
-  key=json.dumps(['dsi-corridor',lane,head[-1],tail[0],FIELD])
+  objs=c.objects   # the pair's own J2 pads stay obstacles: the corridor may not run back over the pad row
+  key=json.dumps(['dsi-corridor2',lane,head[-1],tail[0],FIELD])
   i=SI[0]
   if i<len(cache)and cache[i]['key']==key:mid=cache[i]['route'];SI[0]+=1
   else:
