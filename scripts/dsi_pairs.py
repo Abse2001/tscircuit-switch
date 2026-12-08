@@ -38,7 +38,8 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   yc=(jp[1]+jn[1])/2
   if west:head=[(jp[0]-.36,yc),(jp[0]-.87,yc)]   # leave the west column westwards
   else:head=[(jp[0]+.36,yc),(jp[0]+.87,yc)]      # east column: eastwards
-  xc=(kp[0]+kn[0])/2;yg=YG.get(lane,-38.6);tail=[(xc,yg+1.0),(xc,yg)]   # 1 mm straight lead into the crossover
+  xc=round((kp[0]+kn[0])/2,1);   # on the corridor grid (0.1 mm): no stub jog at the corridor's end
+  yg=YG.get(lane,-38.6);tail=[(xc,yg+1.0),(xc,yg)]   # 1 mm straight lead into the crossover
   pair='PAIR_'+lane
   objs=c.objects   # the pair's own J2 pads stay obstacles: the corridor may not run back over the pad row
   key=json.dumps(['dsi-corridor2',lane,head[-1],tail[0],FIELD])
@@ -55,7 +56,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    if q['route_type']=='via':fields.append(q);groups.append({'layer':q['to_layer'],'coords':[]})
    else:
     xy=(q['x'],q['y'])
-    if not groups[-1]['coords']or math.dist(xy,groups[-1]['coords'][-1])>1e-9:groups[-1]['coords'].append(xy)
+    if not groups[-1]['coords']or math.dist(xy,groups[-1]['coords'][-1])>.05:groups[-1]['coords'].append(xy)
   assert all(len(g['coords'])>=2 for g in groups),('short corridor group',lane)
   g0=groups[0]['coords'];n0=normal(g0[0],g0[1]);sideP=1 if (jp[0]-g0[0][0])*n0[0]+(jp[1]-g0[0][1])*n0[1]>0 else -1
   gl=groups[-1]['coords'];nl=normal(gl[-2],gl[-1]);assert abs(nl[0]-1)<1e-6,('corridor must end heading south',lane,nl)
