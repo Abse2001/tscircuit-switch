@@ -37,7 +37,7 @@ POCKET_FENCE=[{'id':'dsi-pocket-fence','kind':'wire','net':'DSI_FENCE','layers':
 # lead at 45 degrees, nested outside the one before; the leads start 0.2 mm lower per lane to keep that pitch
 BAND={'DSI1_D0':[box(6.,-47.,33.,-34.2)],'DSI1_D1':[box(6.,-47.,31.72,-35.4)],'DSI1_CLK':[box(6.,-47.,31.22,-36.6)],
  'DSI1_D2':[box(6.,-47.,30.72,-37.8)]}
-YG_GATED={'DSI1_D1':-38.8,'DSI1_CLK':-39.0,'DSI1_D2':-39.2}
+YG_GATED={'DSI1_D1':-38.8,'DSI1_CLK':-39.0,'DSI1_D2':-39.2,'DSI1_D3':-39.4}
 GATE_TOP=-12.4
 # hand-laid pocket rows: row y, layer change x, 45-degree bundle line x+y=K (outermost D0 clears the HDMI via column at
 # (-23.4,-10.3) by 0.18 mm)
@@ -117,7 +117,8 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    for s_ in(1,-1):c.objects.append({'id':'dsi-hold','kind':'via','net':'DSI_HOLD_'+lane,'layers':{'top','inner1','inner2','bottom'},'g':Point(q['x']+n_[0]*s_*FIELD,q['y']+n_[1]*s_*FIELD).buffer(.225),'tmp':lane})
  def route_lane(lane):
   if os.environ.get('DSI_DUMP_B')==lane:   # debug: the copper as this lane's second half sees it
-   import pickle;pickle.dump([(o['kind'],o['net'],sorted(o['layers']),o['g'])for o in own(lane)if o['g'].intersects(box(-30,-46,42,-8))],open(os.environ['DSI_DUMP_FILE'],'wb'));sys.exit(0)
+   import pickle;pickle.dump([(o['kind'],o['net'],sorted(o['layers']),o['g'])for o in own(lane)if o['g'].intersects(box(-50,-46,42,12))],open(os.environ['DSI_DUMP_FILE'],'wb'))
+   print('dsi dump',lane,[P(pin(lane+s_,c_))for s_ in('_P','_N')for c_ in('J2','J120')],flush=True);sys.exit(0)
   Pn,Nn=lane+'_P',lane+'_N';jp,jn=P(pin(Pn,'J2')),P(pin(Nn,'J2'));kp,kn=P(pin(Pn,'J120')),P(pin(Nn,'J120'))
   assert abs(jp[0]-jn[0])<1e-6 and jn[1]>jp[1],('J2 pads',lane)
   head=lane_head(lane)
