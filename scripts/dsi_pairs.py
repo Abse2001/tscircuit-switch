@@ -45,7 +45,12 @@ HAND={'DSI1_D0':(-7.7,-42.9,-35.6),'DSI1_D1':(-8.9,-42.3,-36.76),'DSI1_CLK':(-10
 # D3 (J2's east column, hemmed in by the PCIe lanes on top): west out of its pads, a layer change between J2's columns
 # (east of the bundle's diagonals) and back east on the bottom under its pads; it crosses the bundle on top west of
 # J120 and runs into its pads on top (the one reversal leaves P on the west: no crossover)
-D3_HAND=(-22.45,-20.6)   # layer change x, bottom run's east end
+# each line laid by hand from its pad to its own via (N's north, P's south, between J2's columns: N's clears the
+# inner1 reservation under the HDMI stub at y -10.3, P's HDMI_DDC_SDA's bottom run) and back east on the bottom into
+# the pair, whose search starts under the pads
+D3_START=(-20.6,-11.6)
+D3_HAND={'DSI1_D3_N':[((-21.9,-11.1),'top'),((-22.08,-11.28),'top'),((-22.35,-11.28),'top'),'via',((-21.9,-11.28),'bottom'),((-21.73,-11.45),'bottom')],
+ 'DSI1_D3_P':[((-21.85,-11.5),'top'),((-22.27,-11.92),'top'),((-22.35,-11.92),'top'),'via',((-21.95,-11.92),'bottom'),((-21.78,-11.75),'bottom')]}
 TOP_END={'DSI1_D3'}
 # each lane's place in the bottom gate between NVME_REFCLK's vias and HDMI_DDC_SDA's via south of J2
 GATES=json.loads(os.environ.get('DSI_GATES','{"DSI1_D2":[-25.85,-14.3],"DSI1_CLK":[-25.0,-14.3],"DSI1_D1":[-24.15,-14.3],"DSI1_D0":[-23.3,-14.3]}'))
@@ -160,13 +165,9 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     m2=cached(json.dumps(['dsi-b17',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]+([['walls',len(walls),'hug']]if walls else[])),lambda:run(objs+fence+fb+ww,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
     mid=m1+m2
    elif lane in TOP_END:
-    w_=lambda x_,y_,l:{'route_type':'wire','x':x_,'y':y_,'width':2*W+GAP,'layer':l};vx,ex=D3_HAND;hy=head[-1][1]
-    # 0.3 mm south first: the upper via clears the inner1 reservation under the HDMI stub at y -10.3
-    vy=hy-.3;m1=[w_(*head[0],'top'),w_(head[0][0]-.3,vy,'top'),w_(vx,vy,'top'),{'route_type':'via','x':vx,'y':vy,'from_layer':'top','to_layer':'bottom','via_diameter':.45,'via_hole_diameter':.3},w_(vx,vy,'bottom'),w_(ex,vy,'bottom')]
-    m2=cached(json.dumps(['dsi-d2',lane,tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(ex,vy,'bottom'),(*tail[0],'top'),mv-1,no_via))
-    mid=m1+m2
+    mid=cached(json.dumps(['dsi-d3',lane,D3_START,tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*D3_START,'bottom'),(*tail[0],'top'),mv-1,no_via))
    else:mid=cached(json.dumps(['dsi-c13',lane,head[-1],tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*head[-1],'top'),(*tail[0],'bottom'),mv,no_via))
-   centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'top'if lane in TOP_END else'bottom')]
+   centre=([]if lane in TOP_END else[wire(head[0],'top')])+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'top'if lane in TOP_END else'bottom')]
    # a layer change straight on into another at the same point is one via pair
    cc=[]
    for q in centre:
@@ -179,7 +180,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
       continue
     cc.append(q)
    centre=cc
-   groups=[{'layer':'top','coords':[]}];fields=[]
+   groups=[{'layer':'bottom'if lane in TOP_END else'top','coords':[]}];fields=[]
    for q in centre:
     if q['route_type']=='via':fields.append(q);groups.append({'layer':q['to_layer'],'coords':[]})
     else:
@@ -187,6 +188,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
      if not groups[-1]['coords']or math.dist(xy,groups[-1]['coords'][-1])>.05:groups[-1]['coords'].append(xy)
    assert all(len(g['coords'])>=2 for g in groups),('short corridor group',lane)  # fields kept for the retry
    g0=groups[0]['coords'];n0=normal(g0[0],g0[1]);sideP=1 if (jp[0]-g0[0][0])*n0[0]+(jp[1]-g0[0][1])*n0[1]>0 else -1
+   if lane in TOP_END:sideP=1 if n0[1]<0 else -1   # P's hand leg joins the pair on its south side
    gl=groups[-1]['coords'];nl=normal(gl[-2],gl[-1]);assert abs(nl[0]-1)<1e-6,('corridor must end heading south',lane,nl)
    # side of each line per group: a corridor that runs straight back out of a layer change swaps its two lines'
    # sides there (each line keeps to its own via)
@@ -197,6 +199,10 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    for net,sign0 in((Pn,sideP),(Nn,-sideP)):
     pad=jp if net==Pn else jn
     route=[wire(pad[:2],'top')];sign=sign0
+    if lane in TOP_END:
+     for h_ in D3_HAND[net]:
+      if h_=='via':q_=route[-1];route+=[via((q_['x'],q_['y']),'top','bottom'),wire((q_['x'],q_['y']),'bottom')]
+      else:route.append(wire(*h_))
     for i,g in enumerate(groups):
      if i and flips[i-1]:sign=-sign
      off=LineString(g['coords']).simplify(1e-3).offset_curve(sign*OFF,quad_segs=2,join_style='round');assert off.geom_type=='LineString',('offset',lane,net,g['layer'],[(round(x,2),round(y,2))for x,y in g['coords']])
