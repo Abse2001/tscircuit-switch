@@ -98,6 +98,11 @@ RELAY_GOAL={'saved_phase_null_66_0':((-23.05,-11.3,'bottom'),lambda w:[via((-23.
 # south of J2 needs all the bottom between NVME_REFCLK's vias and the HDMI vias (search only)
 RELAY_GOAL['saved_phase_null_65_0']=RELAY_GOAL_SCL
 RELAY_FENCE={'saved_phase_null_66_0':[{'id':'ddc-fence','kind':'wire','net':'DSI_FENCE','layers':{'bottom'},'g':box(-26.5,-13.5,-23.25,-4.0)}]}
+# POWER_BUTTON_N's inner1 hop (under the DSI band) keeps 1.2 mm from the board's inner1 tracks so the inner1 ground pour
+# still flows between them: a narrower gap closed a pocket and cut off Y60/C613/C614/C609's ground vias
+_in1=unary_union([LineString([(a_['x'],a_['y']),(b_['x'],b_['y'])]).buffer(1.2) for t_ in c.j if t_['type']=='pcb_trace' for a_,b_ in zip(t_['route'],t_['route'][1:])
+ if a_.get('route_type')==b_.get('route_type')=='wire' and a_['layer']==b_['layer']=='inner1' and (a_['x'],a_['y'])!=(b_['x'],b_['y'])])
+RELAY_FENCE['saved_phase_null_34_2']=[{'id':'inner1-pour-fence','kind':'wire','net':'DSI_FENCE','layers':{'inner1'},'g':_in1}]
 RELAY_BOUNDS={'saved_phase_null_65_0':((-50.,-14.5,-17.,8.),.05),'saved_phase_null_3_16':((-30.,-20.,-12.,-9.),.1),'saved_phase_null_34_2':((-14.,-46.,46.,-8.),.1),'saved_phase_null_42_0':((-50.,-14.,-22.,10.),.1),'saved_phase_null_4_14':((-76.,-22.,-30.,24.),.1),'saved_phase_null_4_17':((-84.,-42.,-10.,-8.),.1),'saved_phase_null_52_1':((-32.,-40.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-13.,-22.,-2.),.05)}
 RELAY_LAYERS={'saved_phase_null_65_0':['inner2','top','bottom','inner1'],'saved_phase_null_3_16':['top','bottom','inner1','inner2'],'saved_phase_null_34_2':['inner2','inner1','bottom','top'],'saved_phase_null_42_0':['top','inner2','bottom'],'saved_phase_null_4_14':['inner2','bottom','top'],'saved_phase_null_4_17':['bottom','top','inner2'],'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom']}
 for t in c.j:
