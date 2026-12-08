@@ -440,9 +440,9 @@ for job in jobs:
       try:return search(net,a,b,TBI,4,around(a,b,m=8),.05)
       except RuntimeError:
        # rails: a neck (0.3, then 0.2, then 0.15 mm) where the full width cannot reach a fine-pitch pin; the
-       # necks are reported (paths' width_mm) and only the low-current rails reach 0.15
+       # necks are reported (paths' width_mm); the boost's switch and input never go below 0.3, AVDD below 0.2
        for nw in(.3,.2,.15):
-        if nw>=width(net)or(nw<.2 and net in('LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD')):continue
+        if nw>=width(net)or nw<{'LCD_BIAS_SW':.3,'LCD_BIAS_VIN':.3,'LCD_AVDD':.2}.get(net,.15):continue   # boost switch/input stay >= 0.3
         print('retry',net,'at',nw,'mm',flush=True)
         try:return search(net,a,b,TBI,4,around(a,b,m=8),.05,w=nw,tag='w.3'if nw==.3 else'w%g'%nw)
         except RuntimeError:pass
