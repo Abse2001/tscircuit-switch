@@ -168,7 +168,7 @@ for n in lcd:
 # U231's small-signal nets first (short links from its 0.65 mm pitch pins to their nearby dividers and capacitors,
 # which the wide rails otherwise close over), then the rails, which may change layer and neck to 0.3 mm; the panel
 # rails VGL and VGH before the charge-pump drive nets (DRVN and DRVP pass either side of D231 and D232)
-SMALL=['LCD_BIAS_REF','LCD_BIAS_DLY1','LCD_BIAS_DLY2','LCD_VCOM_SET','LCD_BIAS_FBP','LCD_BIAS_FB','LCD_BIAS_FBN','LCD_BIAS_COMP','LCD_BIAS_ADJ','LCD_BIAS_FDLY']
+SMALL=['LCD_BIAS_REF','LCD_BIAS_FB','LCD_BIAS_DLY2','LCD_BIAS_DLY1','LCD_VCOM_SET','LCD_BIAS_FBP','LCD_BIAS_FBN','LCD_BIAS_COMP','LCD_BIAS_ADJ','LCD_BIAS_FDLY']
 TREES=SMALL+['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGL','LCD_VGH','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VCOM']
 for n in TREES:jobs.append(('tree',n,None,None))
 # plane nets: J120.7 (LCD_DVDD) to its capacitor, then a drop per pad. U230's power pins inside the fan-out have fixed
@@ -354,7 +354,7 @@ J2_WEST={'id':'dsi-j2-west-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{
 # U231 (TPS65150, 0.65 mm pitch): every pin keeps a lane straight out from its pad's outer end, and each small-signal
 # pin a via site at the lane's end, both owned by the pin's net. Without them the wide rails routed first close over
 # the small pins (DLY2, REF, VCOM_SET, ADJ found sealed). Lanes and sites are reservations only: nothing is emitted.
-def lanes(comp,pins,length=1.0,site=.95,lw=None,dx={}):
+def lanes(comp,pins,length=1.0,site=.95,lw=None,dx={},short={}):
  out=[];cy=P(comp,max(k[1]for k in c.ports if k[0]==comp))[1]   # the exposed pad (last pin) is the centre
  for pin in pins:
   x,y,l=P(comp,pin);net=net_of((comp,pin))
@@ -363,10 +363,12 @@ def lanes(comp,pins,length=1.0,site=.95,lw=None,dx={}):
   if lw:x0,x1=x+dx.get(pin,0)-lw/2,x+dx.get(pin,0)+lw/2
   foreign=unary_union([o['g']for o in c.objects if o['kind']=='pad'and o['net']!=net and l in o['layers']and o['g'].distance(Point(x,y))<3])
   g_=box(x0,min(end,end+sgn*length),x1,max(end,end+sgn*length)).difference(foreign.buffer(.25))   # never over another net's pad
+  if pin in short:g_=g_.intersection(box(x0-1,end-short[pin],x1+1,end+short[pin]))
   out.append({'id':f'lane-{comp}-{pin}','kind':'wire','net':net,'layers':{l},'g':g_})
   if site and width(net)==.15 and net!='GND'and foreign.distance(Point(x,end+sgn*site))>.6:out.append({'id':f'site-{comp}-{pin}','kind':'wire','net':net,'layers':{'top','inner1','inner2','bottom'},'g':Point(x,end+sgn*site).buffer(.23)})
  return out
-c.objects+=lanes('U231',[k[1]for k in c.ports if k[0]=='U231'and k[1]!=25 and len(c.port_nets.get(k,()))==1])
+# pins 1-3 face L230 0.9 mm away: short lanes leave a channel along the inductor for DLY2 to run east under pins 2 and 1
+c.objects+=lanes('U231',[k[1]for k in c.ports if k[0]=='U231'and k[1]!=25 and len(c.port_nets.get(k,()))==1],short={1:.3,2:.3,3:.3})
 # U230's I2C and enable pins (north face, 0.4 mm pitch: no via sites) keep 0.15 mm lanes north past the face
 c.objects+=lanes('U230',[9,10,11],length=1.2,site=None,lw=.15,dx={11:-.05})   # EN's lane 0.45 mm from pin 12's via
 print('RGB bundle fixed:',len(fan_r),'lines',round(sum(plen(r)for r in fan_r.values()),1),'mm',flush=True)
