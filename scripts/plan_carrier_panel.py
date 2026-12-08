@@ -54,8 +54,9 @@ RELAY={
  # the DSI escapes take that strip, so the top run is re-laid from the via
  'saved_phase_null_66_0':((-25.3,-2.9,'bottom'),None),
  # PD_SDA: its bottom run down x -21.6 beside J2 closes the only bottom-layer way east out of J2's pocket (the PCIe
- # lanes on top and the refclk on inner2 fence the other layers): re-laid between the same two points
- 'saved_phase_null_52_1':((-21.6,-15.1,'bottom'),(-21.6,9.8,'bottom')),
+ # lanes on top and the refclk on inner2 fence the other layers), and its diagonal from there to the via at
+ # (-15.3,-35.2) closes the DSI pairs' way south-east from the gates: re-laid from that via's top side
+ 'saved_phase_null_52_1':((-15.28,-35.21,'top'),(-21.6,9.8,'bottom')),
  # CTRL_BTN_DPAD_UP_N: its bottom run along y -15.56 from x -15.8 to -80.2 closes the bottom-layer way south out of
  # J2's pocket (the DSI pairs' only way to J120): re-laid between the same two points after the DSI lanes
  'saved_phase_null_4_17':((-15.77,-15.56,'bottom'),(-80.21,-15.56,'bottom')),
@@ -72,7 +73,7 @@ RELAY_GOAL={'saved_phase_null_66_0':((-22.4,-12.7,'bottom'),lambda w:[via((-22.4
 # HDMI_DDC_SDA's bottom run keeps east of x -23.15 below y -4 (north between the HDMI via columns): the DSI gate
 # south of J2 needs all the bottom between NVME_REFCLK's vias and the HDMI vias (search only)
 RELAY_FENCE={'saved_phase_null_66_0':[{'id':'ddc-fence','kind':'wire','net':'DSI_FENCE','layers':{'bottom'},'g':box(-26.5,-13.5,-23.25,-4.0)}]}
-RELAY_BOUNDS={'saved_phase_null_42_0':((-50.,-14.,-22.,10.),.1),'saved_phase_null_4_14':((-76.,-22.,-30.,24.),.1),'saved_phase_null_4_17':((-84.,-42.,-10.,-8.),.1),'saved_phase_null_52_1':((-32.,-20.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-13.,-22.,-2.),.05)}
+RELAY_BOUNDS={'saved_phase_null_42_0':((-50.,-14.,-22.,10.),.1),'saved_phase_null_4_14':((-76.,-22.,-30.,24.),.1),'saved_phase_null_4_17':((-84.,-42.,-10.,-8.),.1),'saved_phase_null_52_1':((-32.,-40.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-13.,-22.,-2.),.05)}
 RELAY_LAYERS={'saved_phase_null_42_0':['top','inner2','bottom'],'saved_phase_null_4_14':['inner2','bottom','top'],'saved_phase_null_4_17':['bottom','top','inner2'],'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom']}
 for t in c.j:
  if t['type']!='pcb_trace':continue
