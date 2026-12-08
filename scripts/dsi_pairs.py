@@ -146,8 +146,11 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     # keeps to its pitch from the first lane's line there
     # (the first lane far enough east for the others to pass inside the hole at their pitch; they follow it)
     if not any(GATES[l][0]>ax for l in GATES):fb.append({'id':'dsi-hole-side','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(-30.,-27.,-18.8,-21.)})
+    # below the gates (0.85 mm apart, closer than the pairs' 1.2 mm pitch) each later lane keeps within 1.4 mm of the one
+    # before, so the lanes fan out in step and leave the next gate room
+    if walls:fb.append({'id':'dsi-hug','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(-30.,-23.,-10.,-15.6).difference(walls[-1].buffer(1.4+.475-.2))})
     ww=[{'id':'dsi-wall','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':w_}for w_ in walls]
-    m2=cached(json.dumps(['dsi-b17',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]+([['walls',len(walls)]]if walls else[])),lambda:run(objs+fence+fb+ww,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
+    m2=cached(json.dumps(['dsi-b17',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]+([['walls',len(walls),'hug']]if walls else[])),lambda:run(objs+fence+fb+ww,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
     mid=m1+m2
    else:mid=cached(json.dumps(['dsi-c13',lane,head[-1],tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*head[-1],'top'),(*tail[0],'bottom'),mv,no_via))
    centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
