@@ -238,13 +238,13 @@ def add(net,route,start,kind):
  emit(route,net,f'display-{net}-{len(paths)}')
  paths.append({'net':net,'connection':conn(start),'width_mm':route[0]['width'],'kind':kind,'phase':phase_of(net),'route':route})
 ALL=['top','inner1','inner2','bottom'];TB=['top','bottom'];TBI=['top','inner2','bottom']
-def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900):
- key=json.dumps([net,[round(v,4)if isinstance(v,float)else v for v in a],b if b is None else[round(v,4)if isinstance(v,float)else v for v in b]])
+def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=None,tag=''):
+ key=json.dumps([net+tag,[round(v,4)if isinstance(v,float)else v for v in a],b if b is None else[round(v,4)if isinstance(v,float)else v for v in b]])
  i=SI[0]
  if i<len(cache)and cache[i]['key']==key:SI[0]+=1;return cache[i]['route']
  t=time.monotonic()
- if plane:r=route1(c.objects,net,a,(a[0],a[1],plane[0]),layers,maxvias,width=width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=plane[1],max_nodes=3_000_000,max_seconds=secs,via_wire_gap=.351)
- else:r=route1(c.objects,net,a,b,layers,maxvias,width=width(net),bounds=bounds,step=step,max_nodes=12_000_000,max_seconds=secs,via_wire_gap=.351)
+ if plane:r=route1(c.objects+list(extra),net,a,(a[0],a[1],plane[0]),layers,maxvias,width=w or width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=plane[1],max_nodes=3_000_000,max_seconds=secs,via_wire_gap=.351)
+ else:r=route1(c.objects+list(extra),net,a,b,layers,maxvias,width=w or width(net),bounds=bounds,step=step,max_nodes=12_000_000,max_seconds=secs,via_wire_gap=.351)
  del cache[i:];cache.append({'key':key,'route':r});SI[0]+=1;CACHE.parent.mkdir(parents=True,exist_ok=True);CACHE.write_text(json.dumps(cache))
  return r
 def around(*pts,m=4.):xs=[p[0]for p in pts];ys=[p[1]for p in pts];return(min(xs)-m,min(ys)-m,max(xs)+m,max(ys)+m)
@@ -265,8 +265,16 @@ for job in jobs:
    if net in SYNC:tries=[(TBI,4,around(a,b,m=6),.1),(TBI,6,around(a,b,m=8),.05)]
    elif net in STRAP:tries=[(['bottom'],0,around(a,b,m=3),.05),(TBI,4,around(a,b,m=6),.05)]
    else:tries=[(['bottom'],0,around(a,b,m=3),.05),(TB,2,around(a,b,m=5),.05),(TBI,4,around(a,b,m=8),.05)]
+   # all fan lines stack into one bundle east of J120, so a line must clear every comb tip east of it by 0.28 mm per
+   # tip still to come (a temporary keep-out column over each, bottom layer only); without it a line runs east low
+   # and seals the next tips
+   ko=[]
+   if net in FAN:
+    i=FAN.index(net)
+    for j in range(i+1,len(FAN)):
+     xj=P(*jpad(FAN[j]))[0];ko.append({'id':'fan-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'bottom'},'g':LineString([(xj,-28.4),(xj,-27.4+.28*(j-i)-.195)])})
    for li,(layers,mv,bd,st)in enumerate(tries):
-    try:r=search(net,a,b,layers,mv,bd,st);break
+    try:r=search(net,a,b,layers,mv,bd,st,extra=ko,tag='+ko'if ko else'');break
     except RuntimeError as e:
      print('retry',net,e,flush=True)
      if li==len(tries)-1:raise
@@ -292,7 +300,8 @@ for job in jobs:
     add(net,r,k,'power'if width(net)>.15 else'signal');done.append(k);left.remove(k)
   elif kind=='drop':
    a=P(*s);pl=PLANE[net];layers=[a[2],pl[0]]
-   r=search(net,a,None,layers,1,around(a,m=2.5),.05,plane=pl,secs=120);add(net,r,s,'drop')
+   jw=.2 if s[0]=='J120'else None   # J120 pads: 0.2 mm (pad width) between the comb stubs
+   r=search(net,a,None,layers,1,around(a,m=2.5),.05,plane=pl,secs=120,w=jw,tag='w.2'if jw else'');add(net,r,s,'drop')
   elif kind=='sys':
    for k in[('U232',5),('C2309',1)]:
     a=P(*k);src=[q for q in ports_of['SYS_5V']if q[0]not in NEW]
