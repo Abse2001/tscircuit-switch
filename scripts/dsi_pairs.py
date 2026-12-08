@@ -39,46 +39,70 @@ def plan(c,check,objs_of,cache,SI,CACHE):
  P=lambda k:c.ports[k]
  paths=[];report={};res=[]
  YG=json.loads(os.environ.get('DSI_YG','{}'))   # per-lane corridor end heights at J120 (default -38.6)
+ memo={}
+ def cached(key,fn):
+  i=SI[0]
+  if i<len(cache)and cache[i]['key']==key:SI[0]+=1;return cache[i]['route']
+  r=fn();del cache[i:];cache.append({'key':key,'route':r});SI[0]+=1;CACHE.write_text(json.dumps(cache));return r
+ # objects of every lane but this one: a lane's own first half (held in c.objects as a stand-in while the other
+ # lanes are planned) is no obstacle to itself
+ own=lambda lane:[o for o in c.objects if o.get('tmp')!=lane]
+ def run(o_,pair,a_,b_,mv,no_via):
+  nv=unary_union([Point(q).buffer(.8)for q in no_via]+[NO_VIA_ZONE])
+  return corridor(o_,pair,a_,b_,['top','bottom','inner2'],mv,width=2*W+GAP,
+   bounds=(-50.,-47.,46.,12.),step=.1,max_nodes=20_000_000,max_seconds=int(os.environ.get('DSI_SECS','1500')),straight_vias=True,field=FIELD,via_cost=3.,straight_before=8,smooth='keep_vias',via_gap=.1275,max_turn=90,reverse_vias=True,via_dir=True,turn_cost=.02,no_via=nv)
+ def lane_head(lane):
+  jp=P(pin(lane+'_P','J2'));jn=P(pin(lane+'_N','J2'));yc=(jp[1]+jn[1])/2
+  return [(jp[0]-.36,yc),(jp[0]-.87,yc)]if jp[0]<-23 else[(jp[0]+.36,yc),(jp[0]+.87,yc)]
+ def part_a(lane,no_via):
+  # J2 -> the lane's place in the bottom gate south of J2 (west to east in J120's order): a 1 mm lead due south
+  # through the gate, reached from the north
+  k_=(lane,json.dumps(no_via))
+  if k_ in memo:return memo[k_]
+  head=lane_head(lane);gx,gy=GATES[lane]
+  fa=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':g_}for g_ in
+   (box(gx-.75,gy-1.2,gx-.65,gy+.4),box(gx+.65,gy-1.2,gx+.75,gy+.4),box(gx-.75,gy-1.3,gx+.75,gy-1.2))]
+  m=cached(json.dumps(['dsi-a13',lane,GATES[lane],head[-1],FIELD,no_via]),lambda:run(own(lane)+fa,'PAIR_'+lane,(*head[-1],'top'),(gx,gy,'bottom'),int(os.environ.get('DSI_MAXV','6')),no_via))
+  memo[k_]=m;return m
+ def hold(lane,m):
+  # stand-in for a lane's first half while the others are planned: its two lines with their pair spacing and
+  # reference reservations, and its real vias
+  c.objects[:]=[o for o in c.objects if o.get('tmp')!=lane]
+  for u,v in zip(m,m[1:]):
+   if u['route_type']==v['route_type']=='wire'and u['layer']==v['layer']and(u['x'],u['y'])!=(v['x'],v['y']):
+    g=LineString([(u['x'],u['y']),(v['x'],v['y'])])
+    for L_ in(u['layer'],{'top':'inner1','bottom':'inner2','inner2':'bottom'}[u['layer']]):
+     c.objects.append({'id':'dsi-hold','kind':'wire','net':'DSI_HOLD_'+lane,'layers':{L_},'g':g.buffer(OFF+W/2+SPACING),'tmp':lane})
+  for i,q in enumerate(m):
+   if q['route_type']!='via':continue
+   back=next((r for r in reversed(m[:i])if r['route_type']=='wire'and(r['x'],r['y'])!=(q['x'],q['y'])),None)
+   if back is None:continue
+   n_=normal((back['x'],back['y']),(q['x'],q['y']))
+   for s_ in(1,-1):c.objects.append({'id':'dsi-hold','kind':'via','net':'DSI_HOLD_'+lane,'layers':{'top','inner1','inner2','bottom'},'g':Point(q['x']+n_[0]*s_*FIELD,q['y']+n_[1]*s_*FIELD).buffer(.225),'tmp':lane})
  def route_lane(lane):
   Pn,Nn=lane+'_P',lane+'_N';jp,jn=P(pin(Pn,'J2')),P(pin(Nn,'J2'));kp,kn=P(pin(Pn,'J120')),P(pin(Nn,'J120'))
   assert abs(jp[0]-jn[0])<1e-6 and jn[1]>jp[1],('J2 pads',lane)
-  west=jp[0]<-23
-  yc=(jp[1]+jn[1])/2
-  if west:head=[(jp[0]-.36,yc),(jp[0]-.87,yc)]   # leave the west column westwards
-  else:head=[(jp[0]+.36,yc),(jp[0]+.87,yc)]      # east column: eastwards
+  head=lane_head(lane)
   xc=round((kp[0]+kn[0])/2,1);   # on the corridor grid (0.1 mm): no stub jog at the corridor's end
   yg=YG.get(lane,-38.6);tail=[(xc,yg+1.0),(xc,yg)]   # 1 mm straight lead into the crossover
   pair='PAIR_'+lane
-  objs=c.objects   # the pair's own J2 pads stay obstacles: the corridor may not run back over the pad row
   # the corridor reaches its end from the north only (fence west, east and south of the lead, search only)
   gx,gy=xc,yg+1.0
   fence=[{'id':'dsi-goal-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':g_}for g_ in
    (box(gx-.75,yg-.2,gx-.65,gy+.4),box(gx+.65,yg-.2,gx+.75,gy+.4),box(gx-.75,yg-.3,gx+.75,yg-.2))]
-  objs=objs+fence
   # a via pair whose legs do not clear (a corridor turning hard at a layer change) excludes that via site and the
   # lane is searched again
   no_via=[]
   for attempt in range(int(os.environ.get('DSI_ATTEMPTS','6'))):
-   key=json.dumps(['dsi-corridor12',lane,GATES.get(lane),head[-1],tail[0],FIELD,[list(map(lambda v:round(v,2),q))for q in no_via]])
-   i=SI[0]
-   if i<len(cache)and cache[i]['key']==key:mid=cache[i]['route'];SI[0]+=1
-   else:
-    t=time.monotonic()
-    nv=unary_union([Point(q).buffer(.8)for q in no_via]+[NO_VIA_ZONE])
-    run=lambda o_,a_,b_,mv:corridor(o_,pair,a_,b_,['top','bottom','inner2'],mv,width=2*W+GAP,
-     bounds=(-50.,-47.,46.,12.),step=.1,max_nodes=20_000_000,max_seconds=int(os.environ.get('DSI_SECS','1500')),straight_vias=True,field=FIELD,via_cost=3.,straight_before=8,smooth='keep_vias',via_gap=.1275,max_turn=90,reverse_vias=True,via_dir=True,turn_cost=.02,no_via=nv)
-    if lane in GATES:
-     # through the bottom gate south of J2 at the lane's own place (west to east in J120's order): a 1 mm lead
-     # due south through the gate, reached from the north and left southwards
-     gx,gy=GATES[lane]
-     fa=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':g_}for g_ in
-      (box(gx-.75,gy-1.2,gx-.65,gy+.4),box(gx+.65,gy-1.2,gx+.75,gy+.4),box(gx-.75,gy-1.3,gx+.75,gy-1.2))]
-     fb=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(gx-.75,gy-.5,gx+.75,gy-.4)}]
-     m1=run(objs+fa,(*head[-1],'top'),(gx,gy,'bottom'),int(os.environ.get('DSI_MAXV','6')))
-     m2=run(objs+fb,(gx,gy-1.,'bottom'),(*tail[0],'bottom'),int(os.environ.get('DSI_MAXV','6'))-sum(q['route_type']=='via'for q in m1))
-     mid=m1+m2
-    else:mid=run(objs,(*head[-1],'top'),(*tail[0],'bottom'),int(os.environ.get('DSI_MAXV','6')))
-    del cache[i:];cache.append({'key':key,'route':mid});SI[0]+=1;CACHE.write_text(json.dumps(cache))
+   objs=own(lane)
+   mv=int(os.environ.get('DSI_MAXV','6'))
+   if lane in GATES:
+    # second half from the gate, left southwards, to J120
+    m1=part_a(lane,no_via);ax,ay=GATES[lane]
+    fb=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(ax-.75,ay-.5,ax+.75,ay-.4)}]
+    m2=cached(json.dumps(['dsi-b13',lane,GATES[lane],tail[0],FIELD,no_via]),lambda:run(objs+fence+fb,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
+    mid=m1+m2
+   else:mid=cached(json.dumps(['dsi-c13',lane,head[-1],tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*head[-1],'top'),(*tail[0],'bottom'),mv,no_via))
    centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
    # a layer change straight on into another at the same point is one via pair
    cc=[]
@@ -139,7 +163,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    bad={}
    for net,route in legs.items():
     mate=[o for m,rr in legs.items()if m!=net for o in objs_of(rr,m,'pair-mate')]
-    bad[net]=check(route,net,c.objects+mate)
+    bad[net]=check(route,net,objs+mate)
    if not any(bad.values()):break
    pts=[(b_[3],b_[4])for v_ in bad.values()for b_ in v_ if b_[0]=='via']+[(b_[3],b_[4])for v_ in bad.values()for b_ in v_ if b_[0]!='via']
    near=[(f['x'],f['y'])for f in fields if any(math.dist((f['x'],f['y']),q)<2.0 for q in pts)]
@@ -147,6 +171,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    if not near:break
    no_via+=near
   if any(bad.values()):raise AssertionError(('DSI pair geometry',lane,{k:v[:4]for k,v in bad.items()}))
+  c.objects[:]=[o for o in c.objects if o.get('tmp')!=lane]
   for net,route in legs.items():
    c.objects.extend(objs_of(route,net,'dsi-'+net))
    paths.append({'net':net,'connection':f'.J2 > .pin{pin(net,"J2")[1]}','width_mm':W,'kind':'dsi','route':route})
@@ -163,5 +188,11 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   print('dsi',lane,report[lane],flush=True)
  if os.environ.get('DSI_DUMP'):   # debug: the copper around J2's pocket, for a picture
   import pickle;W_=box(-60,-30,0,10);pickle.dump([(o['kind'],o['net'],sorted(o['layers']),o['g'])for o in c.objects if o['g'].intersects(W_)],open(os.environ['DSI_DUMP'],'wb'));sys.exit(0)
- for lane in json.loads(os.environ.get('DSI_LANES',json.dumps(LANES))):route_lane(lane)
+ lanes=json.loads(os.environ.get('DSI_LANES',json.dumps(LANES)))
+ gated=[l for l in lanes if l in GATES]
+ # J2's pocket: innermost lane first; from the gate on: east (innermost towards J120) first
+ for lane in gated:hold(lane,part_a(lane,[]))
+ for lane in reversed(gated):route_lane(lane)
+ for lane in lanes:
+  if lane not in GATES:route_lane(lane)
  return{'paths':paths,'report':report,'reservations':[]}
