@@ -139,8 +139,12 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     fb=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(ax-.75,ay-.5,ax+.75,ay-.4)}]
     # the lanes leave their gates in gate order: none passes under a gate west of its own (the outer lanes drop there)
     if any(GATES[l][0]<ax for l in GATES):fb.append({'id':'dsi-gate-west','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(-50.,-30.,ax-.48,ay-1.2)})
+    # the bundle passes east of the NPTH south of the gates (-23.6,-24) as one: lane k (gates counted from the east)
+    # keeps k pitches west of the first lane's line there
+    k_=sum(GATES[l][0]>ax for l in GATES)
+    fb.append({'id':'dsi-hole-side','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(-30.,-27.,-19.975-(2*W+GAP+SPACING)*k_,-21.)})
     ww=[{'id':'dsi-wall','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':w_}for w_ in walls]
-    m2=cached(json.dumps(['dsi-b15',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]+([['walls',len(walls)]]if walls else[])),lambda:run(objs+fence+fb+ww,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
+    m2=cached(json.dumps(['dsi-b16',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]+([['walls',len(walls)]]if walls else[])),lambda:run(objs+fence+fb+ww,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
     mid=m1+m2
    else:mid=cached(json.dumps(['dsi-c13',lane,head[-1],tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*head[-1],'top'),(*tail[0],'bottom'),mv,no_via))
    centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
