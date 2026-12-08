@@ -351,8 +351,10 @@ def lanes(comp,pins,length=1.0,site=.95,lw=None):
   pad=next(o for o in c.objects if o['kind']=='pad'and l in o['layers']and o['g'].contains(Point(x,y)))
   x0,y0,x1,y1=pad['g'].bounds;sgn=1 if y>cy else -1;end=y1 if sgn>0 else y0
   if lw:x0,x1=x-lw/2,x+lw/2
-  out.append({'id':f'lane-{comp}-{pin}','kind':'wire','net':net,'layers':{l},'g':box(x0,min(end,end+sgn*length),x1,max(end,end+sgn*length))})
-  if site and width(net)==.15 and net!='GND':out.append({'id':f'site-{comp}-{pin}','kind':'wire','net':net,'layers':{'top','inner1','inner2','bottom'},'g':Point(x,end+sgn*site).buffer(.23)})
+  foreign=unary_union([o['g']for o in c.objects if o['kind']=='pad'and o['net']!=net and l in o['layers']and o['g'].distance(Point(x,y))<3])
+  g_=box(x0,min(end,end+sgn*length),x1,max(end,end+sgn*length)).difference(foreign.buffer(.25))   # never over another net's pad
+  out.append({'id':f'lane-{comp}-{pin}','kind':'wire','net':net,'layers':{l},'g':g_})
+  if site and width(net)==.15 and net!='GND'and foreign.distance(Point(x,end+sgn*site))>.6:out.append({'id':f'site-{comp}-{pin}','kind':'wire','net':net,'layers':{'top','inner1','inner2','bottom'},'g':Point(x,end+sgn*site).buffer(.23)})
  return out
 c.objects+=lanes('U231',[k[1]for k in c.ports if k[0]=='U231'and k[1]!=25 and len(c.port_nets.get(k,()))==1])
 # U230's I2C and enable pins (north face, 0.4 mm pitch: no via sites) keep 0.15 mm lanes north past the face
@@ -416,6 +418,7 @@ for job in jobs:
    while left:
     k=min(left,key=lambda k:min(math.dist(PV(k)[:2],PV(d)[:2])for d in done));d=min(done,key=lambda d:math.dist(PV(k)[:2],PV(d)[:2]))
     a,b=PV(k),PV(d)
+    print('seg',net,k,d,flush=True)
     try:r=search(net,a,b,TBI if net=='LCD_VCOM'or'inner2'in(a[2],b[2])else TB,2,around(a,b,m=4),.05)
     except RuntimeError:
      try:r=search(net,a,b,TBI,4,around(a,b,m=8),.05)
