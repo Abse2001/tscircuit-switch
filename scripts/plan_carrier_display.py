@@ -315,6 +315,10 @@ assert not bad_any,'fixed fan geometry clashes'
 for key,r in FIXED.items():emit(r,key.split('@')[0],'fx-'+key)
 for n,r in fan_r.items():paths.append({'net':n,'connection':conn(jpad(n)),'width_mm':.15,'kind':'signal','phase':phase_of(n),'route':r})
 for n,r in stub_e.items():paths.append({'net':n,'connection':conn(jpad(n)),'width_mm':r[0]['width'],'kind':'signal'if width(n)==.15 else'power','phase':phase_of(n),'route':r})
+# DSI lines may not run on inner2 under the bundle (broadside coupling to the RGB lines, and they would wall in the
+# sync and VCORE vias): they reach U230's east face round the bundle's north side
+FAN_IN2={'id':'fan-inner2-keepout','kind':'wire','net':'FAN_KEEPOUT','layers':{'inner2'},
+ 'g':unary_union([LineString([(q['x'],q['y'])for q in r]).buffer(.45)for r in fan_r.values()])}
 print('RGB bundle fixed:',len(fan_r),'lines',round(sum(plen(r)for r in fan_r.values()),1),'mm',flush=True)
 def add(net,route,start,kind):
  bad=check(route,net,[o for o in c.objects if not(net in('GND','CTRL_3V3')and o['net']=='GND_REFERENCE_RESERVATION'and False)])
@@ -342,8 +346,8 @@ for job in jobs:
    a,b=P(*s),P(*g)
    if net.startswith('DSI'):
     pre=esc_route[net];v=(pre[-1]['x'],pre[-1]['y'],'bottom');su=stub_u[net];e=(su[-1]['x'],su[-1]['y'],'inner2')
-    try:r=search(net,v,e,['bottom','inner2','top'],3,BIG,.1,tag='+r90')
-    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1,tag='+r90')
+    try:r=search(net,v,e,['bottom','inner2','top'],3,BIG,.1,extra=[FAN_IN2],tag='+r90b')
+    except RuntimeError as e_:print('retry',net,e_,flush=True);r=search(net,v,e,['bottom','inner2','top'],5,BIG,.1,extra=[FAN_IN2],tag='+r90b')
     add(net,pre+r[1:]+rev(su)[1:],s,'dsi');print('ok',len(paths),kind,net,s,flush=True);continue
    if net in SYNC:   # from J120's pad end to the fixed via at U230
     sj=stub_j[net];su=stub_s[net];a=(sj[-1]['x'],sj[-1]['y'],'bottom');b=(su[-1]['x'],su[-1]['y'],'inner2')
@@ -374,7 +378,7 @@ for job in jobs:
    while left:
     k=min(left,key=lambda k:min(math.dist(PV(k)[:2],PV(d)[:2])for d in done));d=min(done,key=lambda d:math.dist(PV(k)[:2],PV(d)[:2]))
     a,b=PV(k),PV(d)
-    try:r=search(net,a,b,TB if net!='LCD_VCOM'else TBI,2,around(a,b,m=4),.05)
+    try:r=search(net,a,b,TBI if net=='LCD_VCOM'or'inner2'in(a[2],b[2])else TB,2,around(a,b,m=4),.05)
     except RuntimeError:r=search(net,a,b,TBI,4,around(a,b,m=8),.05)
     add(net,r,k,'power'if width(net)>.15 else'signal');done.append(k);left.remove(k)
   elif kind=='drop':
