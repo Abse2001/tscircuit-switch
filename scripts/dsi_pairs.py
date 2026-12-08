@@ -132,7 +132,9 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     # second half from the gate, left southwards, to J120
     m1=part_a(lane,no_via);ax,ay=GATES[lane]
     fb=[{'id':'dsi-gate-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(ax-.75,ay-.5,ax+.75,ay-.4)}]
-    m2=cached(json.dumps(['dsi-b14',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]),lambda:run(objs+fence+fb,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
+    # the lanes leave their gates in gate order: none passes under a gate west of its own (the outer lanes drop there)
+    if any(GATES[l][0]<ax for l in GATES):fb.append({'id':'dsi-gate-west','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':box(-50.,-30.,ax-.48,ay-1.2)})
+    m2=cached(json.dumps(['dsi-b15',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]),lambda:run(objs+fence+fb,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
     mid=m1+m2
    else:mid=cached(json.dumps(['dsi-c13',lane,head[-1],tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*head[-1],'top'),(*tail[0],'bottom'),mv,no_via))
    centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
