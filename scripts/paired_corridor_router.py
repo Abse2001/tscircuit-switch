@@ -7,7 +7,7 @@ Derived from local_copper_router.py; does not change existing single-net searche
 import time,math,heapq,json
 from shapely.geometry import Point,LineString
 from shapely.strtree import STRtree
-def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,max_nodes=600000,max_seconds=70,straight_vias=False,field=.45,via_cost=.7):
+def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,max_nodes=600000,max_seconds=70,straight_vias=False,field=.45,via_cost=.7,straight_before=0,smooth=True):
  STEP=step;X0,Y0,X1,Y1=bounds;NX=round((X1-X0)/STEP)+1;NY=round((Y1-Y0)/STEP)+1
  def wire(x,y,l):return {'route_type':'wire','x':x,'y':y,'width':width,'layer':l}
  def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':round(2*(field+.225),6),'via_hole_diameter':.3}
@@ -75,7 +75,18 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
    ss=(ii,kk,l,vias);ng=g+STEP*math.hypot(di,dj)
    if ng>=cost.get(ss,1e100)-1e-9:continue
    cost[ss]=ng;prev[ss]=s;heapq.heappush(queue,(ng+h(ii,kk,l),counter,ng,ss));counter+=1
-  if vias<maxvias and len(layers)>1 and canvia(i,k):
+  def straight_in(s,n):
+   # the last n moves into s run straight on (a layer change on a straight run: its via pair sits square to it)
+   if n<=0:return True
+   d=None;t=s
+   for _ in range(n):
+    p_=prev.get(t)
+    if p_ is None or p_[2]!=t[2]:return False
+    dd=(t[0]-p_[0],t[1]-p_[1]);dd=(dd[0]//max(1,abs(dd[0]))if dd[0]else 0,dd[1]//max(1,abs(dd[1]))if dd[1]else 0)
+    if d is not None and dd!=d:return False
+    d=dd;t=p_
+   return True
+  if vias<maxvias and len(layers)>1 and straight_in(s,straight_before) and canvia(i,k):
    for ll in layers:
     if ll==l or not valid_point(i,k,ll):continue
     ss=(i,k,ll,vias+1);ng=g+via_cost
@@ -96,8 +107,9 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
    a,b=result[-2:];cross=(b['x']-a['x'])*(t['y']-b['y'])-(b['y']-a['y'])*(t['x']-b['x'])
    if abs(cross)<1e-8:result.pop()
   result.append(t)
- # Visibility smoothing retains every layer change and endpoint; no rule relaxation.
- smooth=[];at=0
+ # Visibility smoothing retains every layer change and endpoint; no rule relaxation. smooth=False keeps the
+ # 45-degree grid path (straight runs into and out of every layer change stay straight).
+ do_smooth=smooth;smooth=[];at=0
  while at<len(result):
   if result[at]['route_type']!='wire':smooth.append(result[at]);at+=1;continue
   end=at
@@ -108,6 +120,6 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
    while target>anchor+1 and not edge((result[anchor]['x'],result[anchor]['y']),(result[target]['x'],result[target]['y']),result[anchor]['layer']):target-=1
    smooth.append(result[target]);anchor=target
   at=end+1
- result=smooth
+ result=smooth if do_smooth else result
  print(json.dumps({'net':n,'nodes':expanded,'seconds':round(time.monotonic()-begin,2),'vias':sum(x['route_type']=='via' for x in result),'points':len(result)}),flush=True)
  return result
