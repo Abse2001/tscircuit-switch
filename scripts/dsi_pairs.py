@@ -20,6 +20,7 @@ from paired_corridor_router import solve as corridor
 W=.15;GAP=.15;OFF=(W+GAP)/2;FIELD=.32;SPACING=.30
 LANES=['DSI1_D2','DSI1_CLK','DSI1_D1','DSI1_D0','DSI1_D3']
 J120Y=-41.055   # north edge of J120's signal pads
+CROSS_ZONE=box(29.3,-43.,37.6,-36.4)
 def wire(q,l):return{'route_type':'wire','x':round(q[0],6),'y':round(q[1],6),'width':W,'layer':l}
 def via(q,f,t):return{'route_type':'via','x':round(q[0],6),'y':round(q[1],6),'from_layer':f,'to_layer':t,'via_diameter':.45,'via_hole_diameter':.3}
 def normal(a,b):dx,dy=b[0]-a[0],b[1]-a[1];L=math.hypot(dx,dy);return(-dy/L,dx/L)
@@ -43,7 +44,12 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   yg=YG.get(lane,-38.6);tail=[(xc,yg+1.0),(xc,yg)]   # 1 mm straight lead into the crossover
   pair='PAIR_'+lane
   objs=c.objects   # the pair's own J2 pads stay obstacles: the corridor may not run back over the pad row
-  key=json.dumps(['dsi-corridor2',lane,head[-1],tail[0],FIELD])
+  # the corridor reaches its end from the north only (fence west, east and south of the lead, search only)
+  gx,gy=xc,yg+1.0
+  fence=[{'id':'dsi-goal-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':g_}for g_ in
+   (box(gx-.75,yg-.2,gx-.65,gy+.4),box(gx+.65,yg-.2,gx+.75,gy+.4),box(gx-.75,yg-.3,gx+.75,yg-.2))]
+  objs=objs+fence
+  key=json.dumps(['dsi-corridor3',lane,head[-1],tail[0],FIELD])
   i=SI[0]
   if i<len(cache)and cache[i]['key']==key:mid=cache[i]['route'];SI[0]+=1
   else:
@@ -52,6 +58,18 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     bounds=(-40.,-47.,46.,12.),step=.1,max_nodes=20_000_000,max_seconds=int(os.environ.get('DSI_SECS','1500')),straight_vias=True,field=FIELD,via_cost=3.)
    del cache[i:];cache.append({'key':key,'route':mid});SI[0]+=1;CACHE.write_text(json.dumps(cache))
   centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
+  # a layer change straight on into another at the same point is one via pair
+  cc=[]
+  for q in centre:
+   if q['route_type']=='via':
+    j=len(cc)-1
+    while j>=0 and cc[j]['route_type']=='wire'and(cc[j]['x'],cc[j]['y'])==(q['x'],q['y']):j-=1
+    if j>=0 and cc[j]['route_type']=='via'and(cc[j]['x'],cc[j]['y'])==(q['x'],q['y']):
+     cc[j]={**cc[j],'to_layer':q['to_layer']};del cc[j+1:]
+     if cc[j]['from_layer']==cc[j]['to_layer']:del cc[j]
+     continue
+   cc.append(q)
+  centre=cc
   groups=[{'layer':'top','coords':[]}];fields=[]
   for q in centre:
    if q['route_type']=='via':fields.append(q);groups.append({'layer':q['to_layer'],'coords':[]})
@@ -102,7 +120,8 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    for u,v in zip(route,route[1:]):
     if u['route_type']==v['route_type']=='wire'and u['layer']==v['layer']and(u['x'],u['y'])!=(v['x'],v['y']):
      g=LineString([(u['x'],u['y']),(v['x'],v['y'])])
-     o1={'id':'DSI-spacing','kind':'wire','net':'DSI_SPACING_RESERVATION','layers':{u['layer']},'g':g.buffer(W/2+SPACING)}
+     # the extra pair spacing stops at J120's crossover zone, where the pads themselves are 0.5 mm apart
+     o1={'id':'DSI-spacing','kind':'wire','net':'DSI_SPACING_RESERVATION','layers':{u['layer']},'g':g.buffer(W/2+SPACING).difference(CROSS_ZONE)}
      o2={'id':'DSI-reference','kind':'wire','net':'GND_REFERENCE_RESERVATION','layers':{{'top':'inner1','bottom':'inner2','inner2':'bottom'}[u['layer']]},'g':g.buffer(W/2+.3)}
      c.objects+=[o1,o2];res.extend([o1,o2])
   plen=lambda r:sum(math.dist((u['x'],u['y']),(v['x'],v['y']))for u,v in zip(r,r[1:])if u['route_type']==v['route_type']=='wire'and u['layer']==v['layer'])
