@@ -18,9 +18,10 @@ for q in c.j:
  if q['type']=='pcb_courtyard_rect'and q['layer']=='bottom':cy.append(box(q['center']['x']-q['width']/2,q['center']['y']-q['height']/2,q['center']['x']+q['width']/2,q['center']['y']+q['height']/2))
 for q in c.j:
  if q['type']=='pcb_hole':obs.append(Point(q['x'],q['y']).buffer(q['hole_diameter']/2+.3))
-# routing room stays free of parts: the RGB fan-out from J120 to U230's west face, the bands along U230's south and east
-# faces that the G/R lines follow, and the band north of the DSI face for its stub vias
-RES=[box(-6,-28.6,24.0,-17.2),box(23.5,-28.6,33.6,-24.95),box(29.95,-28.6,33.6,-16.9),box(23.6,-19.05,30.4,-16.9)]
+# routing room stays free of parts: the RGB bundle from J120 west of U230, the band north of U230 that its B lines
+# follow to the north face, the band south of it that the R lines and DCLK follow to the south face (and the sync vias
+# between them), and the band east of it for the DSI stub vias
+RES=[box(-6,-28.6,24.0,-17.2),box(22.0,-19.5,27.9,-17.2),box(23.5,-28.8,30.2,-25.95),box(30.25,-23.4,31.7,-20.2)]
 def world(part,x,y,rot):
  out={}
  for pin,lx,ly,w,h in N.pads(part):
@@ -48,7 +49,7 @@ for name in FIRST+[k for k in N.P if k not in FIRST]:
   rad=r*.25;n=max(1,int(2*math.pi*rad/.25))
   for i in range(n):
    x=round(tx+rad*math.cos(2*math.pi*i/n)*1,2);y=round(ty+rad*math.sin(2*math.pi*i/n),2)
-   for rot in ((180,) if name=='U230' else (0,90,180,270)):   # U230: DSI face north, RGB faces toward J120
+   for rot in ((90,) if name=='U230' else (0,90,180,270)):   # U230: RGB west face (11 lines) toward J120, DSI face east
     p=world(part,x,y,rot);cg=court(part,x,y,rot)
     if legal(p,cg,name!='U230'):   # the reserved bands are U230's own surroundings
      cost=rad if anc[0]=='xy' else min(math.dist(pinpos[anc],q[:2]) for q in p.values())
