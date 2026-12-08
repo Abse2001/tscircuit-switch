@@ -381,7 +381,11 @@ for job in jobs:
     k=min(left,key=lambda k:min(math.dist(PV(k)[:2],PV(d)[:2])for d in done));d=min(done,key=lambda d:math.dist(PV(k)[:2],PV(d)[:2]))
     a,b=PV(k),PV(d)
     try:r=search(net,a,b,TBI if net=='LCD_VCOM'or'inner2'in(a[2],b[2])else TB,2,around(a,b,m=4),.05)
-    except RuntimeError:r=search(net,a,b,TBI,4,around(a,b,m=8),.05)
+    except RuntimeError:
+     try:r=search(net,a,b,TBI,4,around(a,b,m=8),.05)
+     except RuntimeError:
+      if width(net)<=.3:raise
+      print('retry',net,'at 0.3 mm',flush=True);r=search(net,a,b,TBI,4,around(a,b,m=8),.05,w=.3,tag='w.3')   # wide rails: a 0.3 mm neck where 0.5 cannot reach a fine-pitch pin
     add(net,r,k,'power'if width(net)>.15 else'signal');done.append(k);left.remove(k)
   elif kind=='drop':
    a=P(*s);pl=PLANE[net];layers=[a[2],pl[0]]
