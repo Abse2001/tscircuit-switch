@@ -7,11 +7,11 @@ Derived from local_copper_router.py; does not change existing single-net searche
 import time,math,heapq,json
 from shapely.geometry import Point,LineString
 from shapely.strtree import STRtree
-def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,max_nodes=600000,max_seconds=70,straight_vias=False,field=.45,via_cost=.7,straight_before=0,smooth=True):
+def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,max_nodes=600000,max_seconds=70,straight_vias=False,field=.45,via_cost=.7,straight_before=0,smooth=True,via_gap=None):
  STEP=step;X0,Y0,X1,Y1=bounds;NX=round((X1-X0)/STEP)+1;NY=round((Y1-Y0)/STEP)+1
  def wire(x,y,l):return {'route_type':'wire','x':x,'y':y,'width':width,'layer':l}
  def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':round(2*(field+.225),6),'via_hole_diameter':.3}
- def gap(o,l):return width/2+(.126 if o['kind']=='via' and l in ['inner1','inner2'] else .121 if o['kind']=='via' else .12001)
+ def gap(o,l):return width/2+((via_gap or (.126 if l in ['inner1','inner2'] else .121)) if o['kind']=='via' else .12001)   # via_gap: track edge to a foreign via's annulus, every layer
  QUERY=width/2+.14
  begin=time.monotonic();obs=[o for o in objects if o['net']!=n];trees={l:STRtree([o['g'] for o in obs if l in o['layers']]) for l in layers};layobs={l:[o for o in obs if l in o['layers']] for l in layers};allobs=list(objects);vt=STRtree([o['g'] for o in allobs]);wc={};ec={};vc={}
  def xy(i,k):return (round(X0+i*STEP,8),round(Y0+k*STEP,8))

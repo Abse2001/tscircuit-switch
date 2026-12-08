@@ -49,13 +49,13 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   fence=[{'id':'dsi-goal-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':g_}for g_ in
    (box(gx-.75,yg-.2,gx-.65,gy+.4),box(gx+.65,yg-.2,gx+.75,gy+.4),box(gx-.75,yg-.3,gx+.75,yg-.2))]
   objs=objs+fence
-  key=json.dumps(['dsi-corridor4',lane,head[-1],tail[0],FIELD])
+  key=json.dumps(['dsi-corridor5',lane,head[-1],tail[0],FIELD])
   i=SI[0]
   if i<len(cache)and cache[i]['key']==key:mid=cache[i]['route'];SI[0]+=1
   else:
    t=time.monotonic()
    mid=corridor(objs,pair,(*head[-1],'top'),(*tail[0],'bottom'),['top','bottom','inner2'],int(os.environ.get('DSI_MAXV','6')),width=2*W+GAP,
-    bounds=(-40.,-47.,46.,12.),step=.1,max_nodes=20_000_000,max_seconds=int(os.environ.get('DSI_SECS','1500')),straight_vias=True,field=FIELD,via_cost=3.,straight_before=8,smooth=False)
+    bounds=(-40.,-47.,46.,12.),step=.1,max_nodes=20_000_000,max_seconds=int(os.environ.get('DSI_SECS','1500')),straight_vias=True,field=FIELD,via_cost=3.,straight_before=8,smooth=False,via_gap=.1275)
    del cache[i:];cache.append({'key':key,'route':mid});SI[0]+=1;CACHE.write_text(json.dumps(cache))
   centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
   # a layer change straight on into another at the same point is one via pair
