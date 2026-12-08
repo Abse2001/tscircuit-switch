@@ -163,7 +163,9 @@ lcd=['LCD_MODE','LCD_HSYNC','LCD_VSYNC','LCD_DE']+STRAP[1:]   # west end: MODE (
 jobs.append(('vcore','LCD_BRIDGE_VCORE',('U230',40),('C2305',1)))
 for n in lcd:jobs.append(('sig',n,jpad(n),newpin(n)))
 # multi-pin local nets: every pin joins the tree (start = the unconnected pin nearest the tree)
-TREES=['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VGL','LCD_VGH','LCD_VCOM','LCD_RESET_N',
+# the panel rails VGL and VGH before the charge-pump drive nets: DRVN and DRVP pass either side of D231 and D232 and
+# would close over the rail pins
+TREES=['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGL','LCD_VGH','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VCOM','LCD_RESET_N',
  'LCD_BIAS_FB','LCD_BIAS_FBN','LCD_BIAS_FBP','LCD_BIAS_REF','LCD_VCOM_SET','LCD_BIAS_COMP','LCD_BIAS_DLY1','LCD_BIAS_DLY2','LCD_BIAS_ADJ','LCD_BIAS_FDLY',
  ]
 for n in TREES:jobs.append(('tree',n,None,None))

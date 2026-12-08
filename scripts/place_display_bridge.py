@@ -23,7 +23,7 @@ for q in c.j:
 # between them), and the band east of it for the DSI stub vias
 # ... and the corridor north of its I2C and enable pins (9-11), which leave the north face straight up to their
 # pull-ups north of U230
-RES=[box(-6,-28.6,24.0,-17.2),box(22.0,-19.5,27.9,-17.2),box(23.5,-28.8,30.2,-25.95),box(30.25,-23.4,31.7,-20.2),box(27.9,-19.55,29.0,-16.9)]
+RES=[box(-6,-28.6,24.0,-17.2),box(22.0,-19.5,27.9,-17.2),box(23.5,-28.8,30.2,-25.95),box(30.25,-23.4,31.7,-20.2),box(27.9,-19.55,29.0,-16.9),box(29.0,-19.6,29.75,-18.75)]
 def world(part,x,y,rot):
  out={}
  for pin,lx,ly,w,h in N.pads(part):
