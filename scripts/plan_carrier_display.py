@@ -396,9 +396,11 @@ def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=Non
 def around(*pts,m=4.):xs=[p[0]for p in pts];ys=[p[1]for p in pts];return(min(xs)-m,min(ys)-m,max(xs)+m,max(ys)+m)
 BIG=(-34.,-40.,45.,15.)
 STOP=os.environ.get('DISPLAY_STOP')
-RIPPABLE=set(TREES);RIP=[40];RIPPED={};TREE_PATHS=[]
+RIPPABLE=set(TREES);RIP=[40];RIPPED={};TREE_PATHS=[];TREE_DONE=set()
 PENDING={j[2]for j in jobs if j[0]=='drop'and j[2][0]!='J120'}   # 2-pin parts' pads awaiting their drop: a drop does not wrap round them
+JI=[-1]
 for job in jobs:
+ JI[0]+=1
  kind,net,s,g=job
  PENDING.discard(s)if kind=='drop'else None
  if STOP and len(paths)>=int(STOP):break
@@ -434,6 +436,7 @@ for job in jobs:
   elif kind=='tie':
    a,b=P(*s),P(*g);r=search(net,a,b,TB,2,around(a,b,m=3),.05);add(net,r,s,'power')
   elif kind=='tree':
+   if net in TREE_DONE:print('skip',net,'(already joined)',flush=True);continue
    pins=sorted([k for k in ports_of[net]if k not in(('J120',6),('J120',46))],key=lambda k:(k[0]not in('U231','U230'),k));done=[pins[0]];left=pins[1:]
    if net in PRELINK:done=sorted({q for l_ in PRELINK[net]for q in l_});left=[k for k in pins if k not in done]
    PV=lambda k:VIRT.get(k)or P(*k)
@@ -442,16 +445,16 @@ for job in jobs:
     a,b=PV(k),PV(d)
     print('seg',net,k,d,flush=True)
     def seg():
-     try:return search(net,a,b,TBI if net=='LCD_VCOM'or'inner2'in(a[2],b[2])else TB,2,around(a,b,m=4),.05)
+     try:return search(net,a,b,TBI if net=='LCD_VCOM'or'inner2'in(a[2],b[2])else TB,2,around(a,b,m=4),.05,secs=240)
      except RuntimeError:
-      try:return search(net,a,b,TBI,4,around(a,b,m=8),.05)
+      try:return search(net,a,b,TBI,4,around(a,b,m=8),.05,secs=240)
       except RuntimeError:
        # rails: a neck (0.3, then 0.2, then 0.15 mm) where the full width cannot reach a fine-pitch pin; the
        # necks are reported (paths' width_mm); the boost's switch and input never go below 0.3, AVDD below 0.2
        for nw in(.3,.2,.15):
         if nw>=width(net)or nw<{'LCD_BIAS_SW':.3,'LCD_BIAS_VIN':.3,'LCD_AVDD':.2}.get(net,.15):continue   # boost switch/input stay >= 0.3
         print('retry',net,'at',nw,'mm',flush=True)
-        try:return search(net,a,b,TBI,4,around(a,b,m=8),.05,w=nw,tag='w.3'if nw==.3 else'w%g'%nw)
+        try:return search(net,a,b,TBI,4,around(a,b,m=8),.05,w=nw,tag='w.3'if nw==.3 else'w%g'%nw,secs=240)
         except RuntimeError:pass
        raise
     # rip-up and retry: a link that cannot be found removes the bias trees crossing its corridor (most copper there
@@ -470,8 +473,10 @@ for job in jobs:
       v=max(cand,key=cand.get);tries+=1;RIP[0]-=1;RIPPED[v]=RIPPED.get(v,0)+1
       c.objects[:]=[o for o in c.objects if not str(o['id']).startswith('display-%s-'%v)]
       paths[:]=[p_ for p_ in paths if not(p_['net']==v and p_ in TREE_PATHS)]
-      print('rip',v,'for',net,k,d,flush=True);jobs.append(('tree',v,None,None))
+      print('rip',v,'for',net,k,d,flush=True);TREE_DONE.discard(v)
+      if not any(j_==('tree',v,None,None)for j_ in jobs[JI[0]+1:]):jobs.append(('tree',v,None,None))
     add(net,r,k,'power'if width(net)>.15 else'signal');TREE_PATHS.append(paths[-1]);done.append(k);left.remove(k)
+   TREE_DONE.add(net)
   elif kind=='link':
    a,b=P(*s),P(*g);r=search(net,a,b,['bottom'],0,around(a,b,m=2),.05,w=.3,tag='link')
    bad=check(r,net,c.objects);assert not bad,(net,bad[:3]);emit(r,net,'link-%s-%d'%(net,len(paths)))
