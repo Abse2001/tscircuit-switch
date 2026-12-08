@@ -43,8 +43,12 @@ RELAY={
  # PD_SDA: its bottom run down x -21.6 beside J2 closes the only bottom-layer way east out of J2's pocket (the PCIe
  # lanes on top and the refclk on inner2 fence the other layers): re-laid between the same two points
  'saved_phase_null_52_1':((-21.6,-15.1,'bottom'),(-21.6,9.8,'bottom'))}
-RELAY_BOUNDS={'saved_phase_null_52_1':((-32.,-20.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-32.,-18.,-19.,0.),.05)}
-RELAY_LAYERS={'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom','top','inner2']}
+# HDMI_DDC_SDA's new way to pin 99 (the column's south end, which the DSI corridors wrap round): east into the gap
+# between J2's pad columns to a via below the HDMI lane vias, then on the bottom under the west column north to its
+# kept via: fixed end, searched bottom run (relay goal), routed before the DSI lanes
+RELAY_GOAL={'saved_phase_null_66_0':((-23.4,-11.7,'bottom'),lambda w:[via((-23.4,-11.7),'bottom','top'),wire((-23.4,-11.7),'top',w),wire((-24.0,-12.3),'top',w),wire((-24.58,-12.3),'top',w)])}
+RELAY_BOUNDS={'saved_phase_null_52_1':((-32.,-20.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-26.5,-12.5,-22.5,-2.),.05)}
+RELAY_LAYERS={'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom']}
 for t in c.j:
  if t['type']!='pcb_trace':continue
  n=c.trace_nets[t['pcb_trace_id']]
@@ -126,8 +130,11 @@ for k,v in c.port_nets.items():
  for n in v:ports_of.setdefault(n,[]).append(k)
 # ---------------------------------------------------------------- jobs --------------------------------------------
 jobs=[]
+EARLY=['saved_phase_null_66_0']
+for tid in EARLY:jobs.append(('relay',c.trace_nets[tid],tid,None))
 if os.environ.get('DISPLAY_DSI','1')=='1':jobs.append(('dsi',None,None,None))
-for tid in RELAY:jobs.append(('relay',c.trace_nets[tid],tid,None))
+for tid in RELAY:
+ if tid not in EARLY:jobs.append(('relay',c.trace_nets[tid],tid,None))
 # U231's exposed pad joins its GND pins 7 (south row) and 19 (north row) straight across (no via in pad)
 jobs.append(('tie','GND',('U231',25),('U231',7)));jobs.append(('tie','GND',('U231',25),('U231',19)))
 EP={('U231',25)}
@@ -188,15 +195,16 @@ while JI[0]+1<len(jobs):
   if kind=='dsi':
    import dsi_pairs
    out_=dsi_pairs.plan(c,check,objs_of,cache,SI,CACHE)
-   for p_ in out_['paths']:
-    bad=check(p_['route'],p_['net'],c.objects);assert not bad,(p_['net'],bad[:4])
-    emit(p_['route'],p_['net'],'dsi-'+p_['net']);paths.append({**p_,'phase':phase_of(p_['net'])})
+   for p_ in out_['paths']:paths.append({**p_,'phase':phase_of(p_['net'])})   # checked and emitted by dsi_pairs
    for o in out_.get('reservations',[]):c.objects.append(o)
    dsi_report=out_['report']
   elif kind=='relay':
    tid=s;pre=relay_prefix[tid];w=min(q['width']for q in OLD[tid]['route']if q.get('width'));a=(pre[-1]['x'],pre[-1]['y'],pre[-1]['layer'])
    e_=(relay_suffix[tid]or OLD[tid]['route'][-1:])[0];b=(e_['x'],e_['y'],e_['layer'])
-   WIDTH[net]=w;bd,st=RELAY_BOUNDS[tid];r=search(net,a,b,RELAY_LAYERS[tid],4,bd,st)
+   WIDTH[net]=w;bd,st=RELAY_BOUNDS[tid]
+   if tid in RELAY_GOAL:b=RELAY_GOAL[tid][0]
+   r=search(net,a,b,RELAY_LAYERS[tid],4 if len(RELAY_LAYERS[tid])>1 else 0,bd,st)
+   if tid in RELAY_GOAL:r=r+RELAY_GOAL[tid][1](w)
    bad=check(r,net,c.objects);assert not bad,(net,bad[:4]);emit(r,net,'relay-'+tid)
    full=pre+expand(r,w)[1:]+(relay_suffix[tid][1:]if relay_suffix[tid]else[])
    replacements.append({'replaces_track':tid,'net':net,'width_mm':w,'route':full,'old_length_mm':round(plen(OLD[tid]['route']),3),'length_mm':round(plen(full),3),'old_vias':sum(q['route_type']=='via'for q in OLD[tid]['route']),'vias':sum(q['route_type']=='via'for q in full)})

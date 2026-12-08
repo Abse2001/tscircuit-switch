@@ -24,6 +24,7 @@ def wire(q,l):return{'route_type':'wire','x':round(q[0],6),'y':round(q[1],6),'wi
 def via(q,f,t):return{'route_type':'via','x':round(q[0],6),'y':round(q[1],6),'from_layer':f,'to_layer':t,'via_diameter':.45,'via_hole_diameter':.3}
 def normal(a,b):dx,dy=b[0]-a[0],b[1]-a[1];L=math.hypot(dx,dy);return(-dy/L,dx/L)
 def plan(c,check,objs_of,cache,SI,CACHE):
+ """Routes the lanes, checks them, adds their copper and reservations to c.objects; returns paths and report."""
  ports_of={}
  for k,v in c.port_nets.items():
   for n in v:ports_of.setdefault(n,[]).append(k)
@@ -69,7 +70,10 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     route+=[wire(p,g['layer'])for p in off.coords]
     if i<len(fields):
      f=fields[i];a=normal(*g['coords'][-2:]);b=normal(*groups[i+1]['coords'][:2]);d=(a[0]+b[0],a[1]+b[1]);L=math.hypot(*d);fn=(d[0]/L,d[1]/L)
-     xy=(f['x']+fn[0]*sign*FIELD,f['y']+fn[1]*sign*FIELD);route+=[wire(xy,g['layer']),via(xy,g['layer'],groups[i+1]['layer']),wire(xy,groups[i+1]['layer'])]
+     # along the bisector, far enough that each via keeps FIELD from the mate's line on both layers when the
+     # corridor turns at the via (FIELD / cos of half the turn)
+     k=FIELD/max(.7,fn[0]*a[0]+fn[1]*a[1])
+     xy=(f['x']+fn[0]*sign*k,f['y']+fn[1]*sign*k);route+=[wire(xy,g['layer']),via(xy,g['layer'],groups[i+1]['layer']),wire(xy,groups[i+1]['layer'])]
    L_=groups[-1]['layer'];east=sign>0   # this line is east of the centre at the corridor's end
    if net==Pn:
     if east:   # crossover: P's via south-east, then south-west to the west pad
