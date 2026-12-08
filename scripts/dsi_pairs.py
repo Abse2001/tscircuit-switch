@@ -161,8 +161,9 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     mid=m1+m2
    elif lane in TOP_END:
     w_=lambda x_,y_,l:{'route_type':'wire','x':x_,'y':y_,'width':2*W+GAP,'layer':l};vx,ex=D3_HAND;hy=head[-1][1]
-    m1=[w_(*head[-1],'top'),w_(vx,hy,'top'),{'route_type':'via','x':vx,'y':hy,'from_layer':'top','to_layer':'bottom','via_diameter':.45,'via_hole_diameter':.3},w_(vx,hy,'bottom'),w_(ex,hy,'bottom')]
-    m2=cached(json.dumps(['dsi-d1',lane,tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(ex,hy,'bottom'),(*tail[0],'top'),mv-1,no_via))
+    # 0.3 mm south first: the upper via clears the inner1 reservation under the HDMI stub at y -10.3
+    vy=hy-.3;m1=[w_(*head[0],'top'),w_(head[0][0]-.3,vy,'top'),w_(vx,vy,'top'),{'route_type':'via','x':vx,'y':vy,'from_layer':'top','to_layer':'bottom','via_diameter':.45,'via_hole_diameter':.3},w_(vx,vy,'bottom'),w_(ex,vy,'bottom')]
+    m2=cached(json.dumps(['dsi-d2',lane,tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(ex,vy,'bottom'),(*tail[0],'top'),mv-1,no_via))
     mid=m1+m2
    else:mid=cached(json.dumps(['dsi-c13',lane,head[-1],tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*head[-1],'top'),(*tail[0],'bottom'),mv,no_via))
    centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'top'if lane in TOP_END else'bottom')]
