@@ -161,13 +161,15 @@ lcd=['LCD_MODE','LCD_HSYNC','LCD_VSYNC','LCD_DE']+STRAP[1:]   # west end: MODE (
 # VCORE first: its inner2 run from the via west of U230 south to C2305 is the one way out of the bundle's middle; the
 # sync lines and rails then pass south of it
 jobs.append(('vcore','LCD_BRIDGE_VCORE',('U230',40),('C2305',1)))
-for n in lcd:jobs.append(('sig',n,jpad(n),newpin(n)))
+for n in lcd:
+ if n=='LCD_LR':jobs.append(('tree','LCD_RESET_N',None,None))   # its capacitor sits among the strap resistors
+ jobs.append(('sig',n,jpad(n),newpin(n)))
 # multi-pin local nets: every pin joins the tree (start = the unconnected pin nearest the tree)
-# the panel rails VGL and VGH before the charge-pump drive nets: DRVN and DRVP pass either side of D231 and D232 and
-# would close over the rail pins
-TREES=['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGL','LCD_VGH','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VCOM','LCD_RESET_N',
- 'LCD_BIAS_FB','LCD_BIAS_FBN','LCD_BIAS_FBP','LCD_BIAS_REF','LCD_VCOM_SET','LCD_BIAS_COMP','LCD_BIAS_DLY1','LCD_BIAS_DLY2','LCD_BIAS_ADJ','LCD_BIAS_FDLY',
- ]
+# U231's small-signal nets first (short links from its 0.65 mm pitch pins to their nearby dividers and capacitors,
+# which the wide rails otherwise close over), then the rails, which may change layer and neck to 0.3 mm; the panel
+# rails VGL and VGH before the charge-pump drive nets (DRVN and DRVP pass either side of D231 and D232)
+SMALL=['LCD_BIAS_REF','LCD_BIAS_DLY1','LCD_BIAS_DLY2','LCD_VCOM_SET','LCD_BIAS_FBP','LCD_BIAS_FB','LCD_BIAS_FBN','LCD_BIAS_COMP','LCD_BIAS_ADJ','LCD_BIAS_FDLY']
+TREES=SMALL+['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGL','LCD_VGH','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VCOM']
 for n in TREES:jobs.append(('tree',n,None,None))
 # plane nets: J120.7 (LCD_DVDD) to its capacitor, then a drop per pad. U230's power pins inside the fan-out have fixed
 # drops (below); its decoupling capacitors drop to the planes beside it
