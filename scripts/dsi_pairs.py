@@ -80,7 +80,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    w(K-y,y,'bottom'),w(gx,K-gx,'bottom'),w(gx,gy,'bottom')]
   return r
  def part_a(lane,no_via):
-  if lane in HAND and not no_via:return hand_a(lane)
+  if lane in HAND:return hand_a(lane)   # hand-laid whatever the retries exclude (their sites lie further on)
   # J2 -> the lane's place in the bottom gate south of J2 (west to east in J120's order): a 1 mm lead due south
   # through the gate, reached from the north
   k_=(lane,json.dumps(no_via))
