@@ -49,8 +49,9 @@ HAND={'DSI1_D0':(-7.7,-42.9,-35.6),'DSI1_D1':(-8.9,-42.3,-36.76),'DSI1_CLK':(-10
 # inner1 reservation under the HDMI stub at y -10.3, P's HDMI_DDC_SDA's bottom run) and back east on the bottom into
 # the pair, whose search starts under the pads
 D3_START=(-20.6,-11.6)
-D3_HAND={'DSI1_D3_N':[((-21.9,-11.1),'top'),((-22.08,-11.28),'top'),((-22.35,-11.28),'top'),'via',((-21.9,-11.28),'bottom'),((-21.73,-11.45),'bottom')],
- 'DSI1_D3_P':[((-21.85,-11.5),'top'),((-22.27,-11.92),'top'),((-22.35,-11.92),'top'),'via',((-21.95,-11.92),'bottom'),((-21.78,-11.75),'bottom')]}
+D3_HAND={'DSI1_D3_N':[((-21.9,-11.1),'top'),((-22.08,-11.28),'top'),((-22.35,-11.28),'top'),'via',((-21.95,-11.28),'bottom'),((-21.8,-11.43),'bottom')],
+ 'DSI1_D3_P':[((-21.85,-11.5),'top'),((-22.27,-11.92),'top'),((-22.35,-11.92),'top'),'via',((-21.95,-11.92),'bottom'),((-21.8,-11.77),'bottom')]}
+D3_JOIN=-21.7   # the pair's centreline starts here, due east into the search's start (the lines' offsets turn with it)
 TOP_END={'DSI1_D3'}
 # each lane's place in the bottom gate between NVME_REFCLK's vias and HDMI_DDC_SDA's via south of J2
 GATES=json.loads(os.environ.get('DSI_GATES','{"DSI1_D2":[-25.85,-14.3],"DSI1_CLK":[-25.0,-14.3],"DSI1_D1":[-24.15,-14.3],"DSI1_D0":[-23.3,-14.3]}'))
@@ -167,7 +168,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
    elif lane in TOP_END:
     mid=cached(json.dumps(['dsi-d3',lane,D3_START,tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*D3_START,'bottom'),(*tail[0],'top'),mv-1,no_via))
    else:mid=cached(json.dumps(['dsi-c13',lane,head[-1],tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*head[-1],'top'),(*tail[0],'bottom'),mv,no_via))
-   centre=([]if lane in TOP_END else[wire(head[0],'top')])+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'top'if lane in TOP_END else'bottom')]
+   centre=([wire((D3_JOIN,D3_START[1]),'bottom')]if lane in TOP_END else[wire(head[0],'top')])+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'top'if lane in TOP_END else'bottom')]
    # a layer change straight on into another at the same point is one via pair
    cc=[]
    for q in centre:

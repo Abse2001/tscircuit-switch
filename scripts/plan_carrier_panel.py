@@ -79,7 +79,7 @@ RELAY={
 # between J2's pad columns to a via below the HDMI lane vias (west of DSI1_D3's vias, north of the pocket lanes'
 # diagonals), then on the bottom between the columns north to its kept via: fixed end, searched bottom run (relay
 # goal), routed before the DSI lanes
-RELAY_GOAL={'saved_phase_null_66_0':((-22.95,-11.3,'bottom'),lambda w:[via((-22.95,-11.3),'bottom','top'),wire((-22.95,-11.3),'top',w),wire((-22.95,-11.95),'top',w),wire((-23.3,-12.3),'top',w),wire((-24.58,-12.3),'top',w)])}
+RELAY_GOAL={'saved_phase_null_66_0':((-23.05,-11.3,'bottom'),lambda w:[via((-23.05,-11.3),'bottom','top'),wire((-23.05,-11.3),'top',w),wire((-23.05,-11.95),'top',w),wire((-23.4,-12.3),'top',w),wire((-24.58,-12.3),'top',w)])}
 # HDMI_DDC_SDA's bottom run keeps east of x -23.15 below y -4 (north between the HDMI via columns): the DSI gate
 # south of J2 needs all the bottom between NVME_REFCLK's vias and the HDMI vias (search only)
 RELAY_FENCE={'saved_phase_null_66_0':[{'id':'ddc-fence','kind':'wire','net':'DSI_FENCE','layers':{'bottom'},'g':box(-26.5,-13.5,-23.25,-4.0)}]}
