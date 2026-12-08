@@ -120,9 +120,13 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
   if result[at]['route_type']!='wire':smooth.append(result[at]);at+=1;continue
   end=at
   while end+1<len(result) and result[end+1]['route_type']=='wire' and result[end+1]['layer']==result[at]['layer']:end+=1
-  smooth.append(result[at]);anchor=at
-  while anchor<end:
-   target=end
+  smooth.append(result[at]);anchor=at;stop=end
+  if do_smooth=='keep_vias':
+   # the straight runs out of and into a layer change are kept as found (their via pairs sit square to them)
+   if at>0 and result[at-1]['route_type']=='via' and at+1<=end:smooth.append(result[at+1]);anchor=at+1
+   if end+1<len(result) and result[end+1]['route_type']=='via' and end-1>anchor:stop=end-1
+  while anchor<stop:
+   target=stop
    while target>anchor+1 and not edge((result[anchor]['x'],result[anchor]['y']),(result[target]['x'],result[target]['y']),result[anchor]['layer']):target-=1
    smooth.append(result[target]);anchor=target
   at=end+1
