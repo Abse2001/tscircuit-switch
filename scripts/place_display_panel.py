@@ -26,7 +26,9 @@ for q in c.j:
 C602=(5.0,-22.83)
 # routing room kept free of parts: the DSI approach north of J120's lane pins (11-25), and the band along J120's
 # pad row where the panel rails and the backlight leave the west-end pins
-RES=[box(28.0,-43.0,38.0,-36.8),box(23.5,-43.2,40.5,-42.6),box(C602[0]-1.4,C602[1]-.8,C602[0]+1.6,C602[1]+.8)]
+# DSI1_D3's column from its bottom -> top change at y -30 down to J120's west pads: east of L231's courtyard (1.5 mm clear of
+# its LCD_BL_SW pad), west of the other lanes' vias
+RES=[box(28.0,-43.0,38.0,-36.8),box(31.5,-36.8,33.4,-29.3),box(23.5,-43.2,40.5,-42.6),box(C602[0]-1.4,C602[1]-.8,C602[0]+1.6,C602[1]+.8)]
 def world(part,x,y,rot):
  out={}
  a=math.radians(rot)

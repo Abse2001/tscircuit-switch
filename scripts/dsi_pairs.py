@@ -51,6 +51,10 @@ HAND={'DSI1_D0':(-7.7,-42.9,-35.6),'DSI1_D1':(-8.9,-42.3,-36.76),'DSI1_CLK':(-10
 D3_START=(-20.6,-11.6)
 D3_HAND={'DSI1_D3_N':[((-21.9,-11.1),'top'),((-22.08,-11.28),'top'),((-22.35,-11.28),'top'),'via',((-21.95,-11.28),'bottom'),((-21.8,-11.43),'bottom')],
  'DSI1_D3_P':[((-21.85,-11.5),'top'),((-22.27,-11.92),'top'),((-22.35,-11.92),'top'),'via',((-21.95,-11.92),'bottom'),((-21.8,-11.77),'bottom')]}
+# DSI1_D3 crosses the other lanes on top: never over the bias/backlight cluster (D230's and L231's switch nodes, the
+# bias and backlight power loops), only down the column kept free east of L231 (placement reservation) and on at 45
+# degrees into its lead (search only)
+D3_CLUSTER=box(6.,-41.2,31.5,-28.5).difference(box(29.6,-41.2,31.5,-36.7))
 D3_JOIN=-21.7   # the pair's centreline starts here, due east into the search's start (the lines' offsets turn with it)
 TOP_END={'DSI1_D3'}
 # length match: DSI1_D3 takes the short way (J2's east column, under the pocket lanes) and is ~47 mm shorter than the
@@ -181,7 +185,8 @@ def plan(c,check,objs_of,cache,SI,CACHE):
     m2=cached(json.dumps(['dsi-b17',lane,GATES[lane],tail[0],FIELD,no_via,[g_.bounds for g_ in BAND.get(lane,())]]+([['walls',len(walls),'hug']]if walls else[])),lambda:run(objs+fence+fb+ww,pair,(ax,ay-1.,'bottom'),(*tail[0],'bottom'),mv-sum(q['route_type']=='via'for q in m1),no_via))
     mid=m1+m2
    elif lane in TOP_END:
-    mid=cached(json.dumps(['dsi-d3',lane,D3_START,tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*D3_START,'bottom'),(*tail[0],'top'),mv-1,no_via))
+    d3f=[{'id':'dsi-d3-cluster','kind':'wire','net':'DSI_FENCE','layers':{'top'},'g':D3_CLUSTER}]
+    mid=cached(json.dumps(['dsi-d3',lane,D3_START,tail[0],FIELD,no_via,['cluster',D3_CLUSTER.bounds]]),lambda:run(objs+fence+d3f,pair,(*D3_START,'bottom'),(*tail[0],'top'),mv-1,no_via))
    else:mid=cached(json.dumps(['dsi-c13',lane,head[-1],tail[0],FIELD,no_via]),lambda:run(objs+fence,pair,(*head[-1],'top'),(*tail[0],'bottom'),mv,no_via))
    centre=([wire((D3_JOIN,D3_START[1]),'bottom')]if lane in TOP_END else[wire(head[0],'top')])+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'top'if lane in TOP_END else'bottom')]
    # a layer change straight on into another at the same point is one via pair
