@@ -268,7 +268,7 @@ ALL=['top','inner1','inner2','bottom'];TB=['top','bottom'];TBI=['top','inner2','
 def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=None,tag=''):
  key=json.dumps([net+tag,[round(v,4)if isinstance(v,float)else v for v in a],b if b is None else[round(v,4)if isinstance(v,float)else v for v in b]])
  i=SI[0]
- if i<len(cache)and cache[i]['key']==key:SI[0]+=1;return cache[i]['route']
+ if i<len(cache)and cache[i]['key']==key and not check(cache[i]['route'],net,c.objects):SI[0]+=1;return cache[i]['route']   # replayed only if still clear
  t=time.monotonic()
  if plane:r=route1(c.objects+list(extra),net,a,(a[0],a[1],plane[0]),layers,maxvias,width=w or width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=plane[1],max_nodes=3_000_000,max_seconds=secs,via_wire_gap=.351)
  else:r=route1(c.objects+list(extra),net,a,b,layers,maxvias,width=w or width(net),bounds=bounds,step=step,max_nodes=12_000_000,max_seconds=secs,via_wire_gap=.351)
