@@ -29,8 +29,9 @@ LIB={'ICN6211':('../imports/display/C246085','ICN6211','imports/display/C246085.
  'R330k':('../imports/display/C25778','A_0402WGF3303TCE','imports/display/C25778.tsx','C25778'),
  'R180k':('../imports/display/C25760','A_0402WGF1803TCE','imports/display/C25760.tsx','C25760')}
 V3='CTRL_3V3'
-# Two DSI1 data lanes (D0, D1) plus the clock: 800x480 at ~33 MHz x 24 bpp is ~800 Mbps, ~400-480 Mbps per lane with
-# packet overhead (ICN6211: up to 1 Gbps per lane; data-lanes = <1 2> in the device tree). U230 pins 20-23 (D2/D3) and
+# Two DSI1 data lanes (D0, D1) plus the clock: the ER-TFT070-6 is 1024x600; at ~51 MHz x 24 bpp that is ~1.23 Gbps,
+# ~650 Mbps per lane with packet overhead (ICN6211: up to 1 Gbps per lane; data-lanes = <1 2> in the device tree). The
+# module's DSI1 lane rate must reach that too. U230 pins 20-23 (D2/D3) and
 # the module's DSI1_D2/D3 pins stay unconnected: ten lines did not fit out of the J2 pocket with one-at-a-time routing.
 LANES=2
 DSI=['DSI1_D0_P','DSI1_D0_N','DSI1_D1_P','DSI1_D1_N','DSI1_CLK_P','DSI1_CLK_N','DSI1_D2_P','DSI1_D2_N','DSI1_D3_P','DSI1_D3_N']

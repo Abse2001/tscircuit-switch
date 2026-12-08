@@ -169,7 +169,8 @@ for n in lcd:
 # which the wide rails otherwise close over), then the rails, which may change layer and neck to 0.3 mm; the panel
 # rails VGL and VGH before the charge-pump drive nets (DRVN and DRVP pass either side of D231 and D232)
 SMALL=['LCD_BIAS_REF','LCD_BIAS_FB','LCD_BIAS_DLY2','LCD_BIAS_DLY1','LCD_VCOM_SET','LCD_BIAS_FBP','LCD_BIAS_FBN','LCD_BIAS_COMP','LCD_BIAS_ADJ','LCD_BIAS_FDLY']
-TREES=SMALL+['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_AVDD','LCD_VGL','LCD_VGH','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VCOM']
+# AVDD last: its wide run west to J120 otherwise loops round the VCOM / VCOM_SET / CPI parts before they are joined
+TREES=SMALL+['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_VGL','LCD_VGH','LCD_VGH_CPI','LCD_VGH_PUMP','LCD_VGL_PUMP','LCD_BIAS_DRVP','LCD_BIAS_DRVN','LCD_VCOM','LCD_AVDD']
 # the boost output (D230's cathode to U231's AVDD pin) first and short: a 0.3 mm bottom link (0.4 cannot pass between
 # the pins), kept out of rip-up; the AVDD tree grows from it
 PRELINK={'LCD_AVDD':[(('D230',1),('U231',9))]}
@@ -395,7 +396,7 @@ def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=Non
 def around(*pts,m=4.):xs=[p[0]for p in pts];ys=[p[1]for p in pts];return(min(xs)-m,min(ys)-m,max(xs)+m,max(ys)+m)
 BIG=(-34.,-40.,45.,15.)
 STOP=os.environ.get('DISPLAY_STOP')
-RIPPABLE=set(TREES);RIP=[24];RIPPED={};TREE_PATHS=[]
+RIPPABLE=set(TREES);RIP=[40];RIPPED={};TREE_PATHS=[]
 PENDING={j[2]for j in jobs if j[0]=='drop'and j[2][0]!='J120'}   # 2-pin parts' pads awaiting their drop: a drop does not wrap round them
 for job in jobs:
  kind,net,s,g=job
@@ -464,7 +465,7 @@ for job in jobs:
       cand={}
       for o in c.objects:
        n_=o['net']
-       if n_ in RIPPABLE and n_!=net and RIPPED.get(n_,0)<2 and str(o['id']).startswith('display-%s-'%n_)and o['g'].intersects(zone):cand[n_]=cand.get(n_,0)+o['g'].intersection(zone).area
+       if n_ in RIPPABLE and n_!=net and RIPPED.get(n_,0)<3 and str(o['id']).startswith('display-%s-'%n_)and o['g'].intersects(zone):cand[n_]=cand.get(n_,0)+o['g'].intersection(zone).area
       if not cand:raise
       v=max(cand,key=cand.get);tries+=1;RIP[0]-=1;RIPPED[v]=RIPPED.get(v,0)+1
       c.objects[:]=[o for o in c.objects if not str(o['id']).startswith('display-%s-'%v)]
