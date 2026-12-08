@@ -2,8 +2,8 @@
 
 Each pair: 0.15 mm traces with a 0.15 mm gap (0.30 mm pitch), routed as one 0.45 mm centreline corridor
 (paired_corridor_router) and offset +/-0.15 mm. A corridor layer change becomes two side-by-side 0.45/0.30 vias
-0.64 mm apart (each one 0.20 mm drill-to-copper from everything else, JLCPCB). Pairs keep 0.30 mm extra edge
-spacing from each other (0.42 mm edge to edge) and every DSI run reserves the plane under it (inner1 under top runs,
+0.64 mm apart (each one 0.20 mm drill-to-copper from everything else, JLCPCB). Pairs keep 0.25 mm extra edge
+spacing from each other (0.37 mm edge to edge) and every DSI run reserves the plane under it (inner1 under top runs,
 inner2 under bottom runs, bottom under inner2 runs) so later routes do not cut its return path.
 
 Polarity: on J2 the N pad of every lane is north of its P pad, on J120 P is the lower pin number (west). A pair
@@ -12,7 +12,11 @@ heading south on an inner/bottom layer, N drops to the top through a via north-w
 P's via to the east pad, P runs south-west to the west pad (a planar crossover; no polarity inversion is assumed in
 the module or the panel). J120's lane-separating ground pads drop south to tented vias under the connector body.
 
-Order: the inner lane first (D2 at J2's south end turns inside the others), then CLK, D1, D0, then D3 (east column).
+Route: J2's pocket is fenced by the HDMI lanes' inner2 runs (no room for a via pair east of x -41.9), the PCIe lanes
+on top and NVME_REFCLK on bottom/inner2 to the south. Each pair runs west on top past the HDMI runs, changes layer
+and comes back east on the bottom to its own place in the bottom gate south of J2 (between NVME_REFCLK's vias and
+the HDMI vias), then on to J120. Order: J2 -> gate innermost first (D2, CLK, D1, D0), each held as a stand-in; then
+gate -> J120 east first (D0, D1, CLK, D2); then D3 (east column).
 """
 import sys,json,math,os,time
 from shapely.geometry import LineString,Point,box
@@ -23,7 +27,7 @@ from paired_corridor_router import solve as corridor
 NO_VIA_ZONE=box(-41.9,-13.,-19.,6.)
 # each lane's place in the bottom gate between NVME_REFCLK's vias and HDMI_DDC_SDA's via south of J2
 GATES=json.loads(os.environ.get('DSI_GATES','{"DSI1_D2":[-25.9,-14.3],"DSI1_CLK":[-25.0,-14.3],"DSI1_D1":[-24.1,-14.3],"DSI1_D0":[-23.2,-14.3]}'))
-W=.15;GAP=.15;OFF=(W+GAP)/2;FIELD=.32;SPACING=.30
+W=.15;GAP=.15;OFF=(W+GAP)/2;FIELD=.32;SPACING=.25
 LANES=['DSI1_D2','DSI1_CLK','DSI1_D1','DSI1_D0','DSI1_D3']
 J120Y=-41.055   # north edge of J120's signal pads
 CROSS_ZONE=box(29.3,-43.,37.6,-36.4)
@@ -191,7 +195,10 @@ def plan(c,check,objs_of,cache,SI,CACHE):
  lanes=json.loads(os.environ.get('DSI_LANES',json.dumps(LANES)))
  gated=[l for l in lanes if l in GATES]
  # J2's pocket: innermost lane first; from the gate on: east (innermost towards J120) first
- for lane in gated:hold(lane,part_a(lane,[]))
+ for lane in gated:
+  if os.environ.get('DSI_DUMP_AT')==lane:   # debug: the copper as this lane's first half sees it
+   import pickle;W_=box(-60,-30,0,10);pickle.dump([(o['kind'],o['net'],sorted(o['layers']),o['g'])for o in own(lane)if o['g'].intersects(W_)],open(os.environ['DSI_DUMP_FILE'],'wb'));sys.exit(0)
+  hold(lane,part_a(lane,[]))
  for lane in reversed(gated):route_lane(lane)
  for lane in lanes:
   if lane not in GATES:route_lane(lane)
