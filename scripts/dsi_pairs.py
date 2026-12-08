@@ -49,7 +49,7 @@ def plan(c,check,objs_of,cache,SI,CACHE):
   fence=[{'id':'dsi-goal-fence','kind':'wire','net':'DSI_FENCE','layers':{'top','inner2','bottom'},'g':g_}for g_ in
    (box(gx-.75,yg-.2,gx-.65,gy+.4),box(gx+.65,yg-.2,gx+.75,gy+.4),box(gx-.75,yg-.3,gx+.75,yg-.2))]
   objs=objs+fence
-  key=json.dumps(['dsi-corridor7',lane,head[-1],tail[0],FIELD])
+  key=json.dumps(['dsi-corridor8',lane,head[-1],tail[0],FIELD])
   i=SI[0]
   if i<len(cache)and cache[i]['key']==key:mid=cache[i]['route'];SI[0]+=1
   else:

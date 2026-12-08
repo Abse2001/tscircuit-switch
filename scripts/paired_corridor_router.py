@@ -129,6 +129,7 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
    target=stop
    while target>anchor+1 and not edge((result[anchor]['x'],result[anchor]['y']),(result[target]['x'],result[target]['y']),result[anchor]['layer']):target-=1
    smooth.append(result[target]);anchor=target
+  if stop<end:smooth.append(result[end])   # the kept run's end at the layer change
   at=end+1
  result=smooth if do_smooth else result
  print(json.dumps({'net':n,'nodes':expanded,'seconds':round(time.monotonic()-begin,2),'vias':sum(x['route_type']=='via' for x in result),'points':len(result)}),flush=True)
