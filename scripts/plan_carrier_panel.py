@@ -276,6 +276,6 @@ GRP={'ctrl-3v3-final-escape':'ctrl','system-local-5v':'sys','aon-local-ground-re
 groups={g:{'connections':sorted({p_['connection']for p_ in paths if GRP[p_['phase']]==g}),'paths':[p_ for p_ in paths if GRP[p_['phase']]==g]}for g in GRP.values()}
 groups['vcom']={'connections':[],'paths':[]}
 out={'status':'UNAPPLIED_CARRIER_DISPLAY_REQUIRES_NATIVE_AND_ALL_CHECKS','baseline_sha256':sha,'replay_baseline_sha256':hashlib.sha256(RB.read_bytes()).hexdigest(),
- 'groups':groups,'replacements':replacements,'report':report,'dsi':dsi_report,'failures':failures,'incomplete':bool(failures)or len(paths)==0 or bool(STOP)or os.environ.get('DISPLAY_DSI','1')!='1','jobs':len(jobs),'paths':len(paths)}
+ 'groups':groups,'replacements':replacements,'report':report,'dsi':dsi_report,'failures':failures,'incomplete':bool(failures)or len(paths)==0 or bool(STOP)or os.environ.get('DISPLAY_DSI','1')!='1'or bool(os.environ.get('DSI_ONLY'))or bool(os.environ.get('DSI_LANES')),'jobs':len(jobs),'paths':len(paths)}
 E.mkdir(parents=True,exist_ok=True);(E/('routing-plan.json'if not out['incomplete']else'routing-plan.partial.json')).write_text(json.dumps(out,indent=1)+'\n')
 print('written',len(paths),'paths',len(failures),'failures',flush=True)
