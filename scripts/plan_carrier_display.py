@@ -352,9 +352,9 @@ def lanes(comp,pins,length=1.0,site=.95,lw=None):
   x0,y0,x1,y1=pad['g'].bounds;sgn=1 if y>cy else -1;end=y1 if sgn>0 else y0
   if lw:x0,x1=x-lw/2,x+lw/2
   out.append({'id':f'lane-{comp}-{pin}','kind':'wire','net':net,'layers':{l},'g':box(x0,min(end,end+sgn*length),x1,max(end,end+sgn*length))})
-  if site and width(net)==.15 and net!='GND':out.append({'id':f'site-{comp}-{pin}','kind':'wire','net':net,'layers':set(ALL),'g':Point(x,end+sgn*site).buffer(.23)})
+  if site and width(net)==.15 and net!='GND':out.append({'id':f'site-{comp}-{pin}','kind':'wire','net':net,'layers':{'top','inner1','inner2','bottom'},'g':Point(x,end+sgn*site).buffer(.23)})
  return out
-c.objects+=lanes('U231',[k[1]for k in c.ports if k[0]=='U231'and k[1]!=25])
+c.objects+=lanes('U231',[k[1]for k in c.ports if k[0]=='U231'and k[1]!=25 and len(c.port_nets.get(k,()))==1])
 # U230's I2C and enable pins (north face, 0.4 mm pitch: no via sites) keep 0.15 mm lanes north past the face
 c.objects+=lanes('U230',[9,10,11],length=.5,site=None,lw=.15)
 print('RGB bundle fixed:',len(fan_r),'lines',round(sum(plen(r)for r in fan_r.values()),1),'mm',flush=True)
