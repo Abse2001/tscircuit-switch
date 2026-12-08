@@ -1,14 +1,21 @@
 {
   "status": "CARRIER_DISPLAY_NATIVE_CANDIDATE_REQUIRES_ALL_INDEPENDENT_CHECKS",
   "stage": "parts",
-  "input_sha256": "f7056a3ac6cca12530809ec9bd1a3efd44df1b2302371ec1ca4e79f8f11903be",
-  "tracks": 613,
+  "input_sha256": "7a72ec0a097a86ef4520762117c9ac595f144ac9b20bcef3766e7479da3c2783",
+  "tracks": 609,
   "vias": 694,
-  "expected_tracks": 613,
+  "expected_tracks": 609,
   "expected_vias": 694,
   "new_path_vias": 0,
   "hard_errors": [],
-  "port_findings": 290,
+  "pending_relay_findings": 8,
+  "removed_tracks": [
+    "completed_ctrl_3v3_1",
+    "saved_phase_null_68_0",
+    "saved_phase_null_6_1",
+    "saved_phase_null_6_2"
+  ],
+  "port_findings": 221,
   "baseline_port_findings": 154,
   "order_ready": false
 }

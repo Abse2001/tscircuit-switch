@@ -1,0 +1,431 @@
+{
+ "parts": {
+  "J120": {
+   "key": "FPC30",
+   "jlcpcb": "C2856808",
+   "basic": false,
+   "nets": {
+    "1": "LCD_LED_A",
+    "2": "LCD_LED_A",
+    "3": "LCD_VGH",
+    "4": "LCD_VGL",
+    "5": "GND",
+    "6": "CTRL_3V3",
+    "7": "LCD_LED_K",
+    "8": "LCD_LED_K",
+    "9": "LCD_AVDD",
+    "10": "GND",
+    "11": "DSI1_D3_P",
+    "12": "DSI1_D3_N",
+    "13": "GND",
+    "14": "DSI1_D2_P",
+    "15": "DSI1_D2_N",
+    "16": "GND",
+    "17": "DSI1_CLK_P",
+    "18": "DSI1_CLK_N",
+    "19": "GND",
+    "20": "DSI1_D1_P",
+    "21": "DSI1_D1_N",
+    "22": "GND",
+    "23": "DSI1_D0_P",
+    "24": "DSI1_D0_N",
+    "25": "GND",
+    "26": "CTRL_3V3",
+    "27": "LCD_RESET_N",
+    "28": "CTRL_3V3",
+    "29": "CTRL_3V3",
+    "30": "LCD_VCOM"
+   }
+  },
+  "U231": {
+   "key": "TPS65105",
+   "jlcpcb": "C181658",
+   "basic": false,
+   "nets": {
+    "1": "LCD_BIAS_FB",
+    "2": "GND",
+    "3": "LCD_BIAS_VIN",
+    "4": "LCD_BIAS_VIN",
+    "5": "LCD_BIAS_SW",
+    "6": "LCD_BIAS_SW",
+    "7": "GND",
+    "8": "GND",
+    "9": "LCD_AVDD",
+    "10": "LCD_VCOM",
+    "11": "LCD_VCOM_SET",
+    "12": "LCD_BIAS_FBP",
+    "13": "LCD_VGH",
+    "15": "GND",
+    "16": "LCD_VGH_C1P",
+    "17": "LCD_VGH_C1N",
+    "18": "LCD_BIAS_DRVN",
+    "19": "GND",
+    "20": "LCD_BIAS_REF",
+    "21": "LCD_BIAS_FBN",
+    "22": "LCD_BIAS_COMP",
+    "23": "GND",
+    "24": "LCD_BIAS_VIN",
+    "25": "GND"
+   }
+  },
+  "U232": {
+   "key": "TPS2051B",
+   "jlcpcb": "C24593",
+   "basic": false,
+   "nets": {
+    "5": "SYS_5V",
+    "4": "CTRL_3V3",
+    "1": "LCD_BIAS_VIN",
+    "2": "GND"
+   }
+  },
+  "L230": {
+   "key": "L4u7",
+   "jlcpcb": "C78804",
+   "basic": false,
+   "nets": {
+    "1": "LCD_BIAS_VIN",
+    "2": "LCD_BIAS_SW"
+   }
+  },
+  "D230": {
+   "key": "SS14",
+   "jlcpcb": "C2480",
+   "basic": true,
+   "nets": {
+    "2": "LCD_BIAS_SW",
+    "1": "LCD_AVDD"
+   }
+  },
+  "D231": {
+   "key": "BAT54S",
+   "jlcpcb": "C8592",
+   "basic": false,
+   "nets": {
+    "1": "LCD_VGL",
+    "3": "LCD_VGL_PUMP",
+    "2": "GND"
+   }
+  },
+  "C2309": {
+   "key": "C100n",
+   "jlcpcb": "C1525",
+   "basic": true,
+   "nets": {
+    "1": "SYS_5V",
+    "2": "GND"
+   }
+  },
+  "C2310": {
+   "key": "C22u",
+   "jlcpcb": "C45783",
+   "basic": true,
+   "nets": {
+    "1": "LCD_BIAS_VIN",
+    "2": "GND"
+   }
+  },
+  "C2311": {
+   "key": "C100n",
+   "jlcpcb": "C1525",
+   "basic": true,
+   "nets": {
+    "1": "LCD_BIAS_VIN",
+    "2": "GND"
+   }
+  },
+  "C2312": {
+   "key": "C22u",
+   "jlcpcb": "C45783",
+   "basic": true,
+   "nets": {
+    "1": "LCD_AVDD",
+    "2": "GND"
+   }
+  },
+  "C2313": {
+   "key": "C22u",
+   "jlcpcb": "C45783",
+   "basic": true,
+   "nets": {
+    "1": "LCD_AVDD",
+    "2": "GND"
+   }
+  },
+  "R2311": {
+   "key": "R348k",
+   "jlcpcb": "C25780",
+   "basic": false,
+   "nets": {
+    "1": "LCD_AVDD",
+    "2": "LCD_BIAS_FB"
+   }
+  },
+  "R2312": {
+   "key": "R47k",
+   "jlcpcb": "C25792",
+   "basic": true,
+   "nets": {
+    "1": "LCD_BIAS_FB",
+    "2": "GND"
+   }
+  },
+  "C2314": {
+   "key": "C10p",
+   "jlcpcb": "C32949",
+   "basic": true,
+   "nets": {
+    "1": "LCD_AVDD",
+    "2": "LCD_BIAS_FB"
+   }
+  },
+  "R2319": {
+   "key": "R4k7",
+   "jlcpcb": "C25900",
+   "basic": true,
+   "nets": {
+    "1": "LCD_BIAS_COMP",
+    "2": "LCD_BIAS_COMP_RC"
+   }
+  },
+  "C2316": {
+   "key": "C2n2",
+   "jlcpcb": "C1604",
+   "basic": true,
+   "nets": {
+    "1": "LCD_BIAS_COMP_RC",
+    "2": "GND"
+   }
+  },
+  "C2321": {
+   "key": "C220n",
+   "jlcpcb": "C16772",
+   "basic": true,
+   "nets": {
+    "1": "LCD_BIAS_REF",
+    "2": "GND"
+   }
+  },
+  "C2322": {
+   "key": "C220n50",
+   "jlcpcb": "C5378",
+   "basic": true,
+   "nets": {
+    "1": "LCD_BIAS_DRVN",
+    "2": "LCD_VGL_PUMP"
+   }
+  },
+  "C2323": {
+   "key": "C220n50",
+   "jlcpcb": "C5378",
+   "basic": true,
+   "nets": {
+    "1": "LCD_VGL",
+    "2": "GND"
+   }
+  },
+  "R2313": {
+   "key": "R499k",
+   "jlcpcb": "C25793",
+   "basic": false,
+   "nets": {
+    "1": "LCD_VGL",
+    "2": "LCD_BIAS_FBN"
+   }
+  },
+  "R2314": {
+   "key": "R100k",
+   "jlcpcb": "C25741",
+   "basic": true,
+   "nets": {
+    "1": "LCD_BIAS_FBN",
+    "2": "LCD_BIAS_REF"
+   }
+  },
+  "C2324": {
+   "key": "C220n50",
+   "jlcpcb": "C5378",
+   "basic": true,
+   "nets": {
+    "1": "LCD_VGH_C1P",
+    "2": "LCD_VGH_C1N"
+   }
+  },
+  "C2326": {
+   "key": "C220n50",
+   "jlcpcb": "C5378",
+   "basic": true,
+   "nets": {
+    "1": "LCD_VGH",
+    "2": "GND"
+   }
+  },
+  "R2315": {
+   "key": "R205k",
+   "jlcpcb": "C26997",
+   "basic": false,
+   "nets": {
+    "1": "LCD_VGH",
+    "2": "LCD_BIAS_FBP"
+   }
+  },
+  "R2316": {
+   "key": "R15k",
+   "jlcpcb": "C25756",
+   "basic": true,
+   "nets": {
+    "1": "LCD_BIAS_FBP",
+    "2": "GND"
+   }
+  },
+  "R2317": {
+   "key": "R200k",
+   "jlcpcb": "C25764",
+   "basic": true,
+   "nets": {
+    "1": "LCD_AVDD",
+    "2": "LCD_VCOM_SET"
+   }
+  },
+  "R2318": {
+   "key": "R100k",
+   "jlcpcb": "C25741",
+   "basic": true,
+   "nets": {
+    "1": "LCD_VCOM_SET",
+    "2": "GND"
+   }
+  },
+  "C2327": {
+   "key": "C1n",
+   "jlcpcb": "C1523",
+   "basic": true,
+   "nets": {
+    "1": "LCD_VCOM_SET",
+    "2": "GND"
+   }
+  },
+  "C2328": {
+   "key": "C1u",
+   "jlcpcb": "C15849",
+   "basic": true,
+   "nets": {
+    "1": "LCD_VCOM",
+    "2": "GND"
+   }
+  },
+  "U233": {
+   "key": "TPS61165",
+   "jlcpcb": "C58756",
+   "basic": false,
+   "nets": {
+    "1": "SYS_5V",
+    "2": "LCD_BL_PWM",
+    "3": "LCD_BL_SW",
+    "4": "GND",
+    "5": "LCD_BL_COMP",
+    "6": "LCD_LED_K"
+   }
+  },
+  "L231": {
+   "key": "L22u",
+   "jlcpcb": "C83454",
+   "basic": false,
+   "nets": {
+    "1": "SYS_5V",
+    "2": "LCD_BL_SW"
+   }
+  },
+  "D232": {
+   "key": "SS14",
+   "jlcpcb": "C2480",
+   "basic": true,
+   "nets": {
+    "2": "LCD_BL_SW",
+    "1": "LCD_LED_A"
+   }
+  },
+  "C2329": {
+   "key": "C4u7",
+   "jlcpcb": "C1779",
+   "basic": true,
+   "nets": {
+    "1": "SYS_5V",
+    "2": "GND"
+   }
+  },
+  "C2330": {
+   "key": "C1u",
+   "jlcpcb": "C15849",
+   "basic": true,
+   "nets": {
+    "1": "LCD_LED_A",
+    "2": "GND"
+   }
+  },
+  "C2331": {
+   "key": "C220n",
+   "jlcpcb": "C16772",
+   "basic": true,
+   "nets": {
+    "1": "LCD_BL_COMP",
+    "2": "GND"
+   }
+  },
+  "R2320": {
+   "key": "R1R1",
+   "jlcpcb": "C2930139",
+   "basic": false,
+   "nets": {
+    "1": "LCD_LED_K",
+    "2": "GND"
+   }
+  },
+  "R2321": {
+   "key": "R100k",
+   "jlcpcb": "C25741",
+   "basic": true,
+   "nets": {
+    "1": "LCD_BL_PWM",
+    "2": "GND"
+   }
+  },
+  "C2307": {
+   "key": "C1u",
+   "jlcpcb": "C15849",
+   "basic": true,
+   "nets": {
+    "1": "CTRL_3V3",
+    "2": "GND"
+   }
+  },
+  "C2308": {
+   "key": "C100n",
+   "jlcpcb": "C1525",
+   "basic": true,
+   "nets": {
+    "1": "CTRL_3V3",
+    "2": "GND"
+   }
+  },
+  "R2322": {
+   "key": "R100k",
+   "jlcpcb": "C25741",
+   "basic": true,
+   "nets": {
+    "1": "LCD_RESET_N",
+    "2": "GND"
+   }
+  }
+ },
+ "joins": [
+  [
+   ".J2 > .pin45",
+   "net.LCD_RESET_N"
+  ],
+  [
+   ".J2 > .pin49",
+   "net.LCD_BL_PWM"
+  ]
+ ]
+}
