@@ -1,0 +1,108 @@
+"""DSI1 lanes J2 (module) -> J120 (panel FPC) as coupled pairs for scripts/plan_carrier_panel.py.
+
+Each pair: 0.15 mm traces with a 0.15 mm gap (0.30 mm pitch), routed as one 0.45 mm centreline corridor
+(paired_corridor_router) and offset +/-0.15 mm. A corridor layer change becomes two side-by-side 0.45/0.30 vias
+0.64 mm apart (each one 0.20 mm drill-to-copper from everything else, JLCPCB). Pairs keep 0.30 mm extra edge
+spacing from each other (0.42 mm edge to edge) and every DSI run reserves the plane under it (inner1 under top runs,
+inner2 under bottom runs, bottom under inner2 runs) so later routes do not cut its return path.
+
+Polarity: on J2 the N pad of every lane is north of its P pad, on J120 P is the lower pin number (west). A pair
+cannot reach J120 from J2 without its P and N changing sides, so each pair crosses over at J120: the corridor arrives
+heading south on an inner/bottom layer, N drops to the top through a via north-west of P's via and runs east round
+P's via to the east pad, P runs south-west to the west pad (a planar crossover; no polarity inversion is assumed in
+the module or the panel). J120's lane-separating ground pads drop south to tented vias under the connector body.
+
+Order: the inner lane first (D2 at J2's south end turns inside the others), then CLK, D1, D0, then D3 (east column).
+"""
+import json,math,os,time
+from shapely.geometry import LineString,Point,box
+from paired_corridor_router import solve as corridor
+W=.15;GAP=.15;OFF=(W+GAP)/2;FIELD=.32;SPACING=.30
+LANES=['DSI1_D2','DSI1_CLK','DSI1_D1','DSI1_D0','DSI1_D3']
+J120Y=-41.055   # north edge of J120's signal pads
+def wire(q,l):return{'route_type':'wire','x':round(q[0],6),'y':round(q[1],6),'width':W,'layer':l}
+def via(q,f,t):return{'route_type':'via','x':round(q[0],6),'y':round(q[1],6),'from_layer':f,'to_layer':t,'via_diameter':.45,'via_hole_diameter':.3}
+def normal(a,b):dx,dy=b[0]-a[0],b[1]-a[1];L=math.hypot(dx,dy);return(-dy/L,dx/L)
+def plan(c,check,objs_of,cache,SI,CACHE):
+ ports_of={}
+ for k,v in c.port_nets.items():
+  for n in v:ports_of.setdefault(n,[]).append(k)
+ pin=lambda net,comp:next(k for k in ports_of[net]if k[0]==comp)
+ P=lambda k:c.ports[k]
+ paths=[];report={};res=[]
+ YG=json.loads(os.environ.get('DSI_YG','{}'))   # per-lane corridor end heights at J120 (default -38.6)
+ def route_lane(lane):
+  Pn,Nn=lane+'_P',lane+'_N';jp,jn=P(pin(Pn,'J2')),P(pin(Nn,'J2'));kp,kn=P(pin(Pn,'J120')),P(pin(Nn,'J120'))
+  assert abs(jp[0]-jn[0])<1e-6 and jn[1]>jp[1],('J2 pads',lane)
+  west=jp[0]<-23
+  yc=(jp[1]+jn[1])/2
+  if west:head=[(jp[0]-.36,yc),(jp[0]-.87,yc)]   # leave the west column westwards
+  else:head=[(jp[0]+.36,yc),(jp[0]+.87,yc)]      # east column: eastwards
+  xc=(kp[0]+kn[0])/2;yg=YG.get(lane,-38.6);tail=[(xc,yg+.6),(xc,yg)]
+  pair='PAIR_'+lane
+  objs=[{**o,'net':pair}if o['net']in(Pn,Nn)else o for o in c.objects]
+  key=json.dumps(['dsi-corridor',lane,head[-1],tail[0],FIELD])
+  i=SI[0]
+  if i<len(cache)and cache[i]['key']==key:mid=cache[i]['route'];SI[0]+=1
+  else:
+   t=time.monotonic()
+   mid=corridor(objs,pair,(*head[-1],'top'),(*tail[0],'bottom'),['top','bottom','inner2'],int(os.environ.get('DSI_MAXV','6')),width=2*W+GAP,
+    bounds=(-40.,-47.,46.,12.),step=.1,max_nodes=20_000_000,max_seconds=int(os.environ.get('DSI_SECS','1500')),straight_vias=True,field=FIELD,via_cost=3.)
+   del cache[i:];cache.append({'key':key,'route':mid});SI[0]+=1;CACHE.write_text(json.dumps(cache))
+  centre=[wire(head[0],'top')]+[q if q['route_type']=='via'else {**q,'width':2*W+GAP}for q in mid]+[wire(tail[1],'bottom')]
+  groups=[{'layer':'top','coords':[]}];fields=[]
+  for q in centre:
+   if q['route_type']=='via':fields.append(q);groups.append({'layer':q['to_layer'],'coords':[]})
+   else:
+    xy=(q['x'],q['y'])
+    if not groups[-1]['coords']or math.dist(xy,groups[-1]['coords'][-1])>1e-9:groups[-1]['coords'].append(xy)
+  assert all(len(g['coords'])>=2 for g in groups),('short corridor group',lane)
+  g0=groups[0]['coords'];n0=normal(g0[0],g0[1]);sideP=1 if (jp[0]-g0[0][0])*n0[0]+(jp[1]-g0[0][1])*n0[1]>0 else -1
+  gl=groups[-1]['coords'];nl=normal(gl[-2],gl[-1]);assert abs(nl[0]-1)<1e-6,('corridor must end heading south',lane,nl)
+  legs={}
+  for net,sign in((Pn,sideP),(Nn,-sideP)):
+   pad=jp if net==Pn else jn
+   route=[wire(pad[:2],'top')]
+   for i,g in enumerate(groups):
+    off=LineString(g['coords']).offset_curve(sign*OFF,join_style='mitre',mitre_limit=3);assert off.geom_type=='LineString'
+    route+=[wire(p,g['layer'])for p in off.coords]
+    if i<len(fields):
+     f=fields[i];a=normal(*g['coords'][-2:]);b=normal(*groups[i+1]['coords'][:2]);d=(a[0]+b[0],a[1]+b[1]);L=math.hypot(*d);fn=(d[0]/L,d[1]/L)
+     xy=(f['x']+fn[0]*sign*FIELD,f['y']+fn[1]*sign*FIELD);route+=[wire(xy,g['layer']),via(xy,g['layer'],groups[i+1]['layer']),wire(xy,groups[i+1]['layer'])]
+   L_=groups[-1]['layer'];east=sign>0   # this line is east of the centre at the corridor's end
+   if net==Pn:
+    if east:   # crossover: P's via south-east, then south-west to the west pad
+     v=(xc+.3,yg-.6);route+=[wire((xc+.15,yg-.45),L_),wire(v,L_),via(v,L_,'top'),wire(v,'top'),wire((kp[0],yg-.6-(v[0]-kp[0])),'top'),wire((kp[0],J120Y),'top'),wire(kp[:2],'top')]
+    else:
+     v=(xc-.3,yg-.3);route+=[wire(v,L_),via(v,L_,'top'),wire(v,'top'),wire((kp[0],yg-.35),'top'),wire((kp[0],J120Y),'top'),wire(kp[:2],'top')]
+   else:
+    if not east:   # crossover: N's via north-west, then east over and round P's via to the east pad
+     v=(xc-.3,yg-.15);route+=[wire(v,L_),via(v,L_,'top'),wire(v,'top'),wire((xc+.75,yg-.15),'top'),wire((xc+.75,yg-.95),'top'),wire((kn[0],yg-.95-(xc+.75-kn[0])),'top'),wire((kn[0],J120Y),'top'),wire(kn[:2],'top')]
+    else:
+     v=(xc+.3,yg-.9);route+=[wire((xc+.15,yg-.75),L_),wire(v,L_),via(v,L_,'top'),wire(v,'top'),wire((kn[0],yg-.95),'top'),wire((kn[0],J120Y),'top'),wire(kn[:2],'top')]
+   # drop zero-length steps
+   clean=[]
+   for q in route:
+    if clean and q['route_type']=='wire'and clean[-1]['route_type']=='wire'and clean[-1]['layer']==q['layer']and math.dist((q['x'],q['y']),(clean[-1]['x'],clean[-1]['y']))<1e-6:continue
+    clean.append(q)
+   legs[net]=clean
+  bad={}
+  for net,route in legs.items():
+   mate=[o for m,rr in legs.items()if m!=net for o in objs_of(rr,m,'pair-mate')]
+   bad[net]=check(route,net,c.objects+mate)
+  if any(bad.values()):raise AssertionError(('DSI pair geometry',lane,{k:v[:4]for k,v in bad.items()}))
+  for net,route in legs.items():
+   c.objects.extend(objs_of(route,net,'dsi-'+net))
+   paths.append({'net':net,'connection':f'.J2 > .pin{pin(net,"J2")[1]}','width_mm':W,'kind':'dsi','route':route})
+   for u,v in zip(route,route[1:]):
+    if u['route_type']==v['route_type']=='wire'and u['layer']==v['layer']and(u['x'],u['y'])!=(v['x'],v['y']):
+     g=LineString([(u['x'],u['y']),(v['x'],v['y'])])
+     o1={'id':'DSI-spacing','kind':'wire','net':'DSI_SPACING_RESERVATION','layers':{u['layer']},'g':g.buffer(W/2+SPACING)}
+     o2={'id':'DSI-reference','kind':'wire','net':'GND_REFERENCE_RESERVATION','layers':{{'top':'inner1','bottom':'inner2','inner2':'bottom'}[u['layer']]},'g':g.buffer(W/2+.3)}
+     c.objects+=[o1,o2];res.extend([o1,o2])
+  plen=lambda r:sum(math.dist((u['x'],u['y']),(v['x'],v['y']))for u,v in zip(r,r[1:])if u['route_type']==v['route_type']=='wire'and u['layer']==v['layer'])
+  report[lane]={'P_mm':round(plen(legs[Pn]),3),'N_mm':round(plen(legs[Nn]),3),'P_minus_N_mm':round(plen(legs[Pn])-plen(legs[Nn]),3),'layer_changes':len(fields)+1,
+   'crossover_at_J120':bool(sideP>0)}
+  print('dsi',lane,report[lane],flush=True)
+ for lane in json.loads(os.environ.get('DSI_LANES',json.dumps(LANES))):route_lane(lane)
+ return{'paths':paths,'report':report,'reservations':[]}

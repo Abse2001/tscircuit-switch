@@ -39,9 +39,12 @@ RELAY={
  'saved_phase_null_4_2':((10.83,-30.96,'inner1'),(45.0,-36.49,'top')),
  # HDMI_DDC_SDA: bottom from the north to the via at (-25.3,-2.9), then a top run down J2's west face to pin 99:
  # the DSI escapes take that strip, so the top run is re-laid from the via
- 'saved_phase_null_66_0':((-25.3,-2.9,'bottom'),None)}
-RELAY_BOUNDS={'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-32.,-18.,-19.,0.),.05)}
-RELAY_LAYERS={'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom','top','inner2']}
+ 'saved_phase_null_66_0':((-25.3,-2.9,'bottom'),None),
+ # PD_SDA: its bottom run down x -21.6 beside J2 closes the only bottom-layer way east out of J2's pocket (the PCIe
+ # lanes on top and the refclk on inner2 fence the other layers): re-laid between the same two points
+ 'saved_phase_null_52_1':((-21.6,-15.1,'bottom'),(-21.6,9.8,'bottom'))}
+RELAY_BOUNDS={'saved_phase_null_52_1':((-32.,-20.,0.,14.),.1),'saved_phase_null_4_2':((0.,-47.5,60.,-20.),.1),'saved_phase_null_66_0':((-32.,-18.,-19.,0.),.05)}
+RELAY_LAYERS={'saved_phase_null_52_1':['bottom','top','inner2'],'saved_phase_null_4_2':['inner1','inner2','bottom','top'],'saved_phase_null_66_0':['bottom','top','inner2']}
 for t in c.j:
  if t['type']!='pcb_trace':continue
  n=c.trace_nets[t['pcb_trace_id']]
@@ -140,6 +143,7 @@ for n_,ls_ in PRELINK.items():
 TREES=SMALL+RAILS+['LCD_RESET_N','LCD_BL_PWM']
 for n in TREES:jobs.append(('tree',n,None,None))
 jobs.append(('sys',None,None,None))
+if os.environ.get('DSI_ONLY')=='1':jobs=[j for j in jobs if j[0]in('dsi','relay')]
 # ---------------------------------------------------------------- run ---------------------------------------------
 CACHE=Path(os.environ.get('DISPLAY_CACHE',str(E/'route-cache.json')))
 cache=json.loads(CACHE.read_text())if CACHE.exists()else[]
