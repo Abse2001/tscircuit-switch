@@ -6,7 +6,13 @@ Four-layer Linux handheld carrier for the official Raspberry Pi CM4 and the abse
 
 [View the current PNG snapshot](https://raw.githubusercontent.com/Abse2001/tscircuit-switch/main/dist/pcb-review-1.0.17.png) — no interactive viewer required.
 
-## Current successor checkpoint
+## Current state (2026-12-09)
+
+The carrier is routed and written out as one tscircuit project in [`board/`](board/README.md): 352 parts, 755 tracks, 922 vias, four layers, top-side assembly, a 26-sheet schematic. tscircuit builds it to the same circuit JSON as the routed design (`scripts/check_board_parity.py`). Gerbers, BOM and placement files are in `dist/board/fab`.
+
+**It is not order-ready:** the netlist has no power input path (nothing feeds SYS_5V, MODULE_5V or AON_3V3). The [handoff](HANDOFF.md) lists what blocks an order. The sections below are the project's history.
+
+## Earlier checkpoint (1.0.17)
 
 Version 1.0.17 reconstructs five control nets and three HDMI controls from the byte-verified 1.0.14 backup. The left-stick click route was rejected for ground isolation. This is a new 807-finding layout; the recorded lost 804-finding layout is not claimed recovered. [Current work state](WORK-STATE.md) and [handoff](HANDOFF.md) distinguish recovered files, reconstructed copper and remaining blockers.
 

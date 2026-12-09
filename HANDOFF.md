@@ -1,3 +1,42 @@
+# Carrier routed, written out as one TSX project (2026-12-09)
+
+**Not order-ready.** Everything in the netlist that has two ends is routed and checked, and the board now exists as one tscircuit project. But the netlist has no power input path, so a board built from it would not power up.
+
+## Where things are
+
+| | |
+| --- | --- |
+| Routed build | `dist/carrier-display/circuit.json`, SHA256 `22a659c5541f316c78f21f473934e0ebc6817df1558df7706ff066b25f4ee827`: 755 tracks, 922 vias, 0 hard errors |
+| TSX project | `board/index.tsx` (see `board/README.md`), built to `dist/board` |
+| Parity | `scripts/check_board_parity.py` passes: every non-schematic element of `dist/board` equals the routed build's, same order, same ids (755 pcb traces, 922 vias, 1325 pours, 2362 source traces, 1665 ports) |
+| Schematic | 26 A4 sheets, 0 schematic warnings |
+| Fabrication files | `dist/board/fab`: `gerbers.zip` (tscircuit export), `bom.csv`, `cpl.csv` |
+
+Checks on `board/index.tsx` and `dist/board`:
+
+- `tsci check source` and `tsci check pin_specification`: 0 errors, 0 warnings.
+- `tsci check netlist`: runs clean.
+- `tsci check placement`: 0 errors; 3 connector-orientation warnings (J1, J2, J30); 2 courtyard overlaps (U10/C108 by 0.28 mm, U97/TP972 by 0.2 mm; TP972 is a bare test pad).
+- `node scripts/check_board_drc.mjs dist/board` (tscircuit's `runAllChecks`): no shorts or clearance errors; 79 unconnected-port findings (below), 130 trace-angle warnings, 813 isolated pour-sliver warnings.
+- `scripts/check_carrier_display.sh` passes on the routed build (islands per net, via sizes, drill clearances).
+- `tsci check shorts` did not finish on this board at its default resolution (stopped after 30 minutes per layer).
+
+## What blocks an order
+
+1. **No power input.** SYS_5V, MODULE_5V and AON_3V3 have no source. USB_C_INPUT_VBUS ends at the PD controller (U90) and its bypass capacitor. The battery connector J98, the charger, the 5 V boost and the always-on supply exist only as separate studies (`evidence/usb-pd/next-work.json`). Nothing joins SYS_5V to MODULE_5V.
+2. **PD controller default.** An unprogrammed STUSB4500 asks a PD charger for up to 20 V. Any path from VBUS to a 5 V rail needs either over-voltage protection or the controller's NVM programmed first.
+3. **L15** (SRN3015-2R2M, the 3.3 V buck inductor) has no JLCPCB part number.
+4. **One-pin nets (43).** They are pins with a net name and nowhere to go: unused hub ports 1, 4, 5 and 6, the recovery USB pair, battery and charger control lines on U97 and U90, the four stick inputs (R610–R613), the RP2040 SWD pins (it boots over USB), codec record/play buttons, NVMe PEDET, microSD card detect, DISPLAY_I2C, GLOBAL_EN and nRPIBOOT. Each needs a decision: connect it or drop the net.
+5. **Unreviewed:** impedance and signal integrity of DSI, HDMI, PCIe and USB; panel and touch flex pin order against samples; JLCPCB placement rotations (confirm in their preview; tscircuit could not verify J30 and L15).
+
+## Design changes in this round
+
+- Touch panel on the module's I2C1 (GPIO2/3), CTP_INT on GPIO27, CTP_RESET on GPIO22. The carrier's own I2C pull-ups were removed; the module has 1.8 kΩ.
+- Power MCU SWD test pads TP971–TP975. The SWDIO pad is 0.7 mm so the ground line beside it fits.
+- The RP2040 has no SWD pads; it is flashed over USB (BOOTSEL).
+- DRV2605L (U64, U65): the pin 10-to-6 supply bridges under the chips are gone (pin 6 may float per the datasheet); HAPTIC_3V3 is joined by two short links instead, and pin 8 ground drops through the freed space.
+- CTRL_3V3 link R606–U61 where touch lines split the inner2 plane.
+
 # Carrier MIPI DSI panel routed; 154 → 97 findings (2026-12-08)
 
 Panel: Formike KWH070KQ40-F07 7" 4-lane DSI on J120, fed from the module's DSI1. Bias comes from a TPS65105 and the backlight from a TPS61165. All 40 parts are from JLC (29 Basic) and all sit on the top side.

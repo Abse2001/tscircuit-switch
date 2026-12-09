@@ -1,4 +1,4 @@
-# Carrier MIPI DSI panel: routed (2026-12-08)
+# Carrier MIPI DSI panel, touch and SWD pads: routed (2026-12-09)
 
 Panel: Formike KWH070KQ40-F07 (7", 1024×600 IPS, 4-lane MIPI DSI). J120, a 30-pin 0.5 mm FPC connector (JLC C2856808), is fed straight from the module's DSI1. The design is in `scripts/display_panel_netlist.py`, the placement in `scripts/place_display_panel.py` and the routing plan in `scripts/plan_carrier_panel.py` plus `scripts/dsi_pairs.py`.
 
@@ -6,14 +6,17 @@ Panel: Formike KWH070KQ40-F07 (7", 1024×600 IPS, 4-lane MIPI DSI). J120, a 30-p
 
 | | |
 | --- | --- |
-| Routed build | `dist/carrier-display/circuit.json`, SHA256 `e19a1a25fbafeeccf4e3f49ebe795d96e59a3aee556bca9389392a2d141d379f` |
-| Copper | 730 tracks, 842 vias |
+| Routed build | `dist/carrier-display/circuit.json`, SHA256 `22a659c5541f316c78f21f473934e0ebc6817df1558df7706ff066b25f4ee827` |
+| Copper | 755 tracks, 922 vias |
 | Hard errors | 0 |
-| Unresolved port findings | 97 (`dist/carrier-hdmi`: 154) |
-| Planning baseline | `dist/carrier-display-parts` (parts only), SHA256 `99ec2d212458675be0504a5591ac1ba0cb62289684ce450046fd4057e40354f9` |
-| Plan | `routing-plan.json`: 121 paths and 11 re-laid tracks, 0 failures |
+| Unresolved port findings | 79: 43 nets that have only one pin (list in `HANDOFF.md`) |
+| Planning baseline | `dist/carrier-display-parts` (parts only), SHA256 `f8e6946985b5db7feaa5867636c7dbcbb3762a91304de49a8802be6fc9fd3e24` |
+| Plan | `routing-plan.json`: 149 paths and 11 re-laid tracks, 0 failures |
 | Checks | `scripts/check_carrier_display.sh` passes (list below) |
-| Order status | **Not order-ready**: impedance, SI and the open items below are unreviewed |
+| TSX project | `board/`, built to `dist/board`; `scripts/check_board_parity.py` passes against the routed build |
+| Order status | **Not order-ready**: the board has no power input path yet (see `HANDOFF.md`) |
+
+Since the first panel build this also routes the touch connector J121 (CTP_SDA/SCL on the module's I2C1, CTP_INT on GPIO27, CTP_RESET on GPIO22), the power MCU's SWD test pads (TP971–TP975), the haptic output test pads, the hub attach pull-up R2325, and the GND, CTRL_3V3 and HAPTIC_3V3 joins that work needed.
 
 Build:
 
@@ -40,7 +43,7 @@ Planning reads `dist/carrier-display-parts`. It replays `route-cache.json` (git-
 - No GND or CTRL_3V3 islands.
 - Each DSI conductor, panel rail, panel control line and re-laid slow line is one connected island.
 - SYS_5V's open islands (U15/U222, U110, U20, U21 feeds) are exactly the same as in `dist/carrier-hdmi`. They predate the panel.
-- Vias: all 842 are 0.30/0.45 mm.
+- Vias: all 922 are 0.30/0.45 mm.
 - Inner-layer via clearance: at least 0.20 mm.
 - Outer drill-to-track: 0 new findings (minimum 0.200 mm).
 - Plane drills: at least 0.273 mm.
@@ -133,7 +136,7 @@ Vias use the cheapest JLC rule: 0.30 mm drill, 0.45 mm pad, none in pads.
 - **Straps:** U/D low and L/R high set the scan direction; confirm on the first panel. STBYB is tied high.
 - **Backlight:** 182 mA set by 200 mV / 1.1 Ω (the panel spec is 180 mA, 8.4–10.2 V). The TPS61165's thermal margin at this load has not been rechecked.
 - **VGH headroom:** VGH is 17.8 V from the doubler with about 1 V of headroom. Check it under load.
-- **Touch:** J121 (touch) does not match this panel's CTP tail, which has not been reviewed.
+- **Touch:** J121 is wired (I2C1, INT, RESET, 3.3 V), but its pin order against this panel's CTP tail has not been checked on a sample.
 - **Signal integrity:** impedance, loss and reference crossings of the DSI lanes are unreviewed. So is the skew budget.
 - **Linux:** the panel driver and timings are not verified.
-- **Remaining findings:** the 97 port findings are older open nets (SYS_5V feeds and others), not panel nets.
+- **Remaining findings:** the 79 port findings are 43 one-pin nets (unused hub ports, battery and charger control, stick inputs and others), not panel nets.
