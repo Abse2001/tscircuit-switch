@@ -12,6 +12,7 @@
     ".J120 > .pin28",
     ".J120 > .pin29",
     ".J120 > .pin6",
+    ".R606 > .pin1",
     ".U232 > .pin4"
    ],
    "paths": [
@@ -380,6 +381,29 @@
        "y": -32.800099,
        "width": 0.3,
        "layer": "inner2"
+      }
+     ]
+    },
+    {
+     "net": "CTRL_3V3",
+     "connection": ".R606 > .pin1",
+     "width_mm": 0.15,
+     "kind": "power",
+     "phase": "ctrl-3v3-final-escape",
+     "route": [
+      {
+       "route_type": "wire",
+       "x": -7.432816,
+       "y": -8.8,
+       "width": 0.15,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -7.542284,
+       "y": -6.905,
+       "width": 0.15,
+       "layer": "top"
       }
      ]
     }
@@ -18346,7 +18370,7 @@
    "vias": 48
   },
   "CTRL_3V3": {
-   "length_mm": 12.908,
+   "length_mm": 14.806,
    "vias": 8
   },
   "LCD_AVDD": {
@@ -18545,6 +18569,6 @@
  },
  "failures": [],
  "incomplete": false,
- "jobs": 111,
- "paths": 146
+ "jobs": 112,
+ "paths": 147
 }
