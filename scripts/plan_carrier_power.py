@@ -132,6 +132,14 @@ def twin(route,net,w):
    if done:break
   if not done:out.append(q);ok=False
  return out,ok
+def padof(k):
+ x,y,l=c.ports[k];n=net_of(k)
+ return min((o for o in c.objects if o['kind']=='pad'and o['net']==n and l in o['layers']),key=lambda o:o['g'].distance(Point(x,y)))['g']
+def offpad(k):x,y,l=c.ports[k];return padof(k).distance(Point(x,y))>1e-6
+def anchor(k):
+ g=padof(k);q=g.buffer(-.09)
+ q=(max(q.geoms,key=lambda t:t.area)if q.geom_type=='MultiPolygon'else q)if not q.is_empty else g
+ p=q.representative_point();return(round(p.x,4),round(p.y,4),c.ports[k][2])
 def fatten(r,net,targets=(1.0,.8,.6,.5,.4)):
  """widen every wire segment to the largest target width that keeps its clearances (a width change sits on a
  doubled point, so no segment has two widths)"""
@@ -160,6 +168,11 @@ def A(net,start,goal=None,w=.15,layers=TB,maxvias=2,m=3.,step=.05,twins=0,bw=Non
  """A* from a pad (after the optional hand-laid `pre` points) to goal: a (comp,pin), an (x,y,layer) point of the
  same net, or None = the nearest point of the net routed so far"""
  try:
+  if offpad(start):
+   # an L-shaped pad whose port is off its copper cannot start a trace: the trace runs from the other pad to it
+   assert goal is not None and len(goal)==2 and not offpad(goal)and not pre,('off-copper start',start,goal)
+   start,goal=goal,anchor(start)
+  elif goal is not None and len(goal)==2 and offpad(goal):goal=anchor(goal)
   a=P(start);r0=[wire(a[:2],a[2],w)]
   for p in pre or[]:r0.append(wire(p,a[2],w));a=(p[0],p[1],a[2])
   if goal is None:b=nearest(net,a,w=w)
