@@ -418,9 +418,9 @@ while JI[0]+1<len(jobs):
    a,b=P(*s),P(*g);SK={'RF_SPACING_RESERVATION'}
    try:r=search(net,a,b,TB,0,around(a,b,m=1),.025,secs=120,skip=SK)
    except RuntimeError:   # say what walls it in: top copper of other nets within 0.6 mm of the straight line
-    L_=LineString([a[:2],b[:2]])
+    B_=box(*around(a,b,m=.3))
     for o in c.objects:
-     if o['net']!=net and o['net']not in SK and a[2]in o['layers']and o['g'].distance(L_)<.6:print('  near',o['kind'],o['net'],str(o.get('id'))[:50],round(o['g'].distance(L_),3),flush=True)
+     if o['net']!=net and o['net']not in SK and a[2]in o['layers']and o['g'].intersects(B_):print('  near',o['kind'],o['net'],str(o.get('id'))[:50],[round(v,2)for v in o['g'].bounds],flush=True)
     raise
    add(net,r,s,'signal',skip=SK)
   elif kind=='link2':
