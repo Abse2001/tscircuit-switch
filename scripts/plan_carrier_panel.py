@@ -414,7 +414,13 @@ while JI[0]+1<len(jobs):
    print('chain',net,s,g,len(r),flush=True);add(net,r,s,'signal')
   elif kind=='stub':   # a short probe-pad stub allowed inside the USB pairs' extra spacing (normal clearances still hold)
    a,b=P(*s),P(*g);SK={'RF_SPACING_RESERVATION'}
-   r=search(net,a,b,TB,0,around(a,b,m=1),.025,secs=120,skip=SK);add(net,r,s,'signal',skip=SK)
+   try:r=search(net,a,b,TB,0,around(a,b,m=1),.025,secs=120,skip=SK)
+   except RuntimeError:   # say what walls it in: top copper of other nets within 0.6 mm of the straight line
+    L_=LineString([a[:2],b[:2]])
+    for o in c.objects:
+     if o['net']!=net and o['net']not in SK and a[2]in o['layers']and o['g'].distance(L_)<.6:print('  near',o['kind'],o['net'],str(o.get('id'))[:50],round(o['g'].distance(L_),3),flush=True)
+    raise
+   add(net,r,s,'signal',skip=SK)
   elif kind=='link2':
    if g is None:g=min((q for q in ports_of[net]if q[0]not in NEW and q[0]!=s[0]),key=lambda q:math.dist(c.ports[q][:2],c.ports[s][:2]))
    a,b=P(*s),P(*g);d_=math.dist(a[:2],b[:2]);print('link2',net,s,g,round(d_,1),flush=True)
