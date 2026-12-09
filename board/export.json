@@ -1,11 +1,26 @@
 {
- "source": "dist/carrier-display/circuit.json",
- "parts": 351,
- "per_sheet": {
+ "source_tree": "dist/carrier-display/design-tree.json",
+ "circuit_sha256": "22a659c5541f316c78f21f473934e0ebc6817df1558df7706ff066b25f4ee827",
+ "elements": {
+  "chip": 77,
+  "capacitor": 144,
+  "resistor": 126,
+  "inductor": 3,
+  "net": 279,
+  "trace": 1065,
+  "autoroutingphase": 123,
+  "copperpour": 89,
+  "via": 40,
+  "diode": 2
+ },
+ "replayed_phases": 77,
+ "replayed_traces": 630,
+ "saved_path_phases": 46,
+ "sheets": {
   "module": 2,
   "usb_pd": 11,
   "power_mcu": 24,
-  "regulators": 8,
+  "regulators": 9,
   "usb_hub": 36,
   "usb_power": 33,
   "usb_switch": 10,
@@ -23,12 +38,11 @@
   "hdmi": 5,
   "storage": 8
  },
- "ports": 1338,
- "traces": 755,
- "vias": 40,
- "pours": 1325,
- "skipped_components": [
-  "ImportedBoard"
- ],
- "unattributed_copper": []
+ "schematic_overlay": {
+  "noSchematicRepresentation removed": 76,
+  "pinAttributes": 76,
+  "schX removed": 65,
+  "schY removed": 65
+ },
+ "data_modules": 3
 }

@@ -1,120 +1,75 @@
-"""Parity of the TSX project's build (dist/board/circuit.json, built from board/index.tsx by tscircuit) with the routed
-native build it was exported from (dist/carrier-display/circuit.json): nothing may be lost or moved on the way.
+"""Proves the TSX project (board/, built to dist/board/circuit.json) is the routed build (dist/carrier-display).
 
-Checked, element for element:
-  parts      every source component by name: supplier part numbers, manufacturer part number, pcb position, rotation, side
-  pads       every SMT pad and plated hole: position, size, layer
-  netlist    every port (part, pin) is on the same named net
-  traces     every pcb_trace: same route points (x, y, width, layer, vias) and the same net, in the same order
-  vias       every pcb_via: position, pad and drill diameter
-  pours      every copper pour: layer, net and copper area
-tscircuit numbers the elements of a build itself, so the ids differ between the two builds: dist/board/id-map.json maps
-every routed-build id (pcb_trace_id, pcb_via_id, pcb_copper_pour_id) to its id in the TSX build.
+Every element tscircuit emits for the routed design must be in the TSX build, at the same position among the
+non-schematic elements, with the same id and the same content: parts, ports, nets, source traces, pads, holes, pcb
+traces (ids, source_trace_id, every route point), vias (ids, layers, net keys), copper pours, silkscreen, errors and
+warnings. The only differences allowed are the ones the schematic overlay asks for, listed in ALLOWED below.
 
-Usage: python3 scripts/check_board_parity.py [routed circuit.json] [board circuit.json]
+Usage: python3 scripts/check_board_parity.py [routed circuit.json] [board circuit.json]     (exit 1 on any difference)
 """
-import collections, hashlib, json, math, sys
+import json, sys, collections, hashlib
 from pathlib import Path
-from shapely.geometry import Polygon
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from local_routing_context import Context
-
 R = Path(__file__).resolve().parents[1]
-A = Path(sys.argv[1]) if len(sys.argv) > 1 else R / 'dist/carrier-display/circuit.json'
-B = Path(sys.argv[2]) if len(sys.argv) > 2 else R / 'dist/board/circuit.json'
-a, b = json.loads(A.read_text()), json.loads(B.read_text())
-bad = []
-def fail(what, detail): bad.append((what, detail))
-def r4(v): return round(v, 4)
-def by(j, t): return [x for x in j if x['type'] == t]
+A = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else R / 'dist/carrier-display/circuit.json'
+B = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 and not sys.argv[1].startswith('--') else R / 'dist/board/circuit.json'
+a = json.loads(A.read_text()); b = json.loads(B.read_text())
 
-def model(j):
-    comp = {c['source_component_id']: c for c in by(j, 'source_component')}
-    sport = {p['source_port_id']: p for p in by(j, 'source_port')}
-    net = {n['source_net_id']: n['name'] for n in by(j, 'source_net')}
-    strace = {t['source_trace_id']: t for t in by(j, 'source_trace')}
-    pn = collections.defaultdict(set)
-    for t in strace.values():
-        for p in t.get('connected_source_port_ids', []): pn[p].update(net[n] for n in t.get('connected_source_net_ids', []))
-    ports = {(comp[p['source_component_id']]['name'], p.get('pin_number') or p['name']): frozenset(pn[i]) for i, p in sport.items() if p.get('source_component_id') in comp}
-    pcomp = {comp[c['source_component_id']]['name']: c for c in by(j, 'pcb_component') if c.get('source_component_id') in comp}
-    return comp, ports, pcomp, net, strace
+# (element type, key): keys the schematic overlay may add or change, and why
+ALLOWED = {
+ ('source_port', 'requires_power'): 'pinAttributes for the schematic pin checks',
+ ('source_port', 'requires_ground'): 'pinAttributes for the schematic pin checks',
+ ('source_port', 'is_passive'): 'pinAttributes for the schematic pin checks',
+ ('source_port', 'must_be_connected'): 'pinAttributes for the schematic pin checks',
+ ('source_board', 'title'): 'board title',
+}
+# element types that exist only because the schematic is drawn (the routed build renders with the schematic off)
+def schematic_only(e): return e['type'].startswith('schematic_') or e['type'] in SCHEMATIC_TYPES
+SCHEMATIC_TYPES = set()
+if '--schematic-types' in sys.argv: SCHEMATIC_TYPES = set(sys.argv[sys.argv.index('--schematic-types') + 1].split(','))
 
-ca, pa, pca, neta, sta = model(a)
-cb, pb, pcb, netb, stb = model(b)
-
-# parts
-na, nb = {c['name']: c for c in ca.values()}, {c['name']: c for c in cb.values()}
-if set(na) != set(nb): fail('parts', {'only_routed': sorted(set(na) - set(nb))[:20], 'only_board': sorted(set(nb) - set(na))[:20]})
-for n in sorted(set(na) & set(nb)):
-    for k in ('supplier_part_numbers', 'manufacturer_part_number'):
-        if (na[n].get(k) or None) != (nb[n].get(k) or None): fail('part ' + k, (n, na[n].get(k), nb[n].get(k)))
-    if n in pca and n in pcb:
-        x, y = pca[n], pcb[n]
-        if math.dist((x['center']['x'], x['center']['y']), (y['center']['x'], y['center']['y'])) > 1e-3 or x['layer'] != y['layer'] or abs(((x.get('rotation') or 0) - (y.get('rotation') or 0) + 180) % 360 - 180) > 1e-6:
-            fail('placement', (n, x['center'], x.get('rotation'), x['layer'], y['center'], y.get('rotation'), y['layer']))
-    elif (n in pca) != (n in pcb): fail('placement', (n, 'pcb component on one side only'))
-
-# pads
-def pads(j):
-    out = collections.Counter()
-    for p in by(j, 'pcb_smtpad'):
-        if 'x' in p: out[('smt', r4(p['x']), r4(p['y']), p['layer'], p['shape'], r4(p.get('width') or p.get('radius') or 0), r4(p.get('height') or 0))] += 1
-        else: out[('smtpoly', p['layer'], tuple((r4(q['x']), r4(q['y'])) for q in p.get('points', [])))] += 1
-    for p in by(j, 'pcb_plated_hole'): out[('pth', r4(p['x']), r4(p['y']), p['shape'])] += 1
-    for p in by(j, 'pcb_hole'): out[('hole', r4(p['x']), r4(p['y']))] += 1
-    return out
-qa, qb = pads(a), pads(b)
-if qa != qb: fail('pads', {'only_routed': list((qa - qb).items())[:8], 'only_board': list((qb - qa).items())[:8], 'routed': sum(qa.values()), 'board': sum(qb.values())})
-
-# netlist
-for k in sorted(set(pa) | set(pb), key=str):
-    if pa.get(k, frozenset()) != pb.get(k, frozenset()): fail('netlist', (k, sorted(pa.get(k, [])), sorted(pb.get(k, []))))
-
-# traces: same order, same points, same net
-ctx = Context(str(A), hashlib.sha256(A.read_bytes()).hexdigest())
-def pts(t): return tuple((q['route_type'], r4(q['x']), r4(q['y']), r4(q.get('width', 0)) if q['route_type'] == 'wire' else 0, q.get('layer') or (q.get('from_layer'), q.get('to_layer'))) for q in t['route'])
-def netb_of(t):
-    s = stb.get(t.get('source_trace_id'))
-    ns = [netb[n] for n in (s or {}).get('connected_source_net_ids', [])]
-    return ns[0] if len(ns) == 1 else None
-ta, tb = by(a, 'pcb_trace'), by(b, 'pcb_trace')
-idmap = {'pcb_trace': {}, 'pcb_via': {}, 'pcb_copper_pour': {}}
-if len(ta) != len(tb): fail('trace count', (len(ta), len(tb)))
-index = collections.defaultdict(list)
-for t in tb: index[pts(t)].append(t)
-for t in ta:
-    m = index.get(pts(t))
-    if not m: fail('trace', (t['pcb_trace_id'], 'no trace with these points in the board build')); continue
-    u = m.pop(0); idmap['pcb_trace'][t['pcb_trace_id']] = u['pcb_trace_id']
-    if ctx.trace_nets[t['pcb_trace_id']] != netb_of(u): fail('trace net', (t['pcb_trace_id'], ctx.trace_nets[t['pcb_trace_id']], u['pcb_trace_id'], netb_of(u)))
-
-# vias
-va, vb = by(a, 'pcb_via'), by(b, 'pcb_via')
-if len(va) != len(vb): fail('via count', (len(va), len(vb)))
-index = collections.defaultdict(list)
-def vk(v): return (r4(v['x']), r4(v['y']), r4(v['outer_diameter']), r4(v['hole_diameter']))
-for v in vb: index[vk(v)].append(v)
-for v in va:
-    m = index.get(vk(v))
-    if not m: fail('via', (v['pcb_via_id'], vk(v))); continue
-    idmap['pcb_via'][v['pcb_via_id']] = m.pop(0)['pcb_via_id']
-
-# pours
-def poly(p):
-    s = p['brep_shape']; return Polygon([(q['x'], q['y']) for q in s['outer_ring']['vertices']], [[(q['x'], q['y']) for q in r['vertices']] for r in s.get('inner_rings', [])]).buffer(0)
-oa, ob = by(a, 'pcb_copper_pour'), by(b, 'pcb_copper_pour')
-if len(oa) != len(ob): fail('pour count', (len(oa), len(ob)))
-for x, y in zip(oa, ob):
-    idmap['pcb_copper_pour'][x['pcb_copper_pour_id']] = y['pcb_copper_pour_id']
-    gx, gy = poly(x), poly(y)
-    if x['layer'] != y['layer'] or neta.get(x.get('source_net_id')) != netb.get(y.get('source_net_id')) or gx.symmetric_difference(gy).area > 1e-4:
-        fail('pour', (x['pcb_copper_pour_id'], x['layer'], neta.get(x.get('source_net_id')), round(gx.area, 4), y['pcb_copper_pour_id'], y['layer'], netb.get(y.get('source_net_id')), round(gy.area, 4)))
-
-report = {'routed': str(A.relative_to(R)), 'routed_sha256': hashlib.sha256(A.read_bytes()).hexdigest(), 'board': str(B.relative_to(R)), 'board_sha256': hashlib.sha256(B.read_bytes()).hexdigest(),
-          'parts': len(na), 'pads': sum(qa.values()), 'ports': len(pa), 'traces': len(ta), 'vias': len(va), 'pours': len(oa), 'differences': len(bad)}
-(B.parent / 'id-map.json').write_text(json.dumps(idmap, indent=0) + '\n')
-(B.parent / 'parity.json').write_text(json.dumps({**report, 'first_differences': [list(map(str, x)) for x in bad[:40]]}, indent=1) + '\n')
-print(json.dumps(report))
-for x in bad[:25]: print('DIFF', x[0], str(x[1])[:300])
-sys.exit(1 if bad else 0)
+# warnings the overlay's pin attributes answer (fewer in the TSX build is the point; more would be a problem)
+RESOLVED = ('source_component_pins_underspecified_warning', 'source_no_ground_pin_defined_warning', 'source_no_power_pin_defined_warning')
+import re
+def norm(e):   # tscircuit prints its internal render id in messages (<chip#2763 ...>); the sheets shift that counter
+    return {k: re.sub(r'#\d+', '#', v) if k == 'message' and isinstance(v, str) else v for k, v in e.items()}
+def idkey(e): return next((e[k] for k in (e['type'] + '_id',) if k in e), None)
+fa = [norm(e) for e in a if not schematic_only(e)]; fb = [norm(e) for e in b if not schematic_only(e)]
+resolved = {t: [sum(e['type'] == t for e in fa), sum(e['type'] == t for e in fb)] for t in RESOLVED}
+fa = [e for e in fa if e['type'] not in RESOLVED]; fb = [e for e in fb if e['type'] not in RESOLVED]
+extra_a = collections.Counter(e['type'] for e in a if schematic_only(e))
+extra_b = collections.Counter(e['type'] for e in b if schematic_only(e))
+ca = collections.Counter(e['type'] for e in fa); cb = collections.Counter(e['type'] for e in fb)
+problems = []; allowed_hits = collections.Counter()
+for t in sorted(set(ca) | set(cb)):
+    if ca[t] != cb[t]: problems.append({'count': t, 'routed': ca[t], 'board': cb[t]})
+# compare per type in order (a type's elements keep their order; the schematic may interleave its own elements)
+pa = collections.defaultdict(list); pb = collections.defaultdict(list)
+for e in fa: pa[e['type']].append(e)
+for e in fb: pb[e['type']].append(e)
+diff_keys = collections.Counter()
+for t in pa:
+    for i, (x, y) in enumerate(zip(pa[t], pb[t])):
+        if x == y: continue
+        for k in sorted(set(x) | set(y)):
+            if x.get(k, '<absent>') == y.get(k, '<absent>'): continue
+            if (t, k) in ALLOWED: allowed_hits[f'{t}.{k}'] += 1; continue
+            diff_keys[f'{t}.{k}'] += 1
+            if len(problems) < 60: problems.append({'type': t, 'index': i, 'id': idkey(x), 'key': k, 'routed': json.dumps(x.get(k, '<absent>'))[:160], 'board': json.dumps(y.get(k, '<absent>'))[:160]})
+# overall order of the non-schematic elements
+order_same = [(e['type'], idkey(e)) for e in fa] == [(e['type'], idkey(e)) for e in fb]
+ids = lambda t, k: [e.get(k) for e in pa[t]] == [e.get(k) for e in pb[t]]
+out = {
+ 'routed': {'file': str(A.relative_to(R)), 'sha256': hashlib.sha256(A.read_bytes()).hexdigest(), 'elements': len(fa)},
+ 'board': {'file': str(B.relative_to(R)), 'sha256': hashlib.sha256(B.read_bytes()).hexdigest(), 'elements': len(fb), 'schematic_elements': dict(extra_b)},
+ 'same_counts': ca == cb, 'same_order': order_same,
+ 'counts': {t: ca[t] for t in ('source_component', 'source_port', 'source_net', 'source_trace', 'pcb_component', 'pcb_smtpad', 'pcb_plated_hole', 'pcb_hole', 'pcb_port', 'pcb_trace', 'pcb_via', 'pcb_copper_pour')},
+ 'same_ids': {t: ids(t, t + '_id') for t in ('source_component', 'source_port', 'source_net', 'source_trace', 'pcb_component', 'pcb_smtpad', 'pcb_port', 'pcb_trace', 'pcb_via', 'pcb_copper_pour')},
+ 'different_keys': dict(diff_keys), 'allowed_differences': {k: {'elements': v, 'why': ALLOWED[tuple(k.split('.', 1))]} for k, v in allowed_hits.items()},
+ 'pin_warnings_resolved': {t: {'routed': v[0], 'board': v[1]} for t, v in resolved.items()},
+ 'problems': problems,
+ 'pass': not problems and not diff_keys and ca == cb and order_same and all(v[1] <= v[0] for v in resolved.values()),
+}
+(B.parent / 'parity.json').write_text(json.dumps(out, indent=1) + '\n')
+print(json.dumps({k: out[k] for k in ('same_counts', 'same_order', 'counts', 'same_ids', 'different_keys', 'allowed_differences', 'pin_warnings_resolved', 'pass')}, indent=1))
+for p in problems[:25]: print(json.dumps(p))
+sys.exit(0 if out['pass'] else 1)
