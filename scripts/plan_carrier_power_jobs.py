@@ -51,11 +51,14 @@ H('BOOST_SW',('U301',9),.25,[(-50.5,-39.05)])
 H('BOOST_SW',('L301',2),1.0,[(-51.6,-39.05),(-50.85,-39.05)])
 # output: pin 5's leg east to C324 and its bar north to the 1.2 mm bus between the two capacitor rows
 H(B5,('C324',1),1.2,[(-46.1,-37.33),(-40.4,-37.33)])
-H(B5,('U301',5),.4,[(-47.6,-38.65),(-46.1,-38.65)])
-H(B5,('U301',5),.4,[(-48.5,-38.2),(-48.5,-37.75),(-48.1,-37.33),(-46.1,-37.33)])
+# (U301's L-shaped pads 1/3/5/7 have their port off the copper, which tscircuit's fanout phase rejects as an endpoint:
+# their traces start at the other end and finish on the pad)
+H(B5,('C324',1),.4,[(-46.1,-38.65),(-47.6,-38.65)])
+H(B5,('C328',1),.4,[(-46.1,-37.33),(-48.1,-37.33),(-48.5,-37.75),(-48.5,-38.2)])
 for i,x in enumerate([-44.2,-42.3,-40.4]):H(B5,(f'C{325+i}',1),.8,[(x,-37.33)])
 for i,x in enumerate([-46.1,-44.2,-42.3,-40.4]):H(B5,(f'C{328+i}',1),.8,[(x,-37.33)])
-H(G,('U301',3),.4,[(-47.6,-39.95),(-46.1,-39.95)])
+H(G,('C324',2),.4,[(-46.1,-39.95),(-47.6,-39.95)])
+H(G,('C322',2),.25,[(-48.55,-41.6),(-48.55,-40.8)])
 H(G,('C324',2),.8,[(-46.1,-39.95)])
 # ---- 3. bottom-layer trunks -----------------------------------------------------------------------------------------
 # battery +: J98 pin 1 -> four vias west of the pad -> 2 mm bottom trunk (north of the cable notch) -> 1.4 mm along the
@@ -132,18 +135,18 @@ if STAGE>=5:
  A('CTP_SCL',('U304',7),('U300',14),w=.15,m=4,layers=TBI,maxvias=4);A('CTP_SDA',('U304',8),('U300',15),w=.15,m=4,layers=TBI,maxvias=4)
  A('BOOST_BST',('U301',8),('C323',1),w=.2);A('BOOST_SW',('C323',2),(-52.6,-38.0,'top'),w=.2)
  A('BOOST_VCC',('U301',11),('C322',1),w=.2)
- A('BOOST_FB',('U301',1),('R320',2),w=.15);A('BOOST_FB',('R321',1),None,w=.15);A('BOOST_FB',('R322',1),None,w=.15)
+ A('BOOST_FB',('R320',2),(-49.65,-40.55,'top'),w=.15);A('BOOST_FB',('R321',1),None,w=.15);A('BOOST_FB',('R322',1),None,w=.15)
  A('BOOST_COMP',('U301',2),('R323',1),w=.15);A('BOOST_COMP_RC',('R323',2),('C334',1),w=.15);A('BOOST_COMP_RC',('C335',1),None,w=.15)
  A(B5,('R320',1),None,w=.2)
  A(EN,('R324',2),None,w=.15,m=3);A(EN,('U301',6),None,w=.15,m=3)
- A(SYS,('U301',7),('C321',1),w=.2);A(SYS,('C321',1),None,w=.3,m=3,step=.1)
+ A(SYS,('C321',1),(-49.65,-38.05,'top'),w=.2,tag='pin7');A(SYS,('C321',1),None,w=.3,m=3,step=.1)
  A(SYS,('U303',3),None,w=.4,m=8,step=.1,layers=TBI,maxvias=4,secs=600);A(SYS,('U303',1),None,w=.4,m=4);A(SYS,('C338',1),None,w=.4,m=4)
  A('AON_3V3',('U303',5),('C339',1),w=.4);A('AON_3V3',('R324',1),None,w=.2,m=3)
  A(BP,('U304',3),('U304',2),w=.2);A(BP,('U304',2),('C317',1),w=.2);A(BP,('C317',1),None,w=.3,m=3)
 if STAGE>=6:
  # ---- 6. ground drops (after the signals: a drop only needs a free via site near its pad) -------------------------------------------------------------------------------------------
  two={'C300','C303','C304','C305','C306','C310','C311','C314','C312','C320','C337','C341','C315'}|{f'C{i}'for i in range(324,332)}
- done={('R301',2),('C316',2),('U304',9),('U304',4),('U304',6),('U304',1),('C317',2),('U302',9),('U305',9),('U302',5),('U305',5),('U300',27),('U300',13),('U300',11),('U300',10),('C335',2),('C334',2),('C340',2),('C336',2)}
+ done={('U301',3),('R301',2),('C316',2),('U304',9),('U304',4),('U304',6),('U304',1),('C317',2),('U302',9),('U305',9),('U302',5),('U305',5),('U300',27),('U300',13),('U300',11),('U300',10),('C335',2),('C334',2),('C340',2),('C336',2)}
  gp=sorted(k for k,v in c.port_nets.items()if k[0]in NEW and'GND'in v and k not in done)
  for k in gp:Dr(k,n=2 if k[0]in two or k in(('Q300',1),('Q300',3),('U301',3))else 1,w=.3 if k[0][0]=='C'else .2)
 if STAGE>=7:

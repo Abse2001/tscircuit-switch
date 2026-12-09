@@ -210,7 +210,8 @@ loose=[]
 for k,nets in c.port_nets.items():
  if k[0]in NEW and nets:
   n=next(iter(nets));x,y,l=c.ports[k]
-  if not any(o.get('new')and o['net']==n and l in o['layers']and o['g'].distance(Point(x,y))<1e-6 for o in c.objects):loose.append([k[0],k[1],n])
+  pad=min((o for o in c.objects if o['kind']=='pad'and o['net']==n and l in o['layers']),key=lambda o:o['g'].distance(Point(x,y)))['g']
+  if not any(o.get('new')and o['net']==n and l in o['layers']and o['g'].intersects(pad)for o in c.objects):loose.append([k[0],k[1],n])
 out={'status':'UNAPPLIED_CARRIER_POWER_REQUIRES_NATIVE_AND_ALL_CHECKS','baseline_sha256':sha,'single_ground_via':SINGLE,'groups':groups,'report':report,'failures':failures,'loose_pads':loose,
  'incomplete':bool(failures)or bool(loose)or bool(os.environ.get('POWER_PARTIAL')),'paths':len(paths)}
 (E/('routing-plan.json'if not out['incomplete']else'routing-plan.partial.json')).write_text(json.dumps(out,indent=1)+'\n')

@@ -3186,6 +3186,7 @@
     ".U300 > .pin18",
     ".U300 > .pin19",
     ".U300 > .pin2",
+    ".U300 > .pin20",
     ".U300 > .pin22",
     ".U300 > .pin23",
     ".U300 > .pin24",
@@ -5505,6 +5506,36 @@
      ]
     },
     {
+     "net": "CHG_PROG",
+     "connection": ".U300 > .pin20",
+     "width_mm": 0.15,
+     "kind": "hand",
+     "phase": "aon-local-ground-restoration",
+     "route": [
+      {
+       "route_type": "wire",
+       "x": -91.500381,
+       "y": -41.249894,
+       "width": 0.15,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -91.5,
+       "y": -42.0,
+       "width": 0.15,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -91.3,
+       "y": -42.77,
+       "width": 0.15,
+       "layer": "top"
+      }
+     ]
+    },
+    {
      "net": "GND",
      "connection": ".U304 > .pin9",
      "width_mm": 0.3,
@@ -7427,15 +7458,15 @@
       },
       {
        "route_type": "wire",
-       "x": -92.05,
-       "y": -42.367184,
+       "x": -91.05,
+       "y": -41.967184,
        "width": 0.2,
        "layer": "bottom"
       },
       {
        "route_type": "via",
-       "x": -92.05,
-       "y": -42.367184,
+       "x": -91.05,
+       "y": -41.967184,
        "from_layer": "bottom",
        "to_layer": "top",
        "via_diameter": 0.45,
@@ -7443,8 +7474,8 @@
       },
       {
        "route_type": "wire",
-       "x": -92.05,
-       "y": -42.367184,
+       "x": -91.05,
+       "y": -41.967184,
        "width": 0.2,
        "layer": "top"
       },
@@ -7468,73 +7499,6 @@
        "route_type": "wire",
        "x": -91.900558,
        "y": -41.210016499999995,
-       "width": 0.15,
-       "layer": "top"
-      },
-      {
-       "route_type": "wire",
-       "x": -91.879884,
-       "y": -40.6,
-       "width": 0.15,
-       "layer": "top"
-      },
-      {
-       "route_type": "via",
-       "x": -91.879884,
-       "y": -40.6,
-       "from_layer": "top",
-       "to_layer": "bottom",
-       "via_diameter": 0.45,
-       "via_hole_diameter": 0.3
-      },
-      {
-       "route_type": "wire",
-       "x": -91.879884,
-       "y": -40.6,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -91.579884,
-       "y": -42.3,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -91.579884,
-       "y": -42.7,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -91.979884,
-       "y": -43.1,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "via",
-       "x": -91.979884,
-       "y": -43.1,
-       "from_layer": "bottom",
-       "to_layer": "top",
-       "via_diameter": 0.45,
-       "via_hole_diameter": 0.3
-      },
-      {
-       "route_type": "wire",
-       "x": -91.979884,
-       "y": -43.1,
-       "width": 0.15,
-       "layer": "top"
-      },
-      {
-       "route_type": "wire",
-       "x": -92.379884,
-       "y": -43.55,
        "width": 0.15,
        "layer": "top"
       },
@@ -7859,15 +7823,15 @@
       },
       {
        "route_type": "wire",
-       "x": -93.950047,
-       "y": -39.899936,
+       "x": -92.700047,
+       "y": -40.149936,
        "width": 0.15,
        "layer": "inner2"
       },
       {
        "route_type": "via",
-       "x": -93.950047,
-       "y": -39.899936,
+       "x": -92.700047,
+       "y": -40.149936,
        "from_layer": "inner2",
        "to_layer": "top",
        "via_diameter": 0.45,
@@ -7875,7 +7839,14 @@
       },
       {
        "route_type": "wire",
-       "x": -93.950047,
+       "x": -92.700047,
+       "y": -40.149936,
+       "width": 0.15,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -93.300047,
        "y": -39.899936,
        "width": 0.15,
        "layer": "top"
@@ -7935,43 +7906,29 @@
       },
       {
        "route_type": "wire",
-       "x": -87.450047,
-       "y": -44.550062,
+       "x": -87.300047,
+       "y": -44.650062,
        "width": 0.15,
        "layer": "inner2"
       },
       {
        "route_type": "wire",
-       "x": -93.500047,
-       "y": -40.550062,
+       "x": -91.300047,
+       "y": -42.350062,
        "width": 0.15,
        "layer": "inner2"
       },
       {
        "route_type": "wire",
        "x": -93.950047,
-       "y": -40.550062,
-       "width": 0.15,
-       "layer": "inner2"
-      },
-      {
-       "route_type": "wire",
-       "x": -94.400047,
-       "y": -40.050062,
-       "width": 0.15,
-       "layer": "inner2"
-      },
-      {
-       "route_type": "wire",
-       "x": -94.400047,
-       "y": -39.450062,
+       "y": -40.350062,
        "width": 0.15,
        "layer": "inner2"
       },
       {
        "route_type": "via",
-       "x": -94.400047,
-       "y": -39.450062,
+       "x": -93.950047,
+       "y": -40.350062,
        "from_layer": "inner2",
        "to_layer": "top",
        "via_diameter": 0.45,
@@ -7979,28 +7936,7 @@
       },
       {
        "route_type": "wire",
-       "x": -94.400047,
-       "y": -39.450062,
-       "width": 0.15,
-       "layer": "top"
-      },
-      {
-       "route_type": "wire",
-       "x": -94.400047,
-       "y": -40.050062,
-       "width": 0.15,
-       "layer": "top"
-      },
-      {
-       "route_type": "wire",
-       "x": -94.200047,
-       "y": -40.300062,
-       "width": 0.15,
-       "layer": "top"
-      },
-      {
-       "route_type": "wire",
-       "x": -94.100047,
+       "x": -93.950047,
        "y": -40.350062,
        "width": 0.15,
        "layer": "top"
@@ -12087,7 +12023,7 @@
       },
       {
        "route_type": "wire",
-       "x": -93.950047,
+       "x": -93.300047,
        "y": -39.899936,
        "width": 0.15,
        "layer": "top"
@@ -12110,7 +12046,7 @@
       },
       {
        "route_type": "wire",
-       "x": -94.100047,
+       "x": -93.950047,
        "y": -40.350062,
        "width": 0.15,
        "layer": "top"
@@ -12147,7 +12083,7 @@
    "paths": 3
   },
   "LIPO_1S_POS_ISOLATED": {
-   "length_mm": 122.553,
+   "length_mm": 122.557,
    "vias": 13,
    "paths": 20
   },
@@ -12175,6 +12111,11 @@
    "length_mm": 14.341,
    "vias": 0,
    "paths": 7
+  },
+  "CHG_PROG": {
+   "length_mm": 1.546,
+   "vias": 0,
+   "paths": 1
   },
   "PACK_BUS_EN": {
    "length_mm": 64.78,
@@ -12232,8 +12173,8 @@
    "paths": 1
   },
   "CHG_BTST2": {
-   "length_mm": 5.162,
-   "vias": 2,
+   "length_mm": 3.646,
+   "vias": 0,
    "paths": 1
   },
   "CHG_SDRV": {
@@ -12242,12 +12183,12 @@
    "paths": 1
   },
   "CTP_SCL": {
-   "length_mm": 13.436,
+   "length_mm": 12.021,
    "vias": 2,
    "paths": 2
   },
   "CTP_SDA": {
-   "length_mm": 15.959,
+   "length_mm": 13.408,
    "vias": 2,
    "paths": 2
   },
@@ -12287,24 +12228,8 @@
    "paths": 1
   }
  },
- "failures": [
-  {
-   "job": "A CHG_PROG ('U300', 20) ('R301', 1)",
-   "error": "No bounded route CHG_PROG: 18165 nodes, 5.9s"
-  }
- ],
- "loose_pads": [
-  [
-   "U300",
-   20,
-   "CHG_PROG"
-  ],
-  [
-   "R301",
-   1,
-   "CHG_PROG"
-  ]
- ],
- "incomplete": true,
- "paths": 228
+ "failures": [],
+ "loose_pads": [],
+ "incomplete": false,
+ "paths": 229
 }
