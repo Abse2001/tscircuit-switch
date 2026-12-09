@@ -41,6 +41,7 @@ LIB={'FPC30':('../imports/display/C2856808','FPC_05F_30PH20','imports/display/C2
  'R1R1':('../imports/display/C2930139','FRC0603F1R10TS','imports/display/C2930139.tsx','C2930139',False),
  # bare 1.0 mm copper test pad (no part, nothing to assemble): SWD probe points
  'TP1':('../imports/testpad/TP1','TestPad1','imports/testpad/TP1.tsx','',False),
+ 'TP07':('../imports/testpad/TP07','TestPad07','imports/testpad/TP07.tsx','',False),
  'TP15':('../imports/testpad/TP15','TestPad15','imports/testpad/TP15.tsx','',False),
  'R10k':('../imports/models/C25744','A_0402WGF1002TCE','imports/models/C25744.tsx','C25744',True)}
 V3='CTRL_3V3'
@@ -110,11 +111,11 @@ P.update({'C2332':('C100n',{1:'MODULE_3V3',2:'GND'},('xy',73.11,-1.47,0))})   # 
 REMAP={'J121':{2:'CTP_SDA',3:'CTP_SCL',4:'CTP_RESET',5:'CTP_INT',7:'MODULE_3V3',8:'MODULE_3V3'}}
 # SWD probe pads beside the STM32 power MCU (bare copper, top side): clock, data, reset, its supply (probe reference)
 # and ground; NRST sits on AON_FAULT_N (with PA8). SWDIO's pad sits right above PA13 (pin 34), inside the USB pair's
-# escapes, where the placer's spot (past them) had no way in: a 1 mm disk there clears the pads and tracks by
-# 0.12 mm and the vias by 0.13 mm (checked against the routed copper), fixed ('fix'). The RP2040 (U60) gets none: its SWCLK/SWDIO pins (24/25) sit
+# escapes, where the placer's spot (past them) had no way in: a 0.7 mm disk (TP07) right of the column above VSS pin 35,
+# which keeps a 0.15 mm ground line from pin 35 up to C932's ground pad (the DSI pair below forbids a via there), fixed ('fix'). The RP2040 (U60) gets none: its SWCLK/SWDIO pins (24/25) sit
 # between their neighbours' escape vias with no room out, and it is flashed over USB (BOOTSEL, SW60/SW61) anyway.
-for _n,_m in(('TP97',[('POWER_SWCLK',('U97',37)),('POWER_SWDIO',('fix',-13.9,-29.5,0)),('AON_FAULT_N',('U97',29)),('AON_3V3',('U97',36)),('GND',('U97',37))]),):
- for _i,(_net,_anc) in enumerate(_m):P[f'{_n}{_i+1}']=('TP1',{1:_net},_anc)
+for _n,_m in(('TP97',[('POWER_SWCLK',('U97',37)),('POWER_SWDIO',('fix',-13.65,-29.2,0)),('AON_FAULT_N',('U97',29)),('AON_3V3',('U97',36)),('GND',('U97',37))]),):
+ for _i,(_net,_anc) in enumerate(_m):P[f'{_n}{_i+1}']=('TP07'if _net=='POWER_SWDIO'else'TP1',{1:_net},_anc)
 # haptic motors (LRA or ERM, wired): 1.5 mm solder pads on the DRV2605L outputs, beside each driver
 for _n,_u,_side in(('TP64','U64','LEFT'),('TP65','U65','RIGHT')):
  P[_n+'1']=('TP15',{1:f'HAPTIC_{_side}_OUT_P'},(_u,7));P[_n+'2']=('TP15',{1:f'HAPTIC_{_side}_OUT_N'},(_u,9))

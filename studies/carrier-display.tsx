@@ -40,12 +40,12 @@ import{A_0402WGF3483TCE}from'../imports/display/C25780';
 import{A_0402WGF4993TCE}from'../imports/display/C25793';
 import{A_0402WGF2053TCE}from'../imports/display/C26997';
 import{FRC0603F1R10TS}from'../imports/display/C2930139';
-import{TestPad1}from'../imports/testpad/TP1';import{TestPad15}from'../imports/testpad/TP15';import{A_0402WGF1002TCE}from'../imports/models/C25744';
+import{TestPad1}from'../imports/testpad/TP1';import{TestPad07}from'../imports/testpad/TP07';import{TestPad15}from'../imports/testpad/TP15';import{A_0402WGF1002TCE}from'../imports/models/C25744';
 const COMP:Record<string,any>={FPC30:FPC_05F_30PH20,TPS65105:TPS65105PWPR,TPS2051B:TPS2051BDBVR,TPS61165:TPS61165DBVR,BAT54S:BAT54S_KL4,SS14,
  L4u7:SWPA6045S4R7MT,L22u:SWPA6045S220MT,C100n:CL05B104KO5NNNC,C220n:CL05B224KO5NNNC,C220n50:CL21B224KBFNNNE,C22u:CL21A226MAQNNNE,
  C4u7:CL21A475KAQNNNE,C1u:CL10A105KB8NNNC,C1n:A_0402B102K500NT,C2n2:A_0603B222K500NT,C10p:CL05C100JB5NNNC,R100k:A_0402WGF1003TCE,
  R200k:A_0402WGF2003TCE,R47k:A_0402WGF4702TCE,R15k:A_0402WGF1502TCE,R4k7:A_0402WGF4701TCE,R348k:A_0402WGF3483TCE,R499k:A_0402WGF4993TCE,
- R205k:A_0402WGF2053TCE,R1R1:FRC0603F1R10TS,TP1:TestPad1,TP15:TestPad15,R10k:A_0402WGF1002TCE};
+ R205k:A_0402WGF2053TCE,R1R1:FRC0603F1R10TS,TP1:TestPad1,TP07:TestPad07,TP15:TestPad15,R10k:A_0402WGF1002TCE};
 const PARTS=process.env.DISPLAY_STAGE==='parts';
 const p=PARTS?null:JSON.parse(readFileSync(process.env.DISPLAY_PLAN??'evidence/routing/carrier-display/routing-plan.json','utf8'));
 const NL=JSON.parse(readFileSync('evidence/display/dsi-panel/netlist.json','utf8'));

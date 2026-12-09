@@ -241,7 +241,10 @@ jobs.append(('drop','GND',('C2332',2),None))
 # pin 34, debug-only, beside the pair just as pin 34 itself is
 # ground pins between the debug and haptic pads' pins (STM32 VSS pin 35 beside SWDIO/SWCLK; DRV2605L pin 8 between
 # OUT+/OUT-; C633 beside the haptic pads) drop first: once the pad links are laid they box these pins in
-for s_ in(('U97',35),('U64',8),('U65',8),('C633',2)):jobs.append(('drop','GND',s_,None))
+for s_ in(('U65',8),('C633',2)):jobs.append(('drop','GND',s_,None))
+# no via room at all beside STM32 VSS pin 35 (DSI pair underneath) or DRV2605L GND pin 8 (C633/TP641 alongside): a top
+# line from each to its decoupling cap's ground pad, which has its own way down
+jobs.append(('stub','GND',('U97',35),('C932',2)));jobs.append(('stub','GND',('U64',8),('C633',2)))
 jobs.append(('stub','POWER_SWDIO',('TP972',1),('U97',34)))
 for t_,g_ in(('TP971',('U97',37)),('TP973',None),('TP974',None)):
  jobs.append(('link2',net_of((t_,1)),(t_,1),g_))
