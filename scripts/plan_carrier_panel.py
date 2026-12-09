@@ -257,12 +257,12 @@ def add(net,route,start,kind):
  emit(route,net,f'display-{net}-{len(paths)}')
  paths.append({'net':net,'connection':conn(start),'width_mm':route[0]['width'],'kind':kind,'phase':phase_of(net),'route':route})
 TB=['top','bottom'];TBI=['top','inner2','bottom'];ALL=['top','inner1','inner2','bottom']
-def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=None,tag=''):
+def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=None,tag='',hw=1.):
  key=json.dumps([net+tag,[round(v,4)if isinstance(v,float)else v for v in a],b if b is None else[round(v,4)if isinstance(v,float)else v for v in b]])
  i=SI[0]
  if i<len(cache)and cache[i]['key']==key and not check(cache[i]['route'],net,c.objects):SI[0]+=1;return cache[i]['route']   # replayed only if still clear
  if plane:r=route1(c.objects+list(extra),net,a,(a[0],a[1],plane[0]),layers,maxvias,width=w or width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=plane[1],max_nodes=3_000_000,max_seconds=secs,via_wire_gap=.351)
- else:r=route1(c.objects+list(extra),net,a,b,layers,maxvias,width=w or width(net),bounds=bounds,step=step,max_nodes=12_000_000,max_seconds=secs,via_wire_gap=.351)
+ else:r=route1(c.objects+list(extra),net,a,b,layers,maxvias,width=w or width(net),bounds=bounds,step=step,max_nodes=12_000_000,max_seconds=secs,via_wire_gap=.351,hweight=hw)
  del cache[i:];cache.append({'key':key,'route':r});SI[0]+=1;CACHE.parent.mkdir(parents=True,exist_ok=True);CACHE.write_text(json.dumps(cache))
  return r
 def around(*pts,m=4.):xs=[p[0]for p in pts];ys=[p[1]for p in pts];return(min(xs)-m,min(ys)-m,max(xs)+m,max(ys)+m)
@@ -363,8 +363,10 @@ while JI[0]+1<len(jobs):
   elif kind=='link2':
    if g is None:g=min((q for q in ports_of[net]if q[0]not in NEW and q!=s),key=lambda q:math.dist(c.ports[q][:2],c.ports[s][:2]))
    a,b=P(*s),P(*g);d_=math.dist(a[:2],b[:2]);print('link2',net,s,g,round(d_,1),flush=True)
-   try:r=search(net,a,b,TB,2,around(a,b,m=3),.05,secs=240)if d_<15 else search(net,a,b,TBI,6,around(a,b,m=10),.1,secs=1500)
-   except RuntimeError:r=search(net,a,b,TBI if d_<15 else ALL,8,around(a,b,m=6 if d_<15 else 18),.05 if d_<15 else .1,secs=600 if d_<15 else 2400,tag='wide')
+   try:r=search(net,a,b,TB,2,around(a,b,m=3),.05,secs=240)if d_<15 else search(net,a,b,TBI,6,around(a,b,m=10),.1,secs=1500)if d_<40 else search(net,a,b,ALL,8,around(a,b,m=14),.1,secs=1500,tag='w',hw=1.6)
+   except RuntimeError:
+    try:r=search(net,a,b,TBI if d_<15 else ALL,8,around(a,b,m=6 if d_<15 else 18),.05 if d_<15 else .1,secs=600 if d_<15 else 2400,tag='wide',hw=1. if d_<15 else 1.6)
+    except RuntimeError:r=search(net,a,b,ALL,10,around(a,b,m=24),.1,secs=2400,tag='greedy',hw=2.5)   # long module lines: weighted A* (not shortest, still DRC-checked)
    add(net,r,s,'signal'if width(net)<=.15 else'power')
   elif kind=='sys':
    src=[q for q in ports_of['SYS_5V']if q[0]not in NEW]
