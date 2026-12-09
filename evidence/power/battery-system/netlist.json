@@ -1,0 +1,685 @@
+{
+ "parts": {
+  "U300": {
+   "key": "BQ25798",
+   "nets": {
+    "1": "CHG_STAT",
+    "2": "USB_C_INPUT_VBUS",
+    "3": "USB_C_INPUT_VBUS",
+    "4": "CHG_BTST1",
+    "5": "CHG_REGN",
+    "6": "CHG_DPDM",
+    "7": "CHG_DPDM",
+    "8": "USB_C_INPUT_VBUS",
+    "9": "USB_C_INPUT_VBUS",
+    "10": "GND",
+    "11": "GND",
+    "13": "GND",
+    "14": "CTP_SCL",
+    "15": "CTP_SDA",
+    "16": "CHG_TS",
+    "17": "CHG_ILIM",
+    "18": "CHG_BATP",
+    "19": "CHG_BTST2",
+    "20": "CHG_PROG",
+    "22": "LIPO_1S_POS_ISOLATED",
+    "23": "LIPO_1S_POS_ISOLATED",
+    "24": "CHG_SDRV",
+    "25": "BAT_SYS",
+    "26": "CHG_SW2",
+    "27": "GND",
+    "28": "CHG_SW1",
+    "29": "CHG_PMID"
+   }
+  },
+  "L300": {
+   "key": "L2u2",
+   "nets": {
+    "1": "CHG_SW1",
+    "2": "CHG_SW2"
+   }
+  },
+  "C300": {
+   "key": "C10u",
+   "nets": {
+    "1": "USB_C_INPUT_VBUS",
+    "2": "GND"
+   }
+  },
+  "C302": {
+   "key": "C1u",
+   "nets": {
+    "1": "USB_C_INPUT_VBUS",
+    "2": "GND"
+   }
+  },
+  "C303": {
+   "key": "C10u",
+   "nets": {
+    "1": "CHG_PMID",
+    "2": "GND"
+   }
+  },
+  "C304": {
+   "key": "C10u",
+   "nets": {
+    "1": "CHG_PMID",
+    "2": "GND"
+   }
+  },
+  "C305": {
+   "key": "C10u",
+   "nets": {
+    "1": "CHG_PMID",
+    "2": "GND"
+   }
+  },
+  "C306": {
+   "key": "C1u",
+   "nets": {
+    "1": "CHG_PMID",
+    "2": "GND"
+   }
+  },
+  "C307": {
+   "key": "C47n",
+   "nets": {
+    "1": "CHG_BTST1",
+    "2": "CHG_SW1"
+   }
+  },
+  "C308": {
+   "key": "C47n",
+   "nets": {
+    "1": "CHG_BTST2",
+    "2": "CHG_SW2"
+   }
+  },
+  "C309": {
+   "key": "C4u7",
+   "nets": {
+    "1": "CHG_REGN",
+    "2": "GND"
+   }
+  },
+  "C310": {
+   "key": "C22u",
+   "nets": {
+    "1": "BAT_SYS",
+    "2": "GND"
+   }
+  },
+  "C311": {
+   "key": "C22u",
+   "nets": {
+    "1": "BAT_SYS",
+    "2": "GND"
+   }
+  },
+  "C312": {
+   "key": "C22u",
+   "nets": {
+    "1": "BAT_SYS",
+    "2": "GND"
+   }
+  },
+  "C313": {
+   "key": "C100n",
+   "nets": {
+    "1": "BAT_SYS",
+    "2": "GND"
+   }
+  },
+  "C314": {
+   "key": "C10u",
+   "nets": {
+    "1": "LIPO_1S_POS_ISOLATED",
+    "2": "GND"
+   }
+  },
+  "C315": {
+   "key": "C10u",
+   "nets": {
+    "1": "LIPO_1S_POS_ISOLATED",
+    "2": "GND"
+   }
+  },
+  "C316": {
+   "key": "C1n",
+   "nets": {
+    "1": "CHG_SDRV",
+    "2": "GND"
+   }
+  },
+  "R300": {
+   "key": "R100",
+   "nets": {
+    "1": "LIPO_1S_POS_ISOLATED",
+    "2": "CHG_BATP"
+   }
+  },
+  "R301": {
+   "key": "R4k7",
+   "nets": {
+    "1": "CHG_PROG",
+    "2": "GND"
+   }
+  },
+  "R302": {
+   "key": "R47k",
+   "nets": {
+    "1": "CHG_REGN",
+    "2": "CHG_ILIM"
+   }
+  },
+  "R303": {
+   "key": "R100k",
+   "nets": {
+    "1": "CHG_ILIM",
+    "2": "GND"
+   }
+  },
+  "R304": {
+   "key": "R5k1",
+   "nets": {
+    "1": "CHG_REGN",
+    "2": "CHG_TS"
+   }
+  },
+  "R305": {
+   "key": "R30k",
+   "nets": {
+    "1": "CHG_TS",
+    "2": "GND"
+   }
+  },
+  "TH300": {
+   "key": "NTC10k",
+   "nets": {
+    "1": "CHG_TS",
+    "2": "GND"
+   }
+  },
+  "R306": {
+   "key": "R1k",
+   "nets": {
+    "1": "BAT_SYS",
+    "2": "CHG_LED_A"
+   }
+  },
+  "D300": {
+   "key": "LEDR",
+   "nets": {
+    "1": "CHG_LED_A",
+    "2": "CHG_STAT"
+   }
+  },
+  "SP301": {
+   "key": "SP25",
+   "nets": {
+    "1": "LIPO_1S_POS_ISOLATED"
+   }
+  },
+  "SP302": {
+   "key": "SP25",
+   "nets": {
+    "1": "LIPO_1S_NEG_ISOLATED"
+   }
+  },
+  "Q300": {
+   "key": "AON7544",
+   "nets": {
+    "1": "GND",
+    "2": "GND",
+    "3": "GND",
+    "4": "LIPO_1S_POS_ISOLATED",
+    "5": "LIPO_1S_NEG_ISOLATED",
+    "6": "LIPO_1S_NEG_ISOLATED",
+    "7": "LIPO_1S_NEG_ISOLATED",
+    "8": "LIPO_1S_NEG_ISOLATED",
+    "9": "LIPO_1S_NEG_ISOLATED"
+   }
+  },
+  "U304": {
+   "key": "MAX17048",
+   "nets": {
+    "1": "GND",
+    "2": "LIPO_1S_POS_ISOLATED",
+    "3": "LIPO_1S_POS_ISOLATED",
+    "4": "GND",
+    "6": "GND",
+    "7": "CTP_SCL",
+    "8": "CTP_SDA",
+    "9": "GND"
+   }
+  },
+  "C317": {
+   "key": "C100n",
+   "nets": {
+    "1": "LIPO_1S_POS_ISOLATED",
+    "2": "GND"
+   }
+  },
+  "U301": {
+   "key": "TPS61288",
+   "nets": {
+    "1": "BOOST_FB",
+    "2": "BOOST_COMP",
+    "3": "GND",
+    "4": "BOOST_SW",
+    "5": "BOOST_5V",
+    "6": "PACK_BUS_EN",
+    "7": "BAT_SYS",
+    "8": "BOOST_BST",
+    "9": "BOOST_SW",
+    "10": "GND",
+    "11": "BOOST_VCC"
+   }
+  },
+  "L301": {
+   "key": "L2u2",
+   "nets": {
+    "1": "BAT_SYS",
+    "2": "BOOST_SW"
+   }
+  },
+  "C320": {
+   "key": "C22u",
+   "nets": {
+    "1": "BAT_SYS",
+    "2": "GND"
+   }
+  },
+  "C321": {
+   "key": "C100n",
+   "nets": {
+    "1": "BAT_SYS",
+    "2": "GND"
+   }
+  },
+  "C322": {
+   "key": "C2u2",
+   "nets": {
+    "1": "BOOST_VCC",
+    "2": "GND"
+   }
+  },
+  "C323": {
+   "key": "C100n",
+   "nets": {
+    "1": "BOOST_BST",
+    "2": "BOOST_SW"
+   }
+  },
+  "C324": {
+   "key": "C22u",
+   "nets": {
+    "1": "BOOST_5V",
+    "2": "GND"
+   }
+  },
+  "C325": {
+   "key": "C22u",
+   "nets": {
+    "1": "BOOST_5V",
+    "2": "GND"
+   }
+  },
+  "C326": {
+   "key": "C22u",
+   "nets": {
+    "1": "BOOST_5V",
+    "2": "GND"
+   }
+  },
+  "C327": {
+   "key": "C22u",
+   "nets": {
+    "1": "BOOST_5V",
+    "2": "GND"
+   }
+  },
+  "C328": {
+   "key": "C22u",
+   "nets": {
+    "1": "BOOST_5V",
+    "2": "GND"
+   }
+  },
+  "C329": {
+   "key": "C22u",
+   "nets": {
+    "1": "BOOST_5V",
+    "2": "GND"
+   }
+  },
+  "C330": {
+   "key": "C22u",
+   "nets": {
+    "1": "BOOST_5V",
+    "2": "GND"
+   }
+  },
+  "C331": {
+   "key": "C22u",
+   "nets": {
+    "1": "BOOST_5V",
+    "2": "GND"
+   }
+  },
+  "R320": {
+   "key": "R100k",
+   "nets": {
+    "1": "BOOST_5V",
+    "2": "BOOST_FB"
+   }
+  },
+  "R321": {
+   "key": "R15k",
+   "nets": {
+    "1": "BOOST_FB",
+    "2": "GND"
+   }
+  },
+  "R322": {
+   "key": "R100k",
+   "nets": {
+    "1": "BOOST_FB",
+    "2": "GND"
+   }
+  },
+  "R323": {
+   "key": "R10k",
+   "nets": {
+    "1": "BOOST_COMP",
+    "2": "BOOST_COMP_RC"
+   }
+  },
+  "C334": {
+   "key": "C10n",
+   "nets": {
+    "1": "BOOST_COMP_RC",
+    "2": "GND"
+   }
+  },
+  "C335": {
+   "key": "C10n",
+   "nets": {
+    "1": "BOOST_COMP_RC",
+    "2": "GND"
+   }
+  },
+  "U302": {
+   "key": "TPS22965",
+   "nets": {
+    "1": "BOOST_5V",
+    "2": "BOOST_5V",
+    "3": "PACK_BUS_EN",
+    "4": "BOOST_5V",
+    "5": "GND",
+    "6": "SW5_CT",
+    "7": "SYS_5V",
+    "8": "SYS_5V",
+    "9": "GND"
+   }
+  },
+  "C336": {
+   "key": "C10n",
+   "nets": {
+    "1": "SW5_CT",
+    "2": "GND"
+   }
+  },
+  "C337": {
+   "key": "C22u",
+   "nets": {
+    "1": "SYS_5V",
+    "2": "GND"
+   }
+  },
+  "U305": {
+   "key": "TPS22965",
+   "nets": {
+    "1": "BOOST_5V",
+    "2": "BOOST_5V",
+    "3": "PACK_BUS_EN",
+    "4": "BOOST_5V",
+    "5": "GND",
+    "6": "SW5M_CT",
+    "7": "MODULE_5V",
+    "8": "MODULE_5V",
+    "9": "GND"
+   }
+  },
+  "C340": {
+   "key": "C10n",
+   "nets": {
+    "1": "SW5M_CT",
+    "2": "GND"
+   }
+  },
+  "C341": {
+   "key": "C22u",
+   "nets": {
+    "1": "MODULE_5V",
+    "2": "GND"
+   }
+  },
+  "R324": {
+   "key": "R100k",
+   "nets": {
+    "1": "AON_3V3",
+    "2": "PACK_BUS_EN"
+   }
+  },
+  "U303": {
+   "key": "TLV75533",
+   "nets": {
+    "1": "BAT_SYS",
+    "2": "GND",
+    "3": "BAT_SYS",
+    "5": "AON_3V3"
+   }
+  },
+  "C338": {
+   "key": "C1u",
+   "nets": {
+    "1": "BAT_SYS",
+    "2": "GND"
+   }
+  },
+  "C339": {
+   "key": "C1u",
+   "nets": {
+    "1": "AON_3V3",
+    "2": "GND"
+   }
+  }
+ },
+ "lib": {
+  "BQ25798": {
+   "import": "../imports/BQ25798RQMR",
+   "symbol": "BQ25798RQMR",
+   "jlc": "C2876593",
+   "basic": false
+  },
+  "TPS61288": {
+   "import": "../imports/TPS61288LRQQR",
+   "symbol": "TPS61288LRQQR",
+   "jlc": "C7498841",
+   "basic": false
+  },
+  "TPS22965": {
+   "import": "../imports/power/C122837",
+   "symbol": "TPS22965DSGR",
+   "jlc": "C122837",
+   "basic": false
+  },
+  "TLV75533": {
+   "import": "../imports/power/C404027",
+   "symbol": "TLV75533PDBVR",
+   "jlc": "C404027",
+   "basic": false
+  },
+  "MAX17048": {
+   "import": "../imports/power/C2682616",
+   "symbol": "MAX17048G_T10",
+   "jlc": "C2682616",
+   "basic": false
+  },
+  "AON7544": {
+   "import": "../imports/power/AON7544_Q300",
+   "symbol": "AON7544",
+   "jlc": "C315567",
+   "basic": false
+  },
+  "PH2": {
+   "import": "../imports/power/PH2_J98",
+   "symbol": "PH2_0mm_2P_WT_J98",
+   "jlc": "C53055418",
+   "basic": false
+  },
+  "L2u2": {
+   "import": "../imports/power/C5349609",
+   "symbol": "APH1040T2R2M",
+   "jlc": "C5349609",
+   "basic": false
+  },
+  "NTC10k": {
+   "import": "../imports/power/C279801",
+   "symbol": "SDNT1005X103F3435FTF",
+   "jlc": "C279801",
+   "basic": false
+  },
+  "LEDR": {
+   "import": "../imports/power/C2286",
+   "symbol": "KT_0603R",
+   "jlc": "C2286",
+   "basic": true
+  },
+  "C47n": {
+   "import": "../imports/power/C314287",
+   "symbol": "A_0402B473K250CT",
+   "jlc": "C314287",
+   "basic": false
+  },
+  "C10u": {
+   "import": "../imports/models/C15850",
+   "symbol": "CL21A106KAYNNNE",
+   "jlc": "C15850",
+   "basic": true
+  },
+  "C22u": {
+   "import": "../imports/display/C45783",
+   "symbol": "CL21A226MAQNNNE",
+   "jlc": "C45783",
+   "basic": true
+  },
+  "C4u7": {
+   "import": "../imports/display/C1779",
+   "symbol": "CL21A475KAQNNNE",
+   "jlc": "C1779",
+   "basic": true
+  },
+  "C2u2": {
+   "import": "../imports/models/C23630",
+   "symbol": "CL10A225KO8NNNC",
+   "jlc": "C23630",
+   "basic": true
+  },
+  "C1u": {
+   "import": "../imports/models/C15849",
+   "symbol": "CL10A105KB8NNNC",
+   "jlc": "C15849",
+   "basic": true
+  },
+  "C100n": {
+   "import": "../imports/models/C1525",
+   "symbol": "CL05B104KO5NNNC",
+   "jlc": "C1525",
+   "basic": true
+  },
+  "C10n": {
+   "import": "../imports/models/C15195",
+   "symbol": "CL05B103KB5NNNC",
+   "jlc": "C15195",
+   "basic": true
+  },
+  "C1n": {
+   "import": "../imports/display/C1523",
+   "symbol": "A_0402B102K500NT",
+   "jlc": "C1523",
+   "basic": true
+  },
+  "R100": {
+   "import": "../imports/power/C25076",
+   "symbol": "A_0402WGF1000TCE",
+   "jlc": "C25076",
+   "basic": true
+  },
+  "R1k": {
+   "import": "../imports/power/C11702",
+   "symbol": "A_0402WGF1001TCE",
+   "jlc": "C11702",
+   "basic": true
+  },
+  "R4k7": {
+   "import": "../imports/display/C25900",
+   "symbol": "A_0402WGF4701TCE",
+   "jlc": "C25900",
+   "basic": true
+  },
+  "R5k1": {
+   "import": "../imports/power/C25905",
+   "symbol": "A_0402WGF5101TCE",
+   "jlc": "C25905",
+   "basic": true
+  },
+  "R10k": {
+   "import": "../imports/models/C25744",
+   "symbol": "A_0402WGF1002TCE",
+   "jlc": "C25744",
+   "basic": true
+  },
+  "R15k": {
+   "import": "../imports/display/C25756",
+   "symbol": "A_0402WGF1502TCE",
+   "jlc": "C25756",
+   "basic": true
+  },
+  "R30k": {
+   "import": "../imports/power/C25776",
+   "symbol": "A_0402WGF3002TCE",
+   "jlc": "C25776",
+   "basic": true
+  },
+  "R47k": {
+   "import": "../imports/display/C25792",
+   "symbol": "A_0402WGF4702TCE",
+   "jlc": "C25792",
+   "basic": true
+  },
+  "R100k": {
+   "import": "../imports/models/C25741",
+   "symbol": "A_0402WGF1003TCE",
+   "jlc": "C25741",
+   "basic": true
+  },
+  "SP25": {
+   "import": "../imports/testpad/SP25",
+   "symbol": "SolderPad25",
+   "jlc": "",
+   "basic": false
+  }
+ },
+ "repoint": {},
+ "swap": {
+  "J98": {
+   "key": "PH2",
+   "nets": {
+    "1": "LIPO_1S_POS_ISOLATED",
+    "2": "LIPO_1S_NEG_ISOLATED"
+   }
+  }
+ }
+}
