@@ -1,0 +1,47 @@
+{
+  "input_sha256": "20295e3ee18b4c809b1bbfda2a2e5632f81304d5dd37f9174a76bcdf1da96768",
+  "scope": "Independent diagnostic of HAPTIC_RIGHT_OUT_P pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 1,
+  "rail_vias": 0,
+  "contacts": 3,
+  "rail_ports": 2,
+  "rail_port_components": 1,
+  "main_component_ports": 2,
+  "disconnected_rail_ports": 0,
+  "groups": [
+    {
+      "ports": [
+        {
+          "id": "pcb_port_1122",
+          "kind": "port",
+          "label": "U65.pin7",
+          "layers": [
+            "top"
+          ],
+          "x": 25.5,
+          "y": 10.2
+        },
+        {
+          "id": "pcb_port_1661",
+          "kind": "port",
+          "label": "TP651.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 25.87,
+          "y": 12.16
+        }
+      ],
+      "port_count": 2,
+      "pour_ids": [],
+      "pour_count": 0,
+      "total_pour_area_mm2": 0
+    }
+  ],
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
