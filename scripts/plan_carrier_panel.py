@@ -257,6 +257,10 @@ jobs.append(('link2','HUB_3V3',('R2325',2),None))
 # ground-island check): a drop each; J1's six module-side grounds are one island, so one drop from the first pin with room
 # the touch lines' inner2 runs fence off RP2040's side of the CTRL_3V3 plane (U60.1, C600/605/607, R604/606/607): a
 # short CTRL_3V3 jumper from that side to a pin on the main side (first pair that routes)
+# HAPTIC_3V3 ran U66 -> U65 pin 6 -> (bridge) -> pin 10 -> C635/C647 -> U64 pin 6 -> (bridge) -> pin 10 -> C633: with the
+# bridges gone, a jumper each (any layer, round the driver) from pin 6 to the next cap rejoins the chain
+jobs.append(('bridge','HAPTIC_3V3',[(('U65',6),('C635',1)),(('U65',6),('C647',1)),(('C631',1),('U65',10))],.25))
+jobs.append(('bridge','HAPTIC_3V3',[(('U64',6),('C633',1)),(('U64',6),('C646',1)),(('C647',1),('U64',10))],.25))
 jobs.append(('bridge','CTRL_3V3',[(('R606',1),('U61',8)),(('C607',1),('U60',48)),(('C607',1),('U60',49)),(('R607',1),('U61',8))],None))
 for s_ in(('C623',2),[('J1',43),('J1',33),('J1',23),('J1',13),('J1',7),('J1',1)]):
  jobs.append(('drop','GND',s_,None))
@@ -399,9 +403,10 @@ while JI[0]+1<len(jobs):
   elif kind=='bridge':
    for k_,(s1,g1) in enumerate(s):
     a,b=P(*s1),P(*g1)
-    try:r=search(net,a,b,['top'],0,around(a,b,m=2),.025,w=.15,secs=120,tag='br0')
+    bw=g or .15
+    try:r=search(net,a,b,['top'],0,around(a,b,m=2),.025,w=bw,secs=120,tag='br0')
     except RuntimeError:
-     try:r=search(net,a,b,ALL,2,around(a,b,m=3),.05,w=.15,secs=300,tag='br2')
+     try:r=search(net,a,b,ALL,2,around(a,b,m=3),.05,w=bw,secs=300,tag='br2')
      except RuntimeError:
       if k_==len(s)-1:raise
       continue
