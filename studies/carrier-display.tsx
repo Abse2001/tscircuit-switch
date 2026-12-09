@@ -78,7 +78,7 @@ const run=async(paths:any[],prefix:string,input:any)=>{const s=await savedLocalF
 const FIXED=[59];
 // DRV2605L pin 6 (VDD/NC) floats, as TI allows ("tied to VDD or left floating"): the pin 6-10 supply bridge under each
 // driver goes, which frees GND pin 8's way down (a via in the body) and OUT- pin 9's way out
-const PIN6=['.U64 > .imported_pcb_port_1111','.U65 > .imported_pcb_port_1121'],PIN6C=['.U64 > .pin6','.U65 > .pin6'];
+const PIN6=['.U64 > .imported_pcb_port_1111','.U65 > .imported_pcb_port_1121'],PIN10=['.U64 > .imported_pcb_port_1115','.U65 > .imported_pcb_port_1125'],PIN6C=['.U64 > .pin6','.U65 > .pin6'];
 const HPLAN=JSON.parse(readFileSync('evidence/controller/haptic-supply/paths.json','utf8'));
 const isOldJ120=(c:string)=>c.startsWith('.J120 >')||c==='.J121 > .pin7'||c==='.J121 > .pin8';
 export default()=>{
@@ -93,8 +93,10 @@ export default()=>{
    seen.ties=(seen.ties??0)+1;q.connections=q.connections.filter((c:string)=>!isOldJ120(c));q.pcbTracePaths=q.pcbTracePaths.filter((t:any)=>!isOldJ120(t.connection));
    if(!q.connections.length&&!q.pcbTracePaths.length)return null;   // nothing of the phase is left
   }
-  if(e.type==='net'&&q.connectsTo?.some((c:string)=>PIN6.includes(c))){seen.pin6net=(seen.pin6net??0)+1;q.connectsTo=q.connectsTo.filter((c:string)=>!PIN6.includes(c));}
-  if(e.type==='trace'&&(q.path??[q.from,q.to]).some((c:string)=>PIN6.includes(c)||PIN6C.includes(c))){seen.pin6trace=(seen.pin6trace??0)+1;return null;}
+  // (each pin 6 record is re-pointed at its chip's pin 10, already on HAPTIC_3V3, so the source records keep their numbering)
+  const to10=(c:string)=>PIN6.includes(c)?PIN10[PIN6.indexOf(c)]:c;
+  if(e.type==='net'&&q.connectsTo?.some((c:string)=>PIN6.includes(c))){seen.pin6net=(seen.pin6net??0)+1;q.connectsTo=q.connectsTo.map(to10);}
+  if(e.type==='trace'&&q.path?.some((c:string)=>PIN6.includes(c))){seen.pin6trace=(seen.pin6trace??0)+1;q.path=q.path.map(to10);}
   if(e.type==='autoroutingphase'&&q.name==='haptic-supply'){
    seen.hsupply=(seen.hsupply??0)+1;q.connections=q.connections.filter((c:string)=>!PIN6C.includes(c));
    q.algorithmFn=async(input:any)=>savedLocalFanout({...HPLAN,skip:PIN6C,net_source_trace_ids:input.connections.map((x:any)=>x.source_trace_id)})(input);
