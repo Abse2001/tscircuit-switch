@@ -107,9 +107,12 @@ def H(net,start,w,pts,bw=None):
   add(net,start,r,'hand')
  except AssertionError as e:fail(f'H {net} {start}',e)
 def around(a,b,m):return(min(a[0],b[0])-m,min(a[1],b[1])-m,max(a[0],b[0])+m,max(a[1],b[1])+m)
-def nearest(net,a,own=None):
+def nearest(net,a,own=None,w=.15):
+ """nearest reachable point of the net: copper routed by this plan (or seeded), else another pad of the net"""
  pts=[p for p in NETPTS.get(net,[])]or[P(k)for k,v in c.port_nets.items()if net in v and math.dist(P(k)[:2],a[:2])>1e-6]
- return min(pts,key=lambda p:math.dist(p[:2],a[:2])+(0 if p[2]==a[2]else .5))
+ for p in sorted(pts,key=lambda p:math.dist(p[:2],a[:2])+(0 if p[2]==a[2]else .5)):
+  if math.dist(p[:2],a[:2])>1e-6 and not check([wire(p[:2],p[2],w),wire(p[:2],p[2],w)],net,c.objects):return p
+ raise RuntimeError(f'no reachable point of {net}')
 def twin(route,net,w):
  """a copy of the route with every via moved 0.65-0.9 mm aside (joined on both layers): doubles each layer change"""
  out=[];ok=True
@@ -131,7 +134,7 @@ def A(net,start,goal=None,w=.15,layers=TB,maxvias=2,m=3.,step=.05,twins=0,bw=Non
  try:
   a=P(start);r0=[wire(a[:2],a[2],w)]
   for p in pre or[]:r0.append(wire(p,a[2],w));a=(p[0],p[1],a[2])
-  if goal is None:b=nearest(net,a)
+  if goal is None:b=nearest(net,a,w=w)
   elif len(goal)==2:b=P(goal)
   else:b=goal
   key=json.dumps([net,start,[round(v,4)if isinstance(v,float)else v for v in a],[round(v,4)if isinstance(v,float)else v for v in b],w,layers,maxvias,tag])

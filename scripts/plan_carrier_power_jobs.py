@@ -74,13 +74,26 @@ if STAGE>=4:
  A(SYS,('C312',1),('L301',1),w=.8);A(SYS,('C320',1),('C312',1),w=.8);A(SYS,('C313',1),('L301',1),w=.4)
  # ground of the small parts over the battery trunk (no via site of their own once the signals are in)
  H(G,('C335',2),.2,[(-49.98,-45.7)]);Dr(('C334',2),w=.2);Dr(('C340',2),w=.2);Dr(('C336',2),w=.2)
- # the load switches' ON and CT pins first (0.5 mm pitch: the supply pins' traces would close them in)
- A(EN,('U305',3),('U302',3),w=.15);A('SW5_CT',('U302',6),('C336',1),w=.15,m=3);A('SW5M_CT',('U305',6),('C340',1),w=.15,m=3)
- A(B5,('U302',4),('C331',1),w=.2);A(B5,('U305',4),('C327',1),w=.2)
+ # load switches U302/U305 (0.5 mm pitch, by hand). ON (pin 3) leaves west to a via in the channel beside the output
+ # capacitors and runs on the bottom under the chips; VBIAS (pin 4) joins the input: directly at U302, by a bottom
+ # hop round the ON via at U305; the exposed pads and pin 5 share one plane via between the chips and one south
+ H(EN,('U305',3),.15,[(-39.25,-39.7),('v','bottom'),(-38.6,-39.1),(-38.6,-37.8),(-39.25,-37.15)])
+ H(EN,('U302',3),.15,[(-39.25,-37.15),('v','bottom')])
+ H(B5,('U302',4),.2,[(-39.9,-37.8)])
+ H(B5,('U305',4),.15,[(-39.25,-40.4),('v','bottom'),(-39.95,-40.4),(-39.95,-39.0),(-39.25,-38.75),('v','top')])
+ H(B5,('U305',1),.28,[(-39.25,-38.75),(-39.9,-38.75)]);H(B5,('U305',2),.28,[(-39.25,-38.95),(-39.9,-38.8)])
+ H(G,('U302',9),.3,[(-37.6,-38.175),('v','inner1')]);H(G,('U305',9),.3,[(-37.6,-38.175)])
+ H(G,('U305',9),.3,[(-37.6,-40.85),('v','inner1')])
+ H(G,('U302',5),.2,[(-37.3,-37.5)]);H(G,('U305',5),.2,[(-37.3,-40.05)])
+ # module 5 V: two vias east of U305, then the trunk to the module connector's 5 V pins J1.77-87 (one copper strip)
+ H(M5,('U305',7),.28,[(-36.0,-39.25),('v','bottom'),(-35.95,-38.55)],bw=.8)
+ for w_ in(.8,.6,.4):
+  if A(M5,('U305',8),(-58.5,-8.9,'top'),w=w_,m=10,twins=2,pre=[(-35.95,-38.55)],layers=TBI,maxvias=8,step=.1,secs=1500,hw=1.6,tag='v8'):break
+ A('SW5M_CT',('U305',6),('C340',1),w=.15,m=4,maxvias=3);A('SW5_CT',('U302',6),('C336',1),w=.15,m=4,maxvias=3)
+ A('CHG_LED_A',('R306',2),('D300',1),w=.15,m=3);A(SYS,('R306',1),None,w=.2,m=4,step=.1)
  A(B5,('U302',1),('C331',1),w=.28);A(B5,('U302',2),('C331',1),w=.28)
- A(B5,('U305',1),('C327',1),w=.28);A(B5,('U305',2),('C327',1),w=.28)
  A(V5,('U302',8),('C337',1),w=.28,m=3);A(V5,('U302',7),None,w=.28)
- A(M5,('U305',7),('C341',1),w=.28,m=3);A(M5,('U305',8),None,w=.28)
+ A(M5,('C341',1),None,w=.6,m=3,twins=2)
  A(BP,('SP301',1),(-29.0,-36.5,'bottom'),w=.6,twins=2,m=3)
  A(BP,('C315',1),None,w=.6,twins=1,m=3);A(BP,('Q300',4),None,w=.2)
 if STAGE>=5:
@@ -100,14 +113,13 @@ if STAGE>=5:
  A(B5,('R320',1),None,w=.2)
  A(EN,('R324',2),None,w=.15,m=3);A(EN,('U301',6),None,w=.15,m=3)
  A(SYS,('U301',7),('C321',1),w=.2);A(SYS,('C321',1),None,w=.3,m=3,step=.1)
- A(SYS,('U303',3),None,w=.4,m=3,step=.1);A(SYS,('U303',1),None,w=.4);A(SYS,('C338',1),None,w=.4);A(SYS,('R306',1),None,w=.2,m=3)
- A('CHG_LED_A',('R306',2),('D300',1),w=.15)
+ A(SYS,('U303',3),None,w=.4,m=3,step=.1);A(SYS,('U303',1),None,w=.4);A(SYS,('C338',1),None,w=.4)
  A('AON_3V3',('U303',5),('C339',1),w=.4);A('AON_3V3',('R324',1),None,w=.2,m=3)
  A(BP,('U304',3),('U304',2),w=.2);A(BP,('U304',2),('C317',1),w=.2);A(BP,('C317',1),None,w=.3,m=3)
 if STAGE>=6:
  # ---- 6. ground drops (after the signals: a drop only needs a free via site near its pad) -------------------------------------------------------------------------------------------
  two={'C300','C303','C304','C305','C306','C310','C311','C314','C312','C320','C337','C341','C315'}|{f'C{i}'for i in range(324,332)}
- done={('U300',27),('U300',13),('U300',11),('U300',10),('C335',2),('C334',2),('C340',2),('C336',2)}
+ done={('U302',9),('U305',9),('U302',5),('U305',5),('U300',27),('U300',13),('U300',11),('U300',10),('C335',2),('C334',2),('C340',2),('C336',2)}
  gp=sorted(k for k,v in c.port_nets.items()if k[0]in NEW and'GND'in v and k not in done)
  for k in gp:Dr(k,n=2 if k[0]in two or k in(('Q300',1),('Q300',3),('U301',3))else 1,w=.3 if k[0][0]=='C'else .2)
 def island_pad(net,comps):
@@ -123,7 +135,6 @@ if STAGE>=7:
  # ---- 7. long rails ---------------------------------------------------------------------------------------------
  LONG=dict(layers=TBI,maxvias=6,step=.1,secs=1500,hw=1.6)
  # module 5 V: U305 -> the module connector's 5 V pins J1.77-87 (their pads are one copper strip already)
- A(M5,('U305',8),(-58.5,-8.9,'top'),w=1.0,m=8,twins=2,**LONG)
  # system 5 V: U302 -> audio/display island -> U110 -> U15/U222 -> U20 -> U21
  for comps in[('U71','U232','U233','L231','C744','C745','C746','C747','C2309','C2329'),('U110','C1100'),('U15','U222','C150','C151','C2220'),('U20','C200'),('U20','C201'),('U21','C202'),('U21','C203')]:
   J(V5,comps,(.8,.6,.5,.4,.3),m=10,twins=1,**LONG)
@@ -136,5 +147,5 @@ if STAGE>=7:
  # charger and gauge I2C on the module's I2C1 (the touch panel's bus)
  for n,pc,pg,pj in(('CTP_SCL',14,7,56),('CTP_SDA',15,8,58)):
   NETPTS.setdefault(n,[]).extend((q['x'],q['y'],q['layer'])for t in c.j if t['type']=='pcb_trace'and c.trace_nets[t['pcb_trace_id']]==n for q in t['route']if q['route_type']=='wire'and q['layer']in('top','bottom')and q['x']<-30)
-  A(n,('U300',pc),None,w=.15,m=8,layers=TBI,maxvias=6,step=.1,secs=1500,hw=1.5)
-  A(n,('U304',pg),None,w=.15,m=8,layers=TBI,maxvias=6,step=.1,secs=1500,hw=1.5)
+  A(n,('U300',pc),None,w=.15,m=10,layers=ALL,maxvias=8,step=.1,secs=1500,hw=2.)
+  A(n,('U304',pg),None,w=.15,m=10,layers=ALL,maxvias=8,step=.1,secs=1500,hw=2.)
