@@ -232,7 +232,10 @@ jobs.append(('chain','CTP_INT',('J121',5),(('J1',48),TOUCH_WP[:2]+[(-15.1,5.7,'t
 jobs.append(('link2','MODULE_3V3',('J121',7),None))
 for n_,a_,b_ in(('MODULE_3V3',('J121',8),('J121',7)),('MODULE_3V3',('C2332',1),('J121',8))):jobs.append(('link2',n_,a_,b_))
 jobs.append(('drop','GND',('C2332',2),None))
-for t_,g_ in(('TP971',('U97',37)),('TP972',('U97',34)),('TP973',None),('TP974',None)):
+# TP972 (SWDIO) sits above PA13 inside the STM32's USB pair (PA11/12) escape spacing: a 1 mm stub straight down to
+# pin 34, debug-only, beside the pair just as pin 34 itself is
+jobs.append(('stub','POWER_SWDIO',('TP972',1),('U97',34)))
+for t_,g_ in(('TP971',('U97',37)),('TP973',None),('TP974',None)):
  jobs.append(('link2',net_of((t_,1)),(t_,1),g_))
 for t_ in('TP975',):jobs.append(('drop',net_of((t_,1)),(t_,1),None))
 # haptic motor pads to the DRV2605L outputs; the hub's VBUS_DET pull-up
@@ -261,18 +264,19 @@ def expand(r,w):
   elif not(out and out[-1]['route_type']=='wire'and out[-1]['layer']==q['layer']and(out[-1]['x'],out[-1]['y'])==(q['x'],q['y'])and out[-2:-1]and out[-2]['route_type']=='via'):out.append(q)
  return out
 for tid,pre in relay_prefix.items():emit(pre,c.trace_nets[tid],tid);emit(relay_suffix[tid],c.trace_nets[tid],tid+'-tail')
-def add(net,route,start,kind):
- bad=check(route,net,c.objects);assert not bad,(net,start,bad[:4])
+def add(net,route,start,kind,skip=()):
+ bad=check(route,net,[o for o in c.objects if o['net']not in skip]);assert not bad,(net,start,bad[:4])
  emit(route,net,f'display-{net}-{len(paths)}')
  paths.append({'net':net,'connection':conn(start),'width_mm':route[0]['width'],'kind':kind,'phase':phase_of(net),'route':route})
 TB=['top','bottom'];TBI=['top','inner2','bottom'];ALL=['top','inner1','inner2','bottom']
-def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=None,tag='',hw=1.,region=None):
+def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=None,tag='',hw=1.,region=None,skip=()):
+ OB=[o for o in c.objects if o['net']not in skip]if skip else c.objects   # skip: reservation nets this search may enter
  key=json.dumps([net+tag,[round(v,4)if isinstance(v,float)else v for v in a],b if b is None else[round(v,4)if isinstance(v,float)else v for v in b]])
  i=SI[0]
- if i<len(cache)and cache[i]['key']==key and not check(cache[i]['route'],net,c.objects):SI[0]+=1;return cache[i]['route']   # replayed only if still clear
- if region:r=route1(c.objects+list(extra),net,a,(region[0],region[1],region[2]),layers,maxvias,width=w or width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=Point(region[0],region[1]).buffer(region[3]),max_nodes=12_000_000,max_seconds=secs,via_wire_gap=.351,hweight=hw,goal_xy=region[:2],goal_r=region[3])
- elif plane:r=route1(c.objects+list(extra),net,a,(a[0],a[1],plane[0]),layers,maxvias,width=w or width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=plane[1],max_nodes=3_000_000,max_seconds=secs,via_wire_gap=.351)
- else:r=route1(c.objects+list(extra),net,a,b,layers,maxvias,width=w or width(net),bounds=bounds,step=step,max_nodes=12_000_000,max_seconds=secs,via_wire_gap=.351,hweight=hw)
+ if i<len(cache)and cache[i]['key']==key and not check(cache[i]['route'],net,OB):SI[0]+=1;return cache[i]['route']   # replayed only if still clear
+ if region:r=route1(OB+list(extra),net,a,(region[0],region[1],region[2]),layers,maxvias,width=w or width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=Point(region[0],region[1]).buffer(region[3]),max_nodes=12_000_000,max_seconds=secs,via_wire_gap=.351,hweight=hw,goal_xy=region[:2],goal_r=region[3])
+ elif plane:r=route1(OB+list(extra),net,a,(a[0],a[1],plane[0]),layers,maxvias,width=w or width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=plane[1],max_nodes=3_000_000,max_seconds=secs,via_wire_gap=.351)
+ else:r=route1(OB+list(extra),net,a,b,layers,maxvias,width=w or width(net),bounds=bounds,step=step,max_nodes=12_000_000,max_seconds=secs,via_wire_gap=.351,hweight=hw)
  del cache[i:];cache.append({'key':key,'route':r});SI[0]+=1;CACHE.parent.mkdir(parents=True,exist_ok=True);CACHE.write_text(json.dumps(cache))
  return r
 def around(*pts,m=4.):xs=[p[0]for p in pts];ys=[p[1]for p in pts];return(min(xs)-m,min(ys)-m,max(xs)+m,max(ys)+m)
@@ -386,6 +390,9 @@ while JI[0]+1<len(jobs):
     seg=search(net,a,b if wp is None else None,ALL,8,around(a,b,m=6),.1,secs=900,tag=f'c{k_}',hw=1.6,region=None if wp is None else(*wp,2.5))
     r=seg if not r else r+seg[1:];a=(r[-1]['x'],r[-1]['y'],r[-1]['layer'])
    print('chain',net,s,g,len(r),flush=True);add(net,r,s,'signal')
+  elif kind=='stub':   # a short probe-pad stub allowed inside the USB pairs' extra spacing (normal clearances still hold)
+   a,b=P(*s),P(*g);SK={'RF_SPACING_RESERVATION'}
+   r=search(net,a,b,TB,0,around(a,b,m=1),.025,secs=120,skip=SK);add(net,r,s,'signal',skip=SK)
   elif kind=='link2':
    if g is None:g=min((q for q in ports_of[net]if q[0]not in NEW and q!=s),key=lambda q:math.dist(c.ports[q][:2],c.ports[s][:2]))
    a,b=P(*s),P(*g);d_=math.dist(a[:2],b[:2]);print('link2',net,s,g,round(d_,1),flush=True)
