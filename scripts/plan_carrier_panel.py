@@ -224,14 +224,17 @@ if os.environ.get('DISPLAY_PROBE'):jobs.append(('probe',None,None,None))
 # 125 mm each: one search over the board runs out of nodes, so each goes leg by leg through the corridor an earlier
 # INT route found (top x~50 above the hub, x~1 and x~-42 at y~-3.9), each waypoint a 2.5 mm region the four share
 TOUCH_WP=[(49.8,-2.2,'top'),(0.8,-3.9,'top'),(-42.2,-3.9,'top')]
-for n_,a_,b_ in(('CTP_SDA',('J121',2),('J1',58)),('CTP_SCL',('J121',3),('J1',56)),('CTP_RESET',('J121',4),('J1',46)),
- ('CTP_INT',('J121',5),('J1',48))):jobs.append(('chain',n_,a_,(b_,TOUCH_WP)))
+for n_,a_,b_ in(('CTP_SDA',('J121',2),('J1',58)),('CTP_SCL',('J121',3),('J1',56)),('CTP_RESET',('J121',4),('J1',46))):
+ jobs.append(('chain',n_,a_,(b_,TOUCH_WP)))
+# INT, last, finds the x~1..-42 stretch full: it takes the northern way an earlier INT route found (x~-15 y~6, then
+# inner1 x~-28 y~6) into J1.48
+jobs.append(('chain','CTP_INT',('J121',5),(('J1',48),TOUCH_WP[:2]+[(-15.1,5.7,'top'),(-27.6,6.1,'inner1')])))
 jobs.append(('link2','MODULE_3V3',('J121',7),None))
 for n_,a_,b_ in(('MODULE_3V3',('J121',8),('J121',7)),('MODULE_3V3',('C2332',1),('J121',8))):jobs.append(('link2',n_,a_,b_))
 jobs.append(('drop','GND',('C2332',2),None))
-for t_,g_ in(('TP601',('U60',24)),('TP602',('U60',25)),('TP603',None),('TP971',('U97',37)),('TP972',('U97',34)),('TP973',None),('TP974',None)):
+for t_,g_ in(('TP971',('U97',37)),('TP972',('U97',34)),('TP973',None),('TP974',None)):
  jobs.append(('link2',net_of((t_,1)),(t_,1),g_))
-for t_ in('TP604','TP605','TP975'):jobs.append(('drop',net_of((t_,1)),(t_,1),None))
+for t_ in('TP975',):jobs.append(('drop',net_of((t_,1)),(t_,1),None))
 # haptic motor pads to the DRV2605L outputs; the hub's VBUS_DET pull-up
 for t_,g_ in(('TP641',('U64',7)),('TP642',('U64',9)),('TP651',('U65',7)),('TP652',('U65',9)),('R2325',('U10',44))):
  jobs.append(('link2',net_of((t_,1)),(t_,1),g_))

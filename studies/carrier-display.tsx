@@ -7,7 +7,7 @@
 //    3.21 V; U233 TPS61165 backlight at 182 mA, PWM from the module (GPIO18, J1.49); panel reset from GPIO24 (J1.45).
 //  - J121: capacitive touch glass (GT911) on the module's I2C1 (GPIO2/3, J1.58/56), INT GPIO27 (J1.48), RESET GPIO22, VDD from
 //    the module's 3.3 V; 100 nF beside it (I2C1 pull-ups are on the module).
-//  - TP601-605 / TP971-975: bare SWD probe pads (clock, data, reset, supply, ground) for the RP2040 and the STM32.
+//  - TP971-975: bare SWD probe pads (clock, data, reset, supply, ground) for the STM32 (the RP2040 flashes over USB).
 //  - TP641/642, TP651/652: haptic motor solder pads on the DRV2605L outputs; R2325 pulls the hub's VBUS_DET up.
 //  - C602 (MCU decoupling) moves from the bottom side to the top, beside the MCU, joined through the planes.
 // Parts and nets come from scripts/display_panel_netlist.py via evidence/display/dsi-panel/{netlist,placement}.json.
