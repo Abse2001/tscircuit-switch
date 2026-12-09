@@ -103,10 +103,10 @@ P={'J120':('FPC30',panel,('xy',32.,-45.)),
 # capacitive touch glass on J121 (10-pin 0.5 mm FPC, GT911 controller; the F07 panel itself has no touch): its I2C
 # is the module's I2C1 (GPIO2 SDA J1.58, GPIO3 SCL J1.56: Linux i2c-1), INT on GPIO27 (J1.48), RESET on GPIO22
 # (J1.46). (SDA0/SCL0 J1.82/80 and GPIO23 J1.47 have no free escape past the module 3.3 V and LCD copper.) VDD from the module's 3.3 V output (J1.84/86), so the glass is unpowered
-# whenever the module is and never back-feeds the module's I2C pins. 4.7k pull-ups and 100 nF at the connector (the
-# module's own pull-ups, if any, sit in parallel). J121's nets are renamed onto the module's in the study (REMAP).
-P.update({'R2323':('R4k7',{1:'CTP_SDA',2:'MODULE_3V3'},('J121',2)),'R2324':('R4k7',{1:'CTP_SCL',2:'MODULE_3V3'},('J121',3)),
- 'C2332':('C100n',{1:'MODULE_3V3',2:'GND'},('J121',7))})
+# whenever the module is and never back-feeds the module's I2C pins. No carrier pull-ups: the module pulls GPIO2/3 up
+# with 1.8k to VCCIO6 (= GPIO_VREF J1.78 = MODULE_3V3 here), as a CM4 does; 100 nF at the connector. J121's nets are
+# renamed onto the module's in the study (REMAP).
+P.update({'C2332':('C100n',{1:'MODULE_3V3',2:'GND'},('xy',73.11,-1.47,0))})   # above pins 7-9, clear of 2-5's exits
 REMAP={'J121':{2:'CTP_SDA',3:'CTP_SCL',4:'CTP_RESET',5:'CTP_INT',7:'MODULE_3V3',8:'MODULE_3V3'}}
 # SWD probe pads beside the two MCUs (bare copper, top side): clock, data, reset, the MCU's supply (probe reference) and
 # ground. RP2040 U60: RUN is its reset. STM32 U97: NRST sits on AON_FAULT_N (with PA8).
