@@ -203790,12 +203790,12 @@
     "pcb_debug_object_id": "pcb_debug_object_70",
     "shape": "rect",
     "center": {
-      "x": 19.57032435,
-      "y": -33.08714102500001
+      "x": 17.1134071,
+      "y": -29.753108775000005
     },
     "size": {
-      "width": 62.47734320000001,
-      "height": 53.51123055000001
+      "width": 67.39117770000001,
+      "height": 60.179295050000015
     },
     "label": "autorouting phase 80 ctrl-3v3-final-escape",
     "subcircuit_id": "subcircuit_source_group_0"
@@ -249209,6 +249209,35 @@
         "y": -32.800099,
         "width": 0.3,
         "layer": "inner2"
+      }
+    ],
+    "subcircuit_id": "subcircuit_source_group_0"
+  },
+  {
+    "type": "pcb_trace",
+    "pcb_trace_id": "display_ctrl_8",
+    "connection_name": "source_trace_472",
+    "source_trace_id": "source_trace_472",
+    "connectsTo": [
+      "source_trace_472",
+      "pcb_port_296"
+    ],
+    "route": [
+      {
+        "route_type": "wire",
+        "x": -7.432816,
+        "y": -8.8,
+        "width": 0.15,
+        "layer": "top",
+        "start_pcb_port_id": "pcb_port_296"
+      },
+      {
+        "route_type": "wire",
+        "x": -7.542284,
+        "y": -6.905,
+        "width": 0.15,
+        "layer": "top",
+        "end_pcb_port_id": "pcb_port_1088"
       }
     ],
     "subcircuit_id": "subcircuit_source_group_0"
@@ -392838,39 +392867,131 @@
             "y": -7.820246255828627
           },
           {
-            "x": -7.270460458755165,
-            "y": -7.844431198682703
+            "x": -7.213554830827176,
+            "y": -7.827169065172151
           },
           {
-            "x": -7.343937349033333,
-            "y": -7.8837054147714225
+            "x": -7.237682494506687,
+            "y": -7.409495200000003
           },
           {
-            "x": -7.408340382004283,
-            "y": -7.936559617995717
+            "x": -6.240038299999997,
+            "y": -7.409495200000003
           },
           {
-            "x": -7.461194585228585,
-            "y": -8.000962650966674
+            "x": -6.240038299999997,
+            "y": -6.400504799999997
           },
           {
-            "x": -7.500468801317297,
-            "y": -8.074439541244836
+            "x": -8.844529700000002,
+            "y": -6.400504799999997
           },
           {
-            "x": -7.524653744171373,
-            "y": -8.154166613143145
+            "x": -8.844529700000002,
+            "y": -6.483905485348836
           },
           {
-            "x": -7.53282,
-            "y": -8.23708
+            "x": -8.846966613143145,
+            "y": -6.4831662558286265
           },
           {
-            "x": -7.525573524744198,
-            "y": -8.310654697981715
+            "x": -8.92988,
+            "y": -6.475
           },
           {
-            "x": -7.536741178731866,
+            "x": -9.012793386856854,
+            "y": -6.4831662558286265
+          },
+          {
+            "x": -9.092520458755166,
+            "y": -6.507351198682703
+          },
+          {
+            "x": -9.1298845,
+            "y": -6.527322694812193
+          },
+          {
+            "x": -9.1298845,
+            "y": -6.429998
+          },
+          {
+            "x": -10.270116,
+            "y": -6.429998
+          },
+          {
+            "x": -10.270116,
+            "y": -6.629998
+          },
+          {
+            "x": -10.1701165,
+            "y": -6.629998
+          },
+          {
+            "x": -10.1701165,
+            "y": -6.75
+          },
+          {
+            "x": -10.0298835,
+            "y": -6.75
+          },
+          {
+            "x": -10.0298835,
+            "y": -7.05
+          },
+          {
+            "x": -10.1701165,
+            "y": -7.05
+          },
+          {
+            "x": -10.1701165,
+            "y": -7.170002
+          },
+          {
+            "x": -10.270116,
+            "y": -7.170002
+          },
+          {
+            "x": -10.270116,
+            "y": -7.370002
+          },
+          {
+            "x": -9.1298845,
+            "y": -7.370002
+          },
+          {
+            "x": -9.1298845,
+            "y": -7.272677305187806
+          },
+          {
+            "x": -9.092520458755166,
+            "y": -7.292648801317297
+          },
+          {
+            "x": -9.012793386856854,
+            "y": -7.316833744171373
+          },
+          {
+            "x": -8.92988,
+            "y": -7.325
+          },
+          {
+            "x": -8.846966613143145,
+            "y": -7.316833744171373
+          },
+          {
+            "x": -8.844529700000002,
+            "y": -7.316094514651157
+          },
+          {
+            "x": -8.844529700000002,
+            "y": -7.409495200000003
+          },
+          {
+            "x": -7.78859940464519,
+            "y": -7.409495200000003
+          },
+          {
+            "x": -7.735424945272944,
             "y": -8.329998
           },
           {
@@ -427189,122 +427310,6 @@
             {
               "x": 57.156601699999996,
               "y": -6.567996800000005
-            }
-          ]
-        },
-        {
-          "vertices": [
-            {
-              "x": -8.844529700000002,
-              "y": -7.409495200000003
-            },
-            {
-              "x": -6.240038299999997,
-              "y": -7.409495200000003
-            },
-            {
-              "x": -6.240038299999997,
-              "y": -6.400504799999997
-            },
-            {
-              "x": -8.844529700000002,
-              "y": -6.400504799999997
-            },
-            {
-              "x": -8.844529700000002,
-              "y": -6.483905485348836
-            },
-            {
-              "x": -8.846966613143145,
-              "y": -6.4831662558286265
-            },
-            {
-              "x": -8.92988,
-              "y": -6.475
-            },
-            {
-              "x": -9.012793386856854,
-              "y": -6.4831662558286265
-            },
-            {
-              "x": -9.092520458755166,
-              "y": -6.507351198682703
-            },
-            {
-              "x": -9.1298845,
-              "y": -6.527322694812193
-            },
-            {
-              "x": -9.1298845,
-              "y": -6.429998
-            },
-            {
-              "x": -10.270116,
-              "y": -6.429998
-            },
-            {
-              "x": -10.270116,
-              "y": -6.629998
-            },
-            {
-              "x": -10.1701165,
-              "y": -6.629998
-            },
-            {
-              "x": -10.1701165,
-              "y": -6.75
-            },
-            {
-              "x": -10.0298835,
-              "y": -6.75
-            },
-            {
-              "x": -10.0298835,
-              "y": -7.05
-            },
-            {
-              "x": -10.1701165,
-              "y": -7.05
-            },
-            {
-              "x": -10.1701165,
-              "y": -7.170002
-            },
-            {
-              "x": -10.270116,
-              "y": -7.170002
-            },
-            {
-              "x": -10.270116,
-              "y": -7.370002
-            },
-            {
-              "x": -9.1298845,
-              "y": -7.370002
-            },
-            {
-              "x": -9.1298845,
-              "y": -7.272677305187806
-            },
-            {
-              "x": -9.092520458755166,
-              "y": -7.292648801317297
-            },
-            {
-              "x": -9.012793386856854,
-              "y": -7.316833744171373
-            },
-            {
-              "x": -8.92988,
-              "y": -7.325
-            },
-            {
-              "x": -8.846966613143145,
-              "y": -7.316833744171373
-            },
-            {
-              "x": -8.844529700000002,
-              "y": -7.316094514651157
             }
           ]
         },
@@ -1195956,18 +1195961,6 @@
   {
     "type": "pcb_port_not_connected_error",
     "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_4",
-    "message": "Port [U60.ADC_AVDD] is not connected to net [CTRL_3V3] by a PCB trace.",
-    "error_type": "pcb_port_not_connected_error",
-    "pcb_port_ids": [
-      "pcb_port_239"
-    ],
-    "pcb_component_ids": [
-      "pcb_component_25"
-    ]
-  },
-  {
-    "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_5",
     "message": "Port [U70.REC] is not connected to net [AUDIO_RECORD_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1195979,7 +1195972,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_6",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_5",
     "message": "Port [U70.PLAY] is not connected to net [AUDIO_PLAY_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1195991,7 +1195984,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_7",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_6",
     "message": "Port [J98.LIPO_PLUS_ISOLATED] is not connected to net [LIPO_1S_POS_ISOLATED] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196003,7 +1195996,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_8",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_7",
     "message": "Port [J98.LIPO_MINUS_ISOLATED] is not connected to net [LIPO_1S_NEG_ISOLATED] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196015,7 +1196008,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_9",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_8",
     "message": "Port [U10.DN1_DM] is not connected to net [USB_PORT1_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196027,7 +1196020,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_10",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_9",
     "message": "Port [U10.DN1_DP] is not connected to net [USB_PORT1_P] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196039,7 +1196032,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_11",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_10",
     "message": "Port [U10.DN4_DM] is not connected to net [USB_PORT4_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196051,7 +1196044,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_12",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_11",
     "message": "Port [U10.DN4_DP] is not connected to net [USB_PORT4_P] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196063,7 +1196056,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_13",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_12",
     "message": "Port [U10.DN5_DM] is not connected to net [USB_PORT5_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196075,7 +1196068,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_14",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_13",
     "message": "Port [U10.DN5_DP] is not connected to net [USB_PORT5_P] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196087,7 +1196080,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_15",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_14",
     "message": "Port [U10.DN6_DM] is not connected to net [USB_PORT6_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196099,7 +1196092,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_16",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_15",
     "message": "Port [U10.DN6_DP] is not connected to net [USB_PORT6_P] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196111,7 +1196104,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_17",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_16",
     "message": "Port [U50.RECOVERY_DP] is not connected to net [RECOVERY_USB_P] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196123,7 +1196116,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_18",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_17",
     "message": "Port [U50.RECOVERY_DM] is not connected to net [RECOVERY_USB_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196135,7 +1196128,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_19",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_18",
     "message": "Port [J1.SCL0_80] is not connected to net [DISPLAY_I2C_SCL] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196147,7 +1196140,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_20",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_19",
     "message": "Port [J1.SDA0_82] is not connected to net [DISPLAY_I2C_SDA] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196159,7 +1196152,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_21",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_20",
     "message": "Port [J1.nRPIBOOT_93] is not connected to net [RECOVERY_GROUND_ONLY] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196171,7 +1196164,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_22",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_21",
     "message": "Port [J1.GLOBAL_EN_99] is not connected to net [GLOBAL_EN_OPEN_DRAIN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196183,7 +1196176,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_23",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_22",
     "message": "Port [R610.pin1] is not connected to net [STICK_LEFT_X_RAW] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196195,7 +1196188,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_24",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_23",
     "message": "Port [R611.pin1] is not connected to net [STICK_LEFT_Y_RAW] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196207,7 +1196200,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_25",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_24",
     "message": "Port [R612.pin1] is not connected to net [STICK_RIGHT_X_RAW] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196219,7 +1196212,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_26",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_25",
     "message": "Port [R613.pin1] is not connected to net [STICK_RIGHT_Y_RAW] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196231,7 +1196224,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_27",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_26",
     "message": "Port [R932.pin1] is not connected to net [PACK_NTC_CONDITIONED] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196243,7 +1196236,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_28",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_27",
     "message": "Port [U97.PA2] is not connected to net [MCU_CHARGE_PERMIT] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196255,7 +1196248,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_29",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_28",
     "message": "Port [U97.PA3] is not connected to net [MCU_CHARGE_ARM] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196267,7 +1196260,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_30",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_29",
     "message": "Port [U97.PA7] is not connected to net [CHARGE_ARMED] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196279,7 +1196272,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_31",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_30",
     "message": "Port [U97.PB2] is not connected to net [AON_HEARTBEAT] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196291,7 +1196284,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_32",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_31",
     "message": "Port [U97.PB12] is not connected to net [PACK_BUS_EN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196303,7 +1196296,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_33",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_32",
     "message": "Port [U97.PB13] is not connected to net [MCU_INPUT_PERMIT] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196315,7 +1196308,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_34",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_33",
     "message": "Port [U97.PB14] is not connected to net [MCU_INPUT_ARM] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196327,7 +1196320,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_35",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_34",
     "message": "Port [U97.PB15] is not connected to net [PD_INPUT_ARMED] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196339,7 +1196332,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_36",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_35",
     "message": "Port [U97.PA9] is not connected to net [PD_INPUT_FAULT_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196351,7 +1196344,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_37",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_36",
     "message": "Port [J30.pin69] is not connected to net [NVME_PEDET] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196363,7 +1196356,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_38",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_37",
     "message": "Port [J140.CD1] is not connected to net [MICROSD_CD_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196375,7 +1196368,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_39",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_38",
     "message": "Port [U60.SWCLK] is not connected to net [CTRL_SWCLK] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196387,7 +1196380,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_40",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_39",
     "message": "Port [U60.SWD] is not connected to net [CTRL_SWDIO] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196399,19 +1196392,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_41",
-    "message": "Port [U60.ADC_AVDD] is not connected to net [CTRL_3V3] by a PCB trace.",
-    "error_type": "pcb_port_not_connected_error",
-    "pcb_port_ids": [
-      "pcb_port_239"
-    ],
-    "pcb_component_ids": [
-      "pcb_component_25"
-    ]
-  },
-  {
-    "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_42",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_40",
     "message": "Port [U70.REC] is not connected to net [AUDIO_RECORD_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196423,7 +1196404,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_43",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_41",
     "message": "Port [U70.PLAY] is not connected to net [AUDIO_PLAY_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196435,7 +1196416,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_44",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_42",
     "message": "Port [J98.LIPO_PLUS_ISOLATED] is not connected to net [LIPO_1S_POS_ISOLATED] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196447,7 +1196428,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_45",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_43",
     "message": "Port [J98.LIPO_MINUS_ISOLATED] is not connected to net [LIPO_1S_NEG_ISOLATED] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196459,7 +1196440,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_46",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_44",
     "message": "Port [U10.DN1_DM] is not connected to net [USB_PORT1_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196471,7 +1196452,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_47",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_45",
     "message": "Port [U10.DN1_DP] is not connected to net [USB_PORT1_P] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196483,7 +1196464,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_48",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_46",
     "message": "Port [U10.DN4_DM] is not connected to net [USB_PORT4_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196495,7 +1196476,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_49",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_47",
     "message": "Port [U10.DN4_DP] is not connected to net [USB_PORT4_P] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196507,7 +1196488,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_50",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_48",
     "message": "Port [U10.DN5_DM] is not connected to net [USB_PORT5_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196519,7 +1196500,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_51",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_49",
     "message": "Port [U10.DN5_DP] is not connected to net [USB_PORT5_P] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196531,7 +1196512,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_52",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_50",
     "message": "Port [U10.DN6_DM] is not connected to net [USB_PORT6_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196543,7 +1196524,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_53",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_51",
     "message": "Port [U10.DN6_DP] is not connected to net [USB_PORT6_P] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196555,7 +1196536,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_54",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_52",
     "message": "Port [U50.RECOVERY_DP] is not connected to net [RECOVERY_USB_P] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196567,7 +1196548,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_55",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_53",
     "message": "Port [U50.RECOVERY_DM] is not connected to net [RECOVERY_USB_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196579,7 +1196560,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_56",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_54",
     "message": "Port [J1.SCL0_80] is not connected to net [DISPLAY_I2C_SCL] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196591,7 +1196572,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_57",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_55",
     "message": "Port [J1.SDA0_82] is not connected to net [DISPLAY_I2C_SDA] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196603,7 +1196584,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_58",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_56",
     "message": "Port [J1.nRPIBOOT_93] is not connected to net [RECOVERY_GROUND_ONLY] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196615,7 +1196596,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_59",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_57",
     "message": "Port [J1.GLOBAL_EN_99] is not connected to net [GLOBAL_EN_OPEN_DRAIN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196627,7 +1196608,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_60",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_58",
     "message": "Port [R610.pin1] is not connected to net [STICK_LEFT_X_RAW] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196639,7 +1196620,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_61",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_59",
     "message": "Port [R611.pin1] is not connected to net [STICK_LEFT_Y_RAW] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196651,7 +1196632,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_62",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_60",
     "message": "Port [R612.pin1] is not connected to net [STICK_RIGHT_X_RAW] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196663,7 +1196644,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_63",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_61",
     "message": "Port [R613.pin1] is not connected to net [STICK_RIGHT_Y_RAW] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196675,7 +1196656,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_64",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_62",
     "message": "Port [R932.pin1] is not connected to net [PACK_NTC_CONDITIONED] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196687,7 +1196668,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_65",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_63",
     "message": "Port [U97.PA2] is not connected to net [MCU_CHARGE_PERMIT] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196699,7 +1196680,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_66",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_64",
     "message": "Port [U97.PA3] is not connected to net [MCU_CHARGE_ARM] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196711,7 +1196692,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_67",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_65",
     "message": "Port [U97.PA7] is not connected to net [CHARGE_ARMED] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196723,7 +1196704,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_68",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_66",
     "message": "Port [U97.PB2] is not connected to net [AON_HEARTBEAT] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196735,7 +1196716,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_69",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_67",
     "message": "Port [U97.PB12] is not connected to net [PACK_BUS_EN] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196747,7 +1196728,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_70",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_68",
     "message": "Port [U97.PB13] is not connected to net [MCU_INPUT_PERMIT] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196759,7 +1196740,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_71",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_69",
     "message": "Port [U97.PB14] is not connected to net [MCU_INPUT_ARM] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196771,7 +1196752,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_72",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_70",
     "message": "Port [U97.PB15] is not connected to net [PD_INPUT_ARMED] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196783,7 +1196764,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_73",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_71",
     "message": "Port [U97.PA9] is not connected to net [PD_INPUT_FAULT_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196795,7 +1196776,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_74",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_72",
     "message": "Port [U90.DISCH] is not connected to net [PD_DISCH_BOUNDARY] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196807,7 +1196788,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_75",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_73",
     "message": "Port [U90.POWER_OK3] is not connected to net [PD_POWER_OK3_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196819,7 +1196800,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_76",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_74",
     "message": "Port [U90.GPIO] is not connected to net [PD_GPIO_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196831,7 +1196812,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_77",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_75",
     "message": "Port [U90.VBUS_EN_SNK] is not connected to net [PD_SINK_GATE_BOUNDARY] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196843,7 +1196824,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_78",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_76",
     "message": "Port [U90.A_B_SIDE] is not connected to net [PD_ORIENTATION_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196855,7 +1196836,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_79",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_77",
     "message": "Port [U90.VBUS_VS_DISCH] is not connected to net [PD_VBUS_SENSE_BOUNDARY] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
@@ -1196867,7 +1196848,7 @@
   },
   {
     "type": "pcb_port_not_connected_error",
-    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_80",
+    "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_78",
     "message": "Port [U90.POWER_OK2] is not connected to net [PD_POWER_OK2_N] by a PCB trace.",
     "error_type": "pcb_port_not_connected_error",
     "pcb_port_ids": [
