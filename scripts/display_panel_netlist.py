@@ -114,7 +114,7 @@ REMAP={'J121':{2:'CTP_SDA',3:'CTP_SCL',4:'CTP_RESET',5:'CTP_INT',7:'MODULE_3V3',
 # escapes, where the placer's spot (past them) had no way in: a 0.7 mm disk (TP07) right of the column above VSS pin 35,
 # which keeps a 0.15 mm ground line from pin 35 up to C932's ground pad (the DSI pair below forbids a via there), fixed ('fix'). The RP2040 (U60) gets none: its SWCLK/SWDIO pins (24/25) sit
 # between their neighbours' escape vias with no room out, and it is flashed over USB (BOOTSEL, SW60/SW61) anyway.
-for _n,_m in(('TP97',[('POWER_SWCLK',('U97',37)),('POWER_SWDIO',('fix',-13.72,-29.35,0)),('AON_FAULT_N',('U97',29)),('AON_3V3',('U97',36)),('GND',('U97',37))]),):
+for _n,_m in(('TP97',[('POWER_SWCLK',('U97',37)),('POWER_SWDIO',('fix',-13.72,-29.6,0)),('AON_FAULT_N',('U97',29)),('AON_3V3',('U97',36)),('GND',('U97',37))]),):
  for _i,(_net,_anc) in enumerate(_m):P[f'{_n}{_i+1}']=('TP07'if _net=='POWER_SWDIO'else'TP1',{1:_net},_anc)
 # haptic motors (LRA or ERM, wired): 1.5 mm solder pads on the DRV2605L outputs, beside each driver
 for _n,_u,_side in(('TP64','U64','LEFT'),('TP65','U65','RIGHT')):
