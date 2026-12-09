@@ -216,6 +216,8 @@ jobs.append(('sys',None,None,None))
 # existing parts whose only ground was a top-pour sliver that the panel's slow lines now cross: a short drop (last, after the cached jobs) of their own
 jobs.append(('drop','GND',('Y60',2),None))
 jobs.append(('drop','GND',('C609',2),None))   # C609: the nearest via room is past C602's pads (wider box below)
+# debug: DISPLAY_PROBE=[[net,[x,y,layer]|[ref,pin],[x,y,layer]|[ref,pin],margin,hw],...] runs bounded searches here and exits
+if os.environ.get('DISPLAY_PROBE'):jobs.append(('probe',None,None,None))
 # touch glass J121 to the module (J1): I2C, reset, interrupt and the module's 3.3 V (nearest MODULE_3V3 pin), then
 # its decoupling; SWD probe pads to their MCU pins (supply/reset to the nearest pin of the net)
 # J121's west pins first, so each trace east of it nests outside the one before (INT first boxed SDA/SCL in)
@@ -274,6 +276,12 @@ JI=[-1]
 while JI[0]+1<len(jobs):
  JI[0]+=1;job=jobs[JI[0]]
  kind,net,s,g=job
+ if kind=='probe':
+  for pn,pa,pb,pm,phw in json.loads(os.environ['DISPLAY_PROBE']):
+   A=tuple(pa)if len(pa)==3 else P(*pa);B=tuple(pb)if len(pb)==3 else P(*pb)
+   try:r=search(pn,A,B,ALL,8,around(A,B,m=pm),.1,secs=900,tag='probe',hw=phw);print('PROBE ok',pn,pa,pb,len(r),flush=True)
+   except RuntimeError as e_:print('PROBE fail',pn,pa,pb,str(e_)[:200],flush=True)
+  sys.exit(0)
  PENDING.discard(s)if kind=='drop'else None
  if STOP and len(paths)>=int(STOP):break
  try:
