@@ -13,7 +13,8 @@
 
 BQ25798 (SLUSDV2C, "single input, no ship FET" application): VAC1/VAC2 on VBUS, ACDRV1/2 grounded (no input FETs),
 SDRV 1 nF to GND (no ship FET), CE grounded (charging enabled), D+ tied to D- (reads as a dedicated charging port:
-3.25 A register limit), ILIM_HIZ = REGN x 100k/(47k+100k) = 3.4 V -> hardware input limit (3.4 V - 1 V)/0.8 ohm = 3.0 A,
+3.25 A register limit), ILIM_HIZ = REGN x 100k/(100k+100k) = 2.5 V -> hardware input limit (2.5 V - 1 V)/0.8 ohm = 1.9 A (the VBUS feed
+is a 0.6 mm trace with single vias across the board),
 PROG 4.7k = 1 cell, 750 kHz (2.2 uH inductor), defaults 4.2 V / 1 A charge / 3.5 V minimum system voltage (charge current
 is raised over I2C), TS: 5.1k to REGN, 30k to GND, 10k B3435 NTC to GND (TI: 5.24k / 30.31k for a 103AT), STAT sinks the
 charge LED from BAT_SYS (1k), BATP senses the pack through 100 ohm. QON and INT are left open (QON has an internal pull-up).
@@ -55,7 +56,6 @@ LIB={'BQ25798':('../imports/BQ25798RQMR','BQ25798RQMR','imports/BQ25798RQMR.tsx'
  'R10k':('../imports/models/C25744','A_0402WGF1002TCE','imports/models/C25744.tsx','C25744',True),
  'R15k':('../imports/display/C25756','A_0402WGF1502TCE','imports/display/C25756.tsx','C25756',True),
  'R30k':('../imports/power/C25776','A_0402WGF3002TCE','imports/power/C25776.tsx','C25776',True),
- 'R47k':('../imports/display/C25792','A_0402WGF4702TCE','imports/display/C25792.tsx','C25792',True),
  'R100k':('../imports/models/C25741','A_0402WGF1003TCE','imports/models/C25741.tsx','C25741',True),
  'SP25':('../imports/testpad/SP25','SolderPad25','imports/testpad/SP25.tsx','',False)}
 VB='USB_C_INPUT_VBUS';G='GND';SYS='BAT_SYS';BAT=BP='LIPO_1S_POS_ISOLATED';BN='LIPO_1S_NEG_ISOLATED';B5='BOOST_5V';V5='SYS_5V';EN='PACK_BUS_EN'
@@ -70,7 +70,7 @@ P={'U300':('BQ25798',chg),'L300':('L2u2',{1:'CHG_SW1',2:'CHG_SW2'}),
  'C310':('C22u',{1:SYS,2:G}),'C311':('C22u',{1:SYS,2:G}),'C312':('C22u',{1:SYS,2:G}),'C313':('C100n',{1:SYS,2:G}),
  'C314':('C10u',{1:BAT,2:G}),'C315':('C10u',{1:BAT,2:G}),'C316':('C1n',{1:'CHG_SDRV',2:G}),
  'R300':('R100',{1:BAT,2:'CHG_BATP'}),'R301':('R4k7',{1:'CHG_PROG',2:G}),
- 'R302':('R47k',{1:'CHG_REGN',2:'CHG_ILIM'}),'R303':('R100k',{1:'CHG_ILIM',2:G}),
+ 'R302':('R100k',{1:'CHG_REGN',2:'CHG_ILIM'}),'R303':('R100k',{1:'CHG_ILIM',2:G}),
  'R304':('R5k1',{1:'CHG_REGN',2:'CHG_TS'}),'R305':('R30k',{1:'CHG_TS',2:G}),'TH300':('NTC10k',{1:'CHG_TS',2:G}),
  'R306':('R1k',{1:SYS,2:'CHG_LED_A'}),'D300':('LEDR',{1:'CHG_LED_A',2:'CHG_STAT'}),
  # battery input

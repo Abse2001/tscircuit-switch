@@ -1,11 +1,11 @@
-// Records the routed design (studies/carrier-display.tsx) as plain data for the TSX export (scripts/export_board_tsx.py):
+// Records the routed design (studies/carrier-power.tsx; DESIGN=<study> for another layer) as plain data for the TSX export (scripts/export_board_tsx.py):
 // the resolved tscircuit element tree in order (board, parts, nets, traces, routing phases, pours, vias), and for every
 // routing phase that routes through an algorithmFn (the custom planners), the traces that function handed to tscircuit
 // in this build. The build is a normal tscircuit render: its circuit JSON must be the checked build's, byte for byte,
 // which proves the recorder changes nothing.
-//   GROUND_REPAIR=1 CHANNEL_PULLUP=1 npx tsx scripts/dump_design_tree.tsx   ->  dist/carrier-display/design-tree.json
+//   GROUND_REPAIR=1 CHANNEL_PULLUP=1 npx tsx scripts/dump_design_tree.tsx   ->  dist/carrier-power/design-tree.json
 import React,{isValidElement,Children,cloneElement}from'react';import{Circuit}from'@tscircuit/core';import{readFileSync,writeFileSync}from'node:fs';import{createHash}from'node:crypto';
-import Design from'../studies/carrier-display';
+const DESIGN=process.env.DESIGN??'carrier-power';const Design=(await import(`../studies/${DESIGN}`)).default;
 const recorded:any[]=[];
 // functions the tree may carry: a phase's algorithmFn (recorded), nothing else
 function wrap(v:any):any{
@@ -22,7 +22,7 @@ function wrap(v:any):any{
 const tree=wrap(Design());
 const c=new Circuit();c.schematicDisabled=true;c.add(tree);await c.renderUntilSettled();
 const raw=JSON.stringify(c.getCircuitJson(),null,2),sha=createHash('sha256').update(raw).digest('hex');
-const want=createHash('sha256').update(readFileSync('dist/carrier-display/circuit.json')).digest('hex');
+const want=createHash('sha256').update(readFileSync(`dist/${DESIGN}/circuit.json`)).digest('hex');
 if(sha!==want)throw Error(`recorded build ${sha} is not the checked build ${want}`);
 const missing=recorded.filter(r=>!r.traces).map(r=>r.name);if(missing.length)throw Error('phases that never completed: '+missing.join(', '));
 // encode: {t,p,c}; an element inside a prop is {$el:node}; a recorded algorithmFn is {$replay:index}
@@ -43,5 +43,5 @@ function val(x:any,where:string):any{
  return x;
 }
 const out={circuit_sha256:sha,tree:enc(tree),replays:recorded};
-writeFileSync(process.argv[2]??'dist/carrier-display/design-tree.json',JSON.stringify(out)+'\n');
+writeFileSync(process.argv[2]??`dist/${DESIGN}/design-tree.json`,JSON.stringify(out)+'\n');
 console.log(JSON.stringify({circuit_sha256:sha,phases_recorded:recorded.length,recorded_traces:recorded.reduce((n,r)=>n+r.traces.length,0)}));

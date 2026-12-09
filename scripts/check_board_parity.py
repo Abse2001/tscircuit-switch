@@ -1,4 +1,4 @@
-"""Proves the TSX project (board/, built to dist/board/circuit.json) is the routed build (dist/carrier-display).
+"""Proves the TSX project (board/, built to dist/board/circuit.json) is the routed build (dist/carrier-power).
 
 Every element tscircuit emits for the routed design must be in the TSX build, at the same position among the
 non-schematic elements, with the same id and the same content: parts, ports, nets, source traces, pads, holes, pcb
@@ -10,7 +10,7 @@ Usage: python3 scripts/check_board_parity.py [routed circuit.json] [board circui
 import json, sys, collections, hashlib
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]
-A = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else R / 'dist/carrier-display/circuit.json'
+A = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else R / 'dist/carrier-power/circuit.json'
 B = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 and not sys.argv[1].startswith('--') else R / 'dist/board/circuit.json'
 a = json.loads(A.read_text()); b = json.loads(B.read_text())
 
