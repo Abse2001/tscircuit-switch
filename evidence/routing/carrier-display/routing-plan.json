@@ -775,7 +775,9 @@
     ".U232 > .pin1",
     ".U232 > .pin2",
     ".U233 > .pin4",
+    ".U64 > .pin6",
     ".U64 > .pin8",
+    ".U65 > .pin6",
     ".U65 > .pin8",
     ".U97 > .pin35",
     ".Y60 > .pin2"
@@ -14295,6 +14297,168 @@
      ]
     },
     {
+     "net": "HAPTIC_3V3",
+     "connection": ".U65 > .pin6",
+     "width_mm": 0.25,
+     "kind": "power",
+     "phase": "aon-local-ground-restoration",
+     "route": [
+      {
+       "route_type": "wire",
+       "x": 26,
+       "y": 10.2,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 25.9,
+       "y": 9.4,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 25.875,
+       "y": 9.35,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 25.775,
+       "y": 9.25,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 25.25,
+       "y": 8.775,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 25.025,
+       "y": 8.7,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 24.8,
+       "y": 8.75,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 24.75,
+       "y": 8.775,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 24.225,
+       "y": 9.25,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 24.125,
+       "y": 9.35,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 24.1,
+       "y": 9.4,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 24,
+       "y": 12.299976000000001,
+       "width": 0.25,
+       "layer": "top"
+      }
+     ]
+    },
+    {
+     "net": "HAPTIC_3V3",
+     "connection": ".U64 > .pin6",
+     "width_mm": 0.25,
+     "kind": "power",
+     "phase": "aon-local-ground-restoration",
+     "route": [
+      {
+       "route_type": "wire",
+       "x": 16,
+       "y": 10.2,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 16.4,
+       "y": 9.9,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "via",
+       "x": 16.4,
+       "y": 9.9,
+       "from_layer": "top",
+       "to_layer": "inner2",
+       "via_diameter": 0.45,
+       "via_hole_diameter": 0.3
+      },
+      {
+       "route_type": "wire",
+       "x": 16.4,
+       "y": 9.9,
+       "width": 0.25,
+       "layer": "inner2"
+      },
+      {
+       "route_type": "wire",
+       "x": 13.6,
+       "y": 9.9,
+       "width": 0.25,
+       "layer": "inner2"
+      },
+      {
+       "route_type": "via",
+       "x": 13.6,
+       "y": 9.9,
+       "from_layer": "inner2",
+       "to_layer": "top",
+       "via_diameter": 0.45,
+       "via_hole_diameter": 0.3
+      },
+      {
+       "route_type": "wire",
+       "x": 13.6,
+       "y": 9.9,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 14,
+       "y": 12.299976000000001,
+       "width": 0.25,
+       "layer": "top"
+      }
+     ]
+    },
+    {
      "net": "GND",
      "connection": ".C623 > .pin2",
      "width_mm": 0.3,
@@ -18528,6 +18692,10 @@
   "HUB_3V3": {
    "length_mm": 3.039,
    "vias": 0
+  },
+  "HAPTIC_3V3": {
+   "length_mm": 11.775,
+   "vias": 2
   }
  },
  "dsi": {
@@ -18569,6 +18737,6 @@
  },
  "failures": [],
  "incomplete": false,
- "jobs": 112,
- "paths": 147
+ "jobs": 114,
+ "paths": 149
 }
