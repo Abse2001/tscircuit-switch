@@ -63,23 +63,29 @@ export default () => (
     <schematicsheet name="module" displayName="Compute module connectors" sheetIndex={0} />
     <schematicsheet name="usb_pd" displayName="USB-C input and PD sink" sheetIndex={1} />
     <schematicsheet name="power_mcu" displayName="Power MCU and battery connector" sheetIndex={2} />
-    <schematicsheet name="regulators" displayName="System 3.3 V regulator" sheetIndex={3} />
-    <schematicsheet name="usb_hub" displayName="USB hub" sheetIndex={4} />
-    <schematicsheet name="usb_power" displayName="USB port power switches" sheetIndex={5} />
-    <schematicsheet name="usb_switch" displayName="USB switches and module recovery" sheetIndex={6} />
-    <schematicsheet name="controller" displayName="Controller MCU" sheetIndex={7} />
-    <schematicsheet name="controller_support" displayName="Controller flash and 3.3 V regulator" sheetIndex={8} />
-    <schematicsheet name="buttons_left" displayName="Buttons, left side" sheetIndex={9} />
-    <schematicsheet name="buttons_right" displayName="Buttons, right side" sheetIndex={10} />
-    <schematicsheet name="sticks_imu" displayName="Sticks and IMU" sheetIndex={11} />
-    <schematicsheet name="haptics" displayName="Haptics" sheetIndex={12} />
-    <schematicsheet name="audio_codec" displayName="USB audio codec" sheetIndex={13} />
-    <schematicsheet name="audio_power" displayName="Audio 3.3 V regulator" sheetIndex={14} />
-    <schematicsheet name="audio_amp" displayName="Speaker and headphone amplifiers" sheetIndex={15} />
-    <schematicsheet name="display_bias" displayName="Display bias supply" sheetIndex={16} />
-    <schematicsheet name="display_panel" displayName="Display panel, backlight and touch" sheetIndex={17} />
-    <schematicsheet name="hdmi" displayName="HDMI output" sheetIndex={18} />
-    <schematicsheet name="storage" displayName="NVMe and microSD" sheetIndex={19} />
+    <schematicsheet name="power_mcu_2" displayName="Power MCU and battery connector (2)" sheetIndex={3} />
+    <schematicsheet name="regulators" displayName="System 3.3 V regulator" sheetIndex={4} />
+    <schematicsheet name="usb_hub" displayName="USB hub" sheetIndex={5} />
+    <schematicsheet name="usb_hub_2" displayName="USB hub (2)" sheetIndex={6} />
+    <schematicsheet name="usb_power" displayName="USB port power switches" sheetIndex={7} />
+    <schematicsheet name="usb_power_2" displayName="USB port power switches (2)" sheetIndex={8} />
+    <schematicsheet name="usb_switch" displayName="USB switches and module recovery" sheetIndex={9} />
+    <schematicsheet name="controller" displayName="Controller MCU" sheetIndex={10} />
+    <schematicsheet name="controller_2" displayName="Controller MCU (2)" sheetIndex={11} />
+    <schematicsheet name="controller_support" displayName="Controller flash and 3.3 V regulator" sheetIndex={12} />
+    <schematicsheet name="buttons_left" displayName="Buttons, left side" sheetIndex={13} />
+    <schematicsheet name="buttons_right" displayName="Buttons, right side" sheetIndex={14} />
+    <schematicsheet name="buttons_right_2" displayName="Buttons, right side (2)" sheetIndex={15} />
+    <schematicsheet name="sticks_imu" displayName="Sticks and IMU" sheetIndex={16} />
+    <schematicsheet name="haptics" displayName="Haptics" sheetIndex={17} />
+    <schematicsheet name="audio_codec" displayName="USB audio codec" sheetIndex={18} />
+    <schematicsheet name="audio_codec_2" displayName="USB audio codec (2)" sheetIndex={19} />
+    <schematicsheet name="audio_power" displayName="Audio 3.3 V regulator" sheetIndex={20} />
+    <schematicsheet name="audio_amp" displayName="Speaker and headphone amplifiers" sheetIndex={21} />
+    <schematicsheet name="display_bias" displayName="Display bias supply" sheetIndex={22} />
+    <schematicsheet name="display_panel" displayName="Display panel, backlight and touch" sheetIndex={23} />
+    <schematicsheet name="hdmi" displayName="HDMI output" sheetIndex={24} />
+    <schematicsheet name="storage" displayName="NVMe and microSD" sheetIndex={25} />
     {hdmiParts.J80}{usb_pdParts.J90}{storageParts.J30}{storageParts.J140}{audio_ampParts.J70}{audio_ampParts.J71}
     {buttons_leftParts.SW600}{buttons_leftParts.SW601}{buttons_leftParts.SW602}{buttons_leftParts.SW603}
     {buttons_rightParts.SW604}{buttons_rightParts.SW605}{buttons_rightParts.SW606}{buttons_rightParts.SW607}

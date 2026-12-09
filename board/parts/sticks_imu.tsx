@@ -3,7 +3,7 @@
 import React from "react"
 
 export const C624 = (
-  <capacitor name="C624" manufacturerPartNumber="CL05B104KO5NNNC" pcbX={4.5} pcbY={29.3} pcbRotation="0deg" layer="top" capacitance={1e-07} supplierPartNumbers={{"jlcpcb": ["C1525"]}} schSheetName="sticks_imu" schX={2.32} schY={-3.55}
+  <capacitor name="C624" manufacturerPartNumber="CL05B104KO5NNNC" pcbX={4.5} pcbY={29.3} pcbRotation="0deg" layer="top" capacitance={1e-07} supplierPartNumbers={{"jlcpcb": ["C1525"]}} schSheetName="sticks_imu" schX={11.64} schY={-5.05}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 270, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_966", "pin2"]} pcbX="0mm" pcbY="-0.420116mm" layer="top" coveredWithSolderMask={false} width="0.540004mm" height="0.499999mm" shape="rect" />
@@ -15,7 +15,7 @@ export const C624 = (
 )
 
 export const C625 = (
-  <capacitor name="C625" manufacturerPartNumber="CL05B104KO5NNNC" pcbX={8} pcbY={31.25} pcbRotation="0deg" layer="top" capacitance={1e-07} supplierPartNumbers={{"jlcpcb": ["C1525"]}} schSheetName="sticks_imu" schX={6.56} schY={-3.55}
+  <capacitor name="C625" manufacturerPartNumber="CL05B104KO5NNNC" pcbX={8} pcbY={31.25} pcbRotation="0deg" layer="top" capacitance={1e-07} supplierPartNumbers={{"jlcpcb": ["C1525"]}} schSheetName="sticks_imu" schX={16.08} schY={-5.05}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_968", "pin2"]} pcbX="0.420116mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.499999mm" height="0.540004mm" shape="rect" />
@@ -27,7 +27,7 @@ export const C625 = (
 )
 
 export const R630 = (
-  <resistor name="R630" manufacturerPartNumber="0402WGF4701TCE" pcbX={3} pcbY={34.8} pcbRotation="0deg" layer="top" resistance={4700} supplierPartNumbers={{"jlcpcb": ["C25900"]}} schSheetName="sticks_imu" schX={10.8} schY={-3.55}
+  <resistor name="R630" manufacturerPartNumber="0402WGF4701TCE" pcbX={3} pcbY={34.8} pcbRotation="0deg" layer="top" resistance={4700} supplierPartNumbers={{"jlcpcb": ["C25900"]}} schSheetName="sticks_imu" schX={2.08} schY={-5.05} schRotation={-90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25900.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25900.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_1042", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -39,7 +39,7 @@ export const R630 = (
 )
 
 export const R631 = (
-  <resistor name="R631" manufacturerPartNumber="0402WGF4701TCE" pcbX={6} pcbY={34.8} pcbRotation="0deg" layer="top" resistance={4700} supplierPartNumbers={{"jlcpcb": ["C25900"]}} schSheetName="sticks_imu" schX={16.3} schY={-3.55}
+  <resistor name="R631" manufacturerPartNumber="0402WGF4701TCE" pcbX={6} pcbY={34.8} pcbRotation="0deg" layer="top" resistance={4700} supplierPartNumbers={{"jlcpcb": ["C25900"]}} schSheetName="sticks_imu" schX={6.74} schY={-5.05} schRotation={-90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25900.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25900.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_1044", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -51,7 +51,7 @@ export const R631 = (
 )
 
 export const U63 = (
-  <chip name="U63" pcbX={5} pcbY={32} pcbRotation="0deg" layer="top" pinLabels={{"pin1": ["SDO_SA0", "pin1", "1", "imported_pcb_port_1092"], "pin2": ["SDx", "pin2", "2", "imported_pcb_port_1093"], "pin3": ["SCx", "pin3", "3", "imported_pcb_port_1094"], "pin4": ["INT1", "pin4", "4", "imported_pcb_port_1095"], "pin5": ["VDDIO", "pin5", "5", "imported_pcb_port_1096"], "pin6": ["GND6", "pin6", "6", "imported_pcb_port_1097"], "pin7": ["GND7", "pin7", "7", "imported_pcb_port_1098"], "pin8": ["VDD", "pin8", "8", "imported_pcb_port_1099"], "pin9": ["INT2", "pin9", "9", "imported_pcb_port_1100"], "pin10": ["OCS_Aux", "pin10", "10", "imported_pcb_port_1101"], "pin11": ["SDO_Aux", "pin11", "11", "imported_pcb_port_1102"], "pin12": ["CS", "pin12", "12", "imported_pcb_port_1103"], "pin13": ["SCL", "pin13", "13", "imported_pcb_port_1104"], "pin14": ["SDA", "pin14", "14", "imported_pcb_port_1105"]}} manufacturerPartNumber="LSM6DSOXTR" supplierPartNumbers={{"jlcpcb": ["C481766"]}} pinAttributes={{"pin5": {"requiresPower": true}, "pin6": {"requiresGround": true}, "pin7": {"requiresGround": true}, "pin8": {"requiresPower": true}, "pin9": {"doNotConnect": true}, "pin10": {"doNotConnect": true}, "pin11": {"doNotConnect": true}, "pin1": {"requiresGround": true}, "pin2": {"requiresGround": true}, "pin3": {"requiresGround": true}, "pin12": {"requiresPower": true}}} schSheetName="sticks_imu" schX={4.27} schY={-1.25}
+  <chip name="U63" pcbX={5} pcbY={32} pcbRotation="0deg" layer="top" pinLabels={{"pin1": ["SDO_SA0", "pin1", "1", "imported_pcb_port_1092"], "pin2": ["SDx", "pin2", "2", "imported_pcb_port_1093"], "pin3": ["SCx", "pin3", "3", "imported_pcb_port_1094"], "pin4": ["INT1", "pin4", "4", "imported_pcb_port_1095"], "pin5": ["VDDIO", "pin5", "5", "imported_pcb_port_1096"], "pin6": ["GND6", "pin6", "6", "imported_pcb_port_1097"], "pin7": ["GND7", "pin7", "7", "imported_pcb_port_1098"], "pin8": ["VDD", "pin8", "8", "imported_pcb_port_1099"], "pin9": ["INT2", "pin9", "9", "imported_pcb_port_1100"], "pin10": ["OCS_Aux", "pin10", "10", "imported_pcb_port_1101"], "pin11": ["SDO_Aux", "pin11", "11", "imported_pcb_port_1102"], "pin12": ["CS", "pin12", "12", "imported_pcb_port_1103"], "pin13": ["SCL", "pin13", "13", "imported_pcb_port_1104"], "pin14": ["SDA", "pin14", "14", "imported_pcb_port_1105"]}} manufacturerPartNumber="LSM6DSOXTR" supplierPartNumbers={{"jlcpcb": ["C481766"]}} pinAttributes={{"pin5": {"requiresPower": true}, "pin6": {"requiresGround": true}, "pin7": {"requiresGround": true}, "pin8": {"requiresPower": true}, "pin9": {"doNotConnect": true}, "pin10": {"doNotConnect": true}, "pin11": {"doNotConnect": true}, "pin1": {"requiresGround": true}, "pin2": {"requiresGround": true}, "pin3": {"requiresGround": true}, "pin12": {"requiresPower": true}}} schSheetName="sticks_imu" schX={4.27} schY={-1.6}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C481766.obj?uuid=f43373e142124ec98babb70d58d97864", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C481766.step?uuid=f43373e142124ec98babb70d58d97864", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}, "positionOffset": {"x": -3.628571428583781e-05, "y": 0, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_1092", "pin1"]} pcbX="-1.1625mm" pcbY="0.75mm" layer="top" coveredWithSolderMask={false} width="0.575mm" height="0.35mm" shape="rect" />

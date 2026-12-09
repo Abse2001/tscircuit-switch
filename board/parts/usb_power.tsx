@@ -3,7 +3,7 @@
 import React from "react"
 
 export const U20 = (
-  <chip name="U20" supplierPartNumbers={{"jlcpcb": ["C485546"]}} pcbX={47} pcbY={25} pcbRotation="0deg" layer="top" pinLabels={{"pin1": ["GND1", "pin1", "1", "imported_pcb_port_662"], "pin2": ["IN1", "pin2", "2", "imported_pcb_port_663"], "pin3": ["EN1", "pin3", "3", "imported_pcb_port_664"], "pin4": ["EN2", "pin4", "4", "imported_pcb_port_665"], "pin5": ["GND2", "pin5", "5", "imported_pcb_port_666"], "pin6": ["IN2", "pin6", "6", "imported_pcb_port_667"], "pin7": ["EN3", "pin7", "7", "imported_pcb_port_668"], "pin8": ["EN4", "pin8", "8", "imported_pcb_port_669"], "pin9": ["OC4_N", "pin9", "9", "imported_pcb_port_670"], "pin10": ["OUT4", "pin10", "10", "imported_pcb_port_671"], "pin11": ["OUT3", "pin11", "11", "imported_pcb_port_672"], "pin12": ["OC3_N", "pin12", "12", "imported_pcb_port_673"], "pin13": ["OC2_N", "pin13", "13", "imported_pcb_port_674"], "pin14": ["OUT2", "pin14", "14", "imported_pcb_port_675"], "pin15": ["OUT1", "pin15", "15", "imported_pcb_port_676"], "pin16": ["OC1_N", "pin16", "16", "imported_pcb_port_677"]}} manufacturerPartNumber="TPS2054BDR" pinAttributes={{"pin1": {"requiresGround": true}, "pin2": {"requiresPower": true}, "pin5": {"requiresGround": true}, "pin6": {"requiresPower": true}, "pin10": {"requiresPower": true}, "pin11": {"requiresPower": true}, "pin14": {"requiresPower": true}, "pin15": {"requiresPower": true}}} schSheetName="usb_power" schX={4.17} schY={-1.35}
+  <chip name="U20" supplierPartNumbers={{"jlcpcb": ["C485546"]}} pcbX={47} pcbY={25} pcbRotation="0deg" layer="top" pinLabels={{"pin1": ["GND1", "pin1", "1", "imported_pcb_port_662"], "pin2": ["IN1", "pin2", "2", "imported_pcb_port_663"], "pin3": ["EN1", "pin3", "3", "imported_pcb_port_664"], "pin4": ["EN2", "pin4", "4", "imported_pcb_port_665"], "pin5": ["GND2", "pin5", "5", "imported_pcb_port_666"], "pin6": ["IN2", "pin6", "6", "imported_pcb_port_667"], "pin7": ["EN3", "pin7", "7", "imported_pcb_port_668"], "pin8": ["EN4", "pin8", "8", "imported_pcb_port_669"], "pin9": ["OC4_N", "pin9", "9", "imported_pcb_port_670"], "pin10": ["OUT4", "pin10", "10", "imported_pcb_port_671"], "pin11": ["OUT3", "pin11", "11", "imported_pcb_port_672"], "pin12": ["OC3_N", "pin12", "12", "imported_pcb_port_673"], "pin13": ["OC2_N", "pin13", "13", "imported_pcb_port_674"], "pin14": ["OUT2", "pin14", "14", "imported_pcb_port_675"], "pin15": ["OUT1", "pin15", "15", "imported_pcb_port_676"], "pin16": ["OC1_N", "pin16", "16", "imported_pcb_port_677"]}} manufacturerPartNumber="TPS2054BDR" pinAttributes={{"pin1": {"requiresGround": true}, "pin2": {"requiresPower": true}, "pin5": {"requiresGround": true}, "pin6": {"requiresPower": true}, "pin10": {"requiresPower": true}, "pin11": {"requiresPower": true}, "pin14": {"requiresPower": true}, "pin15": {"requiresPower": true}}} schSheetName="usb_power" schX={4.17} schY={-1.7}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C485546.obj?uuid=35eb3630a43941e1a375b6d459fabe79", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C485546.step?uuid=35eb3630a43941e1a375b6d459fabe79", "pcbRotationOffset": 270, "modelOriginPosition": {"x": -1.2700000013410317e-05, "y": -1.2700000013410317e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_662", "1"]} pcbX="-2.475mm" pcbY="4.445mm" layer="top" coveredWithSolderMask={false} cornerRadius="0.15mm" width="1.95mm" height="0.6mm" shape="rect" />
@@ -39,7 +39,7 @@ export const U20 = (
 )
 
 export const U21 = (
-  <chip name="U21" supplierPartNumbers={{"jlcpcb": ["C485546"]}} pcbX={69} pcbY={25} pcbRotation="0deg" layer="top" pinLabels={{"pin1": ["GND1", "pin1", "1", "imported_pcb_port_678"], "pin2": ["IN1", "pin2", "2", "imported_pcb_port_679"], "pin3": ["EN1", "pin3", "3", "imported_pcb_port_680"], "pin4": ["EN2", "pin4", "4", "imported_pcb_port_681"], "pin5": ["GND2", "pin5", "5", "imported_pcb_port_682"], "pin6": ["IN2", "pin6", "6", "imported_pcb_port_683"], "pin7": ["EN3", "pin7", "7", "imported_pcb_port_684"], "pin8": ["EN4", "pin8", "8", "imported_pcb_port_685"], "pin9": ["OC4_N", "pin9", "9", "imported_pcb_port_686"], "pin10": ["OUT4", "pin10", "10", "imported_pcb_port_687"], "pin11": ["OUT3", "pin11", "11", "imported_pcb_port_688"], "pin12": ["OC3_N", "pin12", "12", "imported_pcb_port_689"], "pin13": ["OC2_N", "pin13", "13", "imported_pcb_port_690"], "pin14": ["OUT2", "pin14", "14", "imported_pcb_port_691"], "pin15": ["OUT1", "pin15", "15", "imported_pcb_port_692"], "pin16": ["OC1_N", "pin16", "16", "imported_pcb_port_693"]}} manufacturerPartNumber="TPS2054BDR" pinAttributes={{"pin1": {"requiresGround": true}, "pin2": {"requiresPower": true}, "pin5": {"requiresGround": true}, "pin6": {"requiresPower": true}, "pin9": {"doNotConnect": true}, "pin10": {"doNotConnect": true}, "pin8": {"requiresGround": true}, "pin11": {"requiresPower": true}, "pin14": {"requiresPower": true}, "pin15": {"requiresPower": true}}} schSheetName="usb_power" schX={13.51} schY={-1.35}
+  <chip name="U21" supplierPartNumbers={{"jlcpcb": ["C485546"]}} pcbX={69} pcbY={25} pcbRotation="0deg" layer="top" pinLabels={{"pin1": ["GND1", "pin1", "1", "imported_pcb_port_678"], "pin2": ["IN1", "pin2", "2", "imported_pcb_port_679"], "pin3": ["EN1", "pin3", "3", "imported_pcb_port_680"], "pin4": ["EN2", "pin4", "4", "imported_pcb_port_681"], "pin5": ["GND2", "pin5", "5", "imported_pcb_port_682"], "pin6": ["IN2", "pin6", "6", "imported_pcb_port_683"], "pin7": ["EN3", "pin7", "7", "imported_pcb_port_684"], "pin8": ["EN4", "pin8", "8", "imported_pcb_port_685"], "pin9": ["OC4_N", "pin9", "9", "imported_pcb_port_686"], "pin10": ["OUT4", "pin10", "10", "imported_pcb_port_687"], "pin11": ["OUT3", "pin11", "11", "imported_pcb_port_688"], "pin12": ["OC3_N", "pin12", "12", "imported_pcb_port_689"], "pin13": ["OC2_N", "pin13", "13", "imported_pcb_port_690"], "pin14": ["OUT2", "pin14", "14", "imported_pcb_port_691"], "pin15": ["OUT1", "pin15", "15", "imported_pcb_port_692"], "pin16": ["OC1_N", "pin16", "16", "imported_pcb_port_693"]}} manufacturerPartNumber="TPS2054BDR" pinAttributes={{"pin1": {"requiresGround": true}, "pin2": {"requiresPower": true}, "pin5": {"requiresGround": true}, "pin6": {"requiresPower": true}, "pin9": {"doNotConnect": true}, "pin10": {"doNotConnect": true}, "pin8": {"requiresGround": true}, "pin11": {"requiresPower": true}, "pin14": {"requiresPower": true}, "pin15": {"requiresPower": true}}} schSheetName="usb_power" schX={13.71} schY={-1.7}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C485546.obj?uuid=35eb3630a43941e1a375b6d459fabe79", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C485546.step?uuid=35eb3630a43941e1a375b6d459fabe79", "pcbRotationOffset": 270, "modelOriginPosition": {"x": -1.2700000013410317e-05, "y": -1.2700000013410317e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_678", "1"]} pcbX="-2.475mm" pcbY="4.445mm" layer="top" coveredWithSolderMask={false} cornerRadius="0.15mm" width="1.95mm" height="0.6mm" shape="rect" />
@@ -75,7 +75,7 @@ export const U21 = (
 )
 
 export const C200 = (
-  <capacitor name="C200" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={41} pcbY={28} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power" schX={2.04} schY={-3.75}
+  <capacitor name="C200" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={41} pcbY={28} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power_2" schX={21.9} schY={-1.35}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_694", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -88,7 +88,7 @@ export const C200 = (
 )
 
 export const C201 = (
-  <capacitor name="C201" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={41} pcbY={22} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power" schX={6.0} schY={-3.75}
+  <capacitor name="C201" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={41} pcbY={22} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power_2" schX={2.04} schY={-3.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_696", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -101,7 +101,7 @@ export const C201 = (
 )
 
 export const C202 = (
-  <capacitor name="C202" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={63} pcbY={28} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power" schX={9.96} schY={-3.75}
+  <capacitor name="C202" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={63} pcbY={28} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power_2" schX={6.2} schY={-3.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_698", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -114,7 +114,7 @@ export const C202 = (
 )
 
 export const C203 = (
-  <capacitor name="C203" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={63} pcbY={22} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power" schX={13.92} schY={-3.75}
+  <capacitor name="C203" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={63} pcbY={22} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power_2" schX={10.36} schY={-3.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_700", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -127,7 +127,7 @@ export const C203 = (
 )
 
 export const R200 = (
-  <resistor name="R200" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={42} pcbY={15} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={19.56} schY={-3.75}
+  <resistor name="R200" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={42} pcbY={15} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={2.92} schY={-5.25} schRotation={-90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_702", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -141,7 +141,7 @@ export const R200 = (
 )
 
 export const R210 = (
-  <resistor name="R210" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={42} pcbY={13} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={4.42} schY={-5.55}
+  <resistor name="R210" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={42} pcbY={13} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={9.96} schY={-5.25} schRotation={90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_704", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -155,7 +155,7 @@ export const R210 = (
 )
 
 export const C210 = (
-  <capacitor name="C210" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={42} pcbY={11} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power" schX={10.06} schY={-5.55}
+  <capacitor name="C210" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={42} pcbY={11} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power_2" schX={15.64} schY={-3.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_706", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -168,7 +168,7 @@ export const C210 = (
 )
 
 export const R201 = (
-  <resistor name="R201" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={52} pcbY={15} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={15.7} schY={-5.55}
+  <resistor name="R201" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={52} pcbY={15} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={17.0} schY={-5.25} schRotation={-90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_708", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -182,7 +182,7 @@ export const R201 = (
 )
 
 export const R211 = (
-  <resistor name="R211" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={52} pcbY={13} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={22.04} schY={-5.55}
+  <resistor name="R211" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={52} pcbY={13} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={3.62} schY={-8.45} schRotation={90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_710", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -196,7 +196,7 @@ export const R211 = (
 )
 
 export const C211 = (
-  <capacitor name="C211" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={52} pcbY={11} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power" schX={3.16} schY={-7.35}
+  <capacitor name="C211" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={52} pcbY={11} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power_2" schX={20.92} schY={-3.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_712", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -209,7 +209,7 @@ export const C211 = (
 )
 
 export const R202 = (
-  <resistor name="R202" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={62} pcbY={15} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={8.8} schY={-7.35}
+  <resistor name="R202" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={62} pcbY={15} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={10.66} schY={-8.45} schRotation={-90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_714", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -223,7 +223,7 @@ export const R202 = (
 )
 
 export const R212 = (
-  <resistor name="R212" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={62} pcbY={13} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={15.14} schY={-7.35}
+  <resistor name="R212" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={62} pcbY={13} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={17.7} schY={-8.45} schRotation={90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_716", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -237,7 +237,7 @@ export const R212 = (
 )
 
 export const C212 = (
-  <capacitor name="C212" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={62} pcbY={11} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power" schX={20.78} schY={-7.35}
+  <capacitor name="C212" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={62} pcbY={11} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power_2" schX={3.16} schY={-5.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_718", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -250,7 +250,7 @@ export const C212 = (
 )
 
 export const R203 = (
-  <resistor name="R203" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={72} pcbY={15} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={3.72} schY={-9.15}
+  <resistor name="R203" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={72} pcbY={15} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={2.92} schY={-11.65} schRotation={-90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_720", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -264,7 +264,7 @@ export const R203 = (
 )
 
 export const R213 = (
-  <resistor name="R213" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={72} pcbY={13} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={10.06} schY={-9.15}
+  <resistor name="R213" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={72} pcbY={13} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={9.96} schY={-11.65} schRotation={90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_722", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -278,7 +278,7 @@ export const R213 = (
 )
 
 export const C213 = (
-  <capacitor name="C213" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={72} pcbY={11} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power" schX={15.7} schY={-9.15}
+  <capacitor name="C213" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={72} pcbY={11} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power_2" schX={8.44} schY={-5.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_724", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -291,7 +291,7 @@ export const C213 = (
 )
 
 export const R204 = (
-  <resistor name="R204" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={42} pcbY={6} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={21.34} schY={-9.15}
+  <resistor name="R204" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={42} pcbY={6} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={17.0} schY={-11.65} schRotation={-90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_726", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -305,7 +305,7 @@ export const R204 = (
 )
 
 export const R214 = (
-  <resistor name="R214" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={42} pcbY={4} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={4.42} schY={-10.95}
+  <resistor name="R214" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={42} pcbY={4} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={3.62} schY={-14.85} schRotation={90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_728", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -319,7 +319,7 @@ export const R214 = (
 )
 
 export const C214 = (
-  <capacitor name="C214" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={42} pcbY={2} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power" schX={10.06} schY={-10.95}
+  <capacitor name="C214" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={42} pcbY={2} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power_2" schX={13.72} schY={-5.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_730", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -332,7 +332,7 @@ export const C214 = (
 )
 
 export const R205 = (
-  <resistor name="R205" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={52} pcbY={6} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={15.7} schY={-10.95}
+  <resistor name="R205" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={52} pcbY={6} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={10.66} schY={-14.85} schRotation={-90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_732", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -346,7 +346,7 @@ export const R205 = (
 )
 
 export const R215 = (
-  <resistor name="R215" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={52} pcbY={4} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={22.04} schY={-10.95}
+  <resistor name="R215" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={52} pcbY={4} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={17.7} schY={-14.85} schRotation={90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_734", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -360,7 +360,7 @@ export const R215 = (
 )
 
 export const C215 = (
-  <capacitor name="C215" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={52} pcbY={2} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power" schX={3.16} schY={-12.75}
+  <capacitor name="C215" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={52} pcbY={2} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power_2" schX={19.0} schY={-5.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_736", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -373,7 +373,7 @@ export const C215 = (
 )
 
 export const R206 = (
-  <resistor name="R206" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={62} pcbY={6} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power" schX={8.8} schY={-12.75}
+  <resistor name="R206" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={62} pcbY={6} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="usb_power_2" schX={2.92} schY={-1.35} schRotation={-90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_738", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -387,7 +387,7 @@ export const R206 = (
 )
 
 export const R216 = (
-  <resistor name="R216" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={62} pcbY={4} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power" schX={15.14} schY={-12.75}
+  <resistor name="R216" supplierPartNumbers={{"jlcpcb": ["C25744"]}} manufacturerPartNumber="0402WGF1002TCE" pcbX={62} pcbY={4} pcbRotation="0deg" layer="top" resistance={10000} schSheetName="usb_power_2" schX={9.96} schY={-1.35} schRotation={90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_740", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -401,7 +401,7 @@ export const R216 = (
 )
 
 export const C216 = (
-  <capacitor name="C216" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={62} pcbY={2} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power" schX={20.78} schY={-12.75}
+  <capacitor name="C216" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={62} pcbY={2} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="usb_power_2" schX={24.28} schY={-5.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_742", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -414,7 +414,7 @@ export const C216 = (
 )
 
 export const C1100 = (
-  <capacitor name="C1100" manufacturerPartNumber="CL05B104KO5NNNC" pcbX={22.6} pcbY={0.95} pcbRotation="0deg" layer="top" capacitance={1e-07} supplierPartNumbers={{"jlcpcb": ["C1525"]}} schSheetName="usb_power" schX={24.74} schY={-12.75}
+  <capacitor name="C1100" manufacturerPartNumber="CL05B104KO5NNNC" pcbX={22.6} pcbY={0.95} pcbRotation="0deg" layer="top" capacitance={1e-07} supplierPartNumbers={{"jlcpcb": ["C1525"]}} schSheetName="usb_power_2" schX={2.04} schY={-7.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_944", "pin2"]} pcbX="0.420116mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.499999mm" height="0.540004mm" shape="rect" />
@@ -426,7 +426,7 @@ export const C1100 = (
 )
 
 export const C1101 = (
-  <capacitor name="C1101" manufacturerPartNumber="CL10A105KB8NNNC" pcbX={15.4} pcbY={0.95} pcbRotation="0deg" layer="top" capacitance={1e-06} supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="usb_power" schX={2.74} schY={-14.55}
+  <capacitor name="C1101" manufacturerPartNumber="CL10A105KB8NNNC" pcbX={15.4} pcbY={0.95} pcbRotation="0deg" layer="top" capacitance={1e-06} supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="usb_power_2" schX={6.9} schY={-7.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.step?uuid=ac9b32e974bc448eab36b1293f859dcb", "pcbRotationOffset": 180, "modelOriginPosition": {"x": 0, "y": 0, "z": -0.4}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_946", "pin2"]} pcbX="-0.700024mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -438,7 +438,7 @@ export const C1101 = (
 )
 
 export const C632 = (
-  <capacitor name="C632" manufacturerPartNumber="CL10A105KB8NNNC" pcbX={14} pcbY={3.1000000000000005} pcbRotation="0deg" layer="top" capacitance={1e-06} supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="usb_power" schX={7.96} schY={-14.55}
+  <capacitor name="C632" manufacturerPartNumber="CL10A105KB8NNNC" pcbX={14} pcbY={3.1000000000000005} pcbRotation="0deg" layer="top" capacitance={1e-06} supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="usb_power_2" schX={12.32} schY={-7.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.step?uuid=ac9b32e974bc448eab36b1293f859dcb", "pcbRotationOffset": 270, "modelOriginPosition": {"x": 0, "y": 0, "z": -0.4}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_974", "pin2"]} pcbX="0mm" pcbY="-0.700024mm" layer="top" coveredWithSolderMask={false} width="0.8999982mm" height="0.7999984mm" shape="rect" />
@@ -450,7 +450,7 @@ export const C632 = (
 )
 
 export const C634 = (
-  <capacitor name="C634" manufacturerPartNumber="CL10A105KB8NNNC" pcbX={24} pcbY={3.1000000000000005} pcbRotation="0deg" layer="top" capacitance={1e-06} supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="usb_power" schX={13.32} schY={-14.55}
+  <capacitor name="C634" manufacturerPartNumber="CL10A105KB8NNNC" pcbX={24} pcbY={3.1000000000000005} pcbRotation="0deg" layer="top" capacitance={1e-06} supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="usb_power_2" schX={17.88} schY={-7.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.step?uuid=ac9b32e974bc448eab36b1293f859dcb", "pcbRotationOffset": 270, "modelOriginPosition": {"x": 0, "y": 0, "z": -0.4}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_978", "pin2"]} pcbX="0mm" pcbY="-0.700024mm" layer="top" coveredWithSolderMask={false} width="0.8999982mm" height="0.7999984mm" shape="rect" />
@@ -462,7 +462,7 @@ export const C634 = (
 )
 
 export const R1100 = (
-  <resistor name="R1100" manufacturerPartNumber="0402WGF1002TCE" pcbX={18} pcbY={-3.2} pcbRotation="0deg" layer="top" resistance={10000} supplierPartNumbers={{"jlcpcb": ["C25744"]}} schSheetName="usb_power" schX={17.56} schY={-14.55}
+  <resistor name="R1100" manufacturerPartNumber="0402WGF1002TCE" pcbX={18} pcbY={-3.2} pcbRotation="0deg" layer="top" resistance={10000} supplierPartNumbers={{"jlcpcb": ["C25744"]}} schSheetName="usb_power_2" schX={16.72} schY={-1.35} schRotation={-90}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_1026", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -474,7 +474,7 @@ export const R1100 = (
 )
 
 export const U110 = (
-  <chip name="U110" pcbX={19} pcbY={0} pcbRotation="0deg" layer="top" pinLabels={{"pin5": ["IN", "pin5", "5", "imported_pcb_port_1064"], "pin4": ["EN", "pin4", "4", "imported_pcb_port_1065"], "pin3": ["OC_N", "pin3", "3", "imported_pcb_port_1066"], "pin2": ["GND", "pin2", "2", "imported_pcb_port_1067"], "pin1": ["OUT", "pin1", "1", "imported_pcb_port_1068"]}} manufacturerPartNumber="TPS2051BDBVR" supplierPartNumbers={{"jlcpcb": ["C24593"]}} pinAttributes={{"pin5": {"requiresPower": true}, "pin2": {"requiresGround": true}, "pin1": {"requiresPower": true}, "pin4": {"requiresPower": true}}} schSheetName="usb_power" schX={22.52} schY={-0.85}
+  <chip name="U110" pcbX={19} pcbY={0} pcbRotation="0deg" layer="top" pinLabels={{"pin5": ["IN", "pin5", "5", "imported_pcb_port_1064"], "pin4": ["EN", "pin4", "4", "imported_pcb_port_1065"], "pin3": ["OC_N", "pin3", "3", "imported_pcb_port_1066"], "pin2": ["GND", "pin2", "2", "imported_pcb_port_1067"], "pin1": ["OUT", "pin1", "1", "imported_pcb_port_1068"]}} manufacturerPartNumber="TPS2051BDBVR" supplierPartNumbers={{"jlcpcb": ["C24593"]}} pinAttributes={{"pin5": {"requiresPower": true}, "pin2": {"requiresGround": true}, "pin1": {"requiresPower": true}, "pin4": {"requiresPower": true}}} schSheetName="usb_power" schX={22.92} schY={-1.7}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C24593.obj?uuid=460193f9bf2d42e58cf3c2f675b07dc6", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C24593.step?uuid=460193f9bf2d42e58cf3c2f675b07dc6", "pcbRotationOffset": 360, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.049083}, "positionOffset": {"x": 1.9799999999836614e-05, "y": -3.1843241578493494e-17, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_1064", "pin5"]} pcbX="1.3mm" pcbY="0.95mm" layer="top" coveredWithSolderMask={false} width="1.1mm" height="0.6mm" shape="rect" />

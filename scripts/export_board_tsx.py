@@ -121,9 +121,10 @@ for n in pnames: sheet_of.setdefault(n, 'regulators')
 # ---------------------------------------------------------------- schematic layout -----------------------------------
 # Every part gets a place of its own on its sheet, with room for the net labels on its pins, so no label can land on
 # a neighbour: integrated circuits first (largest first), then the two-pin parts in name order, packed in rows.
-# Chip box sizes and pin sides are tscircuit's own (scripts/board_schematic_boxes.json, measured from a build).
+# Chip box sizes and pin sides are tscircuit's own (scripts/board_schematic_boxes.json, measured from a build); schWidth
+# there is the width `tsci check schematic-placement` asks for where a box is too narrow for its pin labels.
 BOXES = json.loads((R / 'scripts/board_schematic_boxes.json').read_text())
-CH, PADX, PADY, GAP, ROW = 0.14, 0.45, 0.55, 0.3, 27.0     # label width per character, label padding, gaps, row width
+CH, PADX, PADY, GAP, ROW = 0.14, 0.45, 0.55, 0.5, 27.0     # label width per character, label padding, gaps, row width
 # an A4 sheet holds about 31 x 21.6 schematic units inside its margin (tscircuit: 9.24 mm per unit)
 def label_len(n, pin):
     ls = [len(x) for sp in ports_by_comp[n] if sp.get('pin_number') == pin for x in port_nets[sp['source_port_id']]]
@@ -132,7 +133,8 @@ def cell(c):
     """(left, right, down, up) extents of a part and its labels around its centre"""
     n = c['p']['name']
     if c['t'] == 'chip' or (c['t'] == 'diode' and n in BOXES):
-        b = BOXES.get(n) or {'w': 2.0, 'h': 0.2 * max(2, len(ports_by_comp[n]) // 2) + 0.6, 'sides': {}}
+        b = dict(BOXES.get(n) or {'w': 2.0, 'h': 0.2 * max(2, len(ports_by_comp[n]) // 2) + 0.6, 'sides': {}})
+        b['w'] = max(b['w'], b.get('schWidth', 0))
         ext = {'left': 0.0, 'right': 0.0, 'top': 0.0, 'bottom': 0.0}; over = 0.0
         for sp in ports_by_comp[n]:
             pin = sp.get('pin_number'); side = b['sides'].get(f'pin{pin}', 'left'); ln = label_len(n, pin)
@@ -140,22 +142,50 @@ def cell(c):
             if side in ('left', 'right'): ext[side] = max(ext[side], 0.4 + CH * ln + PADX)
             else: ext[side] = max(ext[side], 0.4 + PADY + 0.3); over = max(over, CH * ln / 2 + PADX - b['w'] / 2)
         l = max(b['w'] / 2 + ext['left'], b['w'] / 2 + over); r = max(b['w'] / 2 + ext['right'], b['w'] / 2 + over)
-        return l, r, b['h'] / 2 + ext['bottom'] + 0.45, b['h'] / 2 + ext['top'] + 0.45
+        return l, r, b['h'] / 2 + ext['bottom'] + 0.8, b['h'] / 2 + ext['top'] + 0.8
+    if sch_rot(c) is not None:     # upright between its rails: the rail symbols sit above and below, the label beside
+        half = max(0.6, CH * max(label_len(n, 1), label_len(n, 2)) + 0.4)     # a label may run either way from its pin
+        return half, half, 1.35, 1.35
     return 0.75 + CH * label_len(n, 1) + PADX, 0.75 + CH * label_len(n, 2) + PADX, 0.75, 0.75
-sch_pos = {}; sheet_height = {}
+def sch_rot(c):
+    """two-pin parts on a rail stand upright: the ground pin faces down, the supply pin faces up (pin 1 is drawn left)"""
+    n = c['p']['name']
+    if c['t'] == 'chip' or n in BOXES: return None
+    if c['t'] == 'capacitor': return None     # tscircuit's upright capacitor symbols drop the pos/neg port aliases: parity first
+    def rail(pin):
+        ns = set().union(*[port_nets[sp['source_port_id']] for sp in ports_by_comp[n] if sp.get('pin_number') == pin] or [set()])
+        return 'gnd' if 'GND' in ns else 'pwr' if any(POWER.match(x) for x in ns) else None
+    r1, r2 = rail(1), rail(2)
+    if r2 == 'gnd' or (r1 == 'pwr' and r2 != 'pwr'): return -90
+    if r1 == 'gnd' or r2 == 'pwr': return 90
+    return None
+sch_pos = {}; sch_sheet = {}; sheet_height = {}; SCH_SHEETS = []   # SCH_SHEETS: (name, display name), continuation sheets included
 ROWS = {'display_bias': 24.0}    # narrower rows where a rail symbol is drawn left of the parts
-for s, _, _ in SHEETS:
+MAXH = 19.0                      # of the 21.6 units an A4 sheet holds: a full sheet continues on "<name>_2"
+for s, d, _ in SHEETS:
     mine = [c for c in parts if sheet_of[c['p']['name']] == s and ports_by_comp[c['p']['name']]]
     big = [c for c in mine if c['t'] == 'chip']; small = [c for c in mine if c['t'] != 'chip']
     big.sort(key=lambda c: -(cell(c)[2] + cell(c)[3]))
-    x = 0.0; y = 0.0; rowh = 0.0
+    small.sort(key=lambda c: sch_rot(c) is None)      # stable: the upright rail parts first, then the rest, each by name order
+    # rows of parts, then rows onto sheets
+    rows = [[]]; x = 0.0
     for grp in (big, small):
-        if x: y -= rowh + GAP; x = 0.0; rowh = 0.0
+        if rows[-1]: rows.append([]); x = 0.0
         for c in grp:
-            l, r, d, u = cell(c)
-            if x and x + l + r > ROWS.get(s, ROW): y -= rowh + GAP; x = 0.0; rowh = 0.0
-            sch_pos[c['p']['name']] = (round(x + l, 3), round(y - u, 3)); x += l + r + GAP; rowh = max(rowh, u + d)
-    sheet_height[s] = round(rowh - y, 2)
+            l, r, dn, up = cell(c)
+            if c['t'] == 'chip' and s.startswith('buttons'): l += 0.7; r += 0.7     # the switches' shared ground label needs room
+            if rows[-1] and x + l + r > ROWS.get(s, ROW): rows.append([]); x = 0.0
+            rows[-1].append((c['p']['name'], x + l, dn, up)); x += l + r + GAP
+    rows = [r for r in rows if r]
+    page = 1; y = 0.0; cur = s; SCH_SHEETS.append((s, d))
+    for r in rows:
+        h = max(up for _, _, _, up in r) + max(dn for _, _, dn, _ in r)
+        if y and y + h > MAXH:
+            sheet_height[cur] = round(y, 2); page += 1; cur = f'{s}_{page}'; SCH_SHEETS.append((cur, f'{d} ({page})')); y = 0.0
+        top = max(up for _, _, _, up in r)
+        for n, cx, _, _ in r: sch_pos[n] = (round(cx, 3), round(-(y + top), 3)); sch_sheet[n] = cur
+        y += h + GAP
+    sheet_height[cur] = round(y, 2)
 
 # ---------------------------------------------------------------- data modules --------------------------------------
 data = {}          # key -> value, hoisted out of the TSX
@@ -211,7 +241,9 @@ for c in parts:
         if p.pop('noSchematicRepresentation', None): added['noSchematicRepresentation removed'] += 1
         for k in ('schX', 'schY', 'schWidth', 'schHeight', 'schPinSpacing'):
             if k in p: p.pop(k); added[k + ' replaced' if k in ('schX', 'schY') else k + ' removed'] += 1
-        p['schSheetName'] = sheet_of[n]; p['schX'], p['schY'] = sch_pos[n]
+        p['schSheetName'] = sch_sheet[n]; p['schX'], p['schY'] = sch_pos[n]
+        if sch_rot(c) is not None: p['schRotation'] = sch_rot(c); added['schRotation'] += 1
+        if BOXES.get(n, {}).get('schWidth'): p['schWidth'] = BOXES[n]['schWidth']; added['schWidth (pin labels fit)'] += 1
         if c['t'] == 'chip':
             a = pin_attrs(n); have = p.get('pinAttributes') or {}
             merged = {k: {**a.get(k, {}), **have.get(k, {})} for k in list(have) + [k for k in a if k not in have]}
@@ -304,7 +336,7 @@ export const replay = (traces: any[]) => async (_input: any) => {
 # ---------------------------------------------------------------- index ---------------------------------------------
 bp = dict(tree['p']); bp['schTraceAutoLabelEnabled'] = True; bp['title'] = 'Linux handheld carrier (CM4 / RK3566 module)'
 battrs = '\n    '.join(attr(k, v, 4) for k, v in bp.items())
-sheets = '\n'.join(f'    <schematicsheet name="{s}" displayName={json.dumps(d)} sheetIndex={{{i}}} />' for i, (s, d, _) in enumerate(SHEETS))
+sheets = '\n'.join(f'    <schematicsheet name="{s}" displayName={json.dumps(d)} sheetIndex={{{i}}} />' for i, (s, d) in enumerate(SCH_SHEETS))
 (OUT / 'index.tsx').write_text(GEN + f'''// Four-layer CM4/RK3566 handheld carrier, as routed and checked. tscircuit renders this to the same circuit JSON as
 // the routed build (same parts, nets, traces, vias, pours and ids): the children below are the routed design's
 // elements in their original order. Parts live in parts/<sheet>.tsx, nets and traces and the routing phases, pours and

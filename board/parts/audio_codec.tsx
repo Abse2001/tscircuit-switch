@@ -3,7 +3,7 @@
 import React from "react"
 
 export const U70 = (
-  <chip name="U70" pcbX={35} pcbY={-10} pcbRotation="0deg" layer="top" pinLabels={{"pin1": ["BGND", "pin1", "1", "imported_pcb_port_312"], "pin2": ["VBUS", "pin2", "2", "imported_pcb_port_313"], "pin3": ["USB_DM", "pin3", "3", "imported_pcb_port_314"], "pin4": ["USB_DP", "pin4", "4", "imported_pcb_port_315"], "pin5": ["VDD", "pin5", "5", "imported_pcb_port_316"], "pin6": ["DGND", "pin6", "6", "imported_pcb_port_317"], "pin7": ["XTO", "pin7", "7", "imported_pcb_port_318"], "pin8": ["XTI", "pin8", "8", "imported_pcb_port_319"], "pin9": ["FL", "pin9", "9", "imported_pcb_port_320"], "pin10": ["FR", "pin10", "10", "imported_pcb_port_321"], "pin11": ["VCOM1", "pin11", "11", "imported_pcb_port_322"], "pin12": ["VCOM2", "pin12", "12", "imported_pcb_port_323"], "pin13": ["AGND", "pin13", "13", "imported_pcb_port_324"], "pin14": ["NC", "pin14", "14", "imported_pcb_port_325"], "pin15": ["VCCA", "pin15", "15", "imported_pcb_port_326"], "pin16": ["VIN", "pin16", "16", "imported_pcb_port_327"], "pin17": ["MBIAS", "pin17", "17", "imported_pcb_port_328"], "pin18": ["VOUTL", "pin18", "18", "imported_pcb_port_329"], "pin19": ["VCCL", "pin19", "19", "imported_pcb_port_330"], "pin20": ["HGND", "pin20", "20", "imported_pcb_port_331"], "pin21": ["VCCR", "pin21", "21", "imported_pcb_port_332"], "pin22": ["VOUTR", "pin22", "22", "imported_pcb_port_333"], "pin23": ["MAMP", "pin23", "23", "imported_pcb_port_334"], "pin24": ["POWER", "pin24", "24", "imported_pcb_port_335"], "pin25": ["PGND", "pin25", "25", "imported_pcb_port_336"], "pin26": ["VCCP", "pin26", "26", "imported_pcb_port_337"], "pin27": ["TEST1", "pin27", "27", "imported_pcb_port_338"], "pin28": ["TEST0", "pin28", "28", "imported_pcb_port_339"], "pin29": ["SSPND", "pin29", "29", "imported_pcb_port_340"], "pin30": ["MMUTE", "pin30", "30", "imported_pcb_port_341"], "pin31": ["REC", "pin31", "31", "imported_pcb_port_342"], "pin32": ["PLAY", "pin32", "32", "imported_pcb_port_343"]}} manufacturerPartNumber="PCM2912APJTR" supplierPartNumbers={{"jlcpcb": ["C475497"]}} pinAttributes={{"pin1": {"requiresGround": true}, "pin2": {"requiresPower": true}, "pin14": {"doNotConnect": true}, "pin6": {"requiresGround": true}, "pin13": {"requiresGround": true}, "pin20": {"requiresGround": true}, "pin25": {"requiresGround": true}, "pin28": {"requiresGround": true}}} schSheetName="audio_codec" schX={3.66} schY={-2.15}
+  <chip name="U70" pcbX={35} pcbY={-10} pcbRotation="0deg" layer="top" pinLabels={{"pin1": ["BGND", "pin1", "1", "imported_pcb_port_312"], "pin2": ["VBUS", "pin2", "2", "imported_pcb_port_313"], "pin3": ["USB_DM", "pin3", "3", "imported_pcb_port_314"], "pin4": ["USB_DP", "pin4", "4", "imported_pcb_port_315"], "pin5": ["VDD", "pin5", "5", "imported_pcb_port_316"], "pin6": ["DGND", "pin6", "6", "imported_pcb_port_317"], "pin7": ["XTO", "pin7", "7", "imported_pcb_port_318"], "pin8": ["XTI", "pin8", "8", "imported_pcb_port_319"], "pin9": ["FL", "pin9", "9", "imported_pcb_port_320"], "pin10": ["FR", "pin10", "10", "imported_pcb_port_321"], "pin11": ["VCOM1", "pin11", "11", "imported_pcb_port_322"], "pin12": ["VCOM2", "pin12", "12", "imported_pcb_port_323"], "pin13": ["AGND", "pin13", "13", "imported_pcb_port_324"], "pin14": ["NC", "pin14", "14", "imported_pcb_port_325"], "pin15": ["VCCA", "pin15", "15", "imported_pcb_port_326"], "pin16": ["VIN", "pin16", "16", "imported_pcb_port_327"], "pin17": ["MBIAS", "pin17", "17", "imported_pcb_port_328"], "pin18": ["VOUTL", "pin18", "18", "imported_pcb_port_329"], "pin19": ["VCCL", "pin19", "19", "imported_pcb_port_330"], "pin20": ["HGND", "pin20", "20", "imported_pcb_port_331"], "pin21": ["VCCR", "pin21", "21", "imported_pcb_port_332"], "pin22": ["VOUTR", "pin22", "22", "imported_pcb_port_333"], "pin23": ["MAMP", "pin23", "23", "imported_pcb_port_334"], "pin24": ["POWER", "pin24", "24", "imported_pcb_port_335"], "pin25": ["PGND", "pin25", "25", "imported_pcb_port_336"], "pin26": ["VCCP", "pin26", "26", "imported_pcb_port_337"], "pin27": ["TEST1", "pin27", "27", "imported_pcb_port_338"], "pin28": ["TEST0", "pin28", "28", "imported_pcb_port_339"], "pin29": ["SSPND", "pin29", "29", "imported_pcb_port_340"], "pin30": ["MMUTE", "pin30", "30", "imported_pcb_port_341"], "pin31": ["REC", "pin31", "31", "imported_pcb_port_342"], "pin32": ["PLAY", "pin32", "32", "imported_pcb_port_343"]}} manufacturerPartNumber="PCM2912APJTR" supplierPartNumbers={{"jlcpcb": ["C475497"]}} pinAttributes={{"pin1": {"requiresGround": true}, "pin2": {"requiresPower": true}, "pin14": {"doNotConnect": true}, "pin6": {"requiresGround": true}, "pin13": {"requiresGround": true}, "pin20": {"requiresGround": true}, "pin25": {"requiresGround": true}, "pin28": {"requiresGround": true}}} schSheetName="audio_codec" schX={3.66} schY={-2.5}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C475497.obj?uuid=4d9f6c3430024506b87ce44b53201fc5&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0.0016988000000077719, "y": -0.004019900000002075, "z": 0.000917}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_343", "pin32"]} pcbX="-2.7999944mm" pcbY="4.3815mm" layer="top" coveredWithSolderMask={false} width="0.4500118mm" height="1.6500094mm" radius="0.2250059mm" shape="pill" />
@@ -48,7 +48,7 @@ export const U70 = (
 )
 
 export const C700 = (
-  <capacitor name="C700" pcbX={28} pcbY={-10.4} pcbRotation="180deg" layer="top" capacitance={1e-06} manufacturerPartNumber="CL10A105KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="audio_codec" schX={2.46} schY={-5.35}
+  <capacitor name="C700" pcbX={28} pcbY={-10.4} pcbRotation="180deg" layer="top" capacitance={1e-06} manufacturerPartNumber="CL10A105KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="audio_codec" schX={2.46} schY={-9.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": 0, "z": -0.4}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_366", "pin2"]} pcbX="0.700024mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -70,7 +70,7 @@ export const C700 = (
 )
 
 export const C701 = (
-  <capacitor name="C701" pcbX={37} pcbY={-17.5} pcbRotation="270deg" layer="top" capacitance={1e-06} manufacturerPartNumber="CL10A105KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="audio_codec" schX={6.98} schY={-5.35}
+  <capacitor name="C701" pcbX={37} pcbY={-17.5} pcbRotation="270deg" layer="top" capacitance={1e-06} manufacturerPartNumber="CL10A105KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="audio_codec" schX={7.18} schY={-9.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": 0, "z": -0.4}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_368", "pin2"]} pcbX="0.700024mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -92,7 +92,7 @@ export const C701 = (
 )
 
 export const C702 = (
-  <capacitor name="C702" pcbX={42} pcbY={-11.6} pcbRotation="0deg" layer="top" capacitance={1e-06} manufacturerPartNumber="CL10A105KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="audio_codec" schX={11.5} schY={-5.35}
+  <capacitor name="C702" pcbX={42} pcbY={-11.6} pcbRotation="0deg" layer="top" capacitance={1e-06} manufacturerPartNumber="CL10A105KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="audio_codec" schX={11.9} schY={-9.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": 0, "z": -0.4}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_370", "pin2"]} pcbX="0.700024mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -114,7 +114,7 @@ export const C702 = (
 )
 
 export const C703 = (
-  <capacitor name="C703" pcbX={42} pcbY={-8.8} pcbRotation="0deg" layer="top" capacitance={1e-06} manufacturerPartNumber="CL10A105KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="audio_codec" schX={16.02} schY={-5.35}
+  <capacitor name="C703" pcbX={42} pcbY={-8.8} pcbRotation="0deg" layer="top" capacitance={1e-06} manufacturerPartNumber="CL10A105KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="audio_codec" schX={16.62} schY={-9.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": 0, "z": -0.4}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_372", "pin2"]} pcbX="0.700024mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -136,7 +136,7 @@ export const C703 = (
 )
 
 export const C704 = (
-  <capacitor name="C704" pcbX={37} pcbY={-2.5} pcbRotation="90deg" layer="top" capacitance={1e-06} manufacturerPartNumber="CL10A105KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="audio_codec" schX={20.54} schY={-5.35}
+  <capacitor name="C704" pcbX={37} pcbY={-2.5} pcbRotation="90deg" layer="top" capacitance={1e-06} manufacturerPartNumber="CL10A105KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="audio_codec" schX={21.34} schY={-9.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": 0, "z": -0.4}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_374", "pin2"]} pcbX="0.700024mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -158,7 +158,7 @@ export const C704 = (
 )
 
 export const C705 = (
-  <capacitor name="C705" pcbX={28} pcbY={-7.8} pcbRotation="180deg" layer="top" capacitance={1e-06} manufacturerPartNumber="CL10A105KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="audio_codec" schX={3.16} schY={-7.15}
+  <capacitor name="C705" pcbX={28} pcbY={-7.8} pcbRotation="180deg" layer="top" capacitance={1e-06} manufacturerPartNumber="CL10A105KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="audio_codec" schX={3.16} schY={-11.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": 0, "z": -0.4}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_376", "pin2"]} pcbX="0.700024mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -180,7 +180,7 @@ export const C705 = (
 )
 
 export const C706 = (
-  <capacitor name="C706" pcbX={32} pcbY={-18.9} pcbRotation="270deg" layer="top" capacitance={3.3e-06} manufacturerPartNumber="FCC0805B335K250FT" supplierPartNumbers={{"jlcpcb": ["C53308501"]}} schSheetName="audio_codec" schX={7.82} schY={-7.15}
+  <capacitor name="C706" pcbX={32} pcbY={-18.9} pcbRotation="270deg" layer="top" capacitance={3.3e-06} manufacturerPartNumber="FCC0805B335K250FT" supplierPartNumbers={{"jlcpcb": ["C53308501"]}} schSheetName="audio_codec" schX={8.02} schY={-11.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C53308501.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": -0.65}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_396", "pin2"]} pcbX="0.999998mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="1.4100048mm" height="1.35001mm" shape="rect" />
@@ -202,7 +202,7 @@ export const C706 = (
 )
 
 export const C707 = (
-  <capacitor name="C707" pcbX={35} pcbY={-17.5} pcbRotation="270deg" layer="top" capacitance={1e-07} manufacturerPartNumber="CL05B104KO5NNNC" supplierPartNumbers={{"jlcpcb": ["C1525"]}} schSheetName="audio_codec" schX={12.48} schY={-7.15}
+  <capacitor name="C707" pcbX={35} pcbY={-17.5} pcbRotation="270deg" layer="top" capacitance={1e-07} manufacturerPartNumber="CL05B104KO5NNNC" supplierPartNumbers={{"jlcpcb": ["C1525"]}} schSheetName="audio_codec" schX={12.88} schY={-11.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_398", "pin2"]} pcbX="0.420116mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.499999mm" height="0.540004mm" shape="rect" />
@@ -224,7 +224,7 @@ export const C707 = (
 )
 
 export const C708 = (
-  <capacitor name="C708" pcbX={31} pcbY={-16.1} pcbRotation="0deg" layer="top" capacitance={1e-10} manufacturerPartNumber="0402CG101J500NT" supplierPartNumbers={{"jlcpcb": ["C1546"]}} schSheetName="audio_codec" schX={16.72} schY={-7.15}
+  <capacitor name="C708" pcbX={31} pcbY={-16.1} pcbRotation="0deg" layer="top" capacitance={1e-10} manufacturerPartNumber="0402CG101J500NT" supplierPartNumbers={{"jlcpcb": ["C1546"]}} schSheetName="audio_codec" schX={17.32} schY={-11.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C1546.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_400", "pin2"]} pcbX="0.420116mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.499999mm" height="0.540004mm" shape="rect" />
@@ -246,7 +246,7 @@ export const C708 = (
 )
 
 export const C709 = (
-  <capacitor name="C709" pcbX={33.2} pcbY={-16.1} pcbRotation="0deg" layer="top" capacitance={1e-10} manufacturerPartNumber="0402CG101J500NT" supplierPartNumbers={{"jlcpcb": ["C1546"]}} schSheetName="audio_codec" schX={20.96} schY={-7.15}
+  <capacitor name="C709" pcbX={33.2} pcbY={-16.1} pcbRotation="0deg" layer="top" capacitance={1e-10} manufacturerPartNumber="0402CG101J500NT" supplierPartNumbers={{"jlcpcb": ["C1546"]}} schSheetName="audio_codec" schX={21.76} schY={-11.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C1546.obj?uuid=32fe2cf9314f444ca2785a33c2db7189&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_402", "pin2"]} pcbX="0.420116mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.499999mm" height="0.540004mm" shape="rect" />
@@ -268,7 +268,7 @@ export const C709 = (
 )
 
 export const R700 = (
-  <resistor name="R700" pcbX={27.8} pcbY={-4.5} pcbRotation="0deg" layer="top" resistance={33} manufacturerPartNumber="0402WGF330JTCE" supplierPartNumbers={{"jlcpcb": ["C25105"]}} schSheetName="audio_codec" schX={2.74} schY={-8.95}
+  <resistor name="R700" pcbX={27.8} pcbY={-4.5} pcbRotation="0deg" layer="top" resistance={33} manufacturerPartNumber="0402WGF330JTCE" supplierPartNumbers={{"jlcpcb": ["C25105"]}} schSheetName="audio_codec" schX={2.74} schY={-13.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C25105.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": 0}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_404", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -282,7 +282,7 @@ export const R700 = (
 )
 
 export const R701 = (
-  <resistor name="R701" pcbX={27.8} pcbY={-6} pcbRotation="0deg" layer="top" resistance={33} manufacturerPartNumber="0402WGF330JTCE" supplierPartNumbers={{"jlcpcb": ["C25105"]}} schSheetName="audio_codec" schX={8.52} schY={-8.95}
+  <resistor name="R701" pcbX={27.8} pcbY={-6} pcbRotation="0deg" layer="top" resistance={33} manufacturerPartNumber="0402WGF330JTCE" supplierPartNumbers={{"jlcpcb": ["C25105"]}} schSheetName="audio_codec" schX={8.72} schY={-13.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C25105.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": 0}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_406", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -296,7 +296,7 @@ export const R701 = (
 )
 
 export const R702 = (
-  <resistor name="R702" pcbX={24} pcbY={-0.5} pcbRotation="0deg" layer="top" resistance={1500} manufacturerPartNumber="0402WGF1501TCE" supplierPartNumbers={{"jlcpcb": ["C25867"]}} schSheetName="audio_codec" schX={14.02} schY={-8.95}
+  <resistor name="R702" pcbX={24} pcbY={-0.5} pcbRotation="0deg" layer="top" resistance={1500} manufacturerPartNumber="0402WGF1501TCE" supplierPartNumbers={{"jlcpcb": ["C25867"]}} schSheetName="audio_codec" schX={14.42} schY={-13.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C25867.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": 0}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_408", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -310,7 +310,7 @@ export const R702 = (
 )
 
 export const R703 = (
-  <resistor name="R703" pcbX={28} pcbY={-12.6} pcbRotation="270deg" layer="top" resistance={1000000} manufacturerPartNumber="0402WGF1004TCE" supplierPartNumbers={{"jlcpcb": ["C26083"]}} schSheetName="audio_codec" schX={19.52} schY={-8.95}
+  <resistor name="R703" pcbX={28} pcbY={-12.6} pcbRotation="270deg" layer="top" resistance={1000000} manufacturerPartNumber="0402WGF1004TCE" supplierPartNumbers={{"jlcpcb": ["C26083"]}} schSheetName="audio_codec" schX={20.12} schY={-13.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C26083.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": 0}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_410", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -324,7 +324,7 @@ export const R703 = (
 )
 
 export const R704 = (
-  <resistor name="R704" pcbX={33.8} pcbY={-2.5} pcbRotation="0deg" layer="top" resistance={100000} manufacturerPartNumber="0402WGF1003TCE" supplierPartNumbers={{"jlcpcb": ["C25741"]}} schSheetName="audio_codec" schX={3.16} schY={-10.75}
+  <resistor name="R704" pcbX={33.8} pcbY={-2.5} pcbRotation="0deg" layer="top" resistance={100000} manufacturerPartNumber="0402WGF1003TCE" supplierPartNumbers={{"jlcpcb": ["C25741"]}} schSheetName="audio_codec" schX={2.36} schY={-6.85} schRotation={-90}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": 0}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_412", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -338,7 +338,7 @@ export const R704 = (
 )
 
 export const Y70 = (
-  <chip name="Y70" pcbX={23.5} pcbY={-12.4} pcbRotation="270deg" layer="top" pinLabels={{"pin1": ["pin1", "pos", "left", "X1", "1", "imported_pcb_port_413"], "pin2": ["pin2", "neg", "right", "X2", "2", "imported_pcb_port_414"]}} manufacturerPartNumber="ABLS2-6.000MHZ-D4Y-T" supplierPartNumbers={{"jlcpcb": ["C596830"]}} schSheetName="audio_codec" schX={10.48} schY={-0.65} pinAttributes={{"pin1": {"isPassive": true, "requiresGround": false}, "pin2": {"isPassive": true, "requiresGround": false}}}
+  <chip name="Y70" pcbX={23.5} pcbY={-12.4} pcbRotation="270deg" layer="top" pinLabels={{"pin1": ["pin1", "pos", "left", "X1", "1", "imported_pcb_port_413"], "pin2": ["pin2", "neg", "right", "X2", "2", "imported_pcb_port_414"]}} manufacturerPartNumber="ABLS2-6.000MHZ-D4Y-T" supplierPartNumbers={{"jlcpcb": ["C596830"]}} schSheetName="audio_codec" schX={10.68} schY={-2.5} pinAttributes={{"pin1": {"isPassive": true, "requiresGround": false}, "pin2": {"isPassive": true, "requiresGround": false}}}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C596830.obj?uuid=7facee1f666f40b8a69c3f4540a62a32&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 1.2699999956566899e-05, "y": 0, "z": -0.01}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_414", "pin2"]} pcbX="4.75mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="5.6mm" height="2.1mm" shape="rect" />
@@ -356,7 +356,7 @@ export const Y70 = (
 )
 
 export const C710 = (
-  <capacitor name="C710" pcbX={19.1} pcbY={-7.65} pcbRotation="180deg" layer="top" capacitance={2.2e-11} manufacturerPartNumber="CL10C220JB8NNNC" supplierPartNumbers={{"jlcpcb": ["C1653"]}} schSheetName="audio_codec" schX={7.54} schY={-10.75}
+  <capacitor name="C710" pcbX={19.1} pcbY={-7.65} pcbRotation="180deg" layer="top" capacitance={2.2e-11} manufacturerPartNumber="CL10C220JB8NNNC" supplierPartNumbers={{"jlcpcb": ["C1653"]}} schSheetName="audio_codec" schX={2.46} schY={-15.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C1653.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": 0, "z": -0.4}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_416", "pin2"]} pcbX="0.700024mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -378,7 +378,7 @@ export const C710 = (
 )
 
 export const C711 = (
-  <capacitor name="C711" pcbX={19.1} pcbY={-17.15} pcbRotation="180deg" layer="top" capacitance={2.2e-11} manufacturerPartNumber="CL10C220JB8NNNC" supplierPartNumbers={{"jlcpcb": ["C1653"]}} schSheetName="audio_codec" schX={11.92} schY={-10.75}
+  <capacitor name="C711" pcbX={19.1} pcbY={-17.15} pcbRotation="180deg" layer="top" capacitance={2.2e-11} manufacturerPartNumber="CL10C220JB8NNNC" supplierPartNumbers={{"jlcpcb": ["C1653"]}} schSheetName="audio_codec" schX={7.04} schY={-15.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C1653.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": 0, "z": -0.4}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_418", "pin2"]} pcbX="0.700024mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -400,7 +400,7 @@ export const C711 = (
 )
 
 export const R720 = (
-  <resistor name="R720" pcbX={44.5} pcbY={-14.5} pcbRotation="0deg" layer="top" resistance={3300} manufacturerPartNumber="0603WAF3301T5E" supplierPartNumbers={{"jlcpcb": ["C22978"]}} schSheetName="audio_codec" schX={16.58} schY={-10.75}
+  <resistor name="R720" pcbX={44.5} pcbY={-14.5} pcbRotation="0deg" layer="top" resistance={3300} manufacturerPartNumber="0603WAF3301T5E" supplierPartNumbers={{"jlcpcb": ["C22978"]}} schSheetName="audio_codec" schX={7.16} schY={-6.85} schRotation={-90}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C22978.obj?uuid=6bd5cd867e9542ebae21caaf5d2d4c4d&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 90}} modelOriginPosition={{"x": -0.004999999999999977, "y": 0, "z": -0.01}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_420", "pin2"]} pcbX="0.753364mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.8064754mm" height="0.8640064mm" shape="rect" />
@@ -414,7 +414,7 @@ export const R720 = (
 )
 
 export const R721 = (
-  <resistor name="R721" pcbX={45} pcbY={-9} pcbRotation="0deg" layer="top" resistance={3300} manufacturerPartNumber="0603WAF3301T5E" supplierPartNumbers={{"jlcpcb": ["C22978"]}} schSheetName="audio_codec" schX={21.24} schY={-10.75}
+  <resistor name="R721" pcbX={45} pcbY={-9} pcbRotation="0deg" layer="top" resistance={3300} manufacturerPartNumber="0603WAF3301T5E" supplierPartNumbers={{"jlcpcb": ["C22978"]}} schSheetName="audio_codec" schX={11.54} schY={-6.85} schRotation={-90}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C22978.obj?uuid=6bd5cd867e9542ebae21caaf5d2d4c4d&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 90}} modelOriginPosition={{"x": -0.004999999999999977, "y": 0, "z": -0.01}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_422", "pin2"]} pcbX="0.753364mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.8064754mm" height="0.8640064mm" shape="rect" />
@@ -428,7 +428,7 @@ export const R721 = (
 )
 
 export const C722 = (
-  <capacitor name="C722" pcbX={43} pcbY={-17.5} pcbRotation="0deg" layer="top" capacitance={2.2e-08} manufacturerPartNumber="CL10B223KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C21122"]}} schSheetName="audio_codec" schX={2.74} schY={-12.55}
+  <capacitor name="C722" pcbX={43} pcbY={-17.5} pcbRotation="0deg" layer="top" capacitance={2.2e-08} manufacturerPartNumber="CL10B223KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C21122"]}} schSheetName="audio_codec" schX={11.9} schY={-15.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C21122.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": 0, "z": -0.4}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_428", "pin2"]} pcbX="0.700024mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -450,7 +450,7 @@ export const C722 = (
 )
 
 export const C723 = (
-  <capacitor name="C723" pcbX={45} pcbY={-4.5} pcbRotation="0deg" layer="top" capacitance={2.2e-08} manufacturerPartNumber="CL10B223KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C21122"]}} schSheetName="audio_codec" schX={8.66} schY={-12.55}
+  <capacitor name="C723" pcbX={45} pcbY={-4.5} pcbRotation="0deg" layer="top" capacitance={2.2e-08} manufacturerPartNumber="CL10B223KB8NNNC" supplierPartNumbers={{"jlcpcb": ["C21122"]}} schSheetName="audio_codec" schX={18.02} schY={-15.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C21122.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": 0, "z": -0.4}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_430", "pin2"]} pcbX="0.700024mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -472,7 +472,7 @@ export const C723 = (
 )
 
 export const R724 = (
-  <resistor name="R724" pcbX={46.5} pcbY={-17.5} pcbRotation="0deg" layer="top" resistance={16} manufacturerPartNumber="0603WAF160JT5E" supplierPartNumbers={{"jlcpcb": ["C25185"]}} schSheetName="audio_codec" schX={14.72} schY={-12.55}
+  <resistor name="R724" pcbX={46.5} pcbY={-17.5} pcbRotation="0deg" layer="top" resistance={16} manufacturerPartNumber="0603WAF160JT5E" supplierPartNumbers={{"jlcpcb": ["C25185"]}} schSheetName="audio_codec" schX={16.06} schY={-6.85} schRotation={-90}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C25185.obj?uuid=6bd5cd867e9542ebae21caaf5d2d4c4d&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 90}} modelOriginPosition={{"x": -0.004999999999999977, "y": 0, "z": -0.01}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_432", "pin2"]} pcbX="0.753364mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.8064754mm" height="0.8640064mm" shape="rect" />
@@ -486,7 +486,7 @@ export const R724 = (
 )
 
 export const R725 = (
-  <resistor name="R725" pcbX={48.5} pcbY={-4.5} pcbRotation="0deg" layer="top" resistance={16} manufacturerPartNumber="0603WAF160JT5E" supplierPartNumbers={{"jlcpcb": ["C25185"]}} schSheetName="audio_codec" schX={19.52} schY={-12.55}
+  <resistor name="R725" pcbX={48.5} pcbY={-4.5} pcbRotation="0deg" layer="top" resistance={16} manufacturerPartNumber="0603WAF160JT5E" supplierPartNumbers={{"jlcpcb": ["C25185"]}} schSheetName="audio_codec" schX={20.72} schY={-6.85} schRotation={-90}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C25185.obj?uuid=6bd5cd867e9542ebae21caaf5d2d4c4d&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 90}} modelOriginPosition={{"x": -0.004999999999999977, "y": 0, "z": -0.01}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_434", "pin2"]} pcbX="0.753364mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.8064754mm" height="0.8640064mm" shape="rect" />
@@ -500,7 +500,7 @@ export const R725 = (
 )
 
 export const R730 = (
-  <resistor name="R730" pcbX={39.5} pcbY={-18.5} pcbRotation="0deg" layer="top" resistance={1000} manufacturerPartNumber="0402WGF1001TCE" supplierPartNumbers={{"jlcpcb": ["C11702"]}} schSheetName="audio_codec" schX={2.74} schY={-14.35}
+  <resistor name="R730" pcbX={39.5} pcbY={-18.5} pcbRotation="0deg" layer="top" resistance={1000} manufacturerPartNumber="0402WGF1001TCE" supplierPartNumbers={{"jlcpcb": ["C11702"]}} schSheetName="audio_codec" schX={2.74} schY={-17.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C11702.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": 0}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_436", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -514,7 +514,7 @@ export const R730 = (
 )
 
 export const C730 = (
-  <capacitor name="C730" pcbX={39.5} pcbY={-21.5} pcbRotation="90deg" layer="top" capacitance={2.2e-07} manufacturerPartNumber="CL10B224KA8NNNC" supplierPartNumbers={{"jlcpcb": ["C21120"]}} schSheetName="audio_codec" schX={9.92} schY={-14.35}
+  <capacitor name="C730" pcbX={39.5} pcbY={-21.5} pcbRotation="90deg" layer="top" capacitance={2.2e-07} manufacturerPartNumber="CL10B224KA8NNNC" supplierPartNumbers={{"jlcpcb": ["C21120"]}} schSheetName="audio_codec" schX={10.12} schY={-17.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C21120.obj?uuid=ac9b32e974bc448eab36b1293f859dcb&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": 0, "z": -0.4}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_438", "pin2"]} pcbX="0.700024mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -536,7 +536,7 @@ export const C730 = (
 )
 
 export const C731 = (
-  <capacitor name="C731" pcbX={42.7} pcbY={-20.7} pcbRotation="0deg" layer="top" capacitance={3.3e-06} manufacturerPartNumber="FCC0805B335K250FT" supplierPartNumbers={{"jlcpcb": ["C53308501"]}} schSheetName="audio_codec" schX={15.84} schY={-14.35}
+  <capacitor name="C731" pcbX={42.7} pcbY={-20.7} pcbRotation="0deg" layer="top" capacitance={3.3e-06} manufacturerPartNumber="FCC0805B335K250FT" supplierPartNumbers={{"jlcpcb": ["C53308501"]}} schSheetName="audio_codec" schX={16.24} schY={-17.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C53308501.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": -0.65}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_440", "pin2"]} pcbX="0.999998mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="1.4100048mm" height="1.35001mm" shape="rect" />
@@ -558,7 +558,7 @@ export const C731 = (
 )
 
 export const C720 = (
-  <capacitor name="C720" pcbX={47} pcbY={-12} pcbRotation="0deg" layer="top" capacitance={2.2e-06} manufacturerPartNumber="CC0805KKX5R9BB225" supplierPartNumbers={{"jlcpcb": ["C326581"]}} schSheetName="audio_codec" schX={20.5} schY={-14.35}
+  <capacitor name="C720" pcbX={47} pcbY={-12} pcbRotation="0deg" layer="top" capacitance={2.2e-06} manufacturerPartNumber="CC0805KKX5R9BB225" supplierPartNumbers={{"jlcpcb": ["C326581"]}} schSheetName="audio_codec" schX={21.1} schY={-17.45}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C326581.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": -0.65}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_461", "pin2"]} pcbX="0.999998mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="1.4100048mm" height="1.35001mm" shape="rect" />
@@ -580,7 +580,7 @@ export const C720 = (
 )
 
 export const R750 = (
-  <resistor name="R750" pcbX={49} pcbY={-9.5} pcbRotation="0deg" layer="top" resistance={10000} manufacturerPartNumber="0402WGF1002TCE" supplierPartNumbers={{"jlcpcb": ["C25744"]}} schSheetName="audio_codec" schX={2.18} schY={-16.15}
+  <resistor name="R750" pcbX={49} pcbY={-9.5} pcbRotation="0deg" layer="top" resistance={10000} manufacturerPartNumber="0402WGF1002TCE" supplierPartNumbers={{"jlcpcb": ["C25744"]}} schSheetName="audio_codec_2" schX={2.18} schY={-0.75}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": 0}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_465", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -594,7 +594,7 @@ export const R750 = (
 )
 
 export const R752 = (
-  <resistor name="R752" pcbX={51} pcbY={-7.5} pcbRotation="0deg" layer="top" resistance={10000} manufacturerPartNumber="0402WGF1002TCE" supplierPartNumbers={{"jlcpcb": ["C25744"]}} schSheetName="audio_codec" schX={7.12} schY={-16.15}
+  <resistor name="R752" pcbX={51} pcbY={-7.5} pcbRotation="0deg" layer="top" resistance={10000} manufacturerPartNumber="0402WGF1002TCE" supplierPartNumbers={{"jlcpcb": ["C25744"]}} schSheetName="audio_codec_2" schX={7.32} schY={-0.75}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": 0}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_469", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -608,7 +608,7 @@ export const R752 = (
 )
 
 export const R754 = (
-  <resistor name="R754" pcbX={52} pcbY={-5} pcbRotation="0deg" layer="top" resistance={10} manufacturerPartNumber="0603WAF100JT5E" supplierPartNumbers={{"jlcpcb": ["C22859"]}} schSheetName="audio_codec" schX={12.06} schY={-16.15}
+  <resistor name="R754" pcbX={52} pcbY={-5} pcbRotation="0deg" layer="top" resistance={10} manufacturerPartNumber="0603WAF100JT5E" supplierPartNumbers={{"jlcpcb": ["C22859"]}} schSheetName="audio_codec_2" schX={12.46} schY={-0.75}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C22859.obj?uuid=6bd5cd867e9542ebae21caaf5d2d4c4d&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 90}} modelOriginPosition={{"x": -0.004999999999999977, "y": 0, "z": -0.01}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_473", "pin2"]} pcbX="0.753364mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.8064754mm" height="0.8640064mm" shape="rect" />
