@@ -416,7 +416,7 @@ while JI[0]+1<len(jobs):
    print('chain',net,s,g,len(r),flush=True);add(net,r,s,'signal')
   elif kind=='stub':   # a short probe-pad stub allowed inside the USB pairs' extra spacing (normal clearances still hold)
    a,b=P(*s),P(*g);SK={'RF_SPACING_RESERVATION'}
-   try:r=search(net,a,b,TB,0,around(a,b,m=1),.025,secs=120,skip=SK)
+   try:r=search(net,a,b,TB,0,around(a,b,m=1),.025,secs=120,skip=SK,w=.15)   # 0.15 mm: out of a 0.5 mm pitch pin row
    except RuntimeError:   # say what walls it in: top copper of other nets within 0.6 mm of the straight line
     B_=box(*around(a,b,m=.3))
     for o in c.objects:
