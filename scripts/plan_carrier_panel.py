@@ -255,6 +255,9 @@ for t_,g_ in(('TP641',('U64',7)),('TP642',('U64',9)),('TP651',('U65',7)),('TP652
 jobs.append(('link2','HUB_3V3',('R2325',2),None))
 # ground pads whose top-pour sliver the touch lines, the SWD stub and the haptic pad links now cut off (run 21
 # ground-island check): a drop each; J1's six module-side grounds are one island, so one drop from the first pin with room
+# the touch lines' inner2 runs fence off RP2040's side of the CTRL_3V3 plane (U60.1, C600/605/607, R604/606/607): a
+# short CTRL_3V3 jumper from that side to a pin on the main side (first pair that routes)
+jobs.append(('bridge','CTRL_3V3',[(('R606',1),('U61',8)),(('C607',1),('U60',48)),(('C607',1),('U60',49)),(('R607',1),('U61',8))],None))
 for s_ in(('C623',2),[('J1',43),('J1',33),('J1',23),('J1',13),('J1',7),('J1',1)]):
  jobs.append(('drop','GND',s_,None))
 if os.environ.get('DSI_ONLY')=='1':jobs=[j for j in jobs if j[0]in('dsi','relay')]
@@ -393,6 +396,16 @@ while JI[0]+1<len(jobs):
    a,b=P(*s),P(*g);r=search(net,a,b,['top'],0,around(a,b,m=2),.05,w=.3,tag='link')
    bad=check(r,net,c.objects);assert not bad,(net,bad[:3]);emit(r,net,'link-%s-%d'%(net,len(paths)))
    paths.append({'net':net,'connection':conn(s),'width_mm':.3,'kind':'power','phase':phase_of(net),'route':r})
+  elif kind=='bridge':
+   for k_,(s1,g1) in enumerate(s):
+    a,b=P(*s1),P(*g1)
+    try:r=search(net,a,b,['top'],0,around(a,b,m=2),.025,w=.15,secs=120,tag='br0')
+    except RuntimeError:
+     try:r=search(net,a,b,ALL,2,around(a,b,m=3),.05,w=.15,secs=300,tag='br2')
+     except RuntimeError:
+      if k_==len(s)-1:raise
+      continue
+    add(net,r,s1,'power');break
   elif kind=='drop'and isinstance(s,list):   # first pad of one island that has room for a drop
    pl=PLANE[net]
    for k_,s1 in enumerate(s):
