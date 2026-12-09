@@ -99,12 +99,13 @@ if STAGE>=4:
  A('SW5M_CT',('U305',6),('C340',1),w=.15,m=4,maxvias=3);A('SW5_CT',('U302',6),('C336',1),w=.15,m=4,maxvias=3)
  A('CHG_LED_A',('R306',2),('D300',1),w=.15,m=3);A(SYS,('R306',1),None,w=.2,m=4,step=.1)
  A(B5,('U302',1),('C331',1),w=.28);A(B5,('U302',2),('C331',1),w=.28)
- A(V5,('C337',1),None,w=.5,m=3,twins=1)
+ J(V5,('C337',),(.5,.3),m=4,layers=TBI,maxvias=3,twins=1)
  A(M5,('C341',1),('U305',7),w=.3,m=3)
  A(BP,('SP301',1),(-29.0,-36.5,'bottom'),w=.6,twins=2,m=3)
  A(BP,('C315',1),None,w=.6,twins=1,m=3);A(BP,('Q300',4),None,w=.2)
 if STAGE>=5:
  # ---- 5. local small signals ------------------------------------------------------------------------------------
+ A('CTP_SCL',('U304',7),('U300',14),w=.15,m=4,layers=TBI,maxvias=4);A('CTP_SDA',('U304',8),('U300',15),w=.15,m=4,layers=TBI,maxvias=4)
  A('CHG_BTST1',('U300',4),('C307',1),w=.15);A('CHG_SW1',('C307',2),(-85.0,-38.85,'top'),w=.2,m=3)
  A('CHG_REGN',('U300',5),('C309',1),w=.2);A('CHG_REGN',('R304',1),None,w=.2);A('CHG_REGN',('R302',1),None,w=.2,m=4)
  A('CHG_TS',('U300',16),('R305',1),w=.15);A('CHG_TS',('R304',2),None,w=.15);A('CHG_TS',('TH300',1),None,w=.15)
@@ -120,7 +121,7 @@ if STAGE>=5:
  A(B5,('R320',1),None,w=.2)
  A(EN,('R324',2),None,w=.15,m=3);A(EN,('U301',6),None,w=.15,m=3)
  A(SYS,('U301',7),('C321',1),w=.2);A(SYS,('C321',1),None,w=.3,m=3,step=.1)
- A(SYS,('U303',3),None,w=.4,m=3,step=.1);A(SYS,('U303',1),None,w=.4);A(SYS,('C338',1),None,w=.4)
+ A(SYS,('U303',3),None,w=.4,m=8,step=.1,layers=TBI,maxvias=4,secs=600);A(SYS,('U303',1),None,w=.4,m=4);A(SYS,('C338',1),None,w=.4,m=4)
  A('AON_3V3',('U303',5),('C339',1),w=.4);A('AON_3V3',('R324',1),None,w=.2,m=3)
  A(BP,('U304',3),('U304',2),w=.2);A(BP,('U304',2),('C317',1),w=.2);A(BP,('C317',1),None,w=.3,m=3)
 if STAGE>=6:
@@ -136,23 +137,23 @@ def island_pad(net,comps):
 def J(net,comps,widths,**kw):
  k=island_pad(net,comps);n=len(failures)
  for w in widths:
-  if A(net,k,None,w=w,tag=f'w{w}',**kw):del failures[n:];return True
+  if A(net,k,None,w=w,tag=f'w{w}',fat=w<.6,**kw):del failures[n:];return True
  return False
 if STAGE>=7:
  # ---- 7. long rails ---------------------------------------------------------------------------------------------
  LONG=dict(layers=TBI,maxvias=6,step=.1,secs=1500,hw=1.6)
  # module 5 V: U305 -> the module connector's 5 V pins J1.77-87 (their pads are one copper strip already)
  # system 5 V: U302 -> audio/display island -> U110 -> U15/U222 -> U20 -> U21
- for comps in[('U71','U232','U233','L231','C744','C745','C746','C747','C2309','C2329'),('U110','C1100'),('U15','U222','C150','C151','C2220'),('U20','C200'),('U20','C201'),('U21','C202'),('U21','C203')]:
+ for comps in[('U71','U232','U233','L231','C744','C745','C746','C747','C2309','C2329'),('U110','C1100'),('U15','U222','C150','C151','C2220'),('C200',),('C201',),('C202',),('C203',)]:
   J(V5,comps,(.8,.6,.5,.4,.3),m=10,twins=1,**LONG)
  # USB-C VBUS -> charger input
  A(VB,('C1900',1),None,w=.6,m=10,twins=0,**LONG)
  # always-on 3.3 V -> the power MCU's rail (C934)
  A('AON_3V3',('C339',1),('C934',1),w=.4,m=6,layers=TB,maxvias=4,step=.1,secs=900)
- A(EN,('U97',25),None,w=.15,m=6,layers=TBI,maxvias=6,step=.1,secs=900,hw=1.3)
+ A(EN,('U97',25),('R324',2),w=.15,m=8,layers=TBI,maxvias=8,step=.1,secs=900,hw=2.)
  A('CHG_STAT',('U300',1),('D300',2),w=.15,m=5,layers=TBI,maxvias=6,step=.1,secs=900,hw=1.3)
- # charger and gauge I2C on the module's I2C1 (the touch panel's bus)
+ # charger I2C on the module's I2C1 (the touch panel's bus); the gauge taps the charger's pins
  for n,pc,pg,pj in(('CTP_SCL',14,7,56),('CTP_SDA',15,8,58)):
   NETPTS.setdefault(n,[]).extend((q['x'],q['y'],q['layer'])for t in c.j if t['type']=='pcb_trace'and c.trace_nets[t['pcb_trace_id']]==n for q in t['route']if q['route_type']=='wire'and q['layer']in('top','bottom')and q['x']<-30)
-  A(n,('U300',pc),None,w=.15,m=10,layers=ALL,maxvias=8,step=.1,secs=1500,hw=2.)
-  A(n,('U304',pg),None,w=.15,m=10,layers=ALL,maxvias=8,step=.1,secs=1500,hw=2.)
+  for hw_ in(1.6,2.5,4.):
+   if A(n,('U300',pc),None,w=.15,m=10,layers=TBI,maxvias=6,step=.1,secs=1500,hw=hw_,tag=f'h{hw_}'):break

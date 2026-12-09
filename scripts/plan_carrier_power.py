@@ -82,7 +82,7 @@ def P(k):x,y,l=c.ports[k];return(x,y,l)
 def conn(k):return f'.{k[0]} > .pin{k[1]}'
 OWNER={'SYS_5V':'system-local-5v','AON_3V3':'aon-local-3v3','MODULE_5V':'contacts-MODULE_5V'}
 GRP={'system-local-5v':'sys','aon-local-3v3':'aon','contacts-MODULE_5V':'m5','aon-local-ground-restoration':'host'}
-paths=[];failures=[];NETPTS={}
+paths=[];failures=[];NETPTS={};SINGLE=[]
 CACHE=Path(os.environ.get('POWER_CACHE','/tmp/claude-0/s/376226171445/scratchpad/power-cache.json'));cache=json.loads(CACHE.read_text())if CACHE.exists()else{}
 def net_of(k):v=c.port_nets[k];assert len(v)==1,(k,v);return next(iter(v))
 def add(net,start,route,kind):
@@ -132,7 +132,31 @@ def twin(route,net,w):
    if done:break
   if not done:out.append(q);ok=False
  return out,ok
-def A(net,start,goal=None,w=.15,layers=TB,maxvias=2,m=3.,step=.05,twins=0,bw=None,secs=300,hw=1.,tag='',from_pt=None,pre=None):
+def fatten(r,net,targets=(1.0,.8,.6,.5,.4)):
+ """widen every wire segment to the largest target width that keeps its clearances (a width change sits on a
+ doubled point, so no segment has two widths)"""
+ out=[];thin=0.
+ for i,q in enumerate(r):
+  if q['route_type']!='wire'or i+1>=len(r)or r[i+1]['route_type']!='wire'or r[i+1]['layer']!=q['layer']:
+   if q['route_type']=='wire'and out and out[-1]['route_type']=='wire'and out[-1]['layer']==q['layer']:out.append({**q,'width':out[-1]['width']})
+   else:out.append(q)
+   continue
+  n=r[i+1];w=q['width']
+  for t in targets:
+   if t>w and not check([wire((q['x'],q['y']),q['layer'],t),wire((n['x'],n['y']),q['layer'],t)],net,c.objects):w=t;break
+  if w<.4:thin+=math.dist((q['x'],q['y']),(n['x'],n['y']))
+  if out and out[-1]['route_type']=='wire'and out[-1]['layer']==q['layer']and(out[-1]['x'],out[-1]['y'])==(q['x'],q['y']):
+   if out[-1]['width']!=w:out.append({**q,'width':w})
+  else:out.append({**q,'width':w})
+  out.append({**n,'width':w})
+ # drop exact duplicates
+ res=[]
+ for q in out:
+  if res and res[-1]==q:continue
+  res.append(q)
+ print('  fattened',net,'below 0.4 mm:',round(thin,1),'mm',flush=True)
+ return res
+def A(net,start,goal=None,w=.15,layers=TB,maxvias=2,m=3.,step=.05,twins=0,bw=None,secs=300,hw=1.,tag='',from_pt=None,pre=None,fat=False):
  """A* from a pad (after the optional hand-laid `pre` points) to goal: a (comp,pin), an (x,y,layer) point of the
  same net, or None = the nearest point of the net routed so far"""
  try:
@@ -151,6 +175,7 @@ def A(net,start,goal=None,w=.15,layers=TB,maxvias=2,m=3.,step=.05,twins=0,bw=Non
   if bw:
    r=[({**q,'width':bw}if q['route_type']=='wire'and q['layer']=='bottom'else q)for q in r]
    if check(r,net,c.objects):raise AssertionError(f'bottom width {bw} does not fit: {check(r,net,c.objects)[:2]}')
+  if fat:r=fatten(r,net)
   add(net,start,r,'search')
   for _ in range(twins):
    t,ok=twin(r,net,w)
@@ -170,8 +195,11 @@ def Dr(k,n=1,w=.25,m=2.5):
     cache[key]=r;CACHE.write_text(json.dumps(cache))
    add('GND',k,r,'drop')
   except(RuntimeError,AssertionError)as e:
-   # no via site by the pad: a top-layer link to the nearest grounded copper of this plan
-   if i or not A('GND',k,None,w=min(w,.2),layers=['top'],maxvias=0,m=3,tag='link'):fail(f'D {k} {i}',e)
+   # no via site by the pad: a top-layer link to the nearest grounded copper of this plan; a missing extra via is noted
+   if i:print('  single ground via',k,flush=True);SINGLE.append(list(k));break
+   n_=len(failures)
+   if A('GND',k,None,w=min(w,.2),layers=['top'],maxvias=0,m=4,tag='link'):del failures[n_:]
+   else:fail(f'D {k} {i}',e)
 exec((Path(__file__).parent/'plan_carrier_power_jobs.py').read_text())
 report={}
 for p_ in paths:
@@ -183,7 +211,7 @@ for k,nets in c.port_nets.items():
  if k[0]in NEW and nets:
   n=next(iter(nets));x,y,l=c.ports[k]
   if not any(o.get('new')and o['net']==n and l in o['layers']and o['g'].distance(Point(x,y))<1e-6 for o in c.objects):loose.append([k[0],k[1],n])
-out={'status':'UNAPPLIED_CARRIER_POWER_REQUIRES_NATIVE_AND_ALL_CHECKS','baseline_sha256':sha,'groups':groups,'report':report,'failures':failures,'loose_pads':loose,
+out={'status':'UNAPPLIED_CARRIER_POWER_REQUIRES_NATIVE_AND_ALL_CHECKS','baseline_sha256':sha,'single_ground_via':SINGLE,'groups':groups,'report':report,'failures':failures,'loose_pads':loose,
  'incomplete':bool(failures)or bool(loose)or bool(os.environ.get('POWER_PARTIAL')),'paths':len(paths)}
 (E/('routing-plan.json'if not out['incomplete']else'routing-plan.partial.json')).write_text(json.dumps(out,indent=1)+'\n')
 print('written',len(paths),'paths',len(failures),'failures',len(loose),'loose',loose[:40],flush=True)

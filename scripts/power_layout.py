@@ -37,7 +37,8 @@ P.update({
  'J98':(-27.1,-40.0,0),'Q300':(-33.25,-34.3,0),'SP301':(-29.2,-32.9,0),'SP302':(-24.4,-32.9,0),
  'C315':(-33.6,-37.5,0),
  'U303':(-33.6,-40.5,0),'C338':(-32.9,-43.0,0),'C339':(-36.5,-44.0,0),
- 'U304':(-31.8,-46.25,90),'C317':(-29.4,-46.3,0)})
+ # fuel gauge beside the charger's I2C pins, south of L300 (its cell pin senses the pack trunk right below it)
+ 'U304':(-82.6,-46.05,90),'C317':(-79.9,-46.3,0)})
 if __name__=='__main__':
  import hashlib,json
  from local_routing_context import Context
