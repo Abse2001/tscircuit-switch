@@ -93,6 +93,7 @@ for n in names:
     if n.startswith('TP60'): sheet_of[n] = 'controller'
     if n.startswith('TP97'): sheet_of[n] = 'power_mcu'
     if n.startswith(('TP64', 'TP65')): sheet_of[n] = 'haptics'
+PASSIVE_CHIP = re.compile(r'^(SW|Y|J|D)\d+$|^U22[01]$')
 POWER = re.compile(r'^(GND|.*_?[0-9]V[0-9]*$|.*3V3.*|.*5V.*|.*1V8.*|.*1V1.*|SYS_.*|.*VBUS.*|.*_VIN$|.*_REG$|USB_HOST_ID)$')
 ports_by_comp = collections.defaultdict(list)
 for sp in sport.values(): ports_by_comp[sp['source_component_id']].append(sp)
@@ -244,6 +245,13 @@ for sid, c in sorted(comp.items(), key=lambda kv: kv[1]['name']):
             ns = port_nets[p['source_port_id']]
             if 'GND' in ns or 'USB_HOST_ID' in ns: attrs[pin_of(p)] = {'requiresGround': True}
             elif any(POWER.match(n) for n in ns): attrs[pin_of(p)] = {'requiresPower': True}
+        # switches, crystals, connectors, diodes and ESD arrays have no supply pin:
+        # their terminals are passive, so the power/ground pin checks do not apply
+        if PASSIVE_CHIP.match(c['name']) and not any(v.get('requiresPower') for v in attrs.values()):
+            has_gnd = any(v.get('requiresGround') for v in attrs.values())
+            for p in ports:
+                k = pin_of(p)
+                attrs[k] = {**attrs.get(k, {}), 'isPassive': True, **({} if has_gnd else {'requiresGround': False})}
         if attrs: props.append(f'pinAttributes={{{js(attrs)}}}')
     props += [f'layer={js(pc.get("layer", "top"))}', f'pcbX={{{round(pc["center"]["x"], 6)}}}', f'pcbY={{{round(pc["center"]["y"], 6)}}}',
               f'pcbRotation={{{pc["rotation"]}}}', f'schSheetName={js(sheet_of[c["name"]])}']
