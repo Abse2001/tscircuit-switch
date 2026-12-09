@@ -3,7 +3,7 @@
 import React from "react"
 
 export const U15 = (
-  <chip name="U15" supplierPartNumbers={{"jlcpcb": ["C40256"]}} pcbX={20} pcbY={31} pcbRotation="0deg" layer="top" pinLabels={{"pin1": ["PGND", "pin1", "1", "imported_pcb_port_641"], "pin2": ["VIN", "pin2", "2", "imported_pcb_port_642"], "pin3": ["EN", "pin3", "3", "imported_pcb_port_643"], "pin4": ["AGND", "pin4", "4", "imported_pcb_port_644"], "pin5": ["FB_FIXED", "pin5", "5", "imported_pcb_port_645"], "pin6": ["VOS", "pin6", "6", "imported_pcb_port_646"], "pin7": ["SW", "pin7", "7", "imported_pcb_port_647"], "pin8": ["PG", "pin8", "8", "imported_pcb_port_648"], "pin9": ["EP", "pin9", "9", "imported_pcb_port_649"]}} manufacturerPartNumber="TPS62162DSGR" pinAttributes={{"pin1": {"requiresGround": true}, "pin2": {"requiresPower": true}, "pin4": {"requiresGround": true}, "pin9": {"requiresGround": true}, "pin5": {"requiresGround": true}, "pin6": {"requiresPower": true}}} schSheetName="regulators"
+  <chip name="U15" supplierPartNumbers={{"jlcpcb": ["C40256"]}} pcbX={20} pcbY={31} pcbRotation="0deg" layer="top" pinLabels={{"pin1": ["PGND", "pin1", "1", "imported_pcb_port_641"], "pin2": ["VIN", "pin2", "2", "imported_pcb_port_642"], "pin3": ["EN", "pin3", "3", "imported_pcb_port_643"], "pin4": ["AGND", "pin4", "4", "imported_pcb_port_644"], "pin5": ["FB_FIXED", "pin5", "5", "imported_pcb_port_645"], "pin6": ["VOS", "pin6", "6", "imported_pcb_port_646"], "pin7": ["SW", "pin7", "7", "imported_pcb_port_647"], "pin8": ["PG", "pin8", "8", "imported_pcb_port_648"], "pin9": ["EP", "pin9", "9", "imported_pcb_port_649"]}} manufacturerPartNumber="TPS62162DSGR" pinAttributes={{"pin1": {"requiresGround": true}, "pin2": {"requiresPower": true}, "pin4": {"requiresGround": true}, "pin9": {"requiresGround": true}, "pin5": {"requiresGround": true}, "pin6": {"requiresPower": true}}} schSheetName="regulators" schX={3.62} schY={-1.05}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C40256.obj?uuid=2be2baea8d8242eebd2ce617314d92a1", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C40256.step?uuid=2be2baea8d8242eebd2ce617314d92a1", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": 0, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_641", "1"]} pcbX="-0.95mm" pcbY="0.75mm" layer="top" coveredWithSolderMask={false} cornerRadius="0.05mm" width="0.5mm" height="0.25mm" shape="rect" />
@@ -21,7 +21,7 @@ export const U15 = (
 )
 
 export const L15 = (
-  <inductor name="L15" pcbX={23.5} pcbY={31.25} pcbRotation="0deg" layer="top" inductance={2.2e-06} manufacturerPartNumber="SRN3015-2R2M" schSheetName="regulators"
+  <inductor name="L15" pcbX={23.5} pcbY={31.25} pcbRotation="0deg" layer="top" inductance={2.2e-06} manufacturerPartNumber="SRN3015-2R2M" schSheetName="regulators" schX={2.74} schY={-3.15}
     cadModel={{"objUrl": "https://raw.githubusercontent.com/Abse2001/tscircuit-switch/main/mechanical/SRN3015-bourns.obj", "stepUrl": "https://bourns.com/engineering/SRN3015/srn3015.stp"}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_650", "1"]} pcbX="-1.1mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="1mm" height="2.7mm" shape="rect" />
@@ -32,7 +32,7 @@ export const L15 = (
 )
 
 export const C150 = (
-  <capacitor name="C150" supplierPartNumbers={{"jlcpcb": ["C15850"]}} manufacturerPartNumber="CL21A106KAYNNNE" pcbX={17} pcbY={31.25} pcbRotation="90deg" layer="top" capacitance={1e-05} schSheetName="regulators"
+  <capacitor name="C150" supplierPartNumbers={{"jlcpcb": ["C15850"]}} manufacturerPartNumber="CL21A106KAYNNNE" pcbX={17} pcbY={31.25} pcbRotation="90deg" layer="top" capacitance={1e-05} schSheetName="regulators" schX={7.26} schY={-3.15}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15850.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15850.step?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.65}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_652", "1", "left"]} pcbX="-0.9125mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="1.025mm" height="1.4mm" shape="rect" />
@@ -45,7 +45,7 @@ export const C150 = (
 )
 
 export const C151 = (
-  <capacitor name="C151" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={17} pcbY={28.5} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="regulators"
+  <capacitor name="C151" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" pcbX={17} pcbY={28.5} pcbRotation="0deg" layer="top" capacitance={1e-07} schSheetName="regulators" schX={11.22} schY={-3.15}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_654", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -58,7 +58,7 @@ export const C151 = (
 )
 
 export const C152 = (
-  <capacitor name="C152" supplierPartNumbers={{"jlcpcb": ["C12891"]}} manufacturerPartNumber="CL31A226KAHNNNE" pcbX={27} pcbY={31.25} pcbRotation="90deg" layer="top" capacitance={2.2e-05} schSheetName="regulators"
+  <capacitor name="C152" supplierPartNumbers={{"jlcpcb": ["C12891"]}} manufacturerPartNumber="CL31A226KAHNNNE" pcbX={27} pcbY={31.25} pcbRotation="90deg" layer="top" capacitance={2.2e-05} schSheetName="regulators" schX={15.32} schY={-3.15}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C12891.obj?uuid=c6790e9475e1483991d2c64340b24e96", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C12891.step?uuid=c6790e9475e1483991d2c64340b24e96", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": 0, "z": -0.65}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_656", "1", "left"]} pcbX="-1.4625mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="1.125mm" height="1.75mm" shape="rect" />
@@ -71,7 +71,7 @@ export const C152 = (
 )
 
 export const R150 = (
-  <resistor name="R150" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={17} pcbY={26.5} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="regulators"
+  <resistor name="R150" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={17} pcbY={26.5} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="regulators" schX={20.26} schY={-3.15}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_658", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -85,7 +85,7 @@ export const R150 = (
 )
 
 export const R151 = (
-  <resistor name="R151" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={20} pcbY={34.5} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="regulators"
+  <resistor name="R151" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" pcbX={20} pcbY={34.5} pcbRotation="0deg" layer="top" resistance={100000} schSheetName="regulators" schX={3.16} schY={-4.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_660", "1", "left"]} pcbX="-0.51mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.54mm" height="0.64mm" shape="rect" />
@@ -99,7 +99,7 @@ export const R151 = (
 )
 
 export const C639 = (
-  <capacitor name="C639" manufacturerPartNumber="CL10A105KB8NNNC" pcbX={14} pcbY={25.8} pcbRotation="0deg" layer="top" capacitance={1e-06} supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="regulators"
+  <capacitor name="C639" manufacturerPartNumber="CL10A105KB8NNNC" pcbX={14} pcbY={25.8} pcbRotation="0deg" layer="top" capacitance={1e-06} supplierPartNumbers={{"jlcpcb": ["C15849"]}} schSheetName="regulators" schX={8.24} schY={-4.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.step?uuid=ac9b32e974bc448eab36b1293f859dcb", "pcbRotationOffset": 90, "modelOriginPosition": {"x": 0, "y": 0, "z": -0.4}}}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_988", "pin2"]} pcbX="0mm" pcbY="0.700024mm" layer="top" coveredWithSolderMask={false} width="0.8999982mm" height="0.7999984mm" shape="rect" />

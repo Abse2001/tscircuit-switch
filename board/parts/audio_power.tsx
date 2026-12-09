@@ -3,7 +3,7 @@
 import React from "react"
 
 export const U73 = (
-  <chip name="U73" pcbX={64} pcbY={-23.5} pcbRotation="0deg" layer="top" pinLabels={{"pin1": ["IN", "pin1", "1", "imported_pcb_port_455"], "pin2": ["GND", "pin2", "2", "imported_pcb_port_456"], "pin3": ["EN", "pin3", "3", "imported_pcb_port_457"], "pin4": ["NC", "pin4", "4", "imported_pcb_port_458"], "pin5": ["OUT", "pin5", "5", "imported_pcb_port_459"]}} manufacturerPartNumber="TLV75533PDBVR" supplierPartNumbers={{"jlcpcb": ["C404027"]}} pinAttributes={{"pin2": {"requiresGround": true}, "pin4": {"doNotConnect": true}, "pin1": {"requiresPower": true}, "pin5": {"requiresPower": true}}} schSheetName="audio_power"
+  <chip name="U73" pcbX={64} pcbY={-23.5} pcbRotation="0deg" layer="top" pinLabels={{"pin1": ["IN", "pin1", "1", "imported_pcb_port_455"], "pin2": ["GND", "pin2", "2", "imported_pcb_port_456"], "pin3": ["EN", "pin3", "3", "imported_pcb_port_457"], "pin4": ["NC", "pin4", "4", "imported_pcb_port_458"], "pin5": ["OUT", "pin5", "5", "imported_pcb_port_459"]}} manufacturerPartNumber="TLV75533PDBVR" supplierPartNumbers={{"jlcpcb": ["C404027"]}} pinAttributes={{"pin2": {"requiresGround": true}, "pin4": {"doNotConnect": true}, "pin1": {"requiresPower": true}, "pin5": {"requiresPower": true}}} schSheetName="audio_power" schX={3.51} schY={-0.85}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C404027.obj?uuid=460193f9bf2d42e58cf3c2f675b07dc6&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 180}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": -0.049083}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_459", "pin5"]} pcbX="-1.300099mm" pcbY="-0.94996mm" layer="top" coveredWithSolderMask={false} width="1.0999978mm" height="0.5999988mm" shape="rect" />
@@ -27,7 +27,7 @@ export const U73 = (
 )
 
 export const C753 = (
-  <capacitor name="C753" pcbX={68.5} pcbY={-24.5} pcbRotation="0deg" layer="top" capacitance={2.2e-06} manufacturerPartNumber="CC0805KKX5R9BB225" supplierPartNumbers={{"jlcpcb": ["C326581"]}} schSheetName="audio_power"
+  <capacitor name="C753" pcbX={68.5} pcbY={-24.5} pcbRotation="0deg" layer="top" capacitance={2.2e-06} manufacturerPartNumber="CC0805KKX5R9BB225" supplierPartNumbers={{"jlcpcb": ["C326581"]}} schSheetName="audio_power" schX={3.16} schY={-2.75}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C326581.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": -0.65}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_485", "pin2"]} pcbX="0.999998mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="1.4100048mm" height="1.35001mm" shape="rect" />
@@ -49,7 +49,7 @@ export const C753 = (
 )
 
 export const R757 = (
-  <resistor name="R757" pcbX={64} pcbY={-20.3} pcbRotation="0deg" layer="top" resistance={10000} manufacturerPartNumber="0402WGF1002TCE" supplierPartNumbers={{"jlcpcb": ["C25744"]}} schSheetName="audio_power"
+  <resistor name="R757" pcbX={64} pcbY={-20.3} pcbRotation="0deg" layer="top" resistance={10000} manufacturerPartNumber="0402WGF1002TCE" supplierPartNumbers={{"jlcpcb": ["C25744"]}} schSheetName="audio_power" schX={7.96} schY={-2.75}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": 0}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_493", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -63,7 +63,7 @@ export const R757 = (
 )
 
 export const R758 = (
-  <resistor name="R758" pcbX={67} pcbY={-20.3} pcbRotation="0deg" layer="top" resistance={10000} manufacturerPartNumber="0402WGF1002TCE" supplierPartNumbers={{"jlcpcb": ["C25744"]}} schSheetName="audio_power"
+  <resistor name="R758" pcbX={67} pcbY={-20.3} pcbRotation="0deg" layer="top" resistance={10000} manufacturerPartNumber="0402WGF1002TCE" supplierPartNumbers={{"jlcpcb": ["C25744"]}} schSheetName="audio_power" schX={13.18} schY={-2.75}
     cadModel={<cadmodel modelUrl={"https://modelcdn.tscircuit.com/easyeda_models/assets/C25744.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717&cachebust_origin="} positionOffset={{"x": 0, "y": 0, "z": 0}} rotationOffset={{"x": 0, "y": 0, "z": 0}} modelOriginPosition={{"x": 0, "y": -1.2700000070253736e-05, "z": 0}} showAsTranslucentModel={false} />}
     footprint={<footprint>
       <smtpad portHints={["imported_pcb_port_495", "pin2"]} pcbX="0.432816mm" pcbY="0mm" layer="top" coveredWithSolderMask={false} width="0.565658mm" height="0.540004mm" shape="rect" />

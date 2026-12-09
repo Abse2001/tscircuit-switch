@@ -16,8 +16,8 @@ from the same <copperpour> elements, vias and trace ids come out of the same rou
   board/lib/replay.ts        the replay algorithmFn
 
 On top of the routed tree it only adds what the schematic needs, none of which touches the PCB: schematic sheets,
-schSheetName per part, power/ground/passive pin attributes, and it drops noSchematicRepresentation and the old
-schematic coordinates. scripts/check_board_parity.py proves the result against the routed build.
+schSheetName and a schematic position per part (a spaced grid per sheet, replacing the old schematic coordinates),
+power/ground/passive pin attributes, and it drops noSchematicRepresentation. scripts/check_board_parity.py proves the result against the routed build.
 
 Usage: python3 scripts/export_board_tsx.py [design-tree.json] [circuit.json]
 """
@@ -118,6 +118,45 @@ for _ in range(3):   # passives: the sheet of the nearest placed part they share
                 m = min(cand, key=lambda m: math.dist(xy.get(m, (0, 0)), xy.get(n, (0, 0)))); sheet_of[n] = sheet_of[m]; break
 for n in pnames: sheet_of.setdefault(n, 'regulators')
 
+# ---------------------------------------------------------------- schematic layout -----------------------------------
+# Every part gets a place of its own on its sheet, with room for the net labels on its pins, so no label can land on
+# a neighbour: integrated circuits first (largest first), then the two-pin parts in name order, packed in rows.
+# Chip box sizes and pin sides are tscircuit's own (scripts/board_schematic_boxes.json, measured from a build).
+BOXES = json.loads((R / 'scripts/board_schematic_boxes.json').read_text())
+CH, PADX, PADY, GAP, ROW = 0.14, 0.45, 0.55, 0.3, 27.0     # label width per character, label padding, gaps, row width
+# an A4 sheet holds about 31 x 21.6 schematic units inside its margin (tscircuit: 9.24 mm per unit)
+def label_len(n, pin):
+    ls = [len(x) for sp in ports_by_comp[n] if sp.get('pin_number') == pin for x in port_nets[sp['source_port_id']]]
+    return max(ls) if ls else 0
+def cell(c):
+    """(left, right, down, up) extents of a part and its labels around its centre"""
+    n = c['p']['name']
+    if c['t'] == 'chip' or (c['t'] == 'diode' and n in BOXES):
+        b = BOXES.get(n) or {'w': 2.0, 'h': 0.2 * max(2, len(ports_by_comp[n]) // 2) + 0.6, 'sides': {}}
+        ext = {'left': 0.0, 'right': 0.0, 'top': 0.0, 'bottom': 0.0}; over = 0.0
+        for sp in ports_by_comp[n]:
+            pin = sp.get('pin_number'); side = b['sides'].get(f'pin{pin}', 'left'); ln = label_len(n, pin)
+            if not ln: continue
+            if side in ('left', 'right'): ext[side] = max(ext[side], 0.4 + CH * ln + PADX)
+            else: ext[side] = max(ext[side], 0.4 + PADY + 0.3); over = max(over, CH * ln / 2 + PADX - b['w'] / 2)
+        l = max(b['w'] / 2 + ext['left'], b['w'] / 2 + over); r = max(b['w'] / 2 + ext['right'], b['w'] / 2 + over)
+        return l, r, b['h'] / 2 + ext['bottom'] + 0.45, b['h'] / 2 + ext['top'] + 0.45
+    return 0.75 + CH * label_len(n, 1) + PADX, 0.75 + CH * label_len(n, 2) + PADX, 0.75, 0.75
+sch_pos = {}; sheet_height = {}
+ROWS = {'display_bias': 24.0}    # narrower rows where a rail symbol is drawn left of the parts
+for s, _, _ in SHEETS:
+    mine = [c for c in parts if sheet_of[c['p']['name']] == s and ports_by_comp[c['p']['name']]]
+    big = [c for c in mine if c['t'] == 'chip']; small = [c for c in mine if c['t'] != 'chip']
+    big.sort(key=lambda c: -(cell(c)[2] + cell(c)[3]))
+    x = 0.0; y = 0.0; rowh = 0.0
+    for grp in (big, small):
+        if x: y -= rowh + GAP; x = 0.0; rowh = 0.0
+        for c in grp:
+            l, r, d, u = cell(c)
+            if x and x + l + r > ROWS.get(s, ROW): y -= rowh + GAP; x = 0.0; rowh = 0.0
+            sch_pos[c['p']['name']] = (round(x + l, 3), round(y - u, 3)); x += l + r + GAP; rowh = max(rowh, u + d)
+    sheet_height[s] = round(rowh - y, 2)
+
 # ---------------------------------------------------------------- data modules --------------------------------------
 data = {}          # key -> value, hoisted out of the TSX
 def hoist(key, v):
@@ -170,9 +209,9 @@ for c in parts:
     p = dict(c['p']); n = p['name']
     if ports_by_comp[n]:            # a part with pins is drawn; mechanical parts (mounting holes) stay off the schematic
         if p.pop('noSchematicRepresentation', None): added['noSchematicRepresentation removed'] += 1
-        for k in ('schX', 'schY'):
-            if k in p: p.pop(k); added[k + ' removed'] += 1
-        p['schSheetName'] = sheet_of[n]
+        for k in ('schX', 'schY', 'schWidth', 'schHeight', 'schPinSpacing'):
+            if k in p: p.pop(k); added[k + ' replaced' if k in ('schX', 'schY') else k + ' removed'] += 1
+        p['schSheetName'] = sheet_of[n]; p['schX'], p['schY'] = sch_pos[n]
         if c['t'] == 'chip':
             a = pin_attrs(n); have = p.get('pinAttributes') or {}
             merged = {k: {**a.get(k, {}), **have.get(k, {})} for k in list(have) + [k for k in a if k not in have]}
@@ -263,7 +302,7 @@ export const replay = (traces: any[]) => async (_input: any) => {
 ''')
 
 # ---------------------------------------------------------------- index ---------------------------------------------
-bp = dict(tree['p']); bp['schAutoLayoutEnabled'] = True; bp['title'] = 'Linux handheld carrier (CM4 / RK3566 module)'
+bp = dict(tree['p']); bp['schTraceAutoLabelEnabled'] = True; bp['title'] = 'Linux handheld carrier (CM4 / RK3566 module)'
 battrs = '\n    '.join(attr(k, v, 4) for k, v in bp.items())
 sheets = '\n'.join(f'    <schematicsheet name="{s}" displayName={json.dumps(d)} sheetIndex={{{i}}} />' for i, (s, d, _) in enumerate(SHEETS))
 (OUT / 'index.tsx').write_text(GEN + f'''// Four-layer CM4/RK3566 handheld carrier, as routed and checked. tscircuit renders this to the same circuit JSON as
@@ -284,6 +323,6 @@ summary = {'source_tree': str(TREE.relative_to(R)) if TREE.is_relative_to(R) els
            'elements': dict(collections.Counter(c['t'] for c in F)), 'replayed_phases': sum(1 for k in data if k.startswith('replay:')),
            'replayed_traces': sum(len(data[k]) for k in data if k.startswith('replay:')),
            'saved_path_phases': sum(1 for k in data if k.startswith('paths:')), 'sheets': {s: len(by_sheet[s]) for s, _, _ in SHEETS},
-           'schematic_overlay': dict(added), 'data_modules': len(mods)}
+           'schematic_overlay': dict(added), 'sheet_height_units': sheet_height, 'data_modules': len(mods)}
 (OUT / 'export.json').write_text(json.dumps(summary, indent=1) + '\n')
 print(json.dumps(summary))

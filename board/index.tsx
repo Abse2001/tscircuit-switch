@@ -57,7 +57,7 @@ export default () => (
     layers={4}
     material="fr4"
     fanoutPourNetMap={{"inner1": "GND", "inner2": "CTRL_3V3"}}
-    schAutoLayoutEnabled
+    schTraceAutoLabelEnabled
     title="Linux handheld carrier (CM4 / RK3566 module)"
   >
     <schematicsheet name="module" displayName="Compute module connectors" sheetIndex={0} />

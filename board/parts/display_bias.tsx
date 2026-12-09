@@ -3,7 +3,7 @@
 import React from "react"
 
 export const U231 = (
-  <chip name="U231" pinLabels={{"pin1": ["FB1"], "pin2": ["FB4"], "pin3": ["BASE"], "pin4": ["VIN"], "pin5": ["SW1"], "pin6": ["SW2"], "pin7": ["PGND1"], "pin8": ["PGND2"], "pin9": ["SUP"], "pin10": ["VCOM"], "pin11": ["VCOMIN"], "pin12": ["FB3"], "pin13": ["OUT3"], "pin14": ["C2_POS"], "pin15": ["C2_NEG", "MODE"], "pin16": ["C1_POS"], "pin17": ["C1_NEG"], "pin18": ["DRV"], "pin19": ["EP"], "pin20": ["REF"], "pin21": ["FB2"], "pin22": ["COMP"], "pin23": ["ENR"], "pin24": ["EN"], "pin25": ["pin25"]}} pinAttributes={{"pin4": {"requiresPower": true}, "pin7": {"requiresGround": true}, "pin8": {"requiresGround": true}, "pin2": {"requiresGround": true}, "pin3": {"requiresPower": true}, "pin15": {"requiresGround": true}, "pin19": {"requiresGround": true}, "pin23": {"requiresGround": true}, "pin24": {"requiresPower": true}, "pin25": {"requiresGround": true}}} supplierPartNumbers={{"jlcpcb": ["C181658"]}} manufacturerPartNumber="TPS65105PWPR" layer="top" pcbX={12} pcbY={-41.5} pcbRotation={180} connections={{"pin1": "net.LCD_BIAS_FB", "pin2": "net.GND", "pin3": "net.LCD_BIAS_VIN", "pin4": "net.LCD_BIAS_VIN", "pin5": "net.LCD_BIAS_SW", "pin6": "net.LCD_BIAS_SW", "pin7": "net.GND", "pin8": "net.GND", "pin9": "net.LCD_AVDD", "pin10": "net.LCD_VCOM", "pin11": "net.LCD_VCOM_SET", "pin12": "net.LCD_BIAS_FBP", "pin13": "net.LCD_VGH", "pin15": "net.GND", "pin16": "net.LCD_VGH_C1P", "pin17": "net.LCD_VGH_C1N", "pin18": "net.LCD_BIAS_DRVN", "pin19": "net.GND", "pin20": "net.LCD_BIAS_REF", "pin21": "net.LCD_BIAS_FBN", "pin22": "net.LCD_BIAS_COMP", "pin23": "net.GND", "pin24": "net.LCD_BIAS_VIN", "pin25": "net.GND"}} schSheetName="display_bias"
+  <chip name="U231" pinLabels={{"pin1": ["FB1"], "pin2": ["FB4"], "pin3": ["BASE"], "pin4": ["VIN"], "pin5": ["SW1"], "pin6": ["SW2"], "pin7": ["PGND1"], "pin8": ["PGND2"], "pin9": ["SUP"], "pin10": ["VCOM"], "pin11": ["VCOMIN"], "pin12": ["FB3"], "pin13": ["OUT3"], "pin14": ["C2_POS"], "pin15": ["C2_NEG", "MODE"], "pin16": ["C1_POS"], "pin17": ["C1_NEG"], "pin18": ["DRV"], "pin19": ["EP"], "pin20": ["REF"], "pin21": ["FB2"], "pin22": ["COMP"], "pin23": ["ENR"], "pin24": ["EN"], "pin25": ["pin25"]}} pinAttributes={{"pin4": {"requiresPower": true}, "pin7": {"requiresGround": true}, "pin8": {"requiresGround": true}, "pin2": {"requiresGround": true}, "pin3": {"requiresPower": true}, "pin15": {"requiresGround": true}, "pin19": {"requiresGround": true}, "pin23": {"requiresGround": true}, "pin24": {"requiresPower": true}, "pin25": {"requiresGround": true}}} supplierPartNumbers={{"jlcpcb": ["C181658"]}} manufacturerPartNumber="TPS65105PWPR" layer="top" pcbX={12} pcbY={-41.5} pcbRotation={180} connections={{"pin1": "net.LCD_BIAS_FB", "pin2": "net.GND", "pin3": "net.LCD_BIAS_VIN", "pin4": "net.LCD_BIAS_VIN", "pin5": "net.LCD_BIAS_SW", "pin6": "net.LCD_BIAS_SW", "pin7": "net.GND", "pin8": "net.GND", "pin9": "net.LCD_AVDD", "pin10": "net.LCD_VCOM", "pin11": "net.LCD_VCOM_SET", "pin12": "net.LCD_BIAS_FBP", "pin13": "net.LCD_VGH", "pin15": "net.GND", "pin16": "net.LCD_VGH_C1P", "pin17": "net.LCD_VGH_C1N", "pin18": "net.LCD_BIAS_DRVN", "pin19": "net.GND", "pin20": "net.LCD_BIAS_REF", "pin21": "net.LCD_BIAS_FBN", "pin22": "net.LCD_BIAS_COMP", "pin23": "net.GND", "pin24": "net.LCD_BIAS_VIN", "pin25": "net.GND"}} schSheetName="display_bias" schX={3.38} schY={-1.85}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C181658.obj?uuid=201b76eaa53c49c78e9369cc2765b531", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C181658.step?uuid=201b76eaa53c49c78e9369cc2765b531", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": 0, "z": -0.65}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} pcbX="-3.57505mm" pcbY="-2.873248mm" width="0.3430016mm" height="1.746504mm" radius="0.1715008mm" shape="pill" />
@@ -41,7 +41,7 @@ export const U231 = (
 )
 
 export const U232 = (
-  <chip name="U232" pinLabels={{"pin1": ["OUT"], "pin2": ["GND"], "pin3": ["N_OC"], "pin4": ["EN"], "pin5": ["IN"]}} pinAttributes={{"pin2": {"requiresGround": true}, "pin1": {"requiresPower": true}, "pin4": {"requiresPower": true}, "pin5": {"requiresPower": true}}} supplierPartNumbers={{"jlcpcb": ["C24593"]}} manufacturerPartNumber="TPS2051BDBVR" layer="top" pcbX={23.25} pcbY={-33.5} pcbRotation={90} connections={{"pin1": "net.LCD_BIAS_VIN", "pin2": "net.GND", "pin4": "net.CTRL_3V3", "pin5": "net.SYS_5V"}} schSheetName="display_bias"
+  <chip name="U232" pinLabels={{"pin1": ["OUT"], "pin2": ["GND"], "pin3": ["N_OC"], "pin4": ["EN"], "pin5": ["IN"]}} pinAttributes={{"pin2": {"requiresGround": true}, "pin1": {"requiresPower": true}, "pin4": {"requiresPower": true}, "pin5": {"requiresPower": true}}} supplierPartNumbers={{"jlcpcb": ["C24593"]}} manufacturerPartNumber="TPS2051BDBVR" layer="top" pcbX={23.25} pcbY={-33.5} pcbRotation={90} connections={{"pin1": "net.LCD_BIAS_VIN", "pin2": "net.GND", "pin4": "net.CTRL_3V3", "pin5": "net.SYS_5V"}} schSheetName="display_bias" schX={10.48} schY={-0.85}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C24593.obj?uuid=460193f9bf2d42e58cf3c2f675b07dc6", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C24593.step?uuid=460193f9bf2d42e58cf3c2f675b07dc6", "pcbRotationOffset": 180, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.049083}}}
     footprint={<footprint>
       <smtpad portHints={["pin5"]} pcbX="-1.300099mm" pcbY="-0.94996mm" width="1.0999978mm" height="0.5999988mm" shape="rect" />
@@ -65,7 +65,7 @@ export const U232 = (
 )
 
 export const L230 = (
-  <inductor name="L230" inductance="4.7uH" supplierPartNumbers={{"jlcpcb": ["C78804"]}} manufacturerPartNumber="SWPA6045S4R7MT" layer="top" pcbX={14.6} pcbY={-33.6} pcbRotation={180} connections={{"pin1": "net.LCD_BIAS_VIN", "pin2": "net.LCD_BIAS_SW"}} schSheetName="display_bias"
+  <inductor name="L230" inductance="4.7uH" supplierPartNumbers={{"jlcpcb": ["C78804"]}} manufacturerPartNumber="SWPA6045S4R7MT" layer="top" pcbX={14.6} pcbY={-33.6} pcbRotation={180} connections={{"pin1": "net.LCD_BIAS_VIN", "pin2": "net.LCD_BIAS_SW"}} schSheetName="display_bias" schX={2.88} schY={-4.75}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C78804.obj?uuid=38d40b1b5688411c9194395505ca5302", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C78804.step?uuid=38d40b1b5688411c9194395505ca5302", "pcbRotationOffset": 90, "modelOriginPosition": {"x": -2.5400000026820635e-05, "y": -2.5399999913133797e-05, "z": -0.01}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} pcbX="-2.602992mm" pcbY="0mm" width="2.4740108mm" height="5.0200052mm" shape="rect" />
@@ -79,7 +79,7 @@ export const L230 = (
 )
 
 export const D230 = (
-  <diode name="D230" pinLabels={{"pin1": ["cathode", "neg"], "pin2": ["anode", "pos"]}} supplierPartNumbers={{"jlcpcb": ["C2480"]}} manufacturerPartNumber="SS14" layer="top" pcbX={7.33} pcbY={-33.38} pcbRotation={0} connections={{"pin1": "net.LCD_AVDD", "pin2": "net.LCD_BIAS_SW"}} schSheetName="display_bias"
+  <diode name="D230" pinLabels={{"pin1": ["cathode", "neg"], "pin2": ["anode", "pos"]}} supplierPartNumbers={{"jlcpcb": ["C2480"]}} manufacturerPartNumber="SS14" layer="top" pcbX={7.33} pcbY={-33.38} pcbRotation={0} connections={{"pin1": "net.LCD_AVDD", "pin2": "net.LCD_BIAS_SW"}} schSheetName="display_bias" schX={8.24} schY={-4.75}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2480.obj?uuid=2ad98c37c5614ad18681cbd22e4725e1", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2480.step?uuid=2ad98c37c5614ad18681cbd22e4725e1", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2699999956566899e-05, "z": -1.05}}}
     footprint={<footprint>
       <smtpad portHints={["pin2", "anode", "pos"]} pcbX="1.964944mm" pcbY="0mm" width="1.5199868mm" height="1.6800068mm" shape="rect" />
@@ -103,7 +103,7 @@ export const D230 = (
 )
 
 export const D231 = (
-  <chip name="D231" pinLabels={{"pin1": ["A1"], "pin2": ["K2"], "pin3": ["A"]}} supplierPartNumbers={{"jlcpcb": ["C8592"]}} manufacturerPartNumber="BAT54S KL4" layer="top" pcbX={6.01} pcbY={-43.37} pcbRotation={270} connections={{"pin1": "net.LCD_VGL", "pin2": "net.GND", "pin3": "net.LCD_VGL_PUMP"}} schSheetName="display_bias" pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}, "pin3": {"isPassive": true}}}
+  <chip name="D231" pinLabels={{"pin1": ["A1"], "pin2": ["K2"], "pin3": ["A"]}} supplierPartNumbers={{"jlcpcb": ["C8592"]}} manufacturerPartNumber="BAT54S KL4" layer="top" pcbX={6.01} pcbY={-43.37} pcbRotation={270} connections={{"pin1": "net.LCD_VGL", "pin2": "net.GND", "pin3": "net.LCD_VGL_PUMP"}} schSheetName="display_bias" schX={15.98} schY={-0.75} pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}, "pin3": {"isPassive": true}}}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C8592.obj?uuid=cefd4596db214da394d9632b2b88f8f2", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C8592.step?uuid=cefd4596db214da394d9632b2b88f8f2", "pcbRotationOffset": 90, "modelOriginPosition": {"x": 1.2699999956566899e-05, "y": 0, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} pcbX="1.235075mm" pcbY="-0.94996mm" width="1.0700004mm" height="0.5999988mm" shape="rect" />
@@ -119,7 +119,7 @@ export const D231 = (
 )
 
 export const C2309 = (
-  <capacitor name="C2309" capacitance="100nF" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" layer="top" pcbX={25.61} pcbY={-35.3} pcbRotation={90} connections={{"pin1": "net.SYS_5V", "pin2": "net.GND"}} schSheetName="display_bias"
+  <capacitor name="C2309" capacitance="100nF" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" layer="top" pcbX={25.61} pcbY={-35.3} pcbRotation={90} connections={{"pin1": "net.SYS_5V", "pin2": "net.GND"}} schSheetName="display_bias" schX={13.32} schY={-4.75}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.420116mm" pcbY="0mm" width="0.499999mm" height="0.540004mm" shape="rect" />
@@ -141,7 +141,7 @@ export const C2309 = (
 )
 
 export const C2310 = (
-  <capacitor name="C2310" capacitance="22uF" supplierPartNumbers={{"jlcpcb": ["C45783"]}} manufacturerPartNumber="CL21A226MAQNNNE" layer="top" pcbX={20.3} pcbY={-33.6} pcbRotation={90} connections={{"pin1": "net.LCD_BIAS_VIN", "pin2": "net.GND"}} schSheetName="display_bias"
+  <capacitor name="C2310" capacitance="22uF" supplierPartNumbers={{"jlcpcb": ["C45783"]}} manufacturerPartNumber="CL21A226MAQNNNE" layer="top" pcbX={20.3} pcbY={-33.6} pcbRotation={90} connections={{"pin1": "net.LCD_BIAS_VIN", "pin2": "net.GND"}} schSheetName="display_bias" schX={18.12} schY={-4.75}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C45783.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C45783.step?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.65}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.999998mm" pcbY="0mm" width="1.4100048mm" height="1.35001mm" shape="rect" />
@@ -163,7 +163,7 @@ export const C2310 = (
 )
 
 export const C2311 = (
-  <capacitor name="C2311" capacitance="100nF" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" layer="top" pcbX={16.79} pcbY={-37.88} pcbRotation={90} connections={{"pin1": "net.LCD_BIAS_VIN", "pin2": "net.GND"}} schSheetName="display_bias"
+  <capacitor name="C2311" capacitance="100nF" supplierPartNumbers={{"jlcpcb": ["C1525"]}} manufacturerPartNumber="CL05B104KO5NNNC" layer="top" pcbX={16.79} pcbY={-37.88} pcbRotation={90} connections={{"pin1": "net.LCD_BIAS_VIN", "pin2": "net.GND"}} schSheetName="display_bias" schX={2.88} schY={-6.55}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1525.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.420116mm" pcbY="0mm" width="0.499999mm" height="0.540004mm" shape="rect" />
@@ -185,7 +185,7 @@ export const C2311 = (
 )
 
 export const C2312 = (
-  <capacitor name="C2312" capacitance="22uF" supplierPartNumbers={{"jlcpcb": ["C45783"]}} manufacturerPartNumber="CL21A226MAQNNNE" layer="top" pcbX={4.44} pcbY={-35.97} pcbRotation={0} connections={{"pin1": "net.LCD_AVDD", "pin2": "net.GND"}} schSheetName="display_bias"
+  <capacitor name="C2312" capacitance="22uF" supplierPartNumbers={{"jlcpcb": ["C45783"]}} manufacturerPartNumber="CL21A226MAQNNNE" layer="top" pcbX={4.44} pcbY={-35.97} pcbRotation={0} connections={{"pin1": "net.LCD_AVDD", "pin2": "net.GND"}} schSheetName="display_bias" schX={7.12} schY={-6.55}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C45783.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C45783.step?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.65}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.999998mm" pcbY="0mm" width="1.4100048mm" height="1.35001mm" shape="rect" />
@@ -207,7 +207,7 @@ export const C2312 = (
 )
 
 export const C2313 = (
-  <capacitor name="C2313" capacitance="22uF" supplierPartNumbers={{"jlcpcb": ["C45783"]}} manufacturerPartNumber="CL21A226MAQNNNE" layer="top" pcbX={4.07} pcbY={-37.95} pcbRotation={0} connections={{"pin1": "net.LCD_AVDD", "pin2": "net.GND"}} schSheetName="display_bias"
+  <capacitor name="C2313" capacitance="22uF" supplierPartNumbers={{"jlcpcb": ["C45783"]}} manufacturerPartNumber="CL21A226MAQNNNE" layer="top" pcbX={4.07} pcbY={-37.95} pcbRotation={0} connections={{"pin1": "net.LCD_AVDD", "pin2": "net.GND"}} schSheetName="display_bias" schX={11.36} schY={-6.55}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C45783.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C45783.step?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.65}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.999998mm" pcbY="0mm" width="1.4100048mm" height="1.35001mm" shape="rect" />
@@ -229,7 +229,7 @@ export const C2313 = (
 )
 
 export const R2311 = (
-  <resistor name="R2311" resistance="348kohm" supplierPartNumbers={{"jlcpcb": ["C25780"]}} manufacturerPartNumber="0402WGF3483TCE" layer="top" pcbX={17.3} pcbY={-40.2} pcbRotation={0} connections={{"pin1": "net.LCD_AVDD", "pin2": "net.LCD_BIAS_FB"}} schSheetName="display_bias"
+  <resistor name="R2311" resistance="348kohm" supplierPartNumbers={{"jlcpcb": ["C25780"]}} manufacturerPartNumber="0402WGF3483TCE" layer="top" pcbX={17.3} pcbY={-40.2} pcbRotation={0} connections={{"pin1": "net.LCD_AVDD", "pin2": "net.LCD_BIAS_FB"}} schSheetName="display_bias" schX={15.6} schY={-6.55}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25780.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25780.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -243,7 +243,7 @@ export const R2311 = (
 )
 
 export const R2312 = (
-  <resistor name="R2312" resistance="47kohm" supplierPartNumbers={{"jlcpcb": ["C25792"]}} manufacturerPartNumber="0402WGF4702TCE" layer="top" pcbX={17.3} pcbY={-41.6} pcbRotation={0} connections={{"pin1": "net.LCD_BIAS_FB", "pin2": "net.GND"}} schSheetName="display_bias"
+  <resistor name="R2312" resistance="47kohm" supplierPartNumbers={{"jlcpcb": ["C25792"]}} manufacturerPartNumber="0402WGF4702TCE" layer="top" pcbX={17.3} pcbY={-41.6} pcbRotation={0} connections={{"pin1": "net.LCD_BIAS_FB", "pin2": "net.GND"}} schSheetName="display_bias" schX={21.38} schY={-6.55}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25792.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25792.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -257,7 +257,7 @@ export const R2312 = (
 )
 
 export const C2314 = (
-  <capacitor name="C2314" capacitance="10pF" supplierPartNumbers={{"jlcpcb": ["C32949"]}} manufacturerPartNumber="CL05C100JB5NNNC" layer="top" pcbX={19.1} pcbY={-40.2} pcbRotation={90} connections={{"pin1": "net.LCD_AVDD", "pin2": "net.LCD_BIAS_FB"}} schSheetName="display_bias"
+  <capacitor name="C2314" capacitance="10pF" supplierPartNumbers={{"jlcpcb": ["C32949"]}} manufacturerPartNumber="CL05C100JB5NNNC" layer="top" pcbX={19.1} pcbY={-40.2} pcbRotation={90} connections={{"pin1": "net.LCD_AVDD", "pin2": "net.LCD_BIAS_FB"}} schSheetName="display_bias" schX={2.32} schY={-8.35}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C32949.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C32949.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.420116mm" pcbY="0mm" width="0.499999mm" height="0.540004mm" shape="rect" />
@@ -279,7 +279,7 @@ export const C2314 = (
 )
 
 export const R2319 = (
-  <resistor name="R2319" resistance="4.7kohm" supplierPartNumbers={{"jlcpcb": ["C25900"]}} manufacturerPartNumber="0402WGF4701TCE" layer="top" pcbX={14.21} pcbY={-46.12} pcbRotation={0} connections={{"pin1": "net.LCD_BIAS_COMP", "pin2": "net.LCD_BIAS_COMP_RC"}} schSheetName="display_bias"
+  <resistor name="R2319" resistance="4.7kohm" supplierPartNumbers={{"jlcpcb": ["C25900"]}} manufacturerPartNumber="0402WGF4701TCE" layer="top" pcbX={14.21} pcbY={-46.12} pcbRotation={0} connections={{"pin1": "net.LCD_BIAS_COMP", "pin2": "net.LCD_BIAS_COMP_RC"}} schSheetName="display_bias" schX={8.38} schY={-8.35}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25900.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25900.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -293,7 +293,7 @@ export const R2319 = (
 )
 
 export const C2316 = (
-  <capacitor name="C2316" capacitance="2.2nF" supplierPartNumbers={{"jlcpcb": ["C1604"]}} manufacturerPartNumber="0603B222K500NT" layer="top" pcbX={16.98} pcbY={-44.87} pcbRotation={90} connections={{"pin1": "net.LCD_BIAS_COMP_RC", "pin2": "net.GND"}} schSheetName="display_bias"
+  <capacitor name="C2316" capacitance="2.2nF" supplierPartNumbers={{"jlcpcb": ["C1604"]}} manufacturerPartNumber="0603B222K500NT" layer="top" pcbX={16.98} pcbY={-44.87} pcbRotation={90} connections={{"pin1": "net.LCD_BIAS_COMP_RC", "pin2": "net.GND"}} schSheetName="display_bias" schX={15.56} schY={-8.35}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1604.obj?uuid=ac9b32e974bc448eab36b1293f859dcb", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1604.step?uuid=ac9b32e974bc448eab36b1293f859dcb", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": 0, "z": -0.4}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.700024mm" pcbY="0mm" width="0.7999984mm" height="0.8999982mm" shape="rect" />
@@ -315,7 +315,7 @@ export const C2316 = (
 )
 
 export const C2321 = (
-  <capacitor name="C2321" capacitance="220nF" supplierPartNumbers={{"jlcpcb": ["C16772"]}} manufacturerPartNumber="CL05B224KO5NNNC" layer="top" pcbX={12.47} pcbY={-46.57} pcbRotation={90} connections={{"pin1": "net.LCD_BIAS_REF", "pin2": "net.GND"}} schSheetName="display_bias"
+  <capacitor name="C2321" capacitance="220nF" supplierPartNumbers={{"jlcpcb": ["C16772"]}} manufacturerPartNumber="CL05B224KO5NNNC" layer="top" pcbX={12.47} pcbY={-46.57} pcbRotation={90} connections={{"pin1": "net.LCD_BIAS_REF", "pin2": "net.GND"}} schSheetName="display_bias" schX={20.36} schY={-8.35}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C16772.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C16772.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.420116mm" pcbY="0mm" width="0.499999mm" height="0.540004mm" shape="rect" />
@@ -337,7 +337,7 @@ export const C2321 = (
 )
 
 export const C2322 = (
-  <capacitor name="C2322" capacitance="220nF" supplierPartNumbers={{"jlcpcb": ["C5378"]}} manufacturerPartNumber="CL21B224KBFNNNE" layer="top" pcbX={9.76} pcbY={-46.68} pcbRotation={0} connections={{"pin1": "net.LCD_BIAS_DRVN", "pin2": "net.LCD_VGL_PUMP"}} schSheetName="display_bias"
+  <capacitor name="C2322" capacitance="220nF" supplierPartNumbers={{"jlcpcb": ["C5378"]}} manufacturerPartNumber="CL21B224KBFNNNE" layer="top" pcbX={9.76} pcbY={-46.68} pcbRotation={0} connections={{"pin1": "net.LCD_BIAS_DRVN", "pin2": "net.LCD_VGL_PUMP"}} schSheetName="display_bias" schX={3.02} schY={-10.15}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C5378.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C5378.step?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.65}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.999998mm" pcbY="0mm" width="1.4100048mm" height="1.35001mm" shape="rect" />
@@ -359,7 +359,7 @@ export const C2322 = (
 )
 
 export const C2323 = (
-  <capacitor name="C2323" capacitance="220nF" supplierPartNumbers={{"jlcpcb": ["C5378"]}} manufacturerPartNumber="CL21B224KBFNNNE" layer="top" pcbX={3.2} pcbY={-43.87} pcbRotation={90} connections={{"pin1": "net.LCD_VGL", "pin2": "net.GND"}} schSheetName="display_bias"
+  <capacitor name="C2323" capacitance="220nF" supplierPartNumbers={{"jlcpcb": ["C5378"]}} manufacturerPartNumber="CL21B224KBFNNNE" layer="top" pcbX={3.2} pcbY={-43.87} pcbRotation={90} connections={{"pin1": "net.LCD_VGL", "pin2": "net.GND"}} schSheetName="display_bias" schX={8.38} schY={-10.15}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C5378.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C5378.step?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.65}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.999998mm" pcbY="0mm" width="1.4100048mm" height="1.35001mm" shape="rect" />
@@ -381,7 +381,7 @@ export const C2323 = (
 )
 
 export const R2313 = (
-  <resistor name="R2313" resistance="499kohm" supplierPartNumbers={{"jlcpcb": ["C25793"]}} manufacturerPartNumber="0402WGF4993TCE" layer="top" pcbX={16.41} pcbY={-46.89} pcbRotation={0} connections={{"pin1": "net.LCD_VGL", "pin2": "net.LCD_BIAS_FBN"}} schSheetName="display_bias"
+  <resistor name="R2313" resistance="499kohm" supplierPartNumbers={{"jlcpcb": ["C25793"]}} manufacturerPartNumber="0402WGF4993TCE" layer="top" pcbX={16.41} pcbY={-46.89} pcbRotation={0} connections={{"pin1": "net.LCD_VGL", "pin2": "net.LCD_BIAS_FBN"}} schSheetName="display_bias" schX={12.48} schY={-10.15}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25793.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25793.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -395,7 +395,7 @@ export const R2313 = (
 )
 
 export const R2314 = (
-  <resistor name="R2314" resistance="100kohm" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" layer="top" pcbX={17.61} pcbY={-42.89} pcbRotation={0} connections={{"pin1": "net.LCD_BIAS_FBN", "pin2": "net.LCD_BIAS_REF"}} schSheetName="display_bias"
+  <resistor name="R2314" resistance="100kohm" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" layer="top" pcbX={17.61} pcbY={-42.89} pcbRotation={0} connections={{"pin1": "net.LCD_BIAS_FBN", "pin2": "net.LCD_BIAS_REF"}} schSheetName="display_bias" schX={18.54} schY={-10.15}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -409,7 +409,7 @@ export const R2314 = (
 )
 
 export const C2324 = (
-  <capacitor name="C2324" capacitance="220nF" supplierPartNumbers={{"jlcpcb": ["C5378"]}} manufacturerPartNumber="CL21B224KBFNNNE" layer="top" pcbX={1.21} pcbY={-45.6} pcbRotation={90} connections={{"pin1": "net.LCD_VGH_C1P", "pin2": "net.LCD_VGH_C1N"}} schSheetName="display_bias"
+  <capacitor name="C2324" capacitance="220nF" supplierPartNumbers={{"jlcpcb": ["C5378"]}} manufacturerPartNumber="CL21B224KBFNNNE" layer="top" pcbX={1.21} pcbY={-45.6} pcbRotation={90} connections={{"pin1": "net.LCD_VGH_C1P", "pin2": "net.LCD_VGH_C1N"}} schSheetName="display_bias" schX={2.74} schY={-11.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C5378.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C5378.step?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.65}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.999998mm" pcbY="0mm" width="1.4100048mm" height="1.35001mm" shape="rect" />
@@ -431,7 +431,7 @@ export const C2324 = (
 )
 
 export const C2326 = (
-  <capacitor name="C2326" capacitance="220nF" supplierPartNumbers={{"jlcpcb": ["C5378"]}} manufacturerPartNumber="CL21B224KBFNNNE" layer="top" pcbX={-0.76} pcbY={-45.37} pcbRotation={90} connections={{"pin1": "net.LCD_VGH", "pin2": "net.GND"}} schSheetName="display_bias"
+  <capacitor name="C2326" capacitance="220nF" supplierPartNumbers={{"jlcpcb": ["C5378"]}} manufacturerPartNumber="CL21B224KBFNNNE" layer="top" pcbX={-0.76} pcbY={-45.37} pcbRotation={90} connections={{"pin1": "net.LCD_VGH", "pin2": "net.GND"}} schSheetName="display_bias" schX={7.96} schY={-11.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C5378.obj?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C5378.step?uuid=b87ab0c5465a48b3a1c9a6dac8d30bc5", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.65}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.999998mm" pcbY="0mm" width="1.4100048mm" height="1.35001mm" shape="rect" />
@@ -453,7 +453,7 @@ export const C2326 = (
 )
 
 export const R2315 = (
-  <resistor name="R2315" resistance="205kohm" supplierPartNumbers={{"jlcpcb": ["C26997"]}} manufacturerPartNumber="0402WGF2053TCE" layer="top" pcbX={7.2} pcbY={-40.25} pcbRotation={90} connections={{"pin1": "net.LCD_VGH", "pin2": "net.LCD_BIAS_FBP"}} schSheetName="display_bias"
+  <resistor name="R2315" resistance="205kohm" supplierPartNumbers={{"jlcpcb": ["C26997"]}} manufacturerPartNumber="0402WGF2053TCE" layer="top" pcbX={7.2} pcbY={-40.25} pcbRotation={90} connections={{"pin1": "net.LCD_VGH", "pin2": "net.LCD_BIAS_FBP"}} schSheetName="display_bias" schX={12.06} schY={-11.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C26997.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C26997.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -467,7 +467,7 @@ export const R2315 = (
 )
 
 export const R2316 = (
-  <resistor name="R2316" resistance="15kohm" supplierPartNumbers={{"jlcpcb": ["C25756"]}} manufacturerPartNumber="0402WGF1502TCE" layer="top" pcbX={5.6} pcbY={-39.92} pcbRotation={180} connections={{"pin1": "net.LCD_BIAS_FBP", "pin2": "net.GND"}} schSheetName="display_bias"
+  <resistor name="R2316" resistance="15kohm" supplierPartNumbers={{"jlcpcb": ["C25756"]}} manufacturerPartNumber="0402WGF1502TCE" layer="top" pcbX={5.6} pcbY={-39.92} pcbRotation={180} connections={{"pin1": "net.LCD_BIAS_FBP", "pin2": "net.GND"}} schSheetName="display_bias" schX={18.12} schY={-11.95}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25756.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25756.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -481,7 +481,7 @@ export const R2316 = (
 )
 
 export const R2317 = (
-  <resistor name="R2317" resistance="200kohm" supplierPartNumbers={{"jlcpcb": ["C25764"]}} manufacturerPartNumber="0402WGF2003TCE" layer="top" pcbX={9.68} pcbY={-36.3} pcbRotation={270} connections={{"pin1": "net.LCD_AVDD", "pin2": "net.LCD_VCOM_SET"}} schSheetName="display_bias"
+  <resistor name="R2317" resistance="200kohm" supplierPartNumbers={{"jlcpcb": ["C25764"]}} manufacturerPartNumber="0402WGF2003TCE" layer="top" pcbX={9.68} pcbY={-36.3} pcbRotation={270} connections={{"pin1": "net.LCD_AVDD", "pin2": "net.LCD_VCOM_SET"}} schSheetName="display_bias" schX={2.32} schY={-13.75}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25764.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25764.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -495,7 +495,7 @@ export const R2317 = (
 )
 
 export const R2318 = (
-  <resistor name="R2318" resistance="100kohm" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" layer="top" pcbX={8.53} pcbY={-36.35} pcbRotation={90} connections={{"pin1": "net.LCD_VCOM_SET", "pin2": "net.GND"}} schSheetName="display_bias"
+  <resistor name="R2318" resistance="100kohm" supplierPartNumbers={{"jlcpcb": ["C25741"]}} manufacturerPartNumber="0402WGF1003TCE" layer="top" pcbX={8.53} pcbY={-36.35} pcbRotation={90} connections={{"pin1": "net.LCD_VCOM_SET", "pin2": "net.GND"}} schSheetName="display_bias" schX={8.38} schY={-13.75}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C25741.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.432816mm" pcbY="0mm" width="0.565658mm" height="0.540004mm" shape="rect" />
@@ -509,7 +509,7 @@ export const R2318 = (
 )
 
 export const C2327 = (
-  <capacitor name="C2327" capacitance="1nF" supplierPartNumbers={{"jlcpcb": ["C1523"]}} manufacturerPartNumber="0402B102K500NT" layer="top" pcbX={7.38} pcbY={-36.4} pcbRotation={90} connections={{"pin1": "net.LCD_VCOM_SET", "pin2": "net.GND"}} schSheetName="display_bias"
+  <capacitor name="C2327" capacitance="1nF" supplierPartNumbers={{"jlcpcb": ["C1523"]}} manufacturerPartNumber="0402B102K500NT" layer="top" pcbX={7.38} pcbY={-36.4} pcbRotation={90} connections={{"pin1": "net.LCD_VCOM_SET", "pin2": "net.GND"}} schSheetName="display_bias" schX={13.18} schY={-13.75}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1523.obj?uuid=32fe2cf9314f444ca2785a33c2db7189", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C1523.step?uuid=32fe2cf9314f444ca2785a33c2db7189", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": -0.25}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.420116mm" pcbY="0mm" width="0.499999mm" height="0.540004mm" shape="rect" />
@@ -531,7 +531,7 @@ export const C2327 = (
 )
 
 export const C2328 = (
-  <capacitor name="C2328" capacitance="1uF" supplierPartNumbers={{"jlcpcb": ["C15849"]}} manufacturerPartNumber="CL10A105KB8NNNC" layer="top" pcbX={0.62} pcbY={-41.35} pcbRotation={0} connections={{"pin1": "net.LCD_VCOM", "pin2": "net.GND"}} schSheetName="display_bias"
+  <capacitor name="C2328" capacitance="1uF" supplierPartNumbers={{"jlcpcb": ["C15849"]}} manufacturerPartNumber="CL10A105KB8NNNC" layer="top" pcbX={0.62} pcbY={-41.35} pcbRotation={0} connections={{"pin1": "net.LCD_VCOM", "pin2": "net.GND"}} schSheetName="display_bias" schX={17.42} schY={-13.75}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.obj?uuid=ac9b32e974bc448eab36b1293f859dcb", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C15849.step?uuid=ac9b32e974bc448eab36b1293f859dcb", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": 0, "z": -0.4}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} pcbX="0.700024mm" pcbY="0mm" width="0.7999984mm" height="0.8999982mm" shape="rect" />

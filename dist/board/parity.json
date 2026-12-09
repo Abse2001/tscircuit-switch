@@ -1,0 +1,88 @@
+{
+ "routed": {
+  "file": "dist/carrier-display/circuit.json",
+  "sha256": "22a659c5541f316c78f21f473934e0ebc6817df1558df7706ff066b25f4ee827",
+  "elements": 16747
+ },
+ "board": {
+  "file": "dist/board/circuit.json",
+  "sha256": "a0f2fc572617dd77b7c47f60ac7d225b2c6681af3ee3f3dc187da73e7386ab95",
+  "elements": 16747,
+  "schematic_elements": {
+   "schematic_sheet": 20,
+   "schematic_component": 351,
+   "schematic_text": 907,
+   "schematic_group": 1,
+   "schematic_port": 1505,
+   "schematic_line": 20,
+   "schematic_symbol": 2,
+   "schematic_path": 30,
+   "schematic_rect": 2,
+   "schematic_trace": 1115,
+   "schematic_net_label": 226
+  }
+ },
+ "same_counts": true,
+ "same_order": true,
+ "counts": {
+  "source_component": 352,
+  "source_port": 1665,
+  "source_net": 315,
+  "source_trace": 2362,
+  "pcb_component": 392,
+  "pcb_smtpad": 1495,
+  "pcb_plated_hole": 10,
+  "pcb_hole": 10,
+  "pcb_port": 1665,
+  "pcb_trace": 755,
+  "pcb_via": 922,
+  "pcb_copper_pour": 1325
+ },
+ "same_ids": {
+  "source_component": true,
+  "source_port": true,
+  "source_net": true,
+  "source_trace": true,
+  "pcb_component": true,
+  "pcb_smtpad": true,
+  "pcb_port": true,
+  "pcb_trace": true,
+  "pcb_via": true,
+  "pcb_copper_pour": true
+ },
+ "different_keys": {},
+ "allowed_differences": {
+  "source_port.requires_ground": {
+   "elements": 186,
+   "why": "pinAttributes for the schematic pin checks"
+  },
+  "source_port.requires_power": {
+   "elements": 85,
+   "why": "pinAttributes for the schematic pin checks"
+  },
+  "source_port.is_passive": {
+   "elements": 234,
+   "why": "pinAttributes for the schematic pin checks"
+  },
+  "source_board.title": {
+   "elements": 1,
+   "why": "board title"
+  }
+ },
+ "pin_warnings_resolved": {
+  "source_component_pins_underspecified_warning": {
+   "routed": 38,
+   "board": 0
+  },
+  "source_no_ground_pin_defined_warning": {
+   "routed": 38,
+   "board": 0
+  },
+  "source_no_power_pin_defined_warning": {
+   "routed": 40,
+   "board": 0
+  }
+ },
+ "problems": [],
+ "pass": true
+}

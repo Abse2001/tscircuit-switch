@@ -1,0 +1,24 @@
+{
+ "sha256": "a0f2fc572617dd77b7c47f60ac7d225b2c6681af3ee3f3dc187da73e7386ab95",
+ "seconds": 251,
+ "counts": {
+  "source_component": 352,
+  "pcb_trace": 755,
+  "pcb_via": 922,
+  "pcb_copper_pour": 1325,
+  "schematic_component": 351,
+  "schematic_trace": 1115,
+  "schematic_net_label": 226,
+  "schematic_sheet": 20
+ },
+ "findings": {
+  "source_refdes_convention_warning": 44,
+  "pcb_connector_not_in_accessible_orientation_warning": 3,
+  "source_missing_manufacturer_part_number_warning": 1,
+  "pcb_component_missing_courtyard_warning": 1,
+  "pcb_autorouting_error": 1,
+  "pcb_port_not_connected_error": 79,
+  "pcb_trace_style_warning": 130,
+  "pcb_copper_pour_isolated_warning": 813
+ }
+}
