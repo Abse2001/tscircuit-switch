@@ -70,4 +70,4 @@ for name in FIRST+[k for k in N.P if k not in FIRST]:
  print(name,part,x,y,rot,round(best[0],2),flush=True)
 out=Path(R/'evidence/display/dsi-panel');out.mkdir(parents=True,exist_ok=True)
 (out/'placement.json').write_text(json.dumps({'baseline_sha256':sha,'side':'top','c602':{'x':C602[0],'y':C602[1],'rot':0},'placement':placed},indent=1)+'\n')
-(out/'netlist.json').write_text(json.dumps({'parts':{k:{'key':v[0],'jlcpcb':N.LIB[v[0]][3],'basic':N.LIB[v[0]][4],'nets':{str(p):n for p,n in v[1].items()}}for k,v in N.P.items()},'joins':N.JOINS},indent=1)+'\n')
+(out/'netlist.json').write_text(json.dumps({'parts':{k:{'key':v[0],'jlcpcb':N.LIB[v[0]][3],'basic':N.LIB[v[0]][4],'nets':{str(p):n for p,n in v[1].items()}}for k,v in N.P.items()},'joins':N.JOINS,'remap':{k:{str(a):b for a,b in v.items()}for k,v in N.REMAP.items()}},indent=1)+'\n')

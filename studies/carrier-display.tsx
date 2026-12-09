@@ -4,7 +4,11 @@
 //    FPC-05F-30PH20 (JLC C2856808), fed straight from the module's DSI1 (4 lanes + clock). Replaces the 50-pin RGB
 //    connector of the ICN6211 design (the ICN6211 and every other DSI-to-RGB bridge are discontinued at JLCPCB).
 //  - U231 TPS65105 from SYS_5V through U232 TPS2051B (EN on CTRL_3V3): AVDD 9.63 V, VGL -6.05 V, VGH 17.8 V, VCOM
-//    3.21 V; U233 TPS61165 backlight at 182 mA, PWM from the module (GPIO18); panel reset from GPIO24.
+//    3.21 V; U233 TPS61165 backlight at 182 mA, PWM from the module (GPIO18, J1.49); panel reset from GPIO24 (J1.45).
+//  - J121: capacitive touch glass (GT911) on the module's display I2C (J1.82/80), INT GPIO23, RESET GPIO22, VDD from
+//    the module's 3.3 V; 4.7k pull-ups and 100 nF beside it.
+//  - TP601-605 / TP971-975: bare SWD probe pads (clock, data, reset, supply, ground) for the RP2040 and the STM32.
+//  - TP641/642, TP651/652: haptic motor solder pads on the DRV2605L outputs; R2325 pulls the hub's VBUS_DET up.
 //  - C602 (MCU decoupling) moves from the bottom side to the top, beside the MCU, joined through the planes.
 // Parts and nets come from scripts/display_panel_netlist.py via evidence/display/dsi-panel/{netlist,placement}.json.
 // DISPLAY_STAGE=parts builds parts + joins only (planning baseline); otherwise the routing plan is applied:
@@ -36,11 +40,12 @@ import{A_0402WGF3483TCE}from'../imports/display/C25780';
 import{A_0402WGF4993TCE}from'../imports/display/C25793';
 import{A_0402WGF2053TCE}from'../imports/display/C26997';
 import{FRC0603F1R10TS}from'../imports/display/C2930139';
+import{TestPad1}from'../imports/testpad/TP1';import{TestPad15}from'../imports/testpad/TP15';import{A_0402WGF1002TCE}from'../imports/models/C25744';
 const COMP:Record<string,any>={FPC30:FPC_05F_30PH20,TPS65105:TPS65105PWPR,TPS2051B:TPS2051BDBVR,TPS61165:TPS61165DBVR,BAT54S:BAT54S_KL4,SS14,
  L4u7:SWPA6045S4R7MT,L22u:SWPA6045S220MT,C100n:CL05B104KO5NNNC,C220n:CL05B224KO5NNNC,C220n50:CL21B224KBFNNNE,C22u:CL21A226MAQNNNE,
  C4u7:CL21A475KAQNNNE,C1u:CL10A105KB8NNNC,C1n:A_0402B102K500NT,C2n2:A_0603B222K500NT,C10p:CL05C100JB5NNNC,R100k:A_0402WGF1003TCE,
  R200k:A_0402WGF2003TCE,R47k:A_0402WGF4702TCE,R15k:A_0402WGF1502TCE,R4k7:A_0402WGF4701TCE,R348k:A_0402WGF3483TCE,R499k:A_0402WGF4993TCE,
- R205k:A_0402WGF2053TCE,R1R1:FRC0603F1R10TS};
+ R205k:A_0402WGF2053TCE,R1R1:FRC0603F1R10TS,TP1:TestPad1,TP15:TestPad15,R10k:A_0402WGF1002TCE};
 const PARTS=process.env.DISPLAY_STAGE==='parts';
 const p=PARTS?null:JSON.parse(readFileSync(process.env.DISPLAY_PLAN??'evidence/routing/carrier-display/routing-plan.json','utf8'));
 const NL=JSON.parse(readFileSync('evidence/display/dsi-panel/netlist.json','utf8'));
@@ -68,7 +73,9 @@ const C602_OLD='.C602 > .pin1';
 const applied:Record<string,number>={};export const replacementsApplied=()=>applied;
 const sub=(t:any)=>{const a=p?.replacements?.find((a:any)=>a.replaces_track===t.pcb_trace_id);if(a)applied[a.replaces_track]=(applied[a.replaces_track]??0)+1;return a?{...t,route:a.route}:t;};
 const run=async(paths:any[],prefix:string,input:any)=>{const s=await savedLocalFanout({paths,trace_id_prefix:prefix,net_source_trace_ids:input.connections.map((x:any)=>x.source_trace_id)})(input);let out:any[]=[];s.on('complete',(ev:any)=>{out=ev.traces;});s.start();return out;};
-const isOldJ120=(c:string)=>c.startsWith('.J120 >');
+// ... and J121's old CTP_VDD pin tie (pins 7-8 join MODULE_3V3: the plan ties them)
+const FIXED=[59];
+const isOldJ120=(c:string)=>c.startsWith('.J120 >')||c==='.J121 > .pin7'||c==='.J121 > .pin8';
 export default()=>{
  if(p&&(createHash('sha256').update(readFileSync('dist/carrier-hdmi/circuit.json')).digest('hex')!==p.replay_baseline_sha256||p.incomplete))throw Error('Incomplete carrier display plan');
  const seen:Record<string,number>={};
@@ -79,7 +86,10 @@ export default()=>{
   if(e.type==='autoroutingphase'&&q.phaseIndex===68&&q.name==='relocated-display-vcom'){seen.vcom=(seen.vcom??0)+1;return null;}
   if(e.type==='autoroutingphase'&&q.name==='display-connector-local-ties'){
    seen.ties=(seen.ties??0)+1;q.connections=q.connections.filter((c:string)=>!isOldJ120(c));q.pcbTracePaths=q.pcbTracePaths.filter((t:any)=>!isOldJ120(t.connection));
+   if(!q.connections.length&&!q.pcbTracePaths.length)return null;   // nothing of the phase is left
   }
+  // touch glass J121: its I2C, reset, interrupt and supply pins move onto the module's nets (display_panel_netlist REMAP)
+  if(e.type==='chip'&&NL.remap?.[q.name]){seen.remap=(seen.remap??0)+1;q.connections={...q.connections,...Object.fromEntries(Object.entries(NL.remap[q.name]).map(([pin,n])=>['pin'+pin,'net.'+n]))};}
   if(e.type==='capacitor'&&q.name==='C602'){seen.c602=(seen.c602??0)+1;q.layer='top';q.pcbX=PL.c602.x;q.pcbY=PL.c602.y;q.pcbRotation=`${PL.c602.rot}deg`;}
   if(e.type==='autoroutingphase'&&q.phaseIndex===80&&q.name==='ctrl-3v3-final-escape'){
    seen.c602path=CPLAN.paths.filter((x:any)=>x.connection===C602_OLD).length;
@@ -89,7 +99,10 @@ export default()=>{
   if(p&&e.type==='autoroutingphase'&&q.algorithmFn&&p.replacements?.some((r:any)=>r.replaces_track.startsWith(`saved_phase_null_${q.phaseIndex}_`)||r.phase===q.phaseIndex)){
    const f0=q.algorithmFn;q.algorithmFn=async(input:any)=>{const solver=await f0(input);return{on(event:string,cb:any){solver.on(event,event==='complete'?(ev:any)=>cb({...ev,traces:ev.traces.map(sub)}):cb);},start(){solver.start();},stop(){solver.stop();}};};
   }
-  if(p&&e.type==='autoroutingphase'&&!q.algorithmFn&&p.replacements?.some((r:any)=>r.replaces_track.startsWith(`saved_phase_null_${q.phaseIndex}_`))){
+  // saved phases whose nets gain an SWD pad (AON_FAULT_N: 59) replay as fixed fanout traces: a saved
+  // phase must join every port of its nets, and the pads are joined later, in phase 127
+  if(e.type==='autoroutingphase'&&!q.algorithmFn&&(FIXED.includes(q.phaseIndex)||p?.replacements?.some((r:any)=>r.replaces_track.startsWith(`saved_phase_null_${q.phaseIndex}_`)))){
+   seen.fixed=(seen.fixed??0)+(FIXED.includes(q.phaseIndex)?1:0);
    const prefix=`saved_phase_null_${q.phaseIndex}_`;const traces=old.filter((t:any)=>t.type==='pcb_trace'&&t.pcb_trace_id.startsWith(prefix)).map((t:any)=>sub({...t,route:clean(t.route)}));
    if(traces.length!==q.pcbTracePaths?.length)throw Error(`Incomplete replay of phase ${q.phaseIndex}`);
    q.pcbTracePaths=undefined;q.autorouter='fanout';q.algorithmFn=async()=>fixed(traces);
@@ -105,6 +118,6 @@ export default()=>{
   return cloneElement(e,q,...Children.toArray(q.children).map(visit));
  }
  const out=visit(Base()) as React.ReactElement<any>;
- if(seen.j120!==1||seen.vcom!==1||seen.ties!==1||seen.c602!==1||seen.c602path!==1||seen.ctrl!==1||seen.sys!==1||seen.host!==1)throw Error('Unexpected carrier display scope '+JSON.stringify(seen));
+ if(seen.j120!==1||seen.vcom!==1||seen.ties!==1||seen.c602!==1||seen.c602path!==1||seen.ctrl!==1||seen.sys!==1||seen.host!==1||seen.fixed!==FIXED.length||seen.remap!==Object.keys(NL.remap??{}).length)throw Error('Unexpected carrier display scope '+JSON.stringify(seen));
  return cloneElement(out,{},...Children.toArray(out.props.children),...parts(),...JOINS.map(([a,b],i)=><trace key={'display-join-'+i} path={[a,b]}/>));
 };

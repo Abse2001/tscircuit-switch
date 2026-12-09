@@ -38,7 +38,11 @@ LIB={'FPC30':('../imports/display/C2856808','FPC_05F_30PH20','imports/display/C2
  'R348k':('../imports/display/C25780','A_0402WGF3483TCE','imports/display/C25780.tsx','C25780',False),
  'R499k':('../imports/display/C25793','A_0402WGF4993TCE','imports/display/C25793.tsx','C25793',False),
  'R205k':('../imports/display/C26997','A_0402WGF2053TCE','imports/display/C26997.tsx','C26997',False),
- 'R1R1':('../imports/display/C2930139','FRC0603F1R10TS','imports/display/C2930139.tsx','C2930139',False)}
+ 'R1R1':('../imports/display/C2930139','FRC0603F1R10TS','imports/display/C2930139.tsx','C2930139',False),
+ # bare 1.0 mm copper test pad (no part, nothing to assemble): SWD probe points
+ 'TP1':('../imports/testpad/TP1','TestPad1','imports/testpad/TP1.tsx','',False),
+ 'TP15':('../imports/testpad/TP15','TestPad15','imports/testpad/TP15.tsx','',False),
+ 'R10k':('../imports/models/C25744','A_0402WGF1002TCE','imports/models/C25744.tsx','C25744',True)}
 V3='CTRL_3V3'
 # J120: the panel's 30-pin tail (datasheet pin table). U/D low and L/R high as on the RGB design (scan direction is
 # confirmed on the first panel); STBYB high (display on; the driver controls reset only); VDD on CTRL_3V3.
@@ -59,7 +63,7 @@ tps={1:'LCD_BIAS_FB',2:'GND',3:'LCD_BIAS_VIN',4:'LCD_BIAS_VIN',5:'LCD_BIAS_SW',6
  10:'LCD_VCOM',11:'LCD_VCOM_SET',12:'LCD_BIAS_FBP',13:'LCD_VGH',15:'GND',16:'LCD_VGH_C1P',17:'LCD_VGH_C1N',18:'LCD_BIAS_DRVN',
  19:'GND',20:'LCD_BIAS_REF',21:'LCD_BIAS_FBN',22:'LCD_BIAS_COMP',23:'GND',24:'LCD_BIAS_VIN',25:'GND'}
 # TPS61165 (SOT-23-6): 1 VIN, 2 CTRL, 3 SW, 4 GND, 5 COMP, 6 FB. 200 mV / 1.1 ohm = 182 mA (panel: 180 mA typ).
-# CTRL is the module's PWM pin (CM4 GPIO18, J2.49) with a 100k pull-down: backlight off until Linux drives it.
+# CTRL is the module's PWM pin (CM4 GPIO18, J1.49) with a 100k pull-down: backlight off until Linux drives it.
 bl={1:'SYS_5V',2:'LCD_BL_PWM',3:'LCD_BL_SW',4:'GND',5:'LCD_BL_COMP',6:'LCD_LED_K'}
 # name -> (part, {pin: net}, placement anchor: ('xy',x,y) or (component,pin))
 # bias boost stage in U231's pin order (north row, east to west: FB, GND, VIN, VIN, SW, SW, GND, GND, AVDD, VCOM...):
@@ -96,8 +100,28 @@ P={'J120':('FPC30',panel,('xy',32.,-45.)),
  'R2321':('R100k',{1:'LCD_BL_PWM',2:'GND'},('U233',2)),
  'C2307':('C1u',{1:V3,2:'GND'},('J120',28)),'C2308':('C100n',{1:V3,2:'GND'},('J120',29)),
  'R2322':('R100k',{1:'LCD_RESET_N',2:'GND'},('J120',27))}
-# module pins: panel reset on CM4 GPIO24 (J2.45), backlight PWM on CM4 GPIO18 (J2.49, PWM0)
-JOINS=[('.J2 > .pin45','net.LCD_RESET_N'),('.J2 > .pin49','net.LCD_BL_PWM')]
+# capacitive touch glass on J121 (10-pin 0.5 mm FPC, GT911 controller; the F07 panel itself has no touch): its I2C
+# rides the module's display I2C bus (SDA0/SCL0, J1.82/J1.80, the bus the CM4 gives its DSI/CSI peripherals), INT on
+# GPIO23 (J1.47), RESET on GPIO22 (J1.46); VDD from the module's 3.3 V output (J1.84/86), so the glass is unpowered
+# whenever the module is and never back-feeds the module's I2C pins. 4.7k pull-ups and 100 nF at the connector (the
+# module's own pull-ups, if any, sit in parallel). J121's nets are renamed onto the module's in the study (REMAP).
+P.update({'R2323':('R4k7',{1:'DISPLAY_I2C_SDA',2:'MODULE_3V3'},('J121',2)),'R2324':('R4k7',{1:'DISPLAY_I2C_SCL',2:'MODULE_3V3'},('J121',3)),
+ 'C2332':('C100n',{1:'MODULE_3V3',2:'GND'},('J121',7))})
+REMAP={'J121':{2:'DISPLAY_I2C_SDA',3:'DISPLAY_I2C_SCL',4:'CTP_RESET',5:'CTP_INT',7:'MODULE_3V3',8:'MODULE_3V3'}}
+# SWD probe pads beside the two MCUs (bare copper, top side): clock, data, reset, the MCU's supply (probe reference) and
+# ground. RP2040 U60: RUN is its reset. STM32 U97: NRST sits on AON_FAULT_N (with PA8).
+for _n,_m in(('TP60',[('CTRL_SWCLK',('U60',24)),('CTRL_SWDIO',('U60',25)),('CTRL_RUN',('U60',26)),(V3,('U60',22)),('GND',('U60',24))]),
+ ('TP97',[('POWER_SWCLK',('U97',37)),('POWER_SWDIO',('U97',34)),('AON_FAULT_N',('U97',29)),('AON_3V3',('U97',36)),('GND',('U97',37))])):
+ for _i,(_net,_anc) in enumerate(_m):P[f'{_n}{_i+1}']=('TP1',{1:_net},_anc)
+# haptic motors (LRA or ERM, wired): 1.5 mm solder pads on the DRV2605L outputs, beside each driver
+for _n,_u,_side in(('TP64','U64','LEFT'),('TP65','U65','RIGHT')):
+ P[_n+'1']=('TP15',{1:f'HAPTIC_{_side}_OUT_P'},(_u,7));P[_n+'2']=('TP15',{1:f'HAPTIC_{_side}_OUT_N'},(_u,9))
+# USB2517 VBUS_DET (U10.44, HUB_ATTACH_ENABLE): the hub sits behind the module's always-present host port, so it is
+# pulled up to the hub's 3.3 V (10k) and attaches as soon as it is powered
+P['R2325']=('R10k',{1:'HUB_ATTACH_ENABLE',2:'HUB_3V3'},('U10',44))
+# module pins: panel reset on CM4 GPIO24 (J1.45), backlight PWM on CM4 GPIO18 (J1.49, PWM0); touch RESET on GPIO22
+# (J1.46), INT on GPIO23 (J1.47)
+JOINS=[('.J1 > .pin45','net.LCD_RESET_N'),('.J1 > .pin49','net.LCD_BL_PWM'),('.J1 > .pin46','net.CTP_RESET'),('.J1 > .pin47','net.CTP_INT')]
 def pads(part):
  """smtpad list [(pin,x,y,w,h)] in footprint coordinates, from the imported TSX"""
  src=(R/LIB[part][2]).read_text();out=[]

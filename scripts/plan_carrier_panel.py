@@ -12,8 +12,10 @@ Jobs, in order (each one a bounded A* search against every copper object placed 
      and every CTRL_3V3 pad to the inner2 plane (a stub plus a via beside the pad; C602 included).
   4. Local nets of the bias supply (U231), backlight (U233) and panel rails: one tree per net, pin to nearest
      connected pin, small-signal nets first, then the rails, with rip-up and retry.
-  5. Module GPIO lines: LCD_RESET_N (J2.45) and LCD_BL_PWM (J2.49).
+  5. Module GPIO lines: LCD_RESET_N (J1.45, GPIO24) and LCD_BL_PWM (J1.49, GPIO18).
   6. SYS_5V feeds of U232, U233 and their capacitors (phase 124).
+  7. Late additions: two ground drops for parts the slow lines cut off, the touch glass J121 to the module (I2C on
+     J1.82/80, RESET J1.46, INT J1.47, the module's 3.3 V) with its pull-ups and 100 nF, and the SWD probe pads.
 Phases: CTRL_3V3 -> ctrl-3v3-final-escape (80), SYS_5V -> system-local-5v (124), the rest ->
 aon-local-ground-restoration (127). Routes are cached in order (DISPLAY_CACHE) so a rerun replays the jobs that
 already succeeded; every replayed route is checked again.
@@ -181,7 +183,7 @@ def phase_of(net):return{'CTRL_3V3':'ctrl-3v3-final-escape','SYS_5V':'system-loc
 # rail widths: boost switch nodes and inputs 0.5 mm (TPS65105 and TPS61165 inductor current up to about 0.8 A
 # peak), backlight anode/cathode and the panel rails 0.3 mm (tens of mA), signals 0.15 mm
 WIDTH={'LCD_BIAS_SW':.5,'LCD_BIAS_VIN':.5,'LCD_BL_SW':.5,'SYS_5V':.5,'LCD_AVDD':.4,'LCD_LED_A':.3,'LCD_LED_K':.3,'LCD_VGH':.3,'LCD_VGL':.3,
- 'LCD_VGH_C1P':.3,'LCD_VGH_C1N':.3,'LCD_VGL_PUMP':.3,'LCD_BIAS_DRVN':.3,'LCD_VCOM':.3,'GND':.3,'CTRL_3V3':.3}
+ 'LCD_VGH_C1P':.3,'LCD_VGH_C1N':.3,'LCD_VGL_PUMP':.3,'LCD_BIAS_DRVN':.3,'LCD_VCOM':.3,'GND':.3,'CTRL_3V3':.3,'MODULE_3V3':.25,'HAPTIC_LEFT_OUT_P':.25,'HAPTIC_LEFT_OUT_N':.25,'HAPTIC_RIGHT_OUT_P':.25,'HAPTIC_RIGHT_OUT_N':.25}
 FLOOR={'LCD_BIAS_SW':.3,'LCD_BIAS_VIN':.3,'LCD_BL_SW':.3,'SYS_5V':.3,'LCD_AVDD':.2,'LCD_LED_A':.2,'LCD_LED_K':.2}
 def width(net):return WIDTH.get(net,.15)
 ports_of={}
@@ -197,21 +199,37 @@ for tid in RELAY:
 # U231's exposed pad joins its GND pins 7 (south row) and 19 (north row) straight across (no via in pad)
 jobs.append(('tie','GND',('U231',25),('U231',7)));jobs.append(('tie','GND',('U231',25),('U231',19)))
 EP={('U231',25)}
+# parts added after the panel plan was finished (touch pull-ups, SWD pads): their jobs go last so the cache replays
+LATE={k for k in NEW if k.startswith('TP')}|{'R2323','R2324','C2332','R2325'}
 for net in('GND','CTRL_3V3'):
  for k in sorted(ports_of[net]):
-  if k[0]in NEW and k not in EP:jobs.append(('drop',net,k,None))
+  if k[0]in NEW and k[0]not in LATE and k not in EP:jobs.append(('drop',net,k,None))
 SMALL=['LCD_BIAS_FB','LCD_BIAS_REF','LCD_BIAS_FBN','LCD_BIAS_FBP','LCD_VCOM_SET','LCD_BIAS_COMP','LCD_BIAS_COMP_RC','LCD_BL_COMP','LCD_VGH_C1P','LCD_VGH_C1N','LCD_BIAS_DRVN','LCD_VGL_PUMP']
 RAILS=['LCD_BIAS_SW','LCD_BIAS_VIN','LCD_BL_SW','LCD_VGL','LCD_VGH','LCD_VCOM','LCD_LED_K','LCD_LED_A','LCD_AVDD']
 # the boost output (D230's cathode to U231's AVDD pin) first and short
 PRELINK={'LCD_AVDD':[(('D230',1),('U231',9))]}
 for n_,ls_ in PRELINK.items():
  for a_,b_ in ls_:jobs.append(('link',n_,a_,b_))
-TREES=SMALL+RAILS+['LCD_BL_PWM','LCD_RESET_N']   # PWM first: J2.49 leaves west, across J2.45's (RESET_N) column
+TREES=SMALL+RAILS+['LCD_BL_PWM','LCD_RESET_N']   # module GPIO18 (J1.49) and GPIO24 (J1.45), across the board
 for n in TREES:jobs.append(('tree',n,None,None))
 jobs.append(('sys',None,None,None))
 # existing parts whose only ground was a top-pour sliver that the panel's slow lines now cross: a short drop (last, after the cached jobs) of their own
 jobs.append(('drop','GND',('Y60',2),None))
 jobs.append(('drop','GND',('C609',2),None))   # C609: the nearest via room is past C602's pads (wider box below)
+# touch glass J121 to the module (J1): I2C, reset, interrupt and the module's 3.3 V (nearest MODULE_3V3 pin), then
+# its pull-ups and decoupling; SWD probe pads to their MCU pins (supply/reset to the nearest pin of the net)
+for n_,a_,b_ in(('CTP_INT',('J121',5),('J1',47)),('CTP_RESET',('J121',4),('J1',46)),('DISPLAY_I2C_SDA',('J121',2),('J1',82)),
+ ('DISPLAY_I2C_SCL',('J121',3),('J1',80)),('MODULE_3V3',('J121',7),None)):jobs.append(('link2',n_,a_,b_))
+for n_,a_,b_ in(('MODULE_3V3',('J121',8),('J121',7)),('DISPLAY_I2C_SDA',('R2323',1),('J121',2)),('DISPLAY_I2C_SCL',('R2324',1),('J121',3)),('MODULE_3V3',('R2323',2),('J121',7)),
+ ('MODULE_3V3',('R2324',2),('J121',8)),('MODULE_3V3',('C2332',1),('J121',8))):jobs.append(('link2',n_,a_,b_))
+jobs.append(('drop','GND',('C2332',2),None))
+for t_,g_ in(('TP601',('U60',24)),('TP602',('U60',25)),('TP603',None),('TP971',('U97',37)),('TP972',('U97',34)),('TP973',None),('TP974',None)):
+ jobs.append(('link2',net_of((t_,1)),(t_,1),g_))
+for t_ in('TP604','TP605','TP975'):jobs.append(('drop',net_of((t_,1)),(t_,1),None))
+# haptic motor pads to the DRV2605L outputs; the hub's VBUS_DET pull-up
+for t_,g_ in(('TP641',('U64',7)),('TP642',('U64',9)),('TP651',('U65',7)),('TP652',('U65',9)),('R2325',('U10',44))):
+ jobs.append(('link2',net_of((t_,1)),(t_,1),g_))
+jobs.append(('link2','HUB_3V3',('R2325',2),None))
 if os.environ.get('DSI_ONLY')=='1':jobs=[j for j in jobs if j[0]in('dsi','relay')]
 # ---------------------------------------------------------------- run ---------------------------------------------
 CACHE=Path(os.environ.get('DISPLAY_CACHE',str(E/'route-cache.json')))
@@ -300,7 +318,9 @@ while JI[0]+1<len(jobs):
     a,b=PV(k),PV(d);far=math.dist(a[:2],b[:2])>15
     print('seg',net,k,d,flush=True)
     def seg():
-     if far:return search(net,a,b,TBI,6,around(a,b,m=10),.1,secs=900)
+     if far:
+      try:return search(net,a,b,TBI,6,around(a,b,m=10),.1,secs=900)
+      except RuntimeError:return search(net,a,b,ALL,8,around(a,b,m=18),.1,secs=2400,tag='wide')   # long module lines: any layer, wider box
      try:return search(net,a,b,TB,2,around(a,b,m=4),.05,secs=240)
      except RuntimeError:
       try:return search(net,a,b,TBI,4,around(a,b,m=8),.05,secs=240)
@@ -318,7 +338,7 @@ while JI[0]+1<len(jobs):
     while True:
      try:r=seg();break
      except RuntimeError:
-      if tries>=3 or RIP[0]<=0:raise
+      if tries>=3 or RIP[0]<=0 or far:raise   # a long line's straight corridor says nothing about what blocks it
       zone=LineString([a[:2],b[:2]]).buffer(1.2);cand={}
       for o in c.objects:
        n_=o['net']
@@ -340,6 +360,12 @@ while JI[0]+1<len(jobs):
    jw=.2 if s[0]=='J120'else .15 if s==('C609',2)else None   # J120 pads: 0.2 mm out of the 0.5 mm pitch row
    guard=[{'id':'pending-pad','kind':'wire','net':'PAD_GUARD','layers':{a[2]},'g':Point(P(*q)[:2]).buffer(.55)}for q in PENDING if q!=s and .8<math.dist(P(*q)[:2],a[:2])<3]
    r=search(net,a,None,layers,1,around(a,m=5. if s==('C609',2) else 2.5),.05,plane=pl,secs=120,w=jw,extra=guard,tag=('w.2'if jw else'')+'+pp');add(net,r,s,'drop')
+  elif kind=='link2':
+   if g is None:g=min((q for q in ports_of[net]if q[0]not in NEW and q!=s),key=lambda q:math.dist(c.ports[q][:2],c.ports[s][:2]))
+   a,b=P(*s),P(*g);d_=math.dist(a[:2],b[:2]);print('link2',net,s,g,round(d_,1),flush=True)
+   try:r=search(net,a,b,TB,2,around(a,b,m=3),.05,secs=240)if d_<15 else search(net,a,b,TBI,6,around(a,b,m=10),.1,secs=1500)
+   except RuntimeError:r=search(net,a,b,TBI if d_<15 else ALL,8,around(a,b,m=6 if d_<15 else 18),.05 if d_<15 else .1,secs=600 if d_<15 else 2400,tag='wide')
+   add(net,r,s,'signal'if width(net)<=.15 else'power')
   elif kind=='sys':
    src=[q for q in ports_of['SYS_5V']if q[0]not in NEW]
    for k in sorted(q for q in ports_of['SYS_5V']if q[0]in NEW):

@@ -1,0 +1,17 @@
+{
+  "mainEntrypoint": "board/index.tsx",
+  "alwaysUseLatestTscircuitOnCloud": false,
+  "ignoredFiles": [
+    "dist/**",
+    "evidence/**",
+    "studies/**",
+    "circuits/**",
+    "mechanical/**",
+    "publication-receipts/**",
+    "scripts/**",
+    "imports/**",
+    "index.tsx",
+    "**/__pycache__/**"
+  ],
+  "buildCommand": "npx tscircuit build board/index.tsx --ignore-errors"
+}

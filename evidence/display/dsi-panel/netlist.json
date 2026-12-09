@@ -416,16 +416,182 @@
     "1": "LCD_RESET_N",
     "2": "GND"
    }
+  },
+  "R2323": {
+   "key": "R4k7",
+   "jlcpcb": "C25900",
+   "basic": true,
+   "nets": {
+    "1": "DISPLAY_I2C_SDA",
+    "2": "MODULE_3V3"
+   }
+  },
+  "R2324": {
+   "key": "R4k7",
+   "jlcpcb": "C25900",
+   "basic": true,
+   "nets": {
+    "1": "DISPLAY_I2C_SCL",
+    "2": "MODULE_3V3"
+   }
+  },
+  "C2332": {
+   "key": "C100n",
+   "jlcpcb": "C1525",
+   "basic": true,
+   "nets": {
+    "1": "MODULE_3V3",
+    "2": "GND"
+   }
+  },
+  "TP601": {
+   "key": "TP1",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "CTRL_SWCLK"
+   }
+  },
+  "TP602": {
+   "key": "TP1",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "CTRL_SWDIO"
+   }
+  },
+  "TP603": {
+   "key": "TP1",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "CTRL_RUN"
+   }
+  },
+  "TP604": {
+   "key": "TP1",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "CTRL_3V3"
+   }
+  },
+  "TP605": {
+   "key": "TP1",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "GND"
+   }
+  },
+  "TP971": {
+   "key": "TP1",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "POWER_SWCLK"
+   }
+  },
+  "TP972": {
+   "key": "TP1",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "POWER_SWDIO"
+   }
+  },
+  "TP973": {
+   "key": "TP1",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "AON_FAULT_N"
+   }
+  },
+  "TP974": {
+   "key": "TP1",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "AON_3V3"
+   }
+  },
+  "TP975": {
+   "key": "TP1",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "GND"
+   }
+  },
+  "TP641": {
+   "key": "TP15",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "HAPTIC_LEFT_OUT_P"
+   }
+  },
+  "TP642": {
+   "key": "TP15",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "HAPTIC_LEFT_OUT_N"
+   }
+  },
+  "TP651": {
+   "key": "TP15",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "HAPTIC_RIGHT_OUT_P"
+   }
+  },
+  "TP652": {
+   "key": "TP15",
+   "jlcpcb": "",
+   "basic": false,
+   "nets": {
+    "1": "HAPTIC_RIGHT_OUT_N"
+   }
+  },
+  "R2325": {
+   "key": "R10k",
+   "jlcpcb": "C25744",
+   "basic": true,
+   "nets": {
+    "1": "HUB_ATTACH_ENABLE",
+    "2": "HUB_3V3"
+   }
   }
  },
  "joins": [
   [
-   ".J2 > .pin45",
+   ".J1 > .pin45",
    "net.LCD_RESET_N"
   ],
   [
-   ".J2 > .pin49",
+   ".J1 > .pin49",
    "net.LCD_BL_PWM"
+  ],
+  [
+   ".J1 > .pin46",
+   "net.CTP_RESET"
+  ],
+  [
+   ".J1 > .pin47",
+   "net.CTP_INT"
   ]
- ]
+ ],
+ "remap": {
+  "J121": {
+   "2": "DISPLAY_I2C_SDA",
+   "3": "DISPLAY_I2C_SCL",
+   "4": "CTP_RESET",
+   "5": "CTP_INT",
+   "7": "MODULE_3V3",
+   "8": "MODULE_3V3"
+  }
+ }
 }
