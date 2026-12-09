@@ -1,6 +1,15 @@
 # Jobs of scripts/plan_carrier_power.py (exec'd there): H hand route, A search, Dr ground drops.
 VB='USB_C_INPUT_VBUS';G='GND';SYS='BAT_SYS';BP='LIPO_1S_POS_ISOLATED';BN='LIPO_1S_NEG_ISOLATED';B5='BOOST_5V';V5='SYS_5V';EN='PACK_BUS_EN';M5='MODULE_5V'
 STAGE=int(os.environ.get('POWER_STAGE_N','99'))
+def island_pad(net,comps):
+ """the pad of these parts nearest to the net's copper routed so far"""
+ ks=[k for k,v in c.port_nets.items()if net in v and k[0]in comps]
+ return min(ks,key=lambda k:math.dist(P(k)[:2],nearest(net,P(k))[:2]))
+def J(net,comps,widths,**kw):
+ k=island_pad(net,comps);n=len(failures)
+ for w in widths:
+  if A(net,k,None,w=w,tag=f'w{w}',fat=w<.6,**kw):del failures[n:];return True
+ return False
 # ---- 1. charger power stage (U300 rotated 270: PMID/SW1/GND/SW2/SYS pads face east, VBUS north, BAT south) ----------
 # VBUS: C300 sits on the pin column; a 0.6 mm trace down to pins 2/3 (pin 2 leaves on a 0.1 mm stub: the corner pad 1
 # is 0.07 mm from it in the land pattern)
@@ -130,15 +139,6 @@ if STAGE>=6:
  done={('U302',9),('U305',9),('U302',5),('U305',5),('U300',27),('U300',13),('U300',11),('U300',10),('C335',2),('C334',2),('C340',2),('C336',2)}
  gp=sorted(k for k,v in c.port_nets.items()if k[0]in NEW and'GND'in v and k not in done)
  for k in gp:Dr(k,n=2 if k[0]in two or k in(('Q300',1),('Q300',3),('U301',3))else 1,w=.3 if k[0][0]=='C'else .2)
-def island_pad(net,comps):
- """the pad of these parts nearest to the net's copper routed so far"""
- ks=[k for k,v in c.port_nets.items()if net in v and k[0]in comps]
- return min(ks,key=lambda k:math.dist(P(k)[:2],nearest(net,P(k))[:2]))
-def J(net,comps,widths,**kw):
- k=island_pad(net,comps);n=len(failures)
- for w in widths:
-  if A(net,k,None,w=w,tag=f'w{w}',fat=w<.6,**kw):del failures[n:];return True
- return False
 if STAGE>=7:
  # ---- 7. long rails ---------------------------------------------------------------------------------------------
  LONG=dict(layers=TBI,maxvias=6,step=.1,secs=1500,hw=1.6)
