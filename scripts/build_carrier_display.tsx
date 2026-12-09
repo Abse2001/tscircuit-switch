@@ -2,7 +2,7 @@
 import{Circuit}from'@tscircuit/core';import{readFileSync,writeFileSync,mkdirSync}from'node:fs';import{createHash}from'node:crypto';import{convertCircuitJsonToPcbSvg}from'circuit-to-svg';import Board,{replacementsApplied}from'../studies/carrier-display';
 const PARTS=process.env.DISPLAY_STAGE==='parts';
 const p=PARTS?{groups:{ctrl:{paths:[]},sys:{paths:[]},host:{paths:[]},vcom:{paths:[]}}}:JSON.parse(readFileSync(process.env.DISPLAY_PLAN??'evidence/routing/carrier-display/routing-plan.json','utf8'));
-const all=[...p.groups.ctrl.paths,...p.groups.sys.paths,...p.groups.host.paths,...p.groups.vcom.paths];
+const all=Object.values(p.groups).flatMap((g:any)=>g.paths);
 const newVias=all.reduce((s:number,x:any)=>s+x.route.filter((q:any)=>q.route_type==='via').length,0)+(p.replacements??[]).reduce((s:number,r:any)=>s+r.vias-r.old_vias,0);
 const base=JSON.parse(readFileSync('dist/carrier-hdmi/circuit.json','utf8')),baseTracks=base.filter((q:any)=>q.type==='pcb_trace').length,baseVias=base.filter((q:any)=>q.type==='pcb_via').length,baseFindings=base.filter((q:any)=>q.type==='pcb_port_not_connected_error').length;
 const c=new Circuit();c.schematicDisabled=true;c.add(<Board/>);await c.renderUntilSettled();const j=c.getCircuitJson(),raw=JSON.stringify(j,null,2),sha=createHash('sha256').update(raw).digest('hex');

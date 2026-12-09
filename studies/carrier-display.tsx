@@ -59,7 +59,8 @@ const parts=()=>Object.entries(NL.parts).map(([name,v]:[string,any],i)=>{
 const old=JSON.parse(readFileSync('dist/carrier-hdmi/circuit.json','utf8'));
 const clean=(r:any[])=>r.map(({start_pcb_port_id,end_pcb_port_id,copper_pour_id,is_inside_copper_pour,...q}:any)=>q);
 function fixed(traces:any[]){const hs:Record<string,any[]>={complete:[],error:[],progress:[]};return{on(e:string,cb:any){hs[e].push(cb);},start(){for(const cb of hs.complete)cb({type:'complete',traces});},stop(){}};}
-const PH:Record<number,[string,string]>={80:['ctrl-3v3-final-escape','ctrl'],124:['system-local-5v','sys'],127:['aon-local-ground-restoration','host']};
+const PH:Record<number,[string,string]>={80:['ctrl-3v3-final-escape','ctrl'],124:['system-local-5v','sys'],127:['aon-local-ground-restoration','host'],
+ 59:['reconstructed-aon-fault-n','fault'],100:['hub-3v3-distribution','hub'],107:['module-3v3-distribution','mod'],126:['aon-local-3v3','aon']};   // new pads join the phase that owns their net
 // C602's old bottom-side supply stub leaves phase 80 (its pad moves to the top; the plan joins it again through the
 // planes)
 // U60.22's via keeps the outer-drill repair's position (y -22.1275: 0.2 mm drill-to-track off CTRL_BTN_CAPTURE_N), which

@@ -179,11 +179,15 @@ def objs_of(route,net,tag):
 def net_of(k):v=c.port_nets[k];assert len(v)==1,(k,v);return next(iter(v))
 def P(comp,pin):x,y,l=c.ports[(comp,pin)];return(x,y,l)
 def conn(k):return f'.{k[0]} > .pin{k[1]}'
-def phase_of(net):return{'CTRL_3V3':'ctrl-3v3-final-escape','SYS_5V':'system-local-5v'}.get(net,'aon-local-ground-restoration')
+# a new pad on a net a saved phase already routes joins that phase (a later phase taking one of the net's ports would
+# take the whole net from it, dropping its copper)
+OWNER={'CTRL_3V3':'ctrl-3v3-final-escape','SYS_5V':'system-local-5v','HUB_3V3':'hub-3v3-distribution','MODULE_3V3':'module-3v3-distribution',
+ 'AON_3V3':'aon-local-3v3','AON_FAULT_N':'reconstructed-aon-fault-n'}
+def phase_of(net):return OWNER.get(net,'aon-local-ground-restoration')
 # rail widths: boost switch nodes and inputs 0.5 mm (TPS65105 and TPS61165 inductor current up to about 0.8 A
 # peak), backlight anode/cathode and the panel rails 0.3 mm (tens of mA), signals 0.15 mm
 WIDTH={'LCD_BIAS_SW':.5,'LCD_BIAS_VIN':.5,'LCD_BL_SW':.5,'SYS_5V':.5,'LCD_AVDD':.4,'LCD_LED_A':.3,'LCD_LED_K':.3,'LCD_VGH':.3,'LCD_VGL':.3,
- 'LCD_VGH_C1P':.3,'LCD_VGH_C1N':.3,'LCD_VGL_PUMP':.3,'LCD_BIAS_DRVN':.3,'LCD_VCOM':.3,'GND':.3,'CTRL_3V3':.3,'MODULE_3V3':.25,'HAPTIC_LEFT_OUT_P':.25,'HAPTIC_LEFT_OUT_N':.25,'HAPTIC_RIGHT_OUT_P':.25,'HAPTIC_RIGHT_OUT_N':.25}
+ 'LCD_VGH_C1P':.3,'LCD_VGH_C1N':.3,'LCD_VGL_PUMP':.3,'LCD_BIAS_DRVN':.3,'LCD_VCOM':.3,'GND':.3,'CTRL_3V3':.3,'MODULE_3V3':.2,'HAPTIC_LEFT_OUT_P':.25,'HAPTIC_LEFT_OUT_N':.25,'HAPTIC_RIGHT_OUT_P':.25,'HAPTIC_RIGHT_OUT_N':.25}
 FLOOR={'LCD_BIAS_SW':.3,'LCD_BIAS_VIN':.3,'LCD_BL_SW':.3,'SYS_5V':.3,'LCD_AVDD':.2,'LCD_LED_A':.2,'LCD_LED_K':.2}
 def width(net):return WIDTH.get(net,.15)
 ports_of={}
@@ -229,7 +233,8 @@ for n_,a_,b_ in(('CTP_SDA',('J121',2),('J1',58)),('CTP_SCL',('J121',3),('J1',56)
 # INT, last, finds the x~1..-42 stretch full: it takes the northern way an earlier INT route found (x~-15 y~6, then
 # inner1 x~-28 y~6) into J1.48
 jobs.append(('chain','CTP_INT',('J121',5),(('J1',48),TOUCH_WP[:2]+[(-15.1,5.7,'top'),(-27.6,6.1,'inner1')])))
-jobs.append(('link2','MODULE_3V3',('J121',7),None))
+# the glass's 3.3 V: the nearest module 3.3 V pin off J121 is R500 (U50's pull-up), ~90 mm west
+jobs.append(('chain','MODULE_3V3',('J121',7),(('R500',1),TOUCH_WP[:2])))
 for n_,a_,b_ in(('MODULE_3V3',('J121',8),('J121',7)),('MODULE_3V3',('C2332',1),('J121',8))):jobs.append(('link2',n_,a_,b_))
 jobs.append(('drop','GND',('C2332',2),None))
 # TP972 (SWDIO) sits above PA13 inside the STM32's USB pair (PA11/12) escape spacing: a 1 mm stub straight down to
@@ -394,7 +399,7 @@ while JI[0]+1<len(jobs):
    a,b=P(*s),P(*g);SK={'RF_SPACING_RESERVATION'}
    r=search(net,a,b,TB,0,around(a,b,m=1),.025,secs=120,skip=SK);add(net,r,s,'signal',skip=SK)
   elif kind=='link2':
-   if g is None:g=min((q for q in ports_of[net]if q[0]not in NEW and q!=s),key=lambda q:math.dist(c.ports[q][:2],c.ports[s][:2]))
+   if g is None:g=min((q for q in ports_of[net]if q[0]not in NEW and q[0]!=s[0]),key=lambda q:math.dist(c.ports[q][:2],c.ports[s][:2]))
    a,b=P(*s),P(*g);d_=math.dist(a[:2],b[:2]);print('link2',net,s,g,round(d_,1),flush=True)
    try:r=search(net,a,b,TB,2,around(a,b,m=3),.05,secs=240)if d_<15 else search(net,a,b,TBI,6,around(a,b,m=10),.1,secs=1500)if d_<40 else search(net,a,b,ALL,8,around(a,b,m=14),.1,secs=1500,tag='w',hw=1.6)
    except RuntimeError:
@@ -412,7 +417,8 @@ while JI[0]+1<len(jobs):
   if os.environ.get('DISPLAY_KEEP_GOING')!='1':break
 report={}
 for p_ in paths:report.setdefault(p_['net'],{'length_mm':0,'vias':0});report[p_['net']]['length_mm']=round(report[p_['net']]['length_mm']+plen(p_['route']),3);report[p_['net']]['vias']+=sum(q['route_type']=='via'for q in p_['route'])
-GRP={'ctrl-3v3-final-escape':'ctrl','system-local-5v':'sys','aon-local-ground-restoration':'host'}
+GRP={'ctrl-3v3-final-escape':'ctrl','system-local-5v':'sys','aon-local-ground-restoration':'host','hub-3v3-distribution':'hub',
+ 'module-3v3-distribution':'mod','aon-local-3v3':'aon','reconstructed-aon-fault-n':'fault'}
 groups={g:{'connections':sorted({p_['connection']for p_ in paths if GRP[p_['phase']]==g}),'paths':[p_ for p_ in paths if GRP[p_['phase']]==g]}for g in GRP.values()}
 groups['vcom']={'connections':[],'paths':[]}
 out={'status':'UNAPPLIED_CARRIER_DISPLAY_REQUIRES_NATIVE_AND_ALL_CHECKS','baseline_sha256':sha,'replay_baseline_sha256':hashlib.sha256(RB.read_bytes()).hexdigest(),
