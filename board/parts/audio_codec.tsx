@@ -479,7 +479,7 @@ export default () => (<>
       <courtyardoutline outline={[{"x": -5.443805, "y": 5.456505}, {"x": 5.443805, "y": 5.456505}, {"x": 5.443805, "y": -5.456505}, {"x": -5.443805, "y": -5.456505}, {"x": -5.443805, "y": 5.456505}]} />
     </footprint>}
   />
-  <chip key="Y70" name="Y70" manufacturerPartNumber="ABLS2-6.000MHZ-D4Y-T" supplierPartNumbers={{"jlcpcb": ["C596830"]}} layer="top" pcbX={23.5} pcbY={-12.4} pcbRotation={270} schSheetName="audio_codec" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C596830.obj?uuid=7facee1f666f40b8a69c3f4540a62a32&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": 1.2699999956566899e-05, "y": 0, "z": -0.01}}}
+  <chip key="Y70" name="Y70" manufacturerPartNumber="ABLS2-6.000MHZ-D4Y-T" supplierPartNumbers={{"jlcpcb": ["C596830"]}} pinAttributes={{"pin1": {"isPassive": true, "requiresGround": false}, "pin2": {"isPassive": true, "requiresGround": false}}} layer="top" pcbX={23.5} pcbY={-12.4} pcbRotation={270} schSheetName="audio_codec" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C596830.obj?uuid=7facee1f666f40b8a69c3f4540a62a32&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": 1.2699999956566899e-05, "y": 0, "z": -0.01}}}
     footprint={<footprint>
       <smtpad portHints={["pin2"]} shape="rect" pcbX="4.75mm" pcbY="0mm" width="5.6mm" height="2.1mm" />
       <smtpad portHints={["pin1"]} shape="rect" pcbX="-4.75mm" pcbY="0mm" width="5.6mm" height="2.1mm" />

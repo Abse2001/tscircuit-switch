@@ -23,7 +23,9 @@ import pours_15 from "./pours-15"
 import pours_16 from "./pours-16"
 import pours_17 from "./pours-17"
 import pours_18 from "./pours-18"
+import pours_19 from "./pours-19"
+import pours_20 from "./pours-20"
 export const ports = [...ports_0]
 export const traces = [...traces_0, ...traces_1, ...traces_2]
 export const vias = [...vias_0]
-export const pours = [...pours_0, ...pours_1, ...pours_2, ...pours_3, ...pours_4, ...pours_5, ...pours_6, ...pours_7, ...pours_8, ...pours_9, ...pours_10, ...pours_11, ...pours_12, ...pours_13, ...pours_14, ...pours_15, ...pours_16, ...pours_17, ...pours_18]
+export const pours = [...pours_0, ...pours_1, ...pours_2, ...pours_3, ...pours_4, ...pours_5, ...pours_6, ...pours_7, ...pours_8, ...pours_9, ...pours_10, ...pours_11, ...pours_12, ...pours_13, ...pours_14, ...pours_15, ...pours_16, ...pours_17, ...pours_18, ...pours_19, ...pours_20]

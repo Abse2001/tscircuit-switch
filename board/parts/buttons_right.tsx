@@ -102,7 +102,7 @@ export default () => (<>
       <courtyardoutline outline={[{"x": -0.965645, "y": 0.520002}, {"x": 0.965645, "y": 0.520002}, {"x": 0.965645, "y": -0.520002}, {"x": -0.965645, "y": -0.520002}, {"x": -0.965645, "y": 0.520002}]} />
     </footprint>}
   />
-  <chip key="SW604" name="SW604" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true}, "pin4": {"requiresGround": true}}} layer="top" pcbX={109.5} pcbY={19} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
+  <chip key="SW604" name="SW604" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin4": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}, "pin3": {"isPassive": true}}} layer="top" pcbX={109.5} pcbY={19} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} shape="rect" pcbX="-2.999994mm" pcbY="2.54mm" width="0.999998mm" height="1.099998mm" />
       <smtpad portHints={["pin2"]} shape="rect" pcbX="-2.999994mm" pcbY="-2.54mm" width="0.999998mm" height="1.099998mm" />
@@ -132,7 +132,7 @@ export default () => (<>
       <courtyardoutline outline={[{"x": -3.99998, "y": 3.749993}, {"x": 4.000005, "y": 3.749993}, {"x": 4.000005, "y": -3.749993}, {"x": -3.99998, "y": -3.749993}, {"x": -3.99998, "y": 3.749993}]} />
     </footprint>}
   />
-  <chip key="SW605" name="SW605" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true}, "pin4": {"requiresGround": true}}} layer="top" pcbX={100} pcbY={9.5} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
+  <chip key="SW605" name="SW605" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin4": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}, "pin3": {"isPassive": true}}} layer="top" pcbX={100} pcbY={9.5} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} shape="rect" pcbX="-2.999994mm" pcbY="2.54mm" width="0.999998mm" height="1.099998mm" />
       <smtpad portHints={["pin2"]} shape="rect" pcbX="-2.999994mm" pcbY="-2.54mm" width="0.999998mm" height="1.099998mm" />
@@ -162,7 +162,7 @@ export default () => (<>
       <courtyardoutline outline={[{"x": -3.99998, "y": 3.749993}, {"x": 4.000005, "y": 3.749993}, {"x": 4.000005, "y": -3.749993}, {"x": -3.99998, "y": -3.749993}, {"x": -3.99998, "y": 3.749993}]} />
     </footprint>}
   />
-  <chip key="SW606" name="SW606" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true}, "pin4": {"requiresGround": true}}} layer="top" pcbX={100} pcbY={28.5} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
+  <chip key="SW606" name="SW606" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin4": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}, "pin3": {"isPassive": true}}} layer="top" pcbX={100} pcbY={28.5} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} shape="rect" pcbX="-2.999994mm" pcbY="2.54mm" width="0.999998mm" height="1.099998mm" />
       <smtpad portHints={["pin2"]} shape="rect" pcbX="-2.999994mm" pcbY="-2.54mm" width="0.999998mm" height="1.099998mm" />
@@ -192,7 +192,7 @@ export default () => (<>
       <courtyardoutline outline={[{"x": -3.99998, "y": 3.749993}, {"x": 4.000005, "y": 3.749993}, {"x": 4.000005, "y": -3.749993}, {"x": -3.99998, "y": -3.749993}, {"x": -3.99998, "y": 3.749993}]} />
     </footprint>}
   />
-  <chip key="SW607" name="SW607" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true}, "pin4": {"requiresGround": true}}} layer="top" pcbX={90.5} pcbY={19} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
+  <chip key="SW607" name="SW607" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin4": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}, "pin3": {"isPassive": true}}} layer="top" pcbX={90.5} pcbY={19} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} shape="rect" pcbX="-2.999994mm" pcbY="2.54mm" width="0.999998mm" height="1.099998mm" />
       <smtpad portHints={["pin2"]} shape="rect" pcbX="-2.999994mm" pcbY="-2.54mm" width="0.999998mm" height="1.099998mm" />
@@ -222,7 +222,7 @@ export default () => (<>
       <courtyardoutline outline={[{"x": -3.99998, "y": 3.749993}, {"x": 4.000005, "y": 3.749993}, {"x": 4.000005, "y": -3.749993}, {"x": -3.99998, "y": -3.749993}, {"x": -3.99998, "y": 3.749993}]} />
     </footprint>}
   />
-  <chip key="SW609" name="SW609" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true}, "pin4": {"requiresGround": true}}} layer="top" pcbX={106} pcbY={42} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
+  <chip key="SW609" name="SW609" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin4": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}, "pin3": {"isPassive": true}}} layer="top" pcbX={106} pcbY={42} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} shape="rect" pcbX="-2.999994mm" pcbY="2.54mm" width="0.999998mm" height="1.099998mm" />
       <smtpad portHints={["pin2"]} shape="rect" pcbX="-2.999994mm" pcbY="-2.54mm" width="0.999998mm" height="1.099998mm" />
@@ -252,7 +252,7 @@ export default () => (<>
       <courtyardoutline outline={[{"x": -3.99998, "y": 3.749993}, {"x": 4.000005, "y": 3.749993}, {"x": 4.000005, "y": -3.749993}, {"x": -3.99998, "y": -3.749993}, {"x": -3.99998, "y": 3.749993}]} />
     </footprint>}
   />
-  <chip key="SW611" name="SW611" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true}, "pin4": {"requiresGround": true}}} layer="top" pcbX={94} pcbY={42} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
+  <chip key="SW611" name="SW611" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin4": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}, "pin3": {"isPassive": true}}} layer="top" pcbX={94} pcbY={42} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} shape="rect" pcbX="-2.999994mm" pcbY="2.54mm" width="0.999998mm" height="1.099998mm" />
       <smtpad portHints={["pin2"]} shape="rect" pcbX="-2.999994mm" pcbY="-2.54mm" width="0.999998mm" height="1.099998mm" />
@@ -282,7 +282,7 @@ export default () => (<>
       <courtyardoutline outline={[{"x": -3.99998, "y": 3.749993}, {"x": 4.000005, "y": 3.749993}, {"x": 4.000005, "y": -3.749993}, {"x": -3.99998, "y": -3.749993}, {"x": -3.99998, "y": 3.749993}]} />
     </footprint>}
   />
-  <chip key="SW614" name="SW614" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true}, "pin4": {"requiresGround": true}}} layer="top" pcbX={88} pcbY={34} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
+  <chip key="SW614" name="SW614" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin4": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}, "pin3": {"isPassive": true}}} layer="top" pcbX={88} pcbY={34} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} shape="rect" pcbX="-2.999994mm" pcbY="2.54mm" width="0.999998mm" height="1.099998mm" />
       <smtpad portHints={["pin2"]} shape="rect" pcbX="-2.999994mm" pcbY="-2.54mm" width="0.999998mm" height="1.099998mm" />
@@ -312,7 +312,7 @@ export default () => (<>
       <courtyardoutline outline={[{"x": -3.99998, "y": 3.749993}, {"x": 4.000005, "y": 3.749993}, {"x": 4.000005, "y": -3.749993}, {"x": -3.99998, "y": -3.749993}, {"x": -3.99998, "y": 3.749993}]} />
     </footprint>}
   />
-  <chip key="SW616" name="SW616" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true}, "pin4": {"requiresGround": true}}} layer="top" pcbX={104} pcbY={-36} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
+  <chip key="SW616" name="SW616" manufacturerPartNumber="SKRRAAE010" supplierPartNumbers={{"jlcpcb": ["C97437"]}} internallyConnectedPins={[["pin1", "pin3"], ["pin2", "pin4"]]} pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin4": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}, "pin3": {"isPassive": true}}} layer="top" pcbX={104} pcbY={-36} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C97437.obj?uuid=a7386cbd08f34307a4b0cf66f02f09ca&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": -1.2699999956566899e-05, "y": 0, "z": -0.01}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} shape="rect" pcbX="-2.999994mm" pcbY="2.54mm" width="0.999998mm" height="1.099998mm" />
       <smtpad portHints={["pin2"]} shape="rect" pcbX="-2.999994mm" pcbY="-2.54mm" width="0.999998mm" height="1.099998mm" />
@@ -342,7 +342,7 @@ export default () => (<>
       <courtyardoutline outline={[{"x": -3.99998, "y": 3.749993}, {"x": 4.000005, "y": 3.749993}, {"x": 4.000005, "y": -3.749993}, {"x": -3.99998, "y": -3.749993}, {"x": -3.99998, "y": 3.749993}]} />
     </footprint>}
   />
-  <chip key="SW618" name="SW618" manufacturerPartNumber="B3U-3000P" supplierPartNumbers={{"jlcpcb": ["C963349"]}} pinAttributes={{"pin2": {"requiresGround": true}}} layer="top" pcbX={46} pcbY={45.5} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C963349.obj?uuid=d1ba1a65d84b4871ac1456490a2ad18b&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": 0, "y": -0.3459987999999612, "z": -0.01}}}
+  <chip key="SW618" name="SW618" manufacturerPartNumber="B3U-3000P" supplierPartNumbers={{"jlcpcb": ["C963349"]}} pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}}} layer="top" pcbX={46} pcbY={45.5} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C963349.obj?uuid=d1ba1a65d84b4871ac1456490a2ad18b&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": 0, "y": -0.3459987999999612, "z": -0.01}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} shape="rect" pcbX="-1.700022mm" pcbY="0mm" width="0.799998mm" height="1.699997mm" />
       <smtpad portHints={["pin2"]} shape="rect" pcbX="1.700022mm" pcbY="0mm" width="0.799998mm" height="1.699997mm" />
@@ -359,7 +359,7 @@ export default () => (<>
       <courtyardoutline outline={[{"x": -2.350021, "y": 2.195996}, {"x": 2.350021, "y": 2.195996}, {"x": 2.350021, "y": -1.503998}, {"x": -2.350021, "y": -1.503998}, {"x": -2.350021, "y": 2.195996}]} />
     </footprint>}
   />
-  <chip key="SW619" name="SW619" manufacturerPartNumber="B3U-3000P" supplierPartNumbers={{"jlcpcb": ["C963349"]}} pinAttributes={{"pin2": {"requiresGround": true}}} layer="top" pcbX={58} pcbY={45.5} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C963349.obj?uuid=d1ba1a65d84b4871ac1456490a2ad18b&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": 0, "y": -0.3459987999999612, "z": -0.01}}}
+  <chip key="SW619" name="SW619" manufacturerPartNumber="B3U-3000P" supplierPartNumbers={{"jlcpcb": ["C963349"]}} pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}}} layer="top" pcbX={58} pcbY={45.5} pcbRotation={0} schSheetName="buttons_right" cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C963349.obj?uuid=d1ba1a65d84b4871ac1456490a2ad18b&cachebust_origin=&cachebust_origin=", "modelOriginPosition": {"x": 0, "y": -0.3459987999999612, "z": -0.01}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} shape="rect" pcbX="-1.700022mm" pcbY="0mm" width="0.799998mm" height="1.699997mm" />
       <smtpad portHints={["pin2"]} shape="rect" pcbX="1.700022mm" pcbY="0mm" width="0.799998mm" height="1.699997mm" />
