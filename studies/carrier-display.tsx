@@ -76,6 +76,10 @@ const sub=(t:any)=>{const a=p?.replacements?.find((a:any)=>a.replaces_track===t.
 const run=async(paths:any[],prefix:string,input:any)=>{const s=await savedLocalFanout({paths,trace_id_prefix:prefix,net_source_trace_ids:input.connections.map((x:any)=>x.source_trace_id)})(input);let out:any[]=[];s.on('complete',(ev:any)=>{out=ev.traces;});s.start();return out;};
 // ... and J121's old CTP_VDD pin tie (pins 7-8 join MODULE_3V3: the plan ties them)
 const FIXED=[59];
+// DRV2605L pin 6 (VDD/NC) floats, as TI allows ("tied to VDD or left floating"): the pin 6-10 supply bridge under each
+// driver goes, which frees GND pin 8's way down (a via in the body) and OUT- pin 9's way out
+const PIN6=['.U64 > .imported_pcb_port_1111','.U65 > .imported_pcb_port_1121'],PIN6C=['.U64 > .pin6','.U65 > .pin6'];
+const HPLAN=JSON.parse(readFileSync('evidence/controller/haptic-supply/paths.json','utf8'));
 const isOldJ120=(c:string)=>c.startsWith('.J120 >')||c==='.J121 > .pin7'||c==='.J121 > .pin8';
 export default()=>{
  if(p&&(createHash('sha256').update(readFileSync('dist/carrier-hdmi/circuit.json')).digest('hex')!==p.replay_baseline_sha256||p.incomplete))throw Error('Incomplete carrier display plan');
@@ -88,6 +92,12 @@ export default()=>{
   if(e.type==='autoroutingphase'&&q.name==='display-connector-local-ties'){
    seen.ties=(seen.ties??0)+1;q.connections=q.connections.filter((c:string)=>!isOldJ120(c));q.pcbTracePaths=q.pcbTracePaths.filter((t:any)=>!isOldJ120(t.connection));
    if(!q.connections.length&&!q.pcbTracePaths.length)return null;   // nothing of the phase is left
+  }
+  if(e.type==='net'&&q.connectsTo?.some((c:string)=>PIN6.includes(c))){seen.pin6net=(seen.pin6net??0)+1;q.connectsTo=q.connectsTo.filter((c:string)=>!PIN6.includes(c));}
+  if(e.type==='trace'&&(q.path??[q.from,q.to]).some((c:string)=>PIN6.includes(c)||PIN6C.includes(c))){seen.pin6trace=(seen.pin6trace??0)+1;return null;}
+  if(e.type==='autoroutingphase'&&q.name==='haptic-supply'){
+   seen.hsupply=(seen.hsupply??0)+1;q.connections=q.connections.filter((c:string)=>!PIN6C.includes(c));
+   q.algorithmFn=async(input:any)=>savedLocalFanout({...HPLAN,skip:PIN6C,net_source_trace_ids:input.connections.map((x:any)=>x.source_trace_id)})(input);
   }
   // touch glass J121: its I2C, reset, interrupt and supply pins move onto the module's nets (display_panel_netlist REMAP)
   if(e.type==='chip'&&NL.remap?.[q.name]){seen.remap=(seen.remap??0)+1;q.connections={...q.connections,...Object.fromEntries(Object.entries(NL.remap[q.name]).map(([pin,n])=>['pin'+pin,'net.'+n]))};}
@@ -119,6 +129,6 @@ export default()=>{
   return cloneElement(e,q,...Children.toArray(q.children).map(visit));
  }
  const out=visit(Base()) as React.ReactElement<any>;
- if(seen.j120!==1||seen.vcom!==1||seen.ties!==1||seen.c602!==1||seen.c602path!==1||seen.ctrl!==1||seen.sys!==1||seen.host!==1||seen.fixed!==FIXED.length||seen.remap!==Object.keys(NL.remap??{}).length)throw Error('Unexpected carrier display scope '+JSON.stringify(seen));
+ if(seen.j120!==1||seen.vcom!==1||seen.ties!==1||seen.c602!==1||seen.c602path!==1||seen.ctrl!==1||seen.sys!==1||seen.host!==1||seen.fixed!==FIXED.length||seen.remap!==Object.keys(NL.remap??{}).length||seen.hsupply!==1||!seen.pin6net||!seen.pin6trace)throw Error('Unexpected carrier display scope '+JSON.stringify(seen));
  return cloneElement(out,{},...Children.toArray(out.props.children),...parts(),...JOINS.map(([a,b],i)=><trace key={'display-join-'+i} path={[a,b]}/>));
 };

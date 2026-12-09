@@ -241,7 +241,7 @@ jobs.append(('drop','GND',('C2332',2),None))
 # pin 34, debug-only, beside the pair just as pin 34 itself is
 # ground pins between the debug and haptic pads' pins (STM32 VSS pin 35 beside SWDIO/SWCLK; DRV2605L pin 8 between
 # OUT+/OUT-; C633 beside the haptic pads) drop first: once the pad links are laid they box these pins in
-for s_ in(('C633',2),):jobs.append(('drop','GND',s_,None))
+for s_ in(('U64',8),('U65',8),('C633',2)):jobs.append(('drop','GND',s_,'down'if s_[0]in('U64','U65')else None))
 # no via room at all beside STM32 VSS pin 35 (DSI pair underneath) or DRV2605L GND pin 8 (C633/TP641 alongside): a top
 # line from each to its decoupling cap's ground pad, which has its own way down
 jobs.append(('stub','GND',('U97',35),('C932',2)))
@@ -253,8 +253,6 @@ for t_ in('TP975',):jobs.append(('drop',net_of((t_,1)),(t_,1),None))
 for t_,g_ in(('TP641',('U64',7)),('TP642',('U64',9)),('TP651',('U65',7)),('TP652',('U65',9)),('R2325',('U10',44))):
  jobs.append(('link2',net_of((t_,1)),(t_,1),g_))
 jobs.append(('link2','HUB_3V3',('R2325',2),None))
-# DRV2605L GND pin 8 after its OUT+/OUT- links (OUT- leaves pin 9 by a via just above): a top line up past TP641 to C633's ground pad
-jobs.append(('stub','GND',('U64',8),('C633',2)));jobs.append(('stub','GND',('U65',8),('C635',2)))
 # ground pads whose top-pour sliver the touch lines, the SWD stub and the haptic pad links now cut off (run 21
 # ground-island check): a drop each; J1's six module-side grounds are one island, so one drop from the first pin with room
 for s_ in(('C623',2),[('J1',43),('J1',33),('J1',23),('J1',13),('J1',7),('J1',1)]):
@@ -405,7 +403,9 @@ while JI[0]+1<len(jobs):
   elif kind=='drop':
    a=P(*s);pl=PLANE[net];layers=[a[2],pl[0]]
    jw=.2 if s[0]=='J120'else .15 if s==('C609',2)else None   # J120 pads: 0.2 mm out of the 0.5 mm pitch row
-   guard=[{'id':'pending-pad','kind':'wire','net':'PAD_GUARD','layers':{a[2]},'g':Point(P(*q)[:2]).buffer(.55)}for q in PENDING if q!=s and .8<math.dist(P(*q)[:2],a[:2])<3]
+   if g=='down':guard0=[{'id':'keep-up','kind':'wire','net':'PAD_GUARD','layers':{a[2]},'g':box(a[0]-1.4,a[1]+.8,a[0]+1.4,a[1]+3.5)}]   # leave the pins' outer side to OUT+/OUT-
+   else:guard0=[]
+   guard=[{'id':'pending-pad','kind':'wire','net':'PAD_GUARD','layers':{a[2]},'g':Point(P(*q)[:2]).buffer(.55)}for q in PENDING if q!=s and .8<math.dist(P(*q)[:2],a[:2])<3]+guard0
    r=search(net,a,None,layers,1,around(a,m=5. if s==('C609',2) else 2.5),.05,plane=pl,secs=120,w=jw,extra=guard,tag=('w.2'if jw else'')+'+pp');add(net,r,s,'drop')
   elif kind=='chain':   # a long link through waypoint regions (one bounded search per leg), joined into one route
    g,wps=g;a=P(*s);r=[]
