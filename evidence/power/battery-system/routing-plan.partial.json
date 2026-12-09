@@ -3155,6 +3155,7 @@
     ".Q300 > .pin8",
     ".Q300 > .pin9",
     ".R300 > .pin1",
+    ".R301 > .pin2",
     ".R302 > .pin1",
     ".R303 > .pin1",
     ".R303 > .pin2",
@@ -3185,7 +3186,6 @@
     ".U300 > .pin18",
     ".U300 > .pin19",
     ".U300 > .pin2",
-    ".U300 > .pin20",
     ".U300 > .pin22",
     ".U300 > .pin23",
     ".U300 > .pin24",
@@ -5467,6 +5467,45 @@
     },
     {
      "net": "GND",
+     "connection": ".R301 > .pin2",
+     "width_mm": 0.2,
+     "kind": "hand",
+     "phase": "aon-local-ground-restoration",
+     "route": [
+      {
+       "route_type": "wire",
+       "x": -91.3,
+       "y": -43.632816,
+       "width": 0.2,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -91.95,
+       "y": -43.75,
+       "width": 0.2,
+       "layer": "top"
+      },
+      {
+       "route_type": "via",
+       "x": -91.95,
+       "y": -43.75,
+       "from_layer": "top",
+       "to_layer": "inner1",
+       "via_diameter": 0.45,
+       "via_hole_diameter": 0.3
+      },
+      {
+       "route_type": "wire",
+       "x": -91.95,
+       "y": -43.75,
+       "width": 0.2,
+       "layer": "inner1"
+      }
+     ]
+    },
+    {
+     "net": "GND",
      "connection": ".U304 > .pin9",
      "width_mm": 0.3,
      "kind": "hand",
@@ -7464,15 +7503,22 @@
       },
       {
        "route_type": "wire",
-       "x": -91.829884,
-       "y": -44.2,
+       "x": -91.579884,
+       "y": -42.7,
+       "width": 0.15,
+       "layer": "bottom"
+      },
+      {
+       "route_type": "wire",
+       "x": -91.979884,
+       "y": -43.1,
        "width": 0.15,
        "layer": "bottom"
       },
       {
        "route_type": "via",
-       "x": -91.829884,
-       "y": -44.2,
+       "x": -91.979884,
+       "y": -43.1,
        "from_layer": "bottom",
        "to_layer": "top",
        "via_diameter": 0.45,
@@ -7480,8 +7526,22 @@
       },
       {
        "route_type": "wire",
-       "x": -91.829884,
-       "y": -44.2,
+       "x": -91.979884,
+       "y": -43.1,
+       "width": 0.15,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -92.379884,
+       "y": -43.55,
+       "width": 0.15,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -92.429884,
+       "y": -43.75,
        "width": 0.15,
        "layer": "top"
       },
@@ -7594,138 +7654,6 @@
        "x": -84.0,
        "y": -42.2,
        "width": 0.2,
-       "layer": "top"
-      }
-     ]
-    },
-    {
-     "net": "CHG_PROG",
-     "connection": ".U300 > .pin20",
-     "width_mm": 0.15,
-     "kind": "search",
-     "phase": "aon-local-ground-restoration",
-     "route": [
-      {
-       "route_type": "wire",
-       "x": -91.500381,
-       "y": -41.249894499999996,
-       "width": 0.15,
-       "layer": "top"
-      },
-      {
-       "route_type": "wire",
-       "x": -91.400381,
-       "y": -40.467184,
-       "width": 0.15,
-       "layer": "top"
-      },
-      {
-       "route_type": "wire",
-       "x": -91.700381,
-       "y": -40.167184,
-       "width": 0.15,
-       "layer": "top"
-      },
-      {
-       "route_type": "wire",
-       "x": -92.700381,
-       "y": -40.117184,
-       "width": 0.15,
-       "layer": "top"
-      },
-      {
-       "route_type": "via",
-       "x": -92.700381,
-       "y": -40.117184,
-       "from_layer": "top",
-       "to_layer": "bottom",
-       "via_diameter": 0.45,
-       "via_hole_diameter": 0.3
-      },
-      {
-       "route_type": "wire",
-       "x": -92.700381,
-       "y": -40.117184,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -94.500381,
-       "y": -42.817184,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -94.500381,
-       "y": -43.267184,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -94.400381,
-       "y": -43.467184,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -93.500381,
-       "y": -44.567184,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -93.300381,
-       "y": -44.667184,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -93.000381,
-       "y": -44.617184,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -92.450381,
-       "y": -44.067184,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "via",
-       "x": -92.450381,
-       "y": -44.067184,
-       "from_layer": "bottom",
-       "to_layer": "top",
-       "via_diameter": 0.45,
-       "via_hole_diameter": 0.3
-      },
-      {
-       "route_type": "wire",
-       "x": -92.450381,
-       "y": -44.067184,
-       "width": 0.15,
-       "layer": "top"
-      },
-      {
-       "route_type": "wire",
-       "x": -91.750381,
-       "y": -43.217184,
-       "width": 0.15,
-       "layer": "top"
-      },
-      {
-       "route_type": "wire",
-       "x": -91.3,
-       "y": -42.767184,
-       "width": 0.15,
        "layer": "top"
       }
      ]
@@ -12224,9 +12152,9 @@
    "paths": 20
   },
   "GND": {
-   "length_mm": 82.354,
-   "vias": 67,
-   "paths": 82
+   "length_mm": 83.014,
+   "vias": 68,
+   "paths": 83
   },
   "CHG_DPDM": {
    "length_mm": 1.4,
@@ -12304,12 +12232,7 @@
    "paths": 1
   },
   "CHG_BTST2": {
-   "length_mm": 4.775,
-   "vias": 2,
-   "paths": 1
-  },
-  "CHG_PROG": {
-   "length_mm": 10.598,
+   "length_mm": 5.162,
    "vias": 2,
    "paths": 1
   },
@@ -12366,19 +12289,20 @@
  },
  "failures": [
   {
-   "job": "A GND ('R301', 2) None",
-   "error": "No bounded route GND: 161 nodes, 0.0s"
-  },
-  {
-   "job": "D ('R301', 2) 0",
-   "error": "No bounded route GND: 161 nodes, 0.0s"
+   "job": "A CHG_PROG ('U300', 20) ('R301', 1)",
+   "error": "No bounded route CHG_PROG: 18165 nodes, 5.9s"
   }
  ],
  "loose_pads": [
   [
+   "U300",
+   20,
+   "CHG_PROG"
+  ],
+  [
    "R301",
-   2,
-   "GND"
+   1,
+   "CHG_PROG"
   ]
  ],
  "incomplete": true,
