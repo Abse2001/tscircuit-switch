@@ -247,6 +247,10 @@ for t_ in('TP975',):jobs.append(('drop',net_of((t_,1)),(t_,1),None))
 for t_,g_ in(('TP641',('U64',7)),('TP642',('U64',9)),('TP651',('U65',7)),('TP652',('U65',9)),('R2325',('U10',44))):
  jobs.append(('link2',net_of((t_,1)),(t_,1),g_))
 jobs.append(('link2','HUB_3V3',('R2325',2),None))
+# ground pads whose top-pour sliver the touch lines, the SWD stub and the haptic pad links now cut off (run 21
+# ground-island check): a drop each; J1's six module-side grounds are one island, so one drop from the first pin with room
+for s_ in(('C623',2),('C633',2),('U64',8),('U65',8),('U97',35),[('J1',43),('J1',33),('J1',23),('J1',13),('J1',7),('J1',1)]):
+ jobs.append(('drop','GND',s_,None))
 if os.environ.get('DSI_ONLY')=='1':jobs=[j for j in jobs if j[0]in('dsi','relay')]
 # ---------------------------------------------------------------- run ---------------------------------------------
 CACHE=Path(os.environ.get('DISPLAY_CACHE',str(E/'route-cache.json')))
@@ -287,7 +291,7 @@ def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=Non
 def around(*pts,m=4.):xs=[p[0]for p in pts];ys=[p[1]for p in pts];return(min(xs)-m,min(ys)-m,max(xs)+m,max(ys)+m)
 STOP=os.environ.get('DISPLAY_STOP')
 RIPPABLE=set(TREES)-{'LCD_RESET_N','LCD_BL_PWM'};RIP=[40];RIPPED={};TREE_PATHS=[];TREE_DONE=set()
-PENDING={j[2]for j in jobs if j[0]=='drop'}   # 2-pin parts' pads awaiting their drop: a drop does not wrap round them
+PENDING={j[2]for j in jobs if j[0]=='drop'and not isinstance(j[2],list)}   # 2-pin parts' pads awaiting their drop: a drop does not wrap round them
 dsi_report={}
 JI=[-1]
 while JI[0]+1<len(jobs):
@@ -383,6 +387,13 @@ while JI[0]+1<len(jobs):
    a,b=P(*s),P(*g);r=search(net,a,b,['top'],0,around(a,b,m=2),.05,w=.3,tag='link')
    bad=check(r,net,c.objects);assert not bad,(net,bad[:3]);emit(r,net,'link-%s-%d'%(net,len(paths)))
    paths.append({'net':net,'connection':conn(s),'width_mm':.3,'kind':'power','phase':phase_of(net),'route':r})
+  elif kind=='drop'and isinstance(s,list):   # first pad of one island that has room for a drop
+   pl=PLANE[net]
+   for k_,s1 in enumerate(s):
+    a=P(*s1)
+    try:r=search(net,a,None,[a[2],pl[0]],1,around(a,m=2.5),.05,plane=pl,secs=120,tag='any+pp');add(net,r,s1,'drop');break
+    except RuntimeError:
+     if k_==len(s)-1:raise
   elif kind=='drop':
    a=P(*s);pl=PLANE[net];layers=[a[2],pl[0]]
    jw=.2 if s[0]=='J120'else .15 if s==('C609',2)else None   # J120 pads: 0.2 mm out of the 0.5 mm pitch row
