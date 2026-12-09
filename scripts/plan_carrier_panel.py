@@ -221,8 +221,12 @@ if os.environ.get('DISPLAY_PROBE'):jobs.append(('probe',None,None,None))
 # touch glass J121 to the module (J1): I2C, reset, interrupt and the module's 3.3 V (nearest MODULE_3V3 pin), then
 # its decoupling; SWD probe pads to their MCU pins (supply/reset to the nearest pin of the net)
 # J121's west pins first, so each trace east of it nests outside the one before (INT first boxed SDA/SCL in)
+# 125 mm each: one search over the board runs out of nodes, so each goes leg by leg through the corridor an earlier
+# INT route found (top x~50 above the hub, x~1 and x~-42 at y~-3.9), each waypoint a 2.5 mm region the four share
+TOUCH_WP=[(49.8,-2.2,'top'),(0.8,-3.9,'top'),(-42.2,-3.9,'top')]
 for n_,a_,b_ in(('CTP_SDA',('J121',2),('J1',58)),('CTP_SCL',('J121',3),('J1',56)),('CTP_RESET',('J121',4),('J1',46)),
- ('CTP_INT',('J121',5),('J1',48)),('MODULE_3V3',('J121',7),None)):jobs.append(('link2',n_,a_,b_))
+ ('CTP_INT',('J121',5),('J1',48))):jobs.append(('chain',n_,a_,(b_,TOUCH_WP)))
+jobs.append(('link2','MODULE_3V3',('J121',7),None))
 for n_,a_,b_ in(('MODULE_3V3',('J121',8),('J121',7)),('MODULE_3V3',('C2332',1),('J121',8))):jobs.append(('link2',n_,a_,b_))
 jobs.append(('drop','GND',('C2332',2),None))
 for t_,g_ in(('TP601',('U60',24)),('TP602',('U60',25)),('TP603',None),('TP971',('U97',37)),('TP972',('U97',34)),('TP973',None),('TP974',None)):
@@ -259,11 +263,12 @@ def add(net,route,start,kind):
  emit(route,net,f'display-{net}-{len(paths)}')
  paths.append({'net':net,'connection':conn(start),'width_mm':route[0]['width'],'kind':kind,'phase':phase_of(net),'route':route})
 TB=['top','bottom'];TBI=['top','inner2','bottom'];ALL=['top','inner1','inner2','bottom']
-def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=None,tag='',hw=1.):
+def search(net,a,b,layers,maxvias,bounds,step,plane=None,secs=900,extra=(),w=None,tag='',hw=1.,region=None):
  key=json.dumps([net+tag,[round(v,4)if isinstance(v,float)else v for v in a],b if b is None else[round(v,4)if isinstance(v,float)else v for v in b]])
  i=SI[0]
  if i<len(cache)and cache[i]['key']==key and not check(cache[i]['route'],net,c.objects):SI[0]+=1;return cache[i]['route']   # replayed only if still clear
- if plane:r=route1(c.objects+list(extra),net,a,(a[0],a[1],plane[0]),layers,maxvias,width=w or width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=plane[1],max_nodes=3_000_000,max_seconds=secs,via_wire_gap=.351)
+ if region:r=route1(c.objects+list(extra),net,a,(region[0],region[1],region[2]),layers,maxvias,width=w or width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=Point(region[0],region[1]).buffer(region[3]),max_nodes=12_000_000,max_seconds=secs,via_wire_gap=.351,hweight=hw,goal_xy=region[:2],goal_r=region[3])
+ elif plane:r=route1(c.objects+list(extra),net,a,(a[0],a[1],plane[0]),layers,maxvias,width=w or width(net),bounds=bounds,step=step,goal_is_plane=True,plane_geometry=plane[1],max_nodes=3_000_000,max_seconds=secs,via_wire_gap=.351)
  else:r=route1(c.objects+list(extra),net,a,b,layers,maxvias,width=w or width(net),bounds=bounds,step=step,max_nodes=12_000_000,max_seconds=secs,via_wire_gap=.351,hweight=hw)
  del cache[i:];cache.append({'key':key,'route':r});SI[0]+=1;CACHE.parent.mkdir(parents=True,exist_ok=True);CACHE.write_text(json.dumps(cache))
  return r
@@ -368,6 +373,13 @@ while JI[0]+1<len(jobs):
    jw=.2 if s[0]=='J120'else .15 if s==('C609',2)else None   # J120 pads: 0.2 mm out of the 0.5 mm pitch row
    guard=[{'id':'pending-pad','kind':'wire','net':'PAD_GUARD','layers':{a[2]},'g':Point(P(*q)[:2]).buffer(.55)}for q in PENDING if q!=s and .8<math.dist(P(*q)[:2],a[:2])<3]
    r=search(net,a,None,layers,1,around(a,m=5. if s==('C609',2) else 2.5),.05,plane=pl,secs=120,w=jw,extra=guard,tag=('w.2'if jw else'')+'+pp');add(net,r,s,'drop')
+  elif kind=='chain':   # a long link through waypoint regions (one bounded search per leg), joined into one route
+   g,wps=g;a=P(*s);r=[]
+   for k_,wp in enumerate(list(wps)+[None]):
+    b=P(*g)if wp is None else wp
+    seg=search(net,a,b if wp is None else None,ALL,8,around(a,b,m=6),.1,secs=900,tag=f'c{k_}',hw=1.6,region=None if wp is None else(*wp,2.5))
+    r=seg if not r else r+seg[1:];a=(r[-1]['x'],r[-1]['y'],r[-1]['layer'])
+   print('chain',net,s,g,len(r),flush=True);add(net,r,s,'signal')
   elif kind=='link2':
    if g is None:g=min((q for q in ports_of[net]if q[0]not in NEW and q!=s),key=lambda q:math.dist(c.ports[q][:2],c.ports[s][:2]))
    a,b=P(*s),P(*g);d_=math.dist(a[:2],b[:2]);print('link2',net,s,g,round(d_,1),flush=True)

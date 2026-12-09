@@ -11,7 +11,7 @@ Optional via_wire_gap overrides the via-centre to foreign-wire-copper distance (
 import time,math,heapq,json
 from shapely.geometry import Point,LineString
 from shapely.strtree import STRtree
-def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,via_obstacles=None,max_nodes=600000,max_seconds=70,via_wire_gap=None,hweight=1.):
+def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9.4),step=.05,goal_is_plane=False,plane_geometry=None,via_obstacles=None,max_nodes=600000,max_seconds=70,via_wire_gap=None,hweight=1.,goal_xy=None,goal_r=0.):
  STEP=step;X0,Y0,X1,Y1=bounds;NX=round((X1-X0)/STEP)+1;NY=round((Y1-Y0)/STEP)+1
  def wire(x,y,l):return {'route_type':'wire','x':x,'y':y,'width':width,'layer':l}
  def via(x,y,f,t):return {'route_type':'via','x':x,'y':y,'from_layer':f,'to_layer':t,'via_diameter':.45,'via_hole_diameter':.3}
@@ -41,6 +41,7 @@ def solve(objects,n,start,goal,layers,maxvias=0,width=.25,bounds=(-6.,-26.,7.,-9
    if q.distance(o['g'])<need:ok=False;break
   vc[key]=ok;return ok
  def h(i,k,l):
+  if goal_is_plane and goal_xy:x,y=xy(i,k);return hweight*max(0.,math.hypot(x-goal_xy[0],y-goal_xy[1])-goal_r)+(.4 if l!=goal[2] else 0)   # a region goal: steer to it
   if goal_is_plane:return .7 if l!=goal[2] else 0.
   x,y=xy(i,k);return hweight*math.hypot(x-goal[0],y-goal[1])+(.4 if l!=goal[2] else 0)   # hweight>1: weighted A*, for long routes
  si,sj=round((start[0]-X0)/STEP),round((start[1]-Y0)/STEP);queue=[];cost={};prev={};counter=0
