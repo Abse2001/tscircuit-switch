@@ -109,9 +109,10 @@ P={'J120':('FPC30',panel,('xy',32.,-45.)),
 P.update({'C2332':('C100n',{1:'MODULE_3V3',2:'GND'},('xy',73.11,-1.47,0))})   # above pins 7-9, clear of 2-5's exits
 REMAP={'J121':{2:'CTP_SDA',3:'CTP_SCL',4:'CTP_RESET',5:'CTP_INT',7:'MODULE_3V3',8:'MODULE_3V3'}}
 # SWD probe pads beside the STM32 power MCU (bare copper, top side): clock, data, reset, its supply (probe reference)
-# and ground; NRST sits on AON_FAULT_N (with PA8). The RP2040 (U60) gets none: its SWCLK/SWDIO pins (24/25) sit
+# and ground; NRST sits on AON_FAULT_N (with PA8). SWDIO's pad sits right above PA13 (pin 34), inside the USB pair's
+# escapes, where the placer's spot (past them) had no way in. The RP2040 (U60) gets none: its SWCLK/SWDIO pins (24/25) sit
 # between their neighbours' escape vias with no room out, and it is flashed over USB (BOOTSEL, SW60/SW61) anyway.
-for _n,_m in(('TP97',[('POWER_SWCLK',('U97',37)),('POWER_SWDIO',('U97',34)),('AON_FAULT_N',('U97',29)),('AON_3V3',('U97',36)),('GND',('U97',37))])):
+for _n,_m in(('TP97',[('POWER_SWCLK',('U97',37)),('POWER_SWDIO',('xy',-13.9,-29.5,0)),('AON_FAULT_N',('U97',29)),('AON_3V3',('U97',36)),('GND',('U97',37))]),):
  for _i,(_net,_anc) in enumerate(_m):P[f'{_n}{_i+1}']=('TP1',{1:_net},_anc)
 # haptic motors (LRA or ERM, wired): 1.5 mm solder pads on the DRV2605L outputs, beside each driver
 for _n,_u,_side in(('TP64','U64','LEFT'),('TP65','U65','RIGHT')):
