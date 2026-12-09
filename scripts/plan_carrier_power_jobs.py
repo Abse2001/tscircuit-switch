@@ -87,13 +87,20 @@ if STAGE>=4:
  H(G,('U302',5),.2,[(-37.3,-37.5)]);H(G,('U305',5),.2,[(-37.3,-40.05)])
  # module 5 V: two vias east of U305, then the trunk to the module connector's 5 V pins J1.77-87 (one copper strip)
  H(M5,('U305',7),.28,[(-36.0,-39.25),('v','bottom'),(-35.95,-38.55)],bw=.8)
- for w_ in(.8,.6,.4):
-  if A(M5,('U305',8),(-58.5,-8.9,'top'),w=w_,m=10,twins=2,pre=[(-35.95,-38.55)],layers=TBI,maxvias=8,step=.1,secs=1500,hw=1.6,tag='v8'):break
+ # bottom north out of the strip, inner2 under the speaker pair, bottom north-west to (-63.5,-17.5). The band
+ # y -17..-11 is full on every layer (button lines on top, PCIe lanes and the NVMe clock on the bottom with inner2
+ # as their reference): the trunk crosses it on inner1, west of the PCIe via field where the top carries only two
+ # button lines, then rises west of the pins. Three vias at every layer change.
+ H(M5,('U305',8),.5,[(-35.95,-38.55),('v','bottom'),(-35.0,-37.6),(-35.0,-34.0),(-35.4,-33.0),('v','inner2'),(-35.4,-29.5),('v','bottom'),(-37.5,-28.6),(-63.5,-17.5),('v','inner1'),
+  (-63.5,-11.0),(-61.5,-9.0),(-60.4,-9.0),('v','top'),(-58.5,-8.9)],bw=.8,twins=2)
+ # system 5 V out of U302: two vias east of pins 7/8
+ H(V5,('U302',8),.28,[(-35.95,-36.05),('v','bottom'),(-35.95,-36.7)],bw=.5)
+ H(V5,('U302',7),.28,[(-35.95,-36.7),('v','bottom')])
  A('SW5M_CT',('U305',6),('C340',1),w=.15,m=4,maxvias=3);A('SW5_CT',('U302',6),('C336',1),w=.15,m=4,maxvias=3)
  A('CHG_LED_A',('R306',2),('D300',1),w=.15,m=3);A(SYS,('R306',1),None,w=.2,m=4,step=.1)
  A(B5,('U302',1),('C331',1),w=.28);A(B5,('U302',2),('C331',1),w=.28)
- A(V5,('U302',8),('C337',1),w=.28,m=3);A(V5,('U302',7),None,w=.28)
- A(M5,('C341',1),None,w=.6,m=3,twins=2)
+ A(V5,('C337',1),None,w=.5,m=3,twins=1)
+ A(M5,('C341',1),('U305',7),w=.3,m=3)
  A(BP,('SP301',1),(-29.0,-36.5,'bottom'),w=.6,twins=2,m=3)
  A(BP,('C315',1),None,w=.6,twins=1,m=3);A(BP,('Q300',4),None,w=.2)
 if STAGE>=5:

@@ -96,15 +96,19 @@ def add(net,start,route,kind):
   if q['route_type']=='wire'and q['layer']in('top','bottom'):pts.append((q['x'],q['y'],q['layer']))
 def fail(tag,e):
  print('FAIL',tag,str(e)[:400],flush=True);failures.append({'job':tag,'error':str(e)[:400]})
-def H(net,start,w,pts,bw=None):
+def H(net,start,w,pts,bw=None,twins=0):
  """hand route: points, ('v',layer) changes layer at the last point; bw: width on the bottom layer"""
  try:
   x,y,l=P(start);r=[wire((x,y),l,w)]
   for p in pts:
    if p[0]=='v':
-    r.append(via((x,y),l,p[1]));l=p[1];r.append(wire((x,y),l,bw if(bw and l=='bottom')else w))
-   else:x,y=p;r.append(wire((x,y),l,bw if(bw and l=='bottom')else w))
+    r.append(via((x,y),l,p[1]));l=p[1];r.append(wire((x,y),l,bw if(bw and l!='top')else w))
+   else:x,y=p;r.append(wire((x,y),l,bw if(bw and l!='top')else w))
   add(net,start,r,'hand')
+  for _ in range(twins):
+   t,ok=twin(r,net,w)
+   if not ok:print('  twin incomplete',net,start,flush=True)
+   if t!=r:add(net,start,t,'twin')
  except AssertionError as e:fail(f'H {net} {start}',e)
 def around(a,b,m):return(min(a[0],b[0])-m,min(a[1],b[1])-m,max(a[0],b[0])+m,max(a[1],b[1])+m)
 def nearest(net,a,own=None,w=.15):
