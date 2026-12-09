@@ -182,7 +182,7 @@ def conn(k):return f'.{k[0]} > .pin{k[1]}'
 # a new pad on a net a saved phase already routes joins that phase (a later phase taking one of the net's ports would
 # take the whole net from it, dropping its copper)
 OWNER={'CTRL_3V3':'ctrl-3v3-final-escape','SYS_5V':'system-local-5v','HUB_3V3':'hub-3v3-distribution','MODULE_3V3':'module-3v3-distribution',
- 'AON_3V3':'aon-local-3v3','AON_FAULT_N':'reconstructed-aon-fault-n'}
+ 'AON_3V3':'aon-local-3v3','AON_FAULT_N':'reconstructed-aon-fault-n','HAPTIC_3V3':'haptic-supply'}
 def phase_of(net):return OWNER.get(net,'aon-local-ground-restoration')
 # rail widths: boost switch nodes and inputs 0.5 mm (TPS65105 and TPS61165 inductor current up to about 0.8 A
 # peak), backlight anode/cathode and the panel rails 0.3 mm (tens of mA), signals 0.15 mm
@@ -461,7 +461,7 @@ while JI[0]+1<len(jobs):
 report={}
 for p_ in paths:report.setdefault(p_['net'],{'length_mm':0,'vias':0});report[p_['net']]['length_mm']=round(report[p_['net']]['length_mm']+plen(p_['route']),3);report[p_['net']]['vias']+=sum(q['route_type']=='via'for q in p_['route'])
 GRP={'ctrl-3v3-final-escape':'ctrl','system-local-5v':'sys','aon-local-ground-restoration':'host','hub-3v3-distribution':'hub',
- 'module-3v3-distribution':'mod','aon-local-3v3':'aon','reconstructed-aon-fault-n':'fault'}
+ 'module-3v3-distribution':'mod','aon-local-3v3':'aon','reconstructed-aon-fault-n':'fault','haptic-supply':'hap'}
 groups={g:{'connections':sorted({p_['connection']for p_ in paths if GRP[p_['phase']]==g}),'paths':[p_ for p_ in paths if GRP[p_['phase']]==g]}for g in GRP.values()}
 groups['vcom']={'connections':[],'paths':[]}
 out={'status':'UNAPPLIED_CARRIER_DISPLAY_REQUIRES_NATIVE_AND_ALL_CHECKS','baseline_sha256':sha,'replay_baseline_sha256':hashlib.sha256(RB.read_bytes()).hexdigest(),

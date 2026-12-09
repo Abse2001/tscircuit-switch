@@ -291,7 +291,7 @@ traces, unknown = [], []
 for t in by['pcb_trace']:
     n = net_of_trace(t)
     if n is None or n not in first: unknown.append(t['pcb_trace_id']); continue
-    traces.append({'net': n, 'st': f'source_trace_{first[n]}', 'route': [{k: v for k, v in q.items() if k in KEEP} for q in t['route']]})
+    traces.append({'id': t['pcb_trace_id'], 'net': n, 'st': f'source_trace_{first[n]}', 'route': [{k: v for k, v in q.items() if k in KEEP} for q in t['route']]})
 # vias that are points of a routed trace come with the <pcbtrace>; only the free-standing ones (stitching, plane drops)
 # are laid as <via>
 in_route = {(round(q['x'], 4), round(q['y'], 4)) for t in by['pcb_trace'] for q in t['route'] if q.get('route_type') == 'via'}
@@ -303,7 +303,7 @@ for v in by['pcb_via']:
         st = strace.get(v.get('source_trace_id'))
         if st: n = net_of_trace({'source_trace_id': st['source_trace_id'], 'route': []})
     if n is None: unknown.append(v['pcb_via_id']); continue
-    vias.append({'x': v['x'], 'y': v['y'], 'd': v['outer_diameter'], 'hole': v['hole_diameter'], 'net': n})
+    vias.append({'id': v['pcb_via_id'], 'x': v['x'], 'y': v['y'], 'd': v['outer_diameter'], 'hole': v['hole_diameter'], 'net': n})
 
 def area(r): return sum(r[i]['x'] * r[(i + 1) % len(r)]['y'] - r[(i + 1) % len(r)]['x'] * r[i]['y'] for i in range(len(r))) / 2
 def orient(r, ccw): return list(r) if (area(r) > 0) == ccw else list(reversed(r))
@@ -332,7 +332,7 @@ for p in by['pcb_copper_pour']:
     if n is None: unknown.append(p['pcb_copper_pour_id']); continue
     b = p['brep_shape']
     outline = keyhole(b['outer_ring']['vertices'], [r['vertices'] for r in b.get('inner_rings', [])])
-    pours.append({'layer': p['layer'], 'net': n, 'outline': [{'x': round(q['x'], 6), 'y': round(q['y'], 6)} for q in outline]})
+    pours.append({'id': p['pcb_copper_pour_id'], 'layer': p['layer'], 'net': n, 'outline': [{'x': round(q['x'], 6), 'y': round(q['y'], 6)} for q in outline]})
 
 # board-level graphics (pcb notes, silkscreen of part-less groups)
 notes = []
