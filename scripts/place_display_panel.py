@@ -51,9 +51,11 @@ def legal(p,cg,res=True):
 FIRST=['J120','U231','L230','D230','C2310','C2312','C2313','U232','C2309','U233','L231','D232','C2329','C2330']   # power loops first
 for name in FIRST+[k for k in N.P if k not in FIRST]:
  part,nets,anc=N.P[name]
- tx,ty=(anc[1],anc[2]) if anc[0]=='xy' else pinpos[anc]
+ tx,ty=(anc[1],anc[2]) if anc[0] in('xy','fix') else pinpos[anc]
  best=None
- for r in range(0,80):
+ if anc[0]=='fix':   # placed as given: a spot checked by hand (a round test pad the box test here is too coarse for)
+  p=world(part,tx,ty,anc[3]);best=(0,tx,ty,anc[3],p,court(part,tx,ty,anc[3]))
+ for r in range(0,80 if best is None else 0):
   rad=r*.25;n=max(1,int(2*math.pi*rad/.25))
   for i in range(n):
    x=round(tx+rad*math.cos(2*math.pi*i/n),2);y=round(ty+rad*math.sin(2*math.pi*i/n),2)
