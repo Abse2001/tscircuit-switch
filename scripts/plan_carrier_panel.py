@@ -241,7 +241,7 @@ jobs.append(('drop','GND',('C2332',2),None))
 # pin 34, debug-only, beside the pair just as pin 34 itself is
 # ground pins between the debug and haptic pads' pins (STM32 VSS pin 35 beside SWDIO/SWCLK; DRV2605L pin 8 between
 # OUT+/OUT-; C633 beside the haptic pads) drop first: once the pad links are laid they box these pins in
-for s_ in(('U65',8),('C633',2)):jobs.append(('drop','GND',s_,None))
+for s_ in(('C633',2),):jobs.append(('drop','GND',s_,None))
 # no via room at all beside STM32 VSS pin 35 (DSI pair underneath) or DRV2605L GND pin 8 (C633/TP641 alongside): a top
 # line from each to its decoupling cap's ground pad, which has its own way down
 jobs.append(('stub','GND',('U97',35),('C932',2)))
@@ -254,7 +254,7 @@ for t_,g_ in(('TP641',('U64',7)),('TP642',('U64',9)),('TP651',('U65',7)),('TP652
  jobs.append(('link2',net_of((t_,1)),(t_,1),g_))
 jobs.append(('link2','HUB_3V3',('R2325',2),None))
 # DRV2605L GND pin 8 after its OUT+/OUT- links (OUT- leaves pin 9 by a via just above): a top line up past TP641 to C633's ground pad
-jobs.append(('stub','GND',('U64',8),('C633',2)))
+jobs.append(('stub','GND',('U64',8),('C633',2)));jobs.append(('stub','GND',('U65',8),('C635',2)))
 # ground pads whose top-pour sliver the touch lines, the SWD stub and the haptic pad links now cut off (run 21
 # ground-island check): a drop each; J1's six module-side grounds are one island, so one drop from the first pin with room
 for s_ in(('C623',2),[('J1',43),('J1',33),('J1',23),('J1',13),('J1',7),('J1',1)]):
