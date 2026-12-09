@@ -1,0 +1,34 @@
+{
+ "source": "dist/carrier-display/circuit.json",
+ "parts": 340,
+ "per_sheet": {
+  "module": 2,
+  "usb_pd": 11,
+  "power_mcu": 19,
+  "regulators": 8,
+  "usb_hub": 35,
+  "usb_power": 33,
+  "usb_switch": 10,
+  "controller": 32,
+  "controller_support": 9,
+  "buttons_left": 16,
+  "buttons_right": 20,
+  "sticks_imu": 5,
+  "haptics": 24,
+  "audio_codec": 32,
+  "audio_power": 4,
+  "audio_amp": 26,
+  "display_bias": 28,
+  "display_panel": 13,
+  "hdmi": 5,
+  "storage": 8
+ },
+ "ports": 1321,
+ "traces": 730,
+ "vias": 40,
+ "pours": 1128,
+ "skipped_components": [
+  "ImportedBoard"
+ ],
+ "unattributed_copper": []
+}
