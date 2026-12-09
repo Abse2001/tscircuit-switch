@@ -15,7 +15,7 @@ Jobs, in order (each one a bounded A* search against every copper object placed 
   5. Module GPIO lines: LCD_RESET_N (J1.45, GPIO24) and LCD_BL_PWM (J1.49, GPIO18).
   6. SYS_5V feeds of U232, U233 and their capacitors (phase 124).
   7. Late additions: two ground drops for parts the slow lines cut off, the touch glass J121 to the module (I2C on
-     J1.82/80, RESET J1.46, INT J1.47, the module's 3.3 V) with its pull-ups and 100 nF, and the SWD probe pads.
+     I2C1 J1.58/56, RESET J1.46, INT J1.48, the module's 3.3 V) with its pull-ups and 100 nF, and the SWD probe pads.
 Phases: CTRL_3V3 -> ctrl-3v3-final-escape (80), SYS_5V -> system-local-5v (124), the rest ->
 aon-local-ground-restoration (127). Routes are cached in order (DISPLAY_CACHE) so a rerun replays the jobs that
 already succeeded; every replayed route is checked again.
@@ -218,9 +218,9 @@ jobs.append(('drop','GND',('Y60',2),None))
 jobs.append(('drop','GND',('C609',2),None))   # C609: the nearest via room is past C602's pads (wider box below)
 # touch glass J121 to the module (J1): I2C, reset, interrupt and the module's 3.3 V (nearest MODULE_3V3 pin), then
 # its pull-ups and decoupling; SWD probe pads to their MCU pins (supply/reset to the nearest pin of the net)
-for n_,a_,b_ in(('CTP_INT',('J121',5),('J1',47)),('CTP_RESET',('J121',4),('J1',46)),('DISPLAY_I2C_SDA',('J121',2),('J1',82)),
- ('DISPLAY_I2C_SCL',('J121',3),('J1',80)),('MODULE_3V3',('J121',7),None)):jobs.append(('link2',n_,a_,b_))
-for n_,a_,b_ in(('MODULE_3V3',('J121',8),('J121',7)),('DISPLAY_I2C_SDA',('R2323',1),('J121',2)),('DISPLAY_I2C_SCL',('R2324',1),('J121',3)),('MODULE_3V3',('R2323',2),('J121',7)),
+for n_,a_,b_ in(('CTP_INT',('J121',5),('J1',48)),('CTP_RESET',('J121',4),('J1',46)),('CTP_SDA',('J121',2),('J1',58)),
+ ('CTP_SCL',('J121',3),('J1',56)),('MODULE_3V3',('J121',7),None)):jobs.append(('link2',n_,a_,b_))
+for n_,a_,b_ in(('MODULE_3V3',('J121',8),('J121',7)),('CTP_SDA',('R2323',1),('J121',2)),('CTP_SCL',('R2324',1),('J121',3)),('MODULE_3V3',('R2323',2),('J121',7)),
  ('MODULE_3V3',('R2324',2),('J121',8)),('MODULE_3V3',('C2332',1),('J121',8))):jobs.append(('link2',n_,a_,b_))
 jobs.append(('drop','GND',('C2332',2),None))
 for t_,g_ in(('TP601',('U60',24)),('TP602',('U60',25)),('TP603',None),('TP971',('U97',37)),('TP972',('U97',34)),('TP973',None),('TP974',None)):

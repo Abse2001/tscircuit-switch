@@ -5,7 +5,7 @@
 //    connector of the ICN6211 design (the ICN6211 and every other DSI-to-RGB bridge are discontinued at JLCPCB).
 //  - U231 TPS65105 from SYS_5V through U232 TPS2051B (EN on CTRL_3V3): AVDD 9.63 V, VGL -6.05 V, VGH 17.8 V, VCOM
 //    3.21 V; U233 TPS61165 backlight at 182 mA, PWM from the module (GPIO18, J1.49); panel reset from GPIO24 (J1.45).
-//  - J121: capacitive touch glass (GT911) on the module's display I2C (J1.82/80), INT GPIO23, RESET GPIO22, VDD from
+//  - J121: capacitive touch glass (GT911) on the module's I2C1 (GPIO2/3, J1.58/56), INT GPIO27 (J1.48), RESET GPIO22, VDD from
 //    the module's 3.3 V; 4.7k pull-ups and 100 nF beside it.
 //  - TP601-605 / TP971-975: bare SWD probe pads (clock, data, reset, supply, ground) for the RP2040 and the STM32.
 //  - TP641/642, TP651/652: haptic motor solder pads on the DRV2605L outputs; R2325 pulls the hub's VBUS_DET up.

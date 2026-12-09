@@ -422,7 +422,7 @@
    "jlcpcb": "C25900",
    "basic": true,
    "nets": {
-    "1": "DISPLAY_I2C_SDA",
+    "1": "CTP_SDA",
     "2": "MODULE_3V3"
    }
   },
@@ -431,7 +431,7 @@
    "jlcpcb": "C25900",
    "basic": true,
    "nets": {
-    "1": "DISPLAY_I2C_SCL",
+    "1": "CTP_SCL",
     "2": "MODULE_3V3"
    }
   },
@@ -580,14 +580,22 @@
    "net.CTP_RESET"
   ],
   [
-   ".J1 > .pin47",
+   ".J1 > .pin48",
    "net.CTP_INT"
+  ],
+  [
+   ".J1 > .pin58",
+   "net.CTP_SDA"
+  ],
+  [
+   ".J1 > .pin56",
+   "net.CTP_SCL"
   ]
  ],
  "remap": {
   "J121": {
-   "2": "DISPLAY_I2C_SDA",
-   "3": "DISPLAY_I2C_SCL",
+   "2": "CTP_SDA",
+   "3": "CTP_SCL",
    "4": "CTP_RESET",
    "5": "CTP_INT",
    "7": "MODULE_3V3",
