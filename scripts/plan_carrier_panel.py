@@ -218,8 +218,9 @@ jobs.append(('drop','GND',('Y60',2),None))
 jobs.append(('drop','GND',('C609',2),None))   # C609: the nearest via room is past C602's pads (wider box below)
 # touch glass J121 to the module (J1): I2C, reset, interrupt and the module's 3.3 V (nearest MODULE_3V3 pin), then
 # its pull-ups and decoupling; SWD probe pads to their MCU pins (supply/reset to the nearest pin of the net)
-for n_,a_,b_ in(('CTP_INT',('J121',5),('J1',48)),('CTP_RESET',('J121',4),('J1',46)),('CTP_SDA',('J121',2),('J1',58)),
- ('CTP_SCL',('J121',3),('J1',56)),('MODULE_3V3',('J121',7),None)):jobs.append(('link2',n_,a_,b_))
+# J121's west pins first, so each trace east of it nests outside the one before (INT first boxed SDA/SCL in)
+for n_,a_,b_ in(('CTP_SDA',('J121',2),('J1',58)),('CTP_SCL',('J121',3),('J1',56)),('CTP_RESET',('J121',4),('J1',46)),
+ ('CTP_INT',('J121',5),('J1',48)),('MODULE_3V3',('J121',7),None)):jobs.append(('link2',n_,a_,b_))
 for n_,a_,b_ in(('MODULE_3V3',('J121',8),('J121',7)),('CTP_SDA',('R2323',1),('J121',2)),('CTP_SCL',('R2324',1),('J121',3)),('MODULE_3V3',('R2323',2),('J121',7)),
  ('MODULE_3V3',('R2324',2),('J121',8)),('MODULE_3V3',('C2332',1),('J121',8))):jobs.append(('link2',n_,a_,b_))
 jobs.append(('drop','GND',('C2332',2),None))
