@@ -289,6 +289,9 @@ while JI[0]+1<len(jobs):
    A=tuple(pa)if len(pa)==3 else P(*pa);B=tuple(pb)if len(pb)==3 else P(*pb)
    try:r=search(pn,A,B,ALL,8,around(A,B,m=pm),.1,secs=900,tag='probe',hw=phw);print('PROBE ok',pn,pa,pb,len(r),flush=True)
    except RuntimeError as e_:print('PROBE fail',pn,pa,pb,str(e_)[:200],flush=True)
+   L_=LineString([A[:2],B[:2]])
+   for o in c.objects:
+    if o['net']!=pn and A[2]in o['layers']and o['g'].distance(L_)<.35:print('  near',o['kind'],o['net'],str(o.get('id'))[:50],round(o['g'].distance(L_),3),flush=True)
   sys.exit(0)
  PENDING.discard(s)if kind=='drop'else None
  if STOP and len(paths)>=int(STOP):break
