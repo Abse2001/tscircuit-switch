@@ -134,7 +134,7 @@ def nearest(net,a,own=None,w=.15):
  another pad of the net. Only when everything is one island already is a point of the same island accepted."""
  objs,find,at=islands(net);ra=at(a)
  pads=[P(k)for k,v in c.port_nets.items()if net in v and math.dist(P(k)[:2],a[:2])>1e-6]
- cand=[p for p in list(NETPTS.get(net,[]))+pads if math.dist(p[:2],a[:2])>1e-6]
+ cand=[p for p in(list(NETPTS.get(net,[]))or pads)if math.dist(p[:2],a[:2])>1e-6]
  other=[p for p in cand if at(p)!=ra]
  for pts in(other,[]if other else cand):
   for p in sorted(pts,key=lambda p:math.dist(p[:2],a[:2])+(0 if p[2]==a[2]else .5)):
