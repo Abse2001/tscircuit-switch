@@ -1,0 +1,57 @@
+{
+  "input_sha256": "8fbbb931e3949c42c2c18d180be0226982a86daa75d9218c08e9a3c3e6849fb4",
+  "scope": "Independent diagnostic of LCD_VCOM pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 2,
+  "rail_vias": 4,
+  "contacts": 43,
+  "rail_ports": 3,
+  "rail_port_components": 1,
+  "main_component_ports": 3,
+  "disconnected_rail_ports": 0,
+  "groups": [
+    {
+      "ports": [
+        {
+          "id": "pcb_port_1540",
+          "kind": "port",
+          "label": "J120.pin30",
+          "layers": [
+            "top"
+          ],
+          "x": 39.5699855,
+          "y": -41.6799783
+        },
+        {
+          "id": "pcb_port_1552",
+          "kind": "port",
+          "label": "U231.pin10",
+          "layers": [
+            "top"
+          ],
+          "x": 9.724922,
+          "y": -38.626751999999996
+        },
+        {
+          "id": "pcb_port_1624",
+          "kind": "port",
+          "label": "C2328.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -0.08002399999999998,
+          "y": -41.35
+        }
+      ],
+      "port_count": 3,
+      "pour_ids": [],
+      "pour_count": 0,
+      "total_pour_area_mm2": 0
+    }
+  ],
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
