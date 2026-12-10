@@ -1,0 +1,135 @@
+{
+  "input_sha256": "e608d8e76b1016cf11c0873d65450191a2401695aab5ed08e6d5fdc0667361fa",
+  "scope": "Independent diagnostic of USB_C_INPUT_VBUS pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 10,
+  "rail_vias": 8,
+  "contacts": 108,
+  "rail_ports": 10,
+  "rail_port_components": 2,
+  "main_component_ports": 8,
+  "disconnected_rail_ports": 2,
+  "groups": [
+    {
+      "ports": [
+        {
+          "id": "pcb_port_37",
+          "kind": "port",
+          "label": "J90.pin15",
+          "layers": [
+            "top"
+          ],
+          "x": 17.5998397,
+          "y": 40.0258552
+        },
+        {
+          "id": "pcb_port_38",
+          "kind": "port",
+          "label": "J90.pin16",
+          "layers": [
+            "top"
+          ],
+          "x": 22.3999571,
+          "y": 40.0260203
+        },
+        {
+          "id": "pcb_port_1350",
+          "kind": "port",
+          "label": "U90.pin24",
+          "layers": [
+            "top"
+          ],
+          "x": 3.3000039999999995,
+          "y": 39.750066
+        },
+        {
+          "id": "pcb_port_1352",
+          "kind": "port",
+          "label": "C1900.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": 1.500024,
+          "y": 38.5
+        },
+        {
+          "id": "pcb_port_1666",
+          "kind": "port",
+          "label": "U300.pin2",
+          "layers": [
+            "top"
+          ],
+          "x": -90.300231,
+          "y": -37.3499785
+        },
+        {
+          "id": "pcb_port_1667",
+          "kind": "port",
+          "label": "U300.pin3",
+          "layers": [
+            "top"
+          ],
+          "x": -90.700281,
+          "y": -37.3499785
+        },
+        {
+          "id": "pcb_port_1672",
+          "kind": "port",
+          "label": "U300.pin8",
+          "layers": [
+            "top"
+          ],
+          "x": -92.700277,
+          "y": -37.3499785
+        },
+        {
+          "id": "pcb_port_1696",
+          "kind": "port",
+          "label": "C300.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -90.500002,
+          "y": -33.15
+        }
+      ],
+      "port_count": 8,
+      "pour_ids": [],
+      "pour_count": 0,
+      "total_pour_area_mm2": 0
+    },
+    {
+      "ports": [
+        {
+          "id": "pcb_port_1673",
+          "kind": "port",
+          "label": "U300.pin9",
+          "layers": [
+            "top"
+          ],
+          "x": -93.34999629999999,
+          "y": -37.500079799999995
+        },
+        {
+          "id": "pcb_port_1698",
+          "kind": "port",
+          "label": "C302.pin1",
+          "layers": [
+            "top"
+          ],
+          "x": -94.149976,
+          "y": -33.15
+        }
+      ],
+      "port_count": 2,
+      "pour_ids": [],
+      "pour_count": 0,
+      "total_pour_area_mm2": 0
+    }
+  ],
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}

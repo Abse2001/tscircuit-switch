@@ -1,0 +1,47 @@
+{
+  "input_sha256": "e608d8e76b1016cf11c0873d65450191a2401695aab5ed08e6d5fdc0667361fa",
+  "scope": "Independent diagnostic of CTP_RESET pads, plated barrels, stitching vias, swept traces and pours; no geometry changes",
+  "rail_traces": 1,
+  "rail_vias": 14,
+  "contacts": 73,
+  "rail_ports": 2,
+  "rail_port_components": 1,
+  "main_component_ports": 2,
+  "disconnected_rail_ports": 0,
+  "groups": [
+    {
+      "ports": [
+        {
+          "id": "pcb_port_789",
+          "kind": "port",
+          "label": "J1.pin46",
+          "layers": [
+            "top"
+          ],
+          "x": -55.42,
+          "y": -1.5000000000000004
+        },
+        {
+          "id": "pcb_port_1250",
+          "kind": "port",
+          "label": "J121.pin4",
+          "layers": [
+            "top"
+          ],
+          "x": 70.81955699999999,
+          "y": -2.750066
+        }
+      ],
+      "port_count": 2,
+      "pour_ids": [],
+      "pour_count": 0,
+      "total_pour_area_mm2": 0
+    }
+  ],
+  "hardware_accepted": false,
+  "limitations": [
+    "Arc outlines sampled with 128 segments per quadrant",
+    "No SI, antenna keepout or thermal qualification",
+    "Floating copper retained and reported; not accepted manufacturing output"
+  ]
+}
