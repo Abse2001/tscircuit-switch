@@ -126,12 +126,12 @@ if STAGE>=5:
  # ---- 5. local small signals ------------------------------------------------------------------------------------
  A('CHG_BTST1',('U300',4),('C307',1),w=.15);A('CHG_SW1',('C307',2),(-85.0,-38.85,'top'),w=.2,m=3)
  A('CHG_REGN',('U300',5),('C309',1),w=.2);A('CHG_REGN',('R304',1),None,w=.2);A('CHG_REGN',('R302',1),None,w=.2,m=4)
+ A('CTP_SCL',('U304',7),('U300',14),w=.15,m=4,layers=TBI,maxvias=4);A('CTP_SDA',('U304',8),('U300',15),w=.15,m=4,layers=TBI,maxvias=4)
  A('CHG_TS',('U300',16),('R305',1),w=.15);A('CHG_TS',('R304',2),None,w=.15);A('CHG_TS',('TH300',1),None,w=.15)
  A('CHG_ILIM',('U300',17),('R302',2),w=.15);A('CHG_ILIM',('R303',1),None,w=.15)
  A('CHG_BATP',('U300',18),('R300',2),w=.15);A(BP,('R300',1),None,w=.2)
  A('CHG_BTST2',('U300',19),('C308',1),w=.15);A('CHG_SW2',('C308',2),(-84.0,-42.2,'top'),w=.2,m=3)
  A('CHG_SDRV',('U300',24),('C316',1),w=.2)
- A('CTP_SCL',('U304',7),('U300',14),w=.15,m=4,layers=TBI,maxvias=4);A('CTP_SDA',('U304',8),('U300',15),w=.15,m=4,layers=TBI,maxvias=4)
  A(VB,('U300',8),None,w=.15);A(VB,('C302',1),('U300',9),w=.2,m=3);A(VB,('C302',1),None,w=.4)
  A('BOOST_BST',('U301',8),('C323',1),w=.2);A('BOOST_SW',('C323',2),(-52.6,-38.0,'top'),w=.2)
  A('BOOST_VCC',('U301',11),('C322',1),w=.2)
