@@ -164,7 +164,8 @@ if STAGE>=7:
  A('CHG_STAT',('U300',1),('D300',2),w=.15,m=5,layers=TBI,maxvias=6,step=.1,secs=900,hw=1.3)
  # charger I2C on the module's I2C1 (the touch panel's bus); the gauge taps the charger's pins
  for n,pc,pg,pj in(('CTP_SCL',14,7,56),('CTP_SDA',15,8,58)):
-  NETPTS.setdefault(n,[]).extend((q['x'],q['y'],q['layer'])for t in c.j if t['type']=='pcb_trace'and c.trace_nets[t['pcb_trace_id']]==n for q in t['route']if q['route_type']=='wire'and q['layer']in('top','bottom')and q['x']<-30)
+  # the goal is the bus copper already on the board, never this plan's own gauge link
+  NETPTS[n]=list((q['x'],q['y'],q['layer'])for t in c.j if t['type']=='pcb_trace'and c.trace_nets[t['pcb_trace_id']]==n for q in t['route']if q['route_type']=='wire'and q['layer']in('top','bottom')and q['x']<-30))
   for hw_ in(1.6,2.5,4.):
    if A(n,('U300',pc),None,w=.15,m=10,layers=TBI,maxvias=6,step=.1,secs=1500,hw=hw_,tag=f'h{hw_}'):break
 if STAGE>=8:
