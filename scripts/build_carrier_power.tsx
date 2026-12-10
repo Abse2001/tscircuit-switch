@@ -3,7 +3,8 @@ import{Circuit}from'@tscircuit/core';import{readFileSync,writeFileSync,mkdirSync
 const PARTS=process.env.POWER_STAGE==='parts';
 const p=PARTS?{groups:{}}:JSON.parse(readFileSync(process.env.POWER_PLAN??'evidence/power/battery-system/routing-plan.json','utf8'));
 const all=Object.values(p.groups).flatMap((g:any)=>g.paths);
-const newVias=all.reduce((s:number,x:any)=>s+x.route.filter((q:any)=>q.route_type==='via').length,0);
+// twins share some via positions with the path they double; core keeps one via per position
+const newVias=new Set(all.flatMap((x:any)=>x.route.filter((q:any)=>q.route_type==='via').map((q:any)=>`${q.x.toFixed(4)},${q.y.toFixed(4)}`))).size;
 const base=JSON.parse(readFileSync('dist/carrier-display/circuit.json','utf8')),baseTracks=base.filter((q:any)=>q.type==='pcb_trace').length,baseVias=base.filter((q:any)=>q.type==='pcb_via').length,baseFindings=base.filter((q:any)=>q.type==='pcb_port_not_connected_error').length;
 const c=new Circuit();c.schematicDisabled=true;c.add(<Board/>);await c.renderUntilSettled();const j=c.getCircuitJson(),raw=JSON.stringify(j,null,2),sha=createHash('sha256').update(raw).digest('hex');
 const errs=j.filter(t=>t.type.endsWith('_error')&&!['pcb_port_not_connected_error','pcb_autorouting_error'].includes(t.type));

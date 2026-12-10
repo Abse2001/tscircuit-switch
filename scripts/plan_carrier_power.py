@@ -90,7 +90,7 @@ def add(net,start,route,kind):
  bad=check(route,net,c.objects)
  if bad:raise AssertionError(f'{net} {start} {bad[:3]}')
  c.objects.extend(objs_of(route,net,f'power-{net}-{len(paths)}'))
- paths.append({'net':net,'connection':conn(start),'width_mm':route[0]['width'],'kind':kind,'phase':OWNER.get(net,'aon-local-ground-restoration'),'route':route})
+ paths.append({'net':net,'connection':conn(start),'width_mm':min(q['width']for q in route if q['route_type']=='wire'),'kind':kind,'phase':OWNER.get(net,'aon-local-ground-restoration'),'route':route})
  pts=NETPTS.setdefault(net,[]);pts.append(P(start))
  for q in route:
   if q['route_type']=='wire'and q['layer']in('top','bottom'):pts.append((q['x'],q['y'],q['layer']))
