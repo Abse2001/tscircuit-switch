@@ -1,25 +1,28 @@
 {
- "source_tree": "dist/carrier-display/design-tree.json",
- "circuit_sha256": "22a659c5541f316c78f21f473934e0ebc6817df1558df7706ff066b25f4ee827",
+ "source_tree": "dist/carrier-power/design-tree.json",
+ "circuit_sha256": "8fbbb931e3949c42c2c18d180be0226982a86daa75d9218c08e9a3c3e6849fb4",
  "elements": {
-  "chip": 77,
-  "capacitor": 144,
-  "resistor": 126,
-  "inductor": 3,
+  "chip": 87,
+  "capacitor": 181,
+  "resistor": 138,
+  "inductor": 5,
   "net": 279,
   "trace": 1065,
   "autoroutingphase": 123,
   "copperpour": 89,
   "via": 40,
-  "diode": 2
+  "diode": 2,
+  "led": 1
  },
  "replayed_phases": 77,
- "replayed_traces": 630,
+ "replayed_traces": 863,
  "saved_path_phases": 46,
  "sheets": {
   "module": 2,
   "usb_pd": 11,
-  "power_mcu": 24,
+  "power_mcu": 23,
+  "battery": 29,
+  "boost_5v": 34,
   "regulators": 9,
   "usb_hub": 36,
   "usb_power": 33,
@@ -39,12 +42,12 @@
   "storage": 8
  },
  "schematic_overlay": {
-  "noSchematicRepresentation removed": 76,
-  "pinAttributes": 76,
+  "noSchematicRepresentation removed": 77,
+  "pinAttributes": 84,
   "schWidth (pin labels fit)": 26,
-  "schRotation": 100,
-  "schX replaced": 65,
-  "schY replaced": 65,
+  "schRotation": 107,
+  "schX replaced": 127,
+  "schY replaced": 127,
   "schWidth removed": 1,
   "schHeight removed": 1,
   "schPinSpacing removed": 1
@@ -52,8 +55,11 @@
  "sheet_height_units": {
   "module": 12.3,
   "usb_pd": 16.3,
-  "power_mcu": 18.5,
-  "power_mcu_2": 4.0,
+  "power_mcu": 18.0,
+  "power_mcu_2": 2.0,
+  "battery": 17.8,
+  "battery_2": 2.0,
+  "boost_5v": 16.9,
   "regulators": 8.5,
   "usb_hub": 18.5,
   "usb_hub_2": 9.2,
@@ -77,5 +83,5 @@
   "hdmi": 7.6,
   "storage": 12.3
  },
- "data_modules": 3
+ "data_modules": 5
 }

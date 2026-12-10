@@ -3,4 +3,6 @@
 import s0 from "./saved-0"
 import s1 from "./saved-1"
 import s2 from "./saved-2"
-export const data: Record<string, any> = Object.assign({}, JSON.parse(s0), JSON.parse(s1), JSON.parse(s2))
+import s3 from "./saved-3"
+import s4 from "./saved-4"
+export const data: Record<string, any> = Object.assign({}, JSON.parse(s0), JSON.parse(s1), JSON.parse(s2), JSON.parse(s3), JSON.parse(s4))

@@ -40,7 +40,7 @@ def flat(cs):
         if c['t'] == 'fragment': yield from flat(c['c'])
         else: yield c
 F = list(flat(tree['c']))
-PART = ('chip', 'capacitor', 'resistor', 'inductor', 'diode')
+PART = ('chip', 'capacitor', 'resistor', 'inductor', 'diode', 'led')
 CONN = ('net', 'trace')
 ROUTE = ('autoroutingphase', 'copperpour', 'via')
 for c in F:
@@ -134,7 +134,7 @@ def label_len(n, pin):
 def cell(c):
     """(left, right, down, up) extents of a part and its labels around its centre"""
     n = c['p']['name']
-    if c['t'] == 'chip' or (c['t'] == 'diode' and n in BOXES):
+    if c['t'] == 'chip' or (c['t'] in ('diode', 'led') and n in BOXES):
         b = dict(BOXES.get(n) or {'w': 2.0, 'h': 0.2 * max(2, len(ports_by_comp[n]) // 2) + 0.6, 'sides': {}})
         b['w'] = max(b['w'], b.get('schWidth', 0))
         ext = {'left': 0.0, 'right': 0.0, 'top': 0.0, 'bottom': 0.0}; over = 0.0

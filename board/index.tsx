@@ -7,6 +7,8 @@ import React from "react"
 import * as moduleParts from "./parts/module"
 import * as usb_pdParts from "./parts/usb_pd"
 import * as power_mcuParts from "./parts/power_mcu"
+import * as batteryParts from "./parts/battery"
+import * as boost_5vParts from "./parts/boost_5v"
 import * as regulatorsParts from "./parts/regulators"
 import * as usb_hubParts from "./parts/usb_hub"
 import * as usb_powerParts from "./parts/usb_power"
@@ -62,30 +64,33 @@ export default () => (
   >
     <schematicsheet name="module" displayName="Compute module connectors" sheetIndex={0} />
     <schematicsheet name="usb_pd" displayName="USB-C input and PD sink" sheetIndex={1} />
-    <schematicsheet name="power_mcu" displayName="Power MCU and battery connector" sheetIndex={2} />
-    <schematicsheet name="power_mcu_2" displayName="Power MCU and battery connector (2)" sheetIndex={3} />
-    <schematicsheet name="regulators" displayName="System 3.3 V regulator" sheetIndex={4} />
-    <schematicsheet name="usb_hub" displayName="USB hub" sheetIndex={5} />
-    <schematicsheet name="usb_hub_2" displayName="USB hub (2)" sheetIndex={6} />
-    <schematicsheet name="usb_power" displayName="USB port power switches" sheetIndex={7} />
-    <schematicsheet name="usb_power_2" displayName="USB port power switches (2)" sheetIndex={8} />
-    <schematicsheet name="usb_switch" displayName="USB switches and module recovery" sheetIndex={9} />
-    <schematicsheet name="controller" displayName="Controller MCU" sheetIndex={10} />
-    <schematicsheet name="controller_2" displayName="Controller MCU (2)" sheetIndex={11} />
-    <schematicsheet name="controller_support" displayName="Controller flash and 3.3 V regulator" sheetIndex={12} />
-    <schematicsheet name="buttons_left" displayName="Buttons, left side" sheetIndex={13} />
-    <schematicsheet name="buttons_right" displayName="Buttons, right side" sheetIndex={14} />
-    <schematicsheet name="buttons_right_2" displayName="Buttons, right side (2)" sheetIndex={15} />
-    <schematicsheet name="sticks_imu" displayName="Sticks and IMU" sheetIndex={16} />
-    <schematicsheet name="haptics" displayName="Haptics" sheetIndex={17} />
-    <schematicsheet name="audio_codec" displayName="USB audio codec" sheetIndex={18} />
-    <schematicsheet name="audio_codec_2" displayName="USB audio codec (2)" sheetIndex={19} />
-    <schematicsheet name="audio_power" displayName="Audio 3.3 V regulator" sheetIndex={20} />
-    <schematicsheet name="audio_amp" displayName="Speaker and headphone amplifiers" sheetIndex={21} />
-    <schematicsheet name="display_bias" displayName="Display bias supply" sheetIndex={22} />
-    <schematicsheet name="display_panel" displayName="Display panel, backlight and touch" sheetIndex={23} />
-    <schematicsheet name="hdmi" displayName="HDMI output" sheetIndex={24} />
-    <schematicsheet name="storage" displayName="NVMe and microSD" sheetIndex={25} />
+    <schematicsheet name="power_mcu" displayName="Power MCU" sheetIndex={2} />
+    <schematicsheet name="power_mcu_2" displayName="Power MCU (2)" sheetIndex={3} />
+    <schematicsheet name="battery" displayName="Battery connector, charger and fuel gauge" sheetIndex={4} />
+    <schematicsheet name="battery_2" displayName="Battery connector, charger and fuel gauge (2)" sheetIndex={5} />
+    <schematicsheet name="boost_5v" displayName="5 V boost, load switches and always-on 3.3 V" sheetIndex={6} />
+    <schematicsheet name="regulators" displayName="System 3.3 V regulator" sheetIndex={7} />
+    <schematicsheet name="usb_hub" displayName="USB hub" sheetIndex={8} />
+    <schematicsheet name="usb_hub_2" displayName="USB hub (2)" sheetIndex={9} />
+    <schematicsheet name="usb_power" displayName="USB port power switches" sheetIndex={10} />
+    <schematicsheet name="usb_power_2" displayName="USB port power switches (2)" sheetIndex={11} />
+    <schematicsheet name="usb_switch" displayName="USB switches and module recovery" sheetIndex={12} />
+    <schematicsheet name="controller" displayName="Controller MCU" sheetIndex={13} />
+    <schematicsheet name="controller_2" displayName="Controller MCU (2)" sheetIndex={14} />
+    <schematicsheet name="controller_support" displayName="Controller flash and 3.3 V regulator" sheetIndex={15} />
+    <schematicsheet name="buttons_left" displayName="Buttons, left side" sheetIndex={16} />
+    <schematicsheet name="buttons_right" displayName="Buttons, right side" sheetIndex={17} />
+    <schematicsheet name="buttons_right_2" displayName="Buttons, right side (2)" sheetIndex={18} />
+    <schematicsheet name="sticks_imu" displayName="Sticks and IMU" sheetIndex={19} />
+    <schematicsheet name="haptics" displayName="Haptics" sheetIndex={20} />
+    <schematicsheet name="audio_codec" displayName="USB audio codec" sheetIndex={21} />
+    <schematicsheet name="audio_codec_2" displayName="USB audio codec (2)" sheetIndex={22} />
+    <schematicsheet name="audio_power" displayName="Audio 3.3 V regulator" sheetIndex={23} />
+    <schematicsheet name="audio_amp" displayName="Speaker and headphone amplifiers" sheetIndex={24} />
+    <schematicsheet name="display_bias" displayName="Display bias supply" sheetIndex={25} />
+    <schematicsheet name="display_panel" displayName="Display panel, backlight and touch" sheetIndex={26} />
+    <schematicsheet name="hdmi" displayName="HDMI output" sheetIndex={27} />
+    <schematicsheet name="storage" displayName="NVMe and microSD" sheetIndex={28} />
     {hdmiParts.J80}{usb_pdParts.J90}{storageParts.J30}{storageParts.J140}{audio_ampParts.J70}{audio_ampParts.J71}
     {buttons_leftParts.SW600}{buttons_leftParts.SW601}{buttons_leftParts.SW602}{buttons_leftParts.SW603}
     {buttons_rightParts.SW604}{buttons_rightParts.SW605}{buttons_rightParts.SW606}{buttons_rightParts.SW607}
@@ -110,7 +115,7 @@ export default () => (
     {audio_ampParts.C721}{audio_codecParts.R750}{audio_ampParts.R751}{audio_codecParts.R752}{audio_ampParts.R753}
     {audio_codecParts.R754}{audio_ampParts.R755}{audio_ampParts.R756}{audio_ampParts.C750}{audio_ampParts.C751}
     {audio_ampParts.C752}{audio_powerParts.C753}{audio_ampParts.C754}{audio_ampParts.C755}{audio_ampParts.C756}
-    {audio_powerParts.R757}{audio_powerParts.R758}{power_mcuParts.J98}{usb_hubParts.U10}{usb_hubParts.C100}
+    {audio_powerParts.R757}{audio_powerParts.R758}{batteryParts.J98}{usb_hubParts.U10}{usb_hubParts.C100}
     {usb_hubParts.C101}{usb_hubParts.C102}{usb_hubParts.C103}{usb_hubParts.C104}{usb_hubParts.C105}{usb_hubParts.C106}
     {usb_hubParts.C107}{usb_hubParts.C108}{usb_hubParts.C109}{usb_hubParts.R100}{usb_hubParts.R101}{usb_hubParts.R110}
     {usb_hubParts.R111}{usb_hubParts.R112}{usb_hubParts.R113}{usb_hubParts.R114}{usb_hubParts.R115}{usb_hubParts.R116}
@@ -177,5 +182,17 @@ export default () => (
     {power_mcuParts.TP975}{hapticsParts.TP641}{hapticsParts.TP642}{hapticsParts.TP651}{hapticsParts.TP652}
     {usb_hubParts.R2325}
     {connectivity12}
+    {batteryParts.U300}{batteryParts.L300}{batteryParts.C300}{batteryParts.C302}{batteryParts.C303}{batteryParts.C304}
+    {batteryParts.C305}{batteryParts.C306}{batteryParts.C307}{batteryParts.C308}{batteryParts.C309}{batteryParts.C310}
+    {batteryParts.C311}{boost_5vParts.C312}{boost_5vParts.C313}{batteryParts.C314}{batteryParts.C315}
+    {batteryParts.C316}{batteryParts.R300}{batteryParts.R301}{batteryParts.R302}{batteryParts.R303}{batteryParts.R304}
+    {batteryParts.R305}{batteryParts.TH300}{boost_5vParts.R306}{boost_5vParts.D300}{batteryParts.SP301}
+    {batteryParts.SP302}{batteryParts.Q300}{batteryParts.U304}{batteryParts.C317}{boost_5vParts.U301}
+    {boost_5vParts.L301}{boost_5vParts.C320}{boost_5vParts.C321}{boost_5vParts.C322}{boost_5vParts.C323}
+    {boost_5vParts.C324}{boost_5vParts.C325}{boost_5vParts.C326}{boost_5vParts.C327}{boost_5vParts.C328}
+    {boost_5vParts.C329}{boost_5vParts.C330}{boost_5vParts.C331}{boost_5vParts.R320}{boost_5vParts.R321}
+    {boost_5vParts.R322}{boost_5vParts.R323}{boost_5vParts.C334}{boost_5vParts.C335}{boost_5vParts.U302}
+    {boost_5vParts.C336}{boost_5vParts.C337}{boost_5vParts.U305}{boost_5vParts.C340}{boost_5vParts.C341}
+    {boost_5vParts.R324}{boost_5vParts.U303}{boost_5vParts.C338}{boost_5vParts.C339}
   </board>
 )
