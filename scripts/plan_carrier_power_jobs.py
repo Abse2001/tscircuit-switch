@@ -166,8 +166,9 @@ if STAGE>=7:
  for n,pc,pg,pj in(('CTP_SCL',14,7,56),('CTP_SDA',15,8,58)):
   # the goal is the bus copper already on the board, never this plan's own gauge link
   NETPTS[n]=list((q['x'],q['y'],q['layer'])for t in c.j if t['type']=='pcb_trace'and c.trace_nets[t['pcb_trace_id']]==n for q in t['route']if q['route_type']=='wire'and q['layer']in('top','bottom')and q['x']<-30)
-  for hw_ in(1.6,2.5,4.):
-   if A(n,('U300',pc),None,w=.15,m=10,layers=TBI,maxvias=6,step=.1,secs=1500,hw=hw_,tag=f'h{hw_}'):break
+  # the tap is a searched route kept in i2c-tap-routes.json (scripts/plan_power_i2c_tap.py): two legs over the bottom layer
+  if os.environ.get('POWER_DUMP'):continue
+  add(n,('U300',pc),json.loads((E/'i2c-tap-routes.json').read_text())[n],'search')
 if STAGE>=8:
  # ---- 8. old ground islands the new copper cut off from the pour: one plane via per island ------------------------
  # (tscircuit's pour check wants every ground pin in one copper island; found with scripts/list_ground_islands.mts)
@@ -177,3 +178,5 @@ if STAGE>=8:
    try:r=route1(c.objects,'GND',a,(a[0],a[1],'inner1'),['top','inner1'],1,width=.25,bounds=(a[0]-3,a[1]-3,a[0]+3,a[1]+3),step=.05,goal_is_plane=True,plane_geometry=GNDPLANE,max_nodes=2_000_000,max_seconds=120,via_wire_gap=.351);add('GND',(comp,2),r,'drop');break
    except(RuntimeError,AssertionError):pass
   else:fail(f'island {isl}',RuntimeError('no plane via site'))
+if os.environ.get('POWER_DUMP'):
+ import pickle;pickle.dump(c.objects,open(os.environ['POWER_DUMP'],'wb'))
