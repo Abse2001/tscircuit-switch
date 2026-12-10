@@ -111,11 +111,34 @@ def H(net,start,w,pts,bw=None,twins=0):
    if t!=r:add(net,start,t,'twin')
  except AssertionError as e:fail(f'H {net} {start}',e)
 def around(a,b,m):return(min(a[0],b[0])-m,min(a[1],b[1])-m,max(a[0],b[0])+m,max(a[1],b[1])+m)
+def islands(net):
+ """copper of one net grouped into connected islands (touching on a shared layer; a via joins its layers)"""
+ from shapely.strtree import STRtree
+ objs=[o for o in c.objects if o['net']==net];par=list(range(len(objs)))
+ def find(i):
+  while par[i]!=i:par[i]=par[par[i]];i=par[i]
+  return i
+ tr=STRtree([o['g']for o in objs])
+ for i,o in enumerate(objs):
+  for k in tr.query(o['g'].buffer(1e-4)):
+   k=int(k)
+   if k>i and o['layers']&objs[k]['layers']and o['g'].distance(objs[k]['g'])<1e-6:par[find(k)]=find(i)
+ def at(p):
+  q=Point(p[0],p[1])
+  for i,o in enumerate(objs):
+   if p[2]in o['layers']and o['g'].distance(q)<1e-6:return find(i)
+  return None
+ return objs,find,at
 def nearest(net,a,own=None,w=.15):
- """nearest reachable point of the net: copper routed by this plan (or seeded), else another pad of the net"""
- pts=[p for p in NETPTS.get(net,[])]or[P(k)for k,v in c.port_nets.items()if net in v and math.dist(P(k)[:2],a[:2])>1e-6]
- for p in sorted(pts,key=lambda p:math.dist(p[:2],a[:2])+(0 if p[2]==a[2]else .5)):
-  if math.dist(p[:2],a[:2])>1e-6 and not check([wire(p[:2],p[2],w),wire(p[:2],p[2],w)],net,c.objects):return p
+ """nearest reachable point of the net that is not already joined to `a`: copper routed by this plan (or seeded) or
+ another pad of the net. Only when everything is one island already is a point of the same island accepted."""
+ objs,find,at=islands(net);ra=at(a)
+ pads=[P(k)for k,v in c.port_nets.items()if net in v and math.dist(P(k)[:2],a[:2])>1e-6]
+ cand=[p for p in list(NETPTS.get(net,[]))+pads if math.dist(p[:2],a[:2])>1e-6]
+ other=[p for p in cand if at(p)!=ra]
+ for pts in(other,[]if other else cand):
+  for p in sorted(pts,key=lambda p:math.dist(p[:2],a[:2])+(0 if p[2]==a[2]else .5)):
+   if not check([wire(p[:2],p[2],w),wire(p[:2],p[2],w)],net,c.objects):return p
  raise RuntimeError(f'no reachable point of {net}')
 def twin(route,net,w):
  """a copy of the route with every via moved 0.65-0.9 mm aside (joined on both layers): doubles each layer change"""
@@ -225,8 +248,16 @@ for k,nets in c.port_nets.items():
   n=next(iter(nets));x,y,l=c.ports[k]
   pad=min((o for o in c.objects if o['kind']=='pad'and o['net']==n and l in o['layers']),key=lambda o:o['g'].distance(Point(x,y)))['g']
   if not any(o.get('new')and o['net']==n and l in o['layers']and o['g'].intersects(pad)for o in c.objects):loose.append([k[0],k[1],n])
-out={'status':'UNAPPLIED_CARRIER_POWER_REQUIRES_NATIVE_AND_ALL_CHECKS','baseline_sha256':sha,'single_ground_via':SINGLE,'groups':groups,'report':report,'failures':failures,'loose_pads':loose,
- 'incomplete':bool(failures)or bool(loose)or bool(os.environ.get('POWER_PARTIAL')),'paths':len(paths)}
+# every net of the new parts (ground is checked on the build, with its pours) must be one copper island over all its pads
+split={}
+for n in sorted({n for k,v in c.port_nets.items()if k[0]in NEW for n in v}-{'GND'}):
+ objs,find,at=islands(n);g={}
+ for k,v in c.port_nets.items():
+  if n in v:g.setdefault(find(next(i for i,o in enumerate(objs)if o['kind']=='pad'and o['g'].equals(padof(k)))),[]).append(f'{k[0]}.{k[1]}')
+ if len(g)>1:split[n]=sorted(g.values(),key=len)[:-1]
+print('split nets',json.dumps(split)[:1500],flush=True)
+out={'status':'UNAPPLIED_CARRIER_POWER_REQUIRES_NATIVE_AND_ALL_CHECKS','baseline_sha256':sha,'single_ground_via':SINGLE,'groups':groups,'report':report,'failures':failures,'loose_pads':loose,'split_nets':split,
+ 'incomplete':bool(failures)or bool(loose)or bool(split)or bool(os.environ.get('POWER_PARTIAL')),'paths':len(paths)}
 (E/('routing-plan.json'if not out['incomplete']else'routing-plan.partial.json')).write_text(json.dumps(out,indent=1)+'\n')
 print('written',len(paths),'paths',len(failures),'failures',len(loose),'loose',loose[:40],flush=True)
 if os.environ.get('POWER_PNG'):
