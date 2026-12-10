@@ -108,7 +108,7 @@ for n in pnames:
     if n.startswith('TP60'): sheet_of[n] = 'controller'
     if n.startswith('TP97'): sheet_of[n] = 'power_mcu'
     if n.startswith(('TP64', 'TP65')): sheet_of[n] = 'haptics'
-PASSIVE_CHIP = re.compile(r'^(SW|Y|J|D|TP)\d+$|^U22[01]$')
+PASSIVE_CHIP = re.compile(r'^(SW|Y|J|D|TP|SP|TH|Q)\d+$|^U22[01]$')
 POWER = re.compile(r'^(GND|.*_?[0-9]V[0-9]*$|.*3V3.*|.*5V.*|.*1V8.*|.*1V1.*|SYS_.*|.*VBUS.*|.*_VIN$|.*_REG$|USB_HOST_ID)$')
 for _ in range(3):   # passives: the sheet of the nearest placed part they share a signal net with, else a rail
     for n in pnames:

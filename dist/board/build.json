@@ -1,24 +1,24 @@
 {
- "sha256": "495cdb727628f57542689c3ed9e389bae89af45418c39e52d9209a3f003edc6b",
- "seconds": 252,
+ "sha256": "ae1bd81014f2b32284e8b7e2fda03a26ccf455a1fb02e73d86d3af689c308f4c",
+ "seconds": 212,
  "counts": {
-  "source_component": 352,
-  "pcb_trace": 755,
-  "pcb_via": 922,
-  "pcb_copper_pour": 1325,
-  "schematic_component": 351,
-  "schematic_trace": 1072,
-  "schematic_net_label": 237,
-  "schematic_sheet": 26
+  "source_component": 414,
+  "pcb_trace": 988,
+  "pcb_via": 1116,
+  "pcb_copper_pour": 1502,
+  "schematic_component": 413,
+  "schematic_trace": 1205,
+  "schematic_net_label": 257,
+  "schematic_sheet": 29
  },
  "findings": {
-  "source_refdes_convention_warning": 44,
-  "pcb_connector_not_in_accessible_orientation_warning": 3,
+  "source_refdes_convention_warning": 47,
+  "pcb_connector_not_in_accessible_orientation_warning": 4,
   "source_missing_manufacturer_part_number_warning": 1,
   "pcb_component_missing_courtyard_warning": 1,
   "pcb_autorouting_error": 1,
-  "pcb_port_not_connected_error": 79,
-  "pcb_trace_style_warning": 130,
-  "pcb_copper_pour_isolated_warning": 813
+  "pcb_port_not_connected_error": 80,
+  "pcb_trace_style_warning": 150,
+  "pcb_copper_pour_isolated_warning": 956
  }
 }

@@ -478,7 +478,7 @@ export const R305 = (
 )
 
 export const TH300 = (
-  <chip name="TH300" pinLabels={{"pin1": ["pin1"], "pin2": ["pin2"]}} supplierPartNumbers={{"jlcpcb": ["C279801"]}} manufacturerPartNumber="SDNT1005X103F3435FTF" layer="top" pcbX={-95.4} pcbY={-41.9} pcbRotation={90} connections={{"pin1": "net.CHG_TS", "pin2": "net.GND"}} schSheetName="battery" schX={21.14} schY={-2.5} pinAttributes={{"pin2": {"requiresGround": true}}}
+  <chip name="TH300" pinLabels={{"pin1": ["pin1"], "pin2": ["pin2"]}} supplierPartNumbers={{"jlcpcb": ["C279801"]}} manufacturerPartNumber="SDNT1005X103F3435FTF" layer="top" pcbX={-95.4} pcbY={-41.9} pcbRotation={90} connections={{"pin1": "net.CHG_TS", "pin2": "net.GND"}} schSheetName="battery" schX={21.14} schY={-2.5} pinAttributes={{"pin2": {"requiresGround": true, "isPassive": true}, "pin1": {"isPassive": true}}}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C279801.obj?uuid=026a4a15ab5c4a92ac0e421d6d013717", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C279801.step?uuid=026a4a15ab5c4a92ac0e421d6d013717", "pcbRotationOffset": 0, "modelOriginPosition": {"x": 0, "y": -1.2700000070253736e-05, "z": 0}}}
     symbol={<symbol>
       <schematicrect schX={0} schY={0} width={0.6} height={0.2} strokeWidth={0.02} color="#880000" />
@@ -499,7 +499,7 @@ export const TH300 = (
 )
 
 export const SP301 = (
-  <chip name="SP301" doNotPlace pinLabels={{"pin1": ["pin1"]}} layer="top" pcbX={-29.2} pcbY={-32.9} pcbRotation={0} connections={{"pin1": "net.LIPO_1S_POS_ISOLATED"}} schSheetName="battery" schX={4.65} schY={-6.8}
+  <chip name="SP301" doNotPlace pinLabels={{"pin1": ["pin1"]}} layer="top" pcbX={-29.2} pcbY={-32.9} pcbRotation={0} connections={{"pin1": "net.LIPO_1S_POS_ISOLATED"}} schSheetName="battery" schX={4.65} schY={-6.8} pinAttributes={{"pin1": {"isPassive": true, "requiresGround": false}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} pcbX="0mm" pcbY="0mm" radius="1.25mm" shape="circle" />
       <courtyardoutline outline={[{"x": -1.4, "y": 1.4}, {"x": 1.4, "y": 1.4}, {"x": 1.4, "y": -1.4}, {"x": -1.4, "y": -1.4}, {"x": -1.4, "y": 1.4}]} />
@@ -508,7 +508,7 @@ export const SP301 = (
 )
 
 export const SP302 = (
-  <chip name="SP302" doNotPlace pinLabels={{"pin1": ["pin1"]}} layer="top" pcbX={-24.4} pcbY={-32.9} pcbRotation={0} connections={{"pin1": "net.LIPO_1S_NEG_ISOLATED"}} schSheetName="battery" schX={10.8} schY={-6.8}
+  <chip name="SP302" doNotPlace pinLabels={{"pin1": ["pin1"]}} layer="top" pcbX={-24.4} pcbY={-32.9} pcbRotation={0} connections={{"pin1": "net.LIPO_1S_NEG_ISOLATED"}} schSheetName="battery" schX={10.8} schY={-6.8} pinAttributes={{"pin1": {"isPassive": true, "requiresGround": false}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} pcbX="0mm" pcbY="0mm" radius="1.25mm" shape="circle" />
       <courtyardoutline outline={[{"x": -1.4, "y": 1.4}, {"x": 1.4, "y": 1.4}, {"x": 1.4, "y": -1.4}, {"x": -1.4, "y": -1.4}, {"x": -1.4, "y": 1.4}]} />
@@ -517,7 +517,7 @@ export const SP302 = (
 )
 
 export const Q300 = (
-  <chip name="Q300" pinLabels={{"pin1": ["S1"], "pin2": ["S2"], "pin3": ["S3"], "pin4": ["G"], "pin5": ["D4"], "pin6": ["D3"], "pin7": ["D2"], "pin8": ["D1"], "pin9": ["D5"]}} supplierPartNumbers={{"jlcpcb": ["C315567"]}} manufacturerPartNumber="AON7544" layer="top" pcbX={-33.25} pcbY={-34.3} pcbRotation={0} connections={{"pin1": "net.GND", "pin2": "net.GND", "pin3": "net.GND", "pin4": "net.LIPO_1S_POS_ISOLATED", "pin5": "net.LIPO_1S_NEG_ISOLATED", "pin6": "net.LIPO_1S_NEG_ISOLATED", "pin7": "net.LIPO_1S_NEG_ISOLATED", "pin8": "net.LIPO_1S_NEG_ISOLATED", "pin9": "net.LIPO_1S_NEG_ISOLATED"}} schSheetName="battery" schX={10.8} schY={-2.5} pinAttributes={{"pin1": {"requiresGround": true}, "pin2": {"requiresGround": true}, "pin3": {"requiresGround": true}}}
+  <chip name="Q300" pinLabels={{"pin1": ["S1"], "pin2": ["S2"], "pin3": ["S3"], "pin4": ["G"], "pin5": ["D4"], "pin6": ["D3"], "pin7": ["D2"], "pin8": ["D1"], "pin9": ["D5"]}} supplierPartNumbers={{"jlcpcb": ["C315567"]}} manufacturerPartNumber="AON7544" layer="top" pcbX={-33.25} pcbY={-34.3} pcbRotation={0} connections={{"pin1": "net.GND", "pin2": "net.GND", "pin3": "net.GND", "pin4": "net.LIPO_1S_POS_ISOLATED", "pin5": "net.LIPO_1S_NEG_ISOLATED", "pin6": "net.LIPO_1S_NEG_ISOLATED", "pin7": "net.LIPO_1S_NEG_ISOLATED", "pin8": "net.LIPO_1S_NEG_ISOLATED", "pin9": "net.LIPO_1S_NEG_ISOLATED"}} schSheetName="battery" schX={10.8} schY={-2.5} pinAttributes={{"pin1": {"requiresGround": true, "isPassive": true}, "pin2": {"requiresGround": true, "isPassive": true}, "pin3": {"requiresGround": true, "isPassive": true}, "pin4": {"isPassive": true}, "pin5": {"isPassive": true}, "pin6": {"isPassive": true}, "pin7": {"isPassive": true}, "pin8": {"isPassive": true}, "pin9": {"isPassive": true}}}
     cadModel={{"objUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C176756.obj?uuid=57a4d17d2f324694a8410e1537ff505d", "stepUrl": "https://modelcdn.tscircuit.com/easyeda_models/assets/C176756.step?uuid=57a4d17d2f324694a8410e1537ff505d", "pcbRotationOffset": 90, "modelOriginPosition": {"x": 0, "y": 0, "z": 0}}}
     footprint={<footprint>
       <smtpad portHints={["pin1"]} pcbX="-0.975106mm" pcbY="-1.500124mm" width="0.3999992mm" height="0.7999984mm" shape="rect" />
