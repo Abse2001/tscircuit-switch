@@ -3076,7 +3076,10 @@
   },
   "host": {
    "connections": [
+    ".C1100 > .pin2",
     ".C1900 > .pin1",
+    ".C200 > .pin2",
+    ".C202 > .pin2",
     ".C300 > .pin1",
     ".C300 > .pin2",
     ".C302 > .pin1",
@@ -3140,6 +3143,8 @@
     ".C339 > .pin2",
     ".C340 > .pin2",
     ".C341 > .pin2",
+    ".C615 > .pin2",
+    ".C640 > .pin2",
     ".D300 > .pin2",
     ".J98 > .pin1",
     ".J98 > .pin2",
@@ -12025,6 +12030,236 @@
        "layer": "top"
       }
      ]
+    },
+    {
+     "net": "GND",
+     "connection": ".C615 > .pin2",
+     "width_mm": 0.25,
+     "kind": "drop",
+     "phase": "aon-local-ground-restoration",
+     "route": [
+      {
+       "route_type": "wire",
+       "x": 18.200024,
+       "y": -19,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 18.200024,
+       "y": -19.7,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "via",
+       "x": 18.200024,
+       "y": -19.7,
+       "from_layer": "top",
+       "to_layer": "inner1",
+       "via_diameter": 0.45,
+       "via_hole_diameter": 0.3
+      },
+      {
+       "route_type": "wire",
+       "x": 18.200024,
+       "y": -19.7,
+       "width": 0.25,
+       "layer": "inner1"
+      },
+      {
+       "route_type": "wire",
+       "x": 18.200024,
+       "y": -19.7,
+       "width": 0.25,
+       "layer": "inner1"
+      }
+     ]
+    },
+    {
+     "net": "GND",
+     "connection": ".C1100 > .pin2",
+     "width_mm": 0.25,
+     "kind": "drop",
+     "phase": "aon-local-ground-restoration",
+     "route": [
+      {
+       "route_type": "wire",
+       "x": 23.020116,
+       "y": 0.95,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 22.670116,
+       "y": 0.35,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "via",
+       "x": 22.670116,
+       "y": 0.35,
+       "from_layer": "top",
+       "to_layer": "inner1",
+       "via_diameter": 0.45,
+       "via_hole_diameter": 0.3
+      },
+      {
+       "route_type": "wire",
+       "x": 22.670116,
+       "y": 0.35,
+       "width": 0.25,
+       "layer": "inner1"
+      },
+      {
+       "route_type": "wire",
+       "x": 22.670116,
+       "y": 0.3,
+       "width": 0.25,
+       "layer": "inner1"
+      }
+     ]
+    },
+    {
+     "net": "GND",
+     "connection": ".C202 > .pin2",
+     "width_mm": 0.25,
+     "kind": "drop",
+     "phase": "aon-local-ground-restoration",
+     "route": [
+      {
+       "route_type": "wire",
+       "x": 63.51,
+       "y": 28,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 63.46,
+       "y": 27.45,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "via",
+       "x": 63.46,
+       "y": 27.45,
+       "from_layer": "top",
+       "to_layer": "inner1",
+       "via_diameter": 0.45,
+       "via_hole_diameter": 0.3
+      },
+      {
+       "route_type": "wire",
+       "x": 63.46,
+       "y": 27.45,
+       "width": 0.25,
+       "layer": "inner1"
+      },
+      {
+       "route_type": "wire",
+       "x": 63.46,
+       "y": 27.45,
+       "width": 0.25,
+       "layer": "inner1"
+      }
+     ]
+    },
+    {
+     "net": "GND",
+     "connection": ".C640 > .pin2",
+     "width_mm": 0.25,
+     "kind": "drop",
+     "phase": "aon-local-ground-restoration",
+     "route": [
+      {
+       "route_type": "wire",
+       "x": 23.579884,
+       "y": 18.8,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 23.079884,
+       "y": 18.8,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "via",
+       "x": 23.079884,
+       "y": 18.8,
+       "from_layer": "top",
+       "to_layer": "inner1",
+       "via_diameter": 0.45,
+       "via_hole_diameter": 0.3
+      },
+      {
+       "route_type": "wire",
+       "x": 23.079884,
+       "y": 18.8,
+       "width": 0.25,
+       "layer": "inner1"
+      },
+      {
+       "route_type": "wire",
+       "x": 23.079884,
+       "y": 18.8,
+       "width": 0.25,
+       "layer": "inner1"
+      }
+     ]
+    },
+    {
+     "net": "GND",
+     "connection": ".C200 > .pin2",
+     "width_mm": 0.25,
+     "kind": "drop",
+     "phase": "aon-local-ground-restoration",
+     "route": [
+      {
+       "route_type": "wire",
+       "x": 41.51,
+       "y": 28,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": 41.51,
+       "y": 27.1,
+       "width": 0.25,
+       "layer": "top"
+      },
+      {
+       "route_type": "via",
+       "x": 41.51,
+       "y": 27.1,
+       "from_layer": "top",
+       "to_layer": "inner1",
+       "via_diameter": 0.45,
+       "via_hole_diameter": 0.3
+      },
+      {
+       "route_type": "wire",
+       "x": 41.51,
+       "y": 27.1,
+       "width": 0.25,
+       "layer": "inner1"
+      },
+      {
+       "route_type": "wire",
+       "x": 41.51,
+       "y": 27.1,
+       "width": 0.25,
+       "layer": "inner1"
+      }
+     ]
     }
    ]
   }
@@ -12061,9 +12296,9 @@
    "paths": 20
   },
   "GND": {
-   "length_mm": 84.513,
-   "vias": 66,
-   "paths": 82
+   "length_mm": 87.91,
+   "vias": 71,
+   "paths": 87
   },
   "CHG_DPDM": {
    "length_mm": 1.4,
@@ -12204,5 +12439,5 @@
  "failures": [],
  "loose_pads": [],
  "incomplete": false,
- "paths": 228
+ "paths": 233
 }
