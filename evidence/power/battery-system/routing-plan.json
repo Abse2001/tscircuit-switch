@@ -38,6 +38,7 @@
      "net": "SYS_5V",
      "connection": ".U302 > .pin8",
      "width_mm": 0.28,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "system-local-5v",
      "route": [
@@ -84,6 +85,7 @@
      "net": "SYS_5V",
      "connection": ".U302 > .pin7",
      "width_mm": 0.28,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "system-local-5v",
      "route": [
@@ -123,6 +125,7 @@
      "net": "SYS_5V",
      "connection": ".C337 > .pin1",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "system-local-5v",
      "route": [
@@ -153,6 +156,7 @@
      "net": "SYS_5V",
      "connection": ".U232 > .pin5",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "system-local-5v",
      "route": [
@@ -419,6 +423,7 @@
      "net": "SYS_5V",
      "connection": ".U232 > .pin5",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "twin",
      "phase": "system-local-5v",
      "route": [
@@ -741,6 +746,7 @@
      "net": "SYS_5V",
      "connection": ".U110 > .pin4",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "system-local-5v",
      "route": [
@@ -923,6 +929,7 @@
      "net": "SYS_5V",
      "connection": ".U110 > .pin4",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "twin",
      "phase": "system-local-5v",
      "route": [
@@ -1175,6 +1182,7 @@
      "net": "SYS_5V",
      "connection": ".C151 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "system-local-5v",
      "route": [
@@ -1392,6 +1400,7 @@
      "net": "SYS_5V",
      "connection": ".C151 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "twin",
      "phase": "system-local-5v",
      "route": [
@@ -1693,6 +1702,7 @@
      "net": "SYS_5V",
      "connection": ".C200 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "system-local-5v",
      "route": [
@@ -1762,6 +1772,7 @@
      "net": "SYS_5V",
      "connection": ".C200 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "twin",
      "phase": "system-local-5v",
      "route": [
@@ -1859,6 +1870,7 @@
      "net": "SYS_5V",
      "connection": ".C201 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "system-local-5v",
      "route": [
@@ -1882,6 +1894,7 @@
      "net": "SYS_5V",
      "connection": ".C202 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "system-local-5v",
      "route": [
@@ -1958,6 +1971,7 @@
      "net": "SYS_5V",
      "connection": ".C202 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "twin",
      "phase": "system-local-5v",
      "route": [
@@ -2062,6 +2076,7 @@
      "net": "SYS_5V",
      "connection": ".C203 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "system-local-5v",
      "route": [
@@ -2094,6 +2109,7 @@
      "net": "AON_3V3",
      "connection": ".U303 > .pin5",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-3v3",
      "route": [
@@ -2117,6 +2133,7 @@
      "net": "AON_3V3",
      "connection": ".R324 > .pin1",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-3v3",
      "route": [
@@ -2168,6 +2185,7 @@
      "net": "AON_3V3",
      "connection": ".C339 > .pin1",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-3v3",
      "route": [
@@ -2288,6 +2306,7 @@
      "net": "MODULE_5V",
      "connection": ".U305 > .pin7",
      "width_mm": 0.28,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "contacts-MODULE_5V",
      "route": [
@@ -2334,6 +2353,7 @@
      "net": "MODULE_5V",
      "connection": ".U305 > .pin8",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "contacts-MODULE_5V",
      "route": [
@@ -2507,6 +2527,7 @@
      "net": "MODULE_5V",
      "connection": ".U305 > .pin8",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "twin",
      "phase": "contacts-MODULE_5V",
      "route": [
@@ -2750,6 +2771,7 @@
      "net": "MODULE_5V",
      "connection": ".U305 > .pin8",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "twin",
      "phase": "contacts-MODULE_5V",
      "route": [
@@ -2993,6 +3015,7 @@
      "net": "MODULE_5V",
      "connection": ".C341 > .pin1",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "contacts-MODULE_5V",
      "route": [
@@ -3246,6 +3269,7 @@
      "net": "USB_C_INPUT_VBUS",
      "connection": ".C300 > .pin1",
      "width_mm": 0.6,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3269,6 +3293,7 @@
      "net": "USB_C_INPUT_VBUS",
      "connection": ".U300 > .pin3",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3292,6 +3317,7 @@
      "net": "USB_C_INPUT_VBUS",
      "connection": ".U300 > .pin2",
      "width_mm": 0.1,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3322,6 +3348,7 @@
      "net": "CHG_PMID",
      "connection": ".U300 > .pin29",
      "width_mm": 0.22,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3359,6 +3386,7 @@
      "net": "CHG_PMID",
      "connection": ".C303 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3382,6 +3410,7 @@
      "net": "CHG_PMID",
      "connection": ".C304 > .pin1",
      "width_mm": 0.6,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3412,6 +3441,7 @@
      "net": "CHG_PMID",
      "connection": ".C305 > .pin1",
      "width_mm": 0.6,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3442,6 +3472,7 @@
      "net": "CHG_PMID",
      "connection": ".C306 > .pin1",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3472,6 +3503,7 @@
      "net": "CHG_SW1",
      "connection": ".U300 > .pin28",
      "width_mm": 0.22,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3495,6 +3527,7 @@
      "net": "CHG_SW1",
      "connection": ".L300 > .pin1",
      "width_mm": 0.7,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3525,6 +3558,7 @@
      "net": "BAT_SYS",
      "connection": ".U300 > .pin25",
      "width_mm": 0.22,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3562,6 +3596,7 @@
      "net": "BAT_SYS",
      "connection": ".C310 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3592,6 +3627,7 @@
      "net": "BAT_SYS",
      "connection": ".C311 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3615,6 +3651,7 @@
      "net": "CHG_SW2",
      "connection": ".U300 > .pin26",
      "width_mm": 0.22,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3645,6 +3682,7 @@
      "net": "CHG_SW2",
      "connection": ".L300 > .pin2",
      "width_mm": 1.0,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3689,6 +3727,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".C314 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3712,6 +3751,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".U300 > .pin22",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3742,6 +3782,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".U300 > .pin23",
      "width_mm": 0.1,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3765,6 +3806,13 @@
        "y": -41.85,
        "width": 0.1,
        "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -90.45,
+       "y": -41.97,
+       "width": 0.1,
+       "layer": "top"
       }
      ]
     },
@@ -3772,6 +3820,7 @@
      "net": "GND",
      "connection": ".U300 > .pin27",
      "width_mm": 0.22,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3811,6 +3860,7 @@
      "net": "GND",
      "connection": ".U300 > .pin27",
      "width_mm": 0.22,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3850,6 +3900,7 @@
      "net": "GND",
      "connection": ".U300 > .pin27",
      "width_mm": 0.22,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3889,6 +3940,7 @@
      "net": "GND",
      "connection": ".U300 > .pin13",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3926,6 +3978,7 @@
      "net": "GND",
      "connection": ".U300 > .pin11",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3956,6 +4009,7 @@
      "net": "GND",
      "connection": ".U300 > .pin10",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -3979,6 +4033,7 @@
      "net": "CHG_DPDM",
      "connection": ".U300 > .pin6",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4009,6 +4064,7 @@
      "net": "CHG_DPDM",
      "connection": ".U300 > .pin7",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4032,6 +4088,7 @@
      "net": "BOOST_SW",
      "connection": ".U301 > .pin4",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4069,6 +4126,7 @@
      "net": "BOOST_SW",
      "connection": ".U301 > .pin9",
      "width_mm": 0.25,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4092,6 +4150,7 @@
      "net": "BOOST_SW",
      "connection": ".L301 > .pin2",
      "width_mm": 1.0,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4122,6 +4181,7 @@
      "net": "BOOST_5V",
      "connection": ".C324 > .pin1",
      "width_mm": 1.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4152,6 +4212,7 @@
      "net": "BOOST_5V",
      "connection": ".C324 > .pin1",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4182,6 +4243,7 @@
      "net": "BOOST_5V",
      "connection": ".C328 > .pin1",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4226,6 +4288,7 @@
      "net": "BOOST_5V",
      "connection": ".C325 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4249,6 +4312,7 @@
      "net": "BOOST_5V",
      "connection": ".C326 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4272,6 +4336,7 @@
      "net": "BOOST_5V",
      "connection": ".C327 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4295,6 +4360,7 @@
      "net": "BOOST_5V",
      "connection": ".C328 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4318,6 +4384,7 @@
      "net": "BOOST_5V",
      "connection": ".C329 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4341,6 +4408,7 @@
      "net": "BOOST_5V",
      "connection": ".C330 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4364,6 +4432,7 @@
      "net": "BOOST_5V",
      "connection": ".C331 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4387,6 +4456,7 @@
      "net": "GND",
      "connection": ".C324 > .pin2",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4417,6 +4487,7 @@
      "net": "GND",
      "connection": ".C322 > .pin2",
      "width_mm": 0.25,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4447,6 +4518,7 @@
      "net": "GND",
      "connection": ".C324 > .pin2",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4470,6 +4542,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".J98 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4544,6 +4617,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".J98 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4590,6 +4664,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".J98 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4636,6 +4711,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".J98 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4682,6 +4758,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".C314 > .pin1",
      "width_mm": 0.6,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4742,6 +4819,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".C314 > .pin1",
      "width_mm": 0.6,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4788,6 +4866,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".C314 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4848,6 +4927,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".C314 > .pin1",
      "width_mm": 0.45,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4894,6 +4974,7 @@
      "net": "BAT_SYS",
      "connection": ".L301 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -4954,6 +5035,7 @@
      "net": "BAT_SYS",
      "connection": ".L301 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5000,6 +5082,7 @@
      "net": "BAT_SYS",
      "connection": ".L301 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5046,6 +5129,7 @@
      "net": "BAT_SYS",
      "connection": ".L301 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5092,6 +5176,7 @@
      "net": "BAT_SYS",
      "connection": ".L301 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5138,6 +5223,7 @@
      "net": "BAT_SYS",
      "connection": ".C310 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5177,6 +5263,7 @@
      "net": "BAT_SYS",
      "connection": ".C311 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5216,6 +5303,7 @@
      "net": "BAT_SYS",
      "connection": ".C311 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5255,6 +5343,7 @@
      "net": "BAT_SYS",
      "connection": ".C311 > .pin1",
      "width_mm": 0.5,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5294,6 +5383,7 @@
      "net": "LIPO_1S_NEG_ISOLATED",
      "connection": ".J98 > .pin2",
      "width_mm": 1.0,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5324,6 +5414,7 @@
      "net": "LIPO_1S_NEG_ISOLATED",
      "connection": ".SP302 > .pin1",
      "width_mm": 1.0,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5347,6 +5438,7 @@
      "net": "LIPO_1S_NEG_ISOLATED",
      "connection": ".Q300 > .pin5",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5370,6 +5462,7 @@
      "net": "LIPO_1S_NEG_ISOLATED",
      "connection": ".Q300 > .pin6",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5393,6 +5486,7 @@
      "net": "LIPO_1S_NEG_ISOLATED",
      "connection": ".Q300 > .pin7",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5416,6 +5510,7 @@
      "net": "LIPO_1S_NEG_ISOLATED",
      "connection": ".Q300 > .pin8",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5439,6 +5534,7 @@
      "net": "LIPO_1S_NEG_ISOLATED",
      "connection": ".Q300 > .pin9",
      "width_mm": 1.0,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5462,6 +5558,7 @@
      "net": "GND",
      "connection": ".C316 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5501,6 +5598,7 @@
      "net": "GND",
      "connection": ".R301 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5540,6 +5638,7 @@
      "net": "CHG_PROG",
      "connection": ".U300 > .pin20",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5570,6 +5669,7 @@
      "net": "GND",
      "connection": ".U304 > .pin9",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5609,6 +5709,7 @@
      "net": "GND",
      "connection": ".U304 > .pin4",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5639,6 +5740,7 @@
      "net": "GND",
      "connection": ".U304 > .pin6",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5662,6 +5764,7 @@
      "net": "GND",
      "connection": ".U304 > .pin1",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5685,6 +5788,7 @@
      "net": "GND",
      "connection": ".C317 > .pin2",
      "width_mm": 0.25,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5724,6 +5828,7 @@
      "net": "BAT_SYS",
      "connection": ".C312 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5747,6 +5852,7 @@
      "net": "BAT_SYS",
      "connection": ".C320 > .pin1",
      "width_mm": 0.8,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5770,6 +5876,7 @@
      "net": "BAT_SYS",
      "connection": ".C313 > .pin1",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5793,6 +5900,7 @@
      "net": "GND",
      "connection": ".C335 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5816,6 +5924,7 @@
      "net": "GND",
      "connection": ".C334 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5869,6 +5978,7 @@
      "net": "GND",
      "connection": ".C340 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5915,6 +6025,7 @@
      "net": "GND",
      "connection": ".C336 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -5961,6 +6072,7 @@
      "net": "PACK_BUS_EN",
      "connection": ".U305 > .pin3",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6021,6 +6133,7 @@
      "net": "PACK_BUS_EN",
      "connection": ".U302 > .pin3",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6060,6 +6173,7 @@
      "net": "BOOST_5V",
      "connection": ".U302 > .pin4",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6083,6 +6197,7 @@
      "net": "BOOST_5V",
      "connection": ".U305 > .pin4",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6159,6 +6274,7 @@
      "net": "BOOST_5V",
      "connection": ".U305 > .pin1",
      "width_mm": 0.28,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6189,6 +6305,7 @@
      "net": "BOOST_5V",
      "connection": ".U305 > .pin2",
      "width_mm": 0.28,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6219,6 +6336,7 @@
      "net": "GND",
      "connection": ".U302 > .pin9",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6258,6 +6376,7 @@
      "net": "GND",
      "connection": ".U305 > .pin9",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6281,6 +6400,7 @@
      "net": "GND",
      "connection": ".U305 > .pin9",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6320,6 +6440,7 @@
      "net": "GND",
      "connection": ".U302 > .pin5",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6343,6 +6464,7 @@
      "net": "GND",
      "connection": ".U305 > .pin5",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "hand",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6366,6 +6488,7 @@
      "net": "SW5M_CT",
      "connection": ".U305 > .pin6",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6459,6 +6582,7 @@
      "net": "SW5_CT",
      "connection": ".U302 > .pin6",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6584,6 +6708,7 @@
      "net": "CHG_LED_A",
      "connection": ".R306 > .pin2",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6635,6 +6760,7 @@
      "net": "BAT_SYS",
      "connection": ".R306 > .pin1",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6658,6 +6784,7 @@
      "net": "BOOST_5V",
      "connection": ".U302 > .pin1",
      "width_mm": 0.28,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6681,6 +6808,7 @@
      "net": "BOOST_5V",
      "connection": ".U302 > .pin2",
      "width_mm": 0.28,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6704,6 +6832,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".SP301 > .pin1",
      "width_mm": 0.6,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6750,6 +6879,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".SP301 > .pin1",
      "width_mm": 0.6,
+     "via_stub": "adjacent",
      "kind": "twin",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6810,6 +6940,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".SP301 > .pin1",
      "width_mm": 0.6,
+     "via_stub": "adjacent",
      "kind": "twin",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6870,6 +7001,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".C315 > .pin1",
      "width_mm": 0.6,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6914,6 +7046,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".Q300 > .pin4",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -6951,6 +7084,7 @@
      "net": "CHG_BTST1",
      "connection": ".U300 > .pin4",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7009,6 +7143,7 @@
      "net": "CHG_SW1",
      "connection": ".C307 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7078,6 +7213,7 @@
      "net": "CHG_REGN",
      "connection": ".U300 > .pin5",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7108,6 +7244,7 @@
      "net": "CHG_REGN",
      "connection": ".R304 > .pin1",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7138,6 +7275,7 @@
      "net": "CHG_REGN",
      "connection": ".R302 > .pin1",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7175,6 +7313,7 @@
      "net": "CTP_SCL",
      "connection": ".U304 > .pin7",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7265,6 +7404,7 @@
      "net": "CTP_SDA",
      "connection": ".U304 > .pin8",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7355,6 +7495,7 @@
      "net": "CHG_TS",
      "connection": ".R305 > .pin1",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7424,6 +7565,7 @@
      "net": "CHG_TS",
      "connection": ".R304 > .pin2",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7447,6 +7589,7 @@
      "net": "CHG_TS",
      "connection": ".TH300 > .pin1",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7516,6 +7659,7 @@
      "net": "CHG_ILIM",
      "connection": ".U300 > .pin17",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7581,6 +7725,7 @@
      "net": "CHG_ILIM",
      "connection": ".R303 > .pin1",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7604,6 +7749,7 @@
      "net": "CHG_BATP",
      "connection": ".U300 > .pin18",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7634,6 +7780,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".R300 > .pin1",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7703,6 +7850,7 @@
      "net": "CHG_BTST2",
      "connection": ".U300 > .pin19",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7733,6 +7881,7 @@
      "net": "CHG_SW2",
      "connection": ".C308 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7816,6 +7965,7 @@
      "net": "CHG_SDRV",
      "connection": ".C316 > .pin1",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7839,6 +7989,7 @@
      "net": "USB_C_INPUT_VBUS",
      "connection": ".U300 > .pin8",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7890,6 +8041,7 @@
      "net": "USB_C_INPUT_VBUS",
      "connection": ".C302 > .pin1",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7987,6 +8139,7 @@
      "net": "USB_C_INPUT_VBUS",
      "connection": ".C302 > .pin1",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -7999,8 +8152,36 @@
       },
       {
        "route_type": "wire",
-       "x": -94.899976,
-       "y": -33.895,
+       "x": -93.499976,
+       "y": -32.3,
+       "width": 0.4,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -92.799976,
+       "y": -31.7,
+       "width": 0.4,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -92.449976,
+       "y": -31.6,
+       "width": 0.4,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -92.199976,
+       "y": -31.7,
+       "width": 0.4,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -90.500002,
+       "y": -33.15,
        "width": 0.4,
        "layer": "top"
       }
@@ -8010,6 +8191,7 @@
      "net": "BOOST_BST",
      "connection": ".U301 > .pin8",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8047,6 +8229,7 @@
      "net": "BOOST_SW",
      "connection": ".C323 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8070,6 +8253,7 @@
      "net": "BOOST_VCC",
      "connection": ".U301 > .pin11",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8139,6 +8323,7 @@
      "net": "BOOST_COMP",
      "connection": ".U301 > .pin2",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8183,6 +8368,7 @@
      "net": "BOOST_COMP_RC",
      "connection": ".R323 > .pin2",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8206,6 +8392,7 @@
      "net": "BOOST_COMP_RC",
      "connection": ".C335 > .pin1",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8229,6 +8416,7 @@
      "net": "BOOST_FB",
      "connection": ".R320 > .pin2",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8241,15 +8429,22 @@
       },
       {
        "route_type": "wire",
-       "x": -48.25,
-       "y": -42.05,
+       "x": -47.95,
+       "y": -43.4,
+       "width": 0.15,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -48.85,
+       "y": -43.5,
        "width": 0.15,
        "layer": "top"
       },
       {
        "route_type": "via",
-       "x": -48.25,
-       "y": -42.05,
+       "x": -48.85,
+       "y": -43.5,
        "from_layer": "top",
        "to_layer": "bottom",
        "via_diameter": 0.45,
@@ -8257,50 +8452,22 @@
       },
       {
        "route_type": "wire",
-       "x": -48.25,
-       "y": -42.05,
+       "x": -48.85,
+       "y": -43.5,
        "width": 0.15,
        "layer": "bottom"
       },
       {
        "route_type": "wire",
-       "x": -49.0,
-       "y": -39.8,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -49.25,
-       "y": -39.6,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -49.55,
-       "y": -39.6,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -49.8,
-       "y": -39.8,
-       "width": 0.15,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -50.45,
-       "y": -40.5,
+       "x": -50.85,
+       "y": -43.6,
        "width": 0.15,
        "layer": "bottom"
       },
       {
        "route_type": "via",
-       "x": -50.45,
-       "y": -40.5,
+       "x": -50.85,
+       "y": -43.6,
        "from_layer": "bottom",
        "to_layer": "top",
        "via_diameter": 0.45,
@@ -8308,8 +8475,29 @@
       },
       {
        "route_type": "wire",
-       "x": -50.45,
-       "y": -40.5,
+       "x": -50.85,
+       "y": -43.6,
+       "width": 0.15,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -51.4,
+       "y": -43.4,
+       "width": 0.15,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -51.5,
+       "y": -43.3,
+       "width": 0.15,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -51.5,
+       "y": -42.2,
        "width": 0.15,
        "layer": "top"
       },
@@ -8326,6 +8514,7 @@
      "net": "BOOST_FB",
      "connection": ".R321 > .pin1",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8338,8 +8527,8 @@
       },
       {
        "route_type": "wire",
-       "x": -47.417184,
-       "y": -42.9,
+       "x": -47.95,
+       "y": -43.4,
        "width": 0.15,
        "layer": "top"
       }
@@ -8349,6 +8538,7 @@
      "net": "BOOST_FB",
      "connection": ".R322 > .pin1",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8372,6 +8562,7 @@
      "net": "BOOST_5V",
      "connection": ".R320 > .pin1",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8384,15 +8575,15 @@
       },
       {
        "route_type": "wire",
-       "x": -48.732816,
-       "y": -43.35,
+       "x": -48.282816,
+       "y": -42.05,
        "width": 0.2,
        "layer": "top"
       },
       {
        "route_type": "via",
-       "x": -48.732816,
-       "y": -43.35,
+       "x": -48.282816,
+       "y": -42.05,
        "from_layer": "top",
        "to_layer": "bottom",
        "via_diameter": 0.45,
@@ -8400,22 +8591,8 @@
       },
       {
        "route_type": "wire",
-       "x": -48.732816,
-       "y": -43.35,
-       "width": 0.2,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -47.832816,
-       "y": -42.3,
-       "width": 0.2,
-       "layer": "bottom"
-      },
-      {
-       "route_type": "wire",
-       "x": -47.782816,
-       "y": -42.2,
+       "x": -48.282816,
+       "y": -42.05,
        "width": 0.2,
        "layer": "bottom"
       },
@@ -8455,6 +8632,7 @@
      "net": "PACK_BUS_EN",
      "connection": ".R324 > .pin2",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8520,6 +8698,7 @@
      "net": "PACK_BUS_EN",
      "connection": ".U301 > .pin6",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8603,6 +8782,7 @@
      "net": "BAT_SYS",
      "connection": ".C321 > .pin1",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8626,6 +8806,7 @@
      "net": "BAT_SYS",
      "connection": ".C321 > .pin1",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8638,8 +8819,54 @@
       },
       {
        "route_type": "wire",
-       "x": -49.65,
-       "y": -38.05,
+       "x": -49.932816,
+       "y": -37.4,
+       "width": 0.3,
+       "layer": "top"
+      },
+      {
+       "route_type": "via",
+       "x": -49.932816,
+       "y": -37.4,
+       "from_layer": "top",
+       "to_layer": "bottom",
+       "via_diameter": 0.45,
+       "via_hole_diameter": 0.3
+      },
+      {
+       "route_type": "wire",
+       "x": -49.932816,
+       "y": -37.4,
+       "width": 0.3,
+       "layer": "bottom"
+      },
+      {
+       "route_type": "wire",
+       "x": -52.532816,
+       "y": -44.8,
+       "width": 0.3,
+       "layer": "bottom"
+      },
+      {
+       "route_type": "via",
+       "x": -52.532816,
+       "y": -44.8,
+       "from_layer": "bottom",
+       "to_layer": "top",
+       "via_diameter": 0.45,
+       "via_hole_diameter": 0.3
+      },
+      {
+       "route_type": "wire",
+       "x": -52.532816,
+       "y": -44.8,
+       "width": 0.3,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -52.932816,
+       "y": -45.6,
        "width": 0.3,
        "layer": "top"
       }
@@ -8649,6 +8876,7 @@
      "net": "BAT_SYS",
      "connection": ".U303 > .pin3",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8705,19 +8933,33 @@
       },
       {
        "route_type": "wire",
-       "x": -49.55,
-       "y": -37.35004,
+       "x": -48.75,
+       "y": -37.15004,
        "width": 0.4,
        "layer": "inner2"
       },
       {
        "route_type": "via",
-       "x": -49.55,
-       "y": -37.35004,
+       "x": -48.75,
+       "y": -37.15004,
        "from_layer": "inner2",
        "to_layer": "top",
        "via_diameter": 0.45,
        "via_hole_diameter": 0.3
+      },
+      {
+       "route_type": "wire",
+       "x": -48.75,
+       "y": -37.15004,
+       "width": 0.4,
+       "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -49.35,
+       "y": -37.25004,
+       "width": 0.4,
+       "layer": "top"
       },
       {
        "route_type": "wire",
@@ -8739,6 +8981,7 @@
      "net": "BAT_SYS",
      "connection": ".U303 > .pin1",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8790,6 +9033,7 @@
      "net": "BAT_SYS",
      "connection": ".C338 > .pin1",
      "width_mm": 0.4,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8813,6 +9057,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".U304 > .pin3",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8836,6 +9081,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".U304 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8859,6 +9105,7 @@
      "net": "LIPO_1S_POS_ISOLATED",
      "connection": ".C317 > .pin1",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8871,10 +9118,40 @@
       },
       {
        "route_type": "wire",
-       "x": -81.662486,
-       "y": -46.299935999999995,
+       "x": -79.870116,
+       "y": -46.85,
        "width": 0.3,
        "layer": "top"
+      },
+      {
+       "route_type": "wire",
+       "x": -78.570116,
+       "y": -46.85,
+       "width": 0.3,
+       "layer": "top"
+      },
+      {
+       "route_type": "via",
+       "x": -78.570116,
+       "y": -46.85,
+       "from_layer": "top",
+       "to_layer": "bottom",
+       "via_diameter": 0.45,
+       "via_hole_diameter": 0.3
+      },
+      {
+       "route_type": "wire",
+       "x": -78.570116,
+       "y": -46.85,
+       "width": 0.3,
+       "layer": "bottom"
+      },
+      {
+       "route_type": "wire",
+       "x": -78.5,
+       "y": -46.9,
+       "width": 0.3,
+       "layer": "bottom"
       }
      ]
     },
@@ -8882,6 +9159,7 @@
      "net": "GND",
      "connection": ".C300 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8928,6 +9206,7 @@
      "net": "GND",
      "connection": ".C300 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -8974,6 +9253,7 @@
      "net": "GND",
      "connection": ".C302 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9020,6 +9300,7 @@
      "net": "GND",
      "connection": ".C303 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9066,6 +9347,7 @@
      "net": "GND",
      "connection": ".C303 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9112,6 +9394,7 @@
      "net": "GND",
      "connection": ".C304 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9158,6 +9441,7 @@
      "net": "GND",
      "connection": ".C304 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9204,6 +9488,7 @@
      "net": "GND",
      "connection": ".C305 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9250,6 +9535,7 @@
      "net": "GND",
      "connection": ".C305 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9296,6 +9582,7 @@
      "net": "GND",
      "connection": ".C306 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9342,6 +9629,7 @@
      "net": "GND",
      "connection": ".C306 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9388,6 +9676,7 @@
      "net": "GND",
      "connection": ".C309 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9434,6 +9723,7 @@
      "net": "GND",
      "connection": ".C310 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9480,6 +9770,7 @@
      "net": "GND",
      "connection": ".C310 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9526,6 +9817,7 @@
      "net": "GND",
      "connection": ".C311 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9593,6 +9885,7 @@
      "net": "GND",
      "connection": ".C312 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9639,6 +9932,7 @@
      "net": "GND",
      "connection": ".C312 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9685,6 +9979,7 @@
      "net": "GND",
      "connection": ".C313 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9731,6 +10026,7 @@
      "net": "GND",
      "connection": ".C314 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9777,6 +10073,7 @@
      "net": "GND",
      "connection": ".C314 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9823,6 +10120,7 @@
      "net": "GND",
      "connection": ".C315 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9869,6 +10167,7 @@
      "net": "GND",
      "connection": ".C315 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9915,6 +10214,7 @@
      "net": "GND",
      "connection": ".C320 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -9961,6 +10261,7 @@
      "net": "GND",
      "connection": ".C320 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10007,6 +10308,7 @@
      "net": "GND",
      "connection": ".C321 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10053,6 +10355,7 @@
      "net": "GND",
      "connection": ".C322 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10065,15 +10368,15 @@
       },
       {
        "route_type": "wire",
-       "x": -49.499976,
-       "y": -43.45,
+       "x": -49.299976,
+       "y": -42.05,
        "width": 0.3,
        "layer": "top"
       },
       {
        "route_type": "via",
-       "x": -49.499976,
-       "y": -43.45,
+       "x": -49.299976,
+       "y": -42.05,
        "from_layer": "top",
        "to_layer": "inner1",
        "via_diameter": 0.45,
@@ -10081,15 +10384,15 @@
       },
       {
        "route_type": "wire",
-       "x": -49.499976,
-       "y": -43.45,
+       "x": -49.299976,
+       "y": -42.05,
        "width": 0.3,
        "layer": "inner1"
       },
       {
        "route_type": "wire",
-       "x": -49.499976,
-       "y": -43.45,
+       "x": -49.299976,
+       "y": -42.05,
        "width": 0.3,
        "layer": "inner1"
       }
@@ -10099,6 +10402,7 @@
      "net": "GND",
      "connection": ".C324 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10145,6 +10449,7 @@
      "net": "GND",
      "connection": ".C324 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10191,6 +10496,7 @@
      "net": "GND",
      "connection": ".C325 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10237,6 +10543,7 @@
      "net": "GND",
      "connection": ".C325 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10283,6 +10590,7 @@
      "net": "GND",
      "connection": ".C326 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10329,6 +10637,7 @@
      "net": "GND",
      "connection": ".C326 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10375,6 +10684,7 @@
      "net": "GND",
      "connection": ".C327 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10421,6 +10731,7 @@
      "net": "GND",
      "connection": ".C328 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10467,6 +10778,7 @@
      "net": "GND",
      "connection": ".C328 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10513,6 +10825,7 @@
      "net": "GND",
      "connection": ".C329 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10559,6 +10872,7 @@
      "net": "GND",
      "connection": ".C329 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10605,6 +10919,7 @@
      "net": "GND",
      "connection": ".C330 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10651,6 +10966,7 @@
      "net": "GND",
      "connection": ".C330 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10697,6 +11013,7 @@
      "net": "GND",
      "connection": ".C331 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10743,6 +11060,7 @@
      "net": "GND",
      "connection": ".C331 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10789,6 +11107,7 @@
      "net": "GND",
      "connection": ".C337 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10835,6 +11154,7 @@
      "net": "GND",
      "connection": ".C337 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10881,6 +11201,7 @@
      "net": "GND",
      "connection": ".C338 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10893,15 +11214,15 @@
       },
       {
        "route_type": "wire",
-       "x": -32.299976,
-       "y": -42.2,
+       "x": -32.199976,
+       "y": -45.0,
        "width": 0.3,
        "layer": "top"
       },
       {
        "route_type": "via",
-       "x": -32.299976,
-       "y": -42.2,
+       "x": -32.199976,
+       "y": -45.0,
        "from_layer": "top",
        "to_layer": "inner1",
        "via_diameter": 0.45,
@@ -10909,15 +11230,15 @@
       },
       {
        "route_type": "wire",
-       "x": -32.299976,
-       "y": -42.2,
+       "x": -32.199976,
+       "y": -45.0,
        "width": 0.3,
        "layer": "inner1"
       },
       {
        "route_type": "wire",
-       "x": -32.299976,
-       "y": -42.2,
+       "x": -32.199976,
+       "y": -45.0,
        "width": 0.3,
        "layer": "inner1"
       }
@@ -10927,6 +11248,7 @@
      "net": "GND",
      "connection": ".C339 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -10973,6 +11295,7 @@
      "net": "GND",
      "connection": ".C341 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11019,6 +11342,7 @@
      "net": "GND",
      "connection": ".C341 > .pin2",
      "width_mm": 0.3,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11065,6 +11389,7 @@
      "net": "GND",
      "connection": ".Q300 > .pin1",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11088,6 +11413,7 @@
      "net": "GND",
      "connection": ".Q300 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11100,8 +11426,8 @@
       },
       {
        "route_type": "wire",
-       "x": -34.225106,
-       "y": -35.800124,
+       "x": -36.500002,
+       "y": -34.5,
        "width": 0.2,
        "layer": "top"
       }
@@ -11111,6 +11437,7 @@
      "net": "GND",
      "connection": ".Q300 > .pin3",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11134,6 +11461,7 @@
      "net": "GND",
      "connection": ".R303 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11180,6 +11508,7 @@
      "net": "GND",
      "connection": ".R305 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11226,6 +11555,7 @@
      "net": "GND",
      "connection": ".R321 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11272,6 +11602,7 @@
      "net": "GND",
      "connection": ".R322 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11318,6 +11649,7 @@
      "net": "GND",
      "connection": ".TH300 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11364,6 +11696,7 @@
      "net": "GND",
      "connection": ".U301 > .pin10",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11376,14 +11709,14 @@
       },
       {
        "route_type": "wire",
-       "x": -51.125004,
+       "x": -51.375004,
        "y": -39.9499995,
        "width": 0.2,
        "layer": "top"
       },
       {
        "route_type": "via",
-       "x": -51.125004,
+       "x": -51.375004,
        "y": -39.9499995,
        "from_layer": "top",
        "to_layer": "inner1",
@@ -11392,14 +11725,14 @@
       },
       {
        "route_type": "wire",
-       "x": -51.125004,
+       "x": -51.375004,
        "y": -39.9499995,
        "width": 0.2,
        "layer": "inner1"
       },
       {
        "route_type": "wire",
-       "x": -51.125004,
+       "x": -51.375004,
        "y": -39.9499995,
        "width": 0.2,
        "layer": "inner1"
@@ -11410,6 +11743,7 @@
      "net": "GND",
      "connection": ".U303 > .pin2",
      "width_mm": 0.2,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11456,6 +11790,7 @@
      "net": "USB_C_INPUT_VBUS",
      "connection": ".C1900 > .pin1",
      "width_mm": 0.6,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11687,6 +12022,7 @@
      "net": "PACK_BUS_EN",
      "connection": ".U97 > .pin25",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11913,6 +12249,7 @@
      "net": "CHG_STAT",
      "connection": ".D300 > .pin2",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -11989,6 +12326,7 @@
      "net": "CTP_SCL",
      "connection": ".U300 > .pin14",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -12211,6 +12549,7 @@
      "net": "CTP_SDA",
      "connection": ".U300 > .pin15",
      "width_mm": 0.15,
+     "via_stub": "adjacent",
      "kind": "search",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -12500,6 +12839,7 @@
      "net": "GND",
      "connection": ".C615 > .pin2",
      "width_mm": 0.25,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -12546,6 +12886,7 @@
      "net": "GND",
      "connection": ".C1100 > .pin2",
      "width_mm": 0.25,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -12592,6 +12933,7 @@
      "net": "GND",
      "connection": ".C202 > .pin2",
      "width_mm": 0.25,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -12638,6 +12980,7 @@
      "net": "GND",
      "connection": ".C640 > .pin2",
      "width_mm": 0.25,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -12684,6 +13027,7 @@
      "net": "GND",
      "connection": ".C200 > .pin2",
      "width_mm": 0.25,
+     "via_stub": "adjacent",
      "kind": "drop",
      "phase": "aon-local-ground-restoration",
      "route": [
@@ -12731,7 +13075,7 @@
  },
  "report": {
   "USB_C_INPUT_VBUS": {
-   "length_mm": 139.552,
+   "length_mm": 143.355,
    "vias": 8,
    "paths": 7
   },
@@ -12746,8 +13090,8 @@
    "paths": 3
   },
   "BAT_SYS": {
-   "length_mm": 104.146,
-   "vias": 11,
+   "length_mm": 112.277,
+   "vias": 13,
    "paths": 21
   },
   "CHG_SW2": {
@@ -12756,12 +13100,12 @@
    "paths": 3
   },
   "LIPO_1S_POS_ISOLATED": {
-   "length_mm": 122.557,
-   "vias": 13,
+   "length_mm": 123.436,
+   "vias": 14,
    "paths": 20
   },
   "GND": {
-   "length_mm": 87.91,
+   "length_mm": 91.922,
    "vias": 71,
    "paths": 87
   },
@@ -12776,7 +13120,7 @@
    "paths": 4
   },
   "BOOST_5V": {
-   "length_mm": 36.607,
+   "length_mm": 35.251,
    "vias": 4,
    "paths": 17
   },
@@ -12886,7 +13230,7 @@
    "paths": 2
   },
   "BOOST_FB": {
-   "length_mm": 8.759,
+   "length_mm": 9.73,
    "vias": 2,
    "paths": 3
   },
@@ -12903,6 +13247,7 @@
  },
  "failures": [],
  "loose_pads": [],
+ "split_nets": {},
  "incomplete": false,
  "paths": 233
 }
