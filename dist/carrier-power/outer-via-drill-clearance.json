@@ -6,35 +6,11 @@
   "scope": "Different-net via drills to finite top/bottom track copper; same-net connections, pads, pours and other PTH/NPTH checks are separate",
   "baseline_sha256": "22a659c5541f316c78f21f473934e0ebc6817df1558df7706ff066b25f4ee827",
   "baseline_findings": 0,
-  "input_sha256": "e608d8e76b1016cf11c0873d65450191a2401695aab5ed08e6d5fdc0667361fa",
-  "finite_outer_wire_segments": 4851,
+  "input_sha256": "1e729fc579a26c9925a4891d63d48af9ec9bd99901d279d9e32978e8491ed87e",
+  "finite_outer_wire_segments": 4860,
   "minimum_nearby_drill_to_track_mm": 0.19999999999882442,
   "unresolved_via_nets": [],
   "nonconstant_finite_width_segments_conservatively_use_max_width": [
-    [
-      "power_m5_1",
-      13
-    ],
-    [
-      "power_m5_1",
-      25
-    ],
-    [
-      "power_m5_2",
-      18
-    ],
-    [
-      "power_m5_2",
-      34
-    ],
-    [
-      "power_m5_3",
-      18
-    ],
-    [
-      "power_m5_3",
-      34
-    ],
     [
       "module_usb_pair_USB_HOST_N_0",
       0

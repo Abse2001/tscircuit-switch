@@ -1,5 +1,5 @@
 {
-  "input_sha256": "e608d8e76b1016cf11c0873d65450191a2401695aab5ed08e6d5fdc0667361fa",
+  "input_sha256": "1e729fc579a26c9925a4891d63d48af9ec9bd99901d279d9e32978e8491ed87e",
   "scope": "Independent rerun of routing and placement checks with original board tolerances",
   "routing": [
     {
@@ -4870,6 +4870,37 @@
     },
     {
       "type": "pcb_trace_style_warning",
+      "pcb_trace_style_warning_id": "pcb_trace_style_warning_power_host_136_5_6",
+      "warning_type": "pcb_trace_style_warning",
+      "styling_issue_type": "long_segment_at_odd_angle",
+      "pcb_trace_id": "power_host_136",
+      "source_trace_id": "source_trace_2437",
+      "subcircuit_id": "subcircuit_source_group_0",
+      "layer": "bottom",
+      "start_route_index": 5,
+      "end_route_index": 6,
+      "segment_start": {
+        "x": -52.532816,
+        "y": -44.8
+      },
+      "segment_end": {
+        "x": -49.932816,
+        "y": -37.4
+      },
+      "center": {
+        "x": -51.232816,
+        "y": -41.099999999999994
+      },
+      "segment_length": 7.843468620451028,
+      "minimum_segment_length": 5,
+      "angle_degrees": 70.64100582430535,
+      "nearest_allowed_angle_degrees": 90,
+      "angle_deviation_degrees": 19.358994175694647,
+      "angle_tolerance_degrees": 4,
+      "message": ".R306 > .pin1 to net.BAT_SYS has a 7.84 mm segment on bottom at 70.64°, 19.36° from the nearest allowed direction (90°). Prefer a multiple of 45° for segments longer than 5 mm (tolerance 4°)."
+    },
+    {
+      "type": "pcb_trace_style_warning",
       "pcb_trace_style_warning_id": "pcb_trace_style_warning_power_host_137_8_9",
       "warning_type": "pcb_trace_style_warning",
       "styling_issue_type": "long_segment_at_odd_angle",
@@ -4884,20 +4915,20 @@
         "y": -38.15004
       },
       "segment_end": {
-        "x": -49.55,
-        "y": -37.35004
+        "x": -48.75,
+        "y": -37.15004
       },
       "center": {
-        "x": -44.3,
-        "y": -37.75004
+        "x": -43.9,
+        "y": -37.65004
       },
-      "segment_length": 10.530432089900204,
+      "segment_length": 9.751410154434076,
       "minimum_segment_length": 5,
-      "angle_degrees": 175.64302499415373,
+      "angle_degrees": 174.11401216697175,
       "nearest_allowed_angle_degrees": 180,
-      "angle_deviation_degrees": 4.356975005846266,
+      "angle_deviation_degrees": 5.885987833028253,
       "angle_tolerance_degrees": 4,
-      "message": ".U303 > .pin3 to net.BAT_SYS has a 10.53 mm segment on inner2 at 175.64°, 4.36° from the nearest allowed direction (180°). Prefer a multiple of 45° for segments longer than 5 mm (tolerance 4°)."
+      "message": ".U303 > .pin3 to net.BAT_SYS has a 9.75 mm segment on inner2 at 174.11°, 5.89° from the nearest allowed direction (180°). Prefer a multiple of 45° for segments longer than 5 mm (tolerance 4°)."
     },
     {
       "type": "pcb_trace_style_warning",
@@ -5949,6 +5980,20 @@
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
+        "x": -50.03187907907976,
+        "y": -41.5552317930714
+      },
+      "message": "Copper pour for GND has an isolated island on top near (-50.03 mm, -41.56 mm) with no physical connection to a same-net pad or via",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_10",
+      "warning_type": "pcb_copper_pour_isolated_warning",
+      "pcb_copper_pour_id": "pcb_copper_pour_10",
+      "source_net_id": "source_net_1",
+      "layer": "top",
+      "center": {
         "x": -39.46731200930425,
         "y": -40.81135287465352
       },
@@ -5957,9 +6002,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_12",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_13",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_12",
+      "pcb_copper_pour_id": "pcb_copper_pour_13",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -5971,9 +6016,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_13",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_14",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_13",
+      "pcb_copper_pour_id": "pcb_copper_pour_14",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -5985,9 +6030,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_16",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_17",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_16",
+      "pcb_copper_pour_id": "pcb_copper_pour_17",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -5999,9 +6044,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_17",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_18",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_17",
+      "pcb_copper_pour_id": "pcb_copper_pour_18",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6013,9 +6058,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_18",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_19",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_18",
+      "pcb_copper_pour_id": "pcb_copper_pour_19",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6027,9 +6072,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_19",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_20",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_19",
+      "pcb_copper_pour_id": "pcb_copper_pour_20",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6041,9 +6086,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_20",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_21",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_20",
+      "pcb_copper_pour_id": "pcb_copper_pour_21",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6055,9 +6100,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_21",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_22",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_21",
+      "pcb_copper_pour_id": "pcb_copper_pour_22",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6069,9 +6114,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_22",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_23",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_22",
+      "pcb_copper_pour_id": "pcb_copper_pour_23",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6083,9 +6128,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_23",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_24",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_23",
+      "pcb_copper_pour_id": "pcb_copper_pour_24",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6097,9 +6142,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_24",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_25",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_24",
+      "pcb_copper_pour_id": "pcb_copper_pour_25",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6111,9 +6156,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_25",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_26",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_25",
+      "pcb_copper_pour_id": "pcb_copper_pour_26",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6125,9 +6170,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_26",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_27",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_26",
+      "pcb_copper_pour_id": "pcb_copper_pour_27",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6139,9 +6184,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_28",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_29",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_28",
+      "pcb_copper_pour_id": "pcb_copper_pour_29",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6153,9 +6198,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_29",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_30",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_29",
+      "pcb_copper_pour_id": "pcb_copper_pour_30",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6167,9 +6212,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_30",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_31",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_30",
+      "pcb_copper_pour_id": "pcb_copper_pour_31",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6181,9 +6226,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_33",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_34",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_33",
+      "pcb_copper_pour_id": "pcb_copper_pour_34",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6195,9 +6240,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_34",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_35",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_34",
+      "pcb_copper_pour_id": "pcb_copper_pour_35",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6209,9 +6254,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_35",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_36",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_35",
+      "pcb_copper_pour_id": "pcb_copper_pour_36",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6223,9 +6268,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_36",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_37",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_36",
+      "pcb_copper_pour_id": "pcb_copper_pour_37",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6237,9 +6282,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_37",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_38",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_37",
+      "pcb_copper_pour_id": "pcb_copper_pour_38",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6251,9 +6296,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_38",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_39",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_38",
+      "pcb_copper_pour_id": "pcb_copper_pour_39",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6265,9 +6310,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_39",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_40",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_39",
+      "pcb_copper_pour_id": "pcb_copper_pour_40",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6279,9 +6324,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_40",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_41",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_40",
+      "pcb_copper_pour_id": "pcb_copper_pour_41",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6293,9 +6338,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_41",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_42",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_41",
+      "pcb_copper_pour_id": "pcb_copper_pour_42",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6307,9 +6352,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_42",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_43",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_42",
+      "pcb_copper_pour_id": "pcb_copper_pour_43",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6321,9 +6366,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_43",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_44",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_43",
+      "pcb_copper_pour_id": "pcb_copper_pour_44",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6335,9 +6380,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_44",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_45",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_44",
+      "pcb_copper_pour_id": "pcb_copper_pour_45",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6349,9 +6394,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_45",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_46",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_45",
+      "pcb_copper_pour_id": "pcb_copper_pour_46",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6363,9 +6408,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_47",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_48",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_47",
+      "pcb_copper_pour_id": "pcb_copper_pour_48",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6377,9 +6422,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_48",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_49",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_48",
+      "pcb_copper_pour_id": "pcb_copper_pour_49",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6391,9 +6436,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_49",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_50",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_49",
+      "pcb_copper_pour_id": "pcb_copper_pour_50",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6405,9 +6450,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_50",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_51",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_50",
+      "pcb_copper_pour_id": "pcb_copper_pour_51",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6419,9 +6464,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_51",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_52",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_51",
+      "pcb_copper_pour_id": "pcb_copper_pour_52",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6433,9 +6478,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_52",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_53",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_52",
+      "pcb_copper_pour_id": "pcb_copper_pour_53",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6447,9 +6492,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_53",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_54",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_53",
+      "pcb_copper_pour_id": "pcb_copper_pour_54",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6461,9 +6506,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_54",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_55",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_54",
+      "pcb_copper_pour_id": "pcb_copper_pour_55",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6475,9 +6520,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_55",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_56",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_55",
+      "pcb_copper_pour_id": "pcb_copper_pour_56",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6489,9 +6534,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_56",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_57",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_56",
+      "pcb_copper_pour_id": "pcb_copper_pour_57",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6503,9 +6548,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_58",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_59",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_58",
+      "pcb_copper_pour_id": "pcb_copper_pour_59",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6517,9 +6562,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_59",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_60",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_59",
+      "pcb_copper_pour_id": "pcb_copper_pour_60",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6531,9 +6576,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_60",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_61",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_60",
+      "pcb_copper_pour_id": "pcb_copper_pour_61",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6545,9 +6590,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_61",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_62",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_61",
+      "pcb_copper_pour_id": "pcb_copper_pour_62",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -6555,20 +6600,6 @@
         "y": -30.392003723503365
       },
       "message": "Copper pour for GND has an isolated island on top near (8.72 mm, -30.39 mm) with no physical connection to a same-net pad or via",
-      "subcircuit_id": "subcircuit_source_group_0"
-    },
-    {
-      "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_64",
-      "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_64",
-      "source_net_id": "source_net_1",
-      "layer": "top",
-      "center": {
-        "x": -48.24321534338205,
-        "y": -43.45
-      },
-      "message": "Copper pour for GND has an isolated island on top near (-48.24 mm, -43.45 mm) with no physical connection to a same-net pad or via",
       "subcircuit_id": "subcircuit_source_group_0"
     },
     {
@@ -10353,9 +10384,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_401",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_402",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_401",
+      "pcb_copper_pour_id": "pcb_copper_pour_402",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -10367,9 +10398,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_403",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_404",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_403",
+      "pcb_copper_pour_id": "pcb_copper_pour_404",
       "source_net_id": "source_net_1",
       "layer": "top",
       "center": {
@@ -10381,9 +10412,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_405",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_406",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_405",
+      "pcb_copper_pour_id": "pcb_copper_pour_406",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10395,9 +10426,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_406",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_407",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_406",
+      "pcb_copper_pour_id": "pcb_copper_pour_407",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10409,9 +10440,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_407",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_408",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_407",
+      "pcb_copper_pour_id": "pcb_copper_pour_408",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10423,9 +10454,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_408",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_409",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_408",
+      "pcb_copper_pour_id": "pcb_copper_pour_409",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10437,9 +10468,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_409",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_410",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_409",
+      "pcb_copper_pour_id": "pcb_copper_pour_410",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10451,9 +10482,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_410",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_411",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_410",
+      "pcb_copper_pour_id": "pcb_copper_pour_411",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10465,9 +10496,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_411",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_412",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_411",
+      "pcb_copper_pour_id": "pcb_copper_pour_412",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10479,9 +10510,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_412",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_413",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_412",
+      "pcb_copper_pour_id": "pcb_copper_pour_413",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10493,9 +10524,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_413",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_414",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_413",
+      "pcb_copper_pour_id": "pcb_copper_pour_414",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10507,9 +10538,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_415",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_416",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_415",
+      "pcb_copper_pour_id": "pcb_copper_pour_416",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10521,9 +10552,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_416",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_417",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_416",
+      "pcb_copper_pour_id": "pcb_copper_pour_417",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10535,9 +10566,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_417",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_418",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_417",
+      "pcb_copper_pour_id": "pcb_copper_pour_418",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10549,9 +10580,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_418",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_419",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_418",
+      "pcb_copper_pour_id": "pcb_copper_pour_419",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10563,9 +10594,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_419",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_420",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_419",
+      "pcb_copper_pour_id": "pcb_copper_pour_420",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10577,9 +10608,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_420",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_421",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_420",
+      "pcb_copper_pour_id": "pcb_copper_pour_421",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10591,9 +10622,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_421",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_422",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_421",
+      "pcb_copper_pour_id": "pcb_copper_pour_422",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10605,9 +10636,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_422",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_423",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_422",
+      "pcb_copper_pour_id": "pcb_copper_pour_423",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10619,9 +10650,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_423",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_424",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_423",
+      "pcb_copper_pour_id": "pcb_copper_pour_424",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10633,9 +10664,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_425",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_426",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_425",
+      "pcb_copper_pour_id": "pcb_copper_pour_426",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10647,9 +10678,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_427",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_428",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_427",
+      "pcb_copper_pour_id": "pcb_copper_pour_428",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10661,9 +10692,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_428",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_429",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_428",
+      "pcb_copper_pour_id": "pcb_copper_pour_429",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10675,9 +10706,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_429",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_430",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_429",
+      "pcb_copper_pour_id": "pcb_copper_pour_430",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10689,9 +10720,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_431",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_432",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_431",
+      "pcb_copper_pour_id": "pcb_copper_pour_432",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10703,9 +10734,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_432",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_433",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_432",
+      "pcb_copper_pour_id": "pcb_copper_pour_433",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10717,9 +10748,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_433",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_434",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_433",
+      "pcb_copper_pour_id": "pcb_copper_pour_434",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10731,9 +10762,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_434",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_435",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_434",
+      "pcb_copper_pour_id": "pcb_copper_pour_435",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10745,9 +10776,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_435",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_436",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_435",
+      "pcb_copper_pour_id": "pcb_copper_pour_436",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10759,9 +10790,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_436",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_437",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_436",
+      "pcb_copper_pour_id": "pcb_copper_pour_437",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10773,9 +10804,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_437",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_438",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_437",
+      "pcb_copper_pour_id": "pcb_copper_pour_438",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10787,9 +10818,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_438",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_439",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_438",
+      "pcb_copper_pour_id": "pcb_copper_pour_439",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10801,9 +10832,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_439",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_440",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_439",
+      "pcb_copper_pour_id": "pcb_copper_pour_440",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10815,9 +10846,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_440",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_441",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_440",
+      "pcb_copper_pour_id": "pcb_copper_pour_441",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10829,9 +10860,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_441",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_442",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_441",
+      "pcb_copper_pour_id": "pcb_copper_pour_442",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10843,9 +10874,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_442",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_443",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_442",
+      "pcb_copper_pour_id": "pcb_copper_pour_443",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10857,9 +10888,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_443",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_444",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_443",
+      "pcb_copper_pour_id": "pcb_copper_pour_444",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10871,9 +10902,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_444",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_445",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_444",
+      "pcb_copper_pour_id": "pcb_copper_pour_445",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10885,9 +10916,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_445",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_446",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_445",
+      "pcb_copper_pour_id": "pcb_copper_pour_446",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10899,9 +10930,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_446",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_447",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_446",
+      "pcb_copper_pour_id": "pcb_copper_pour_447",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10913,9 +10944,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_447",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_448",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_447",
+      "pcb_copper_pour_id": "pcb_copper_pour_448",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10927,9 +10958,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_448",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_449",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_448",
+      "pcb_copper_pour_id": "pcb_copper_pour_449",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10941,9 +10972,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_449",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_450",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_449",
+      "pcb_copper_pour_id": "pcb_copper_pour_450",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10955,9 +10986,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_450",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_451",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_450",
+      "pcb_copper_pour_id": "pcb_copper_pour_451",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10969,9 +11000,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_452",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_453",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_452",
+      "pcb_copper_pour_id": "pcb_copper_pour_453",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10983,9 +11014,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_453",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_454",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_453",
+      "pcb_copper_pour_id": "pcb_copper_pour_454",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -10997,9 +11028,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_454",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_455",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_454",
+      "pcb_copper_pour_id": "pcb_copper_pour_455",
       "source_net_id": "source_net_1",
       "layer": "inner1",
       "center": {
@@ -11011,9 +11042,9 @@
     },
     {
       "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_455",
+      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_456",
       "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_455",
+      "pcb_copper_pour_id": "pcb_copper_pour_456",
       "source_net_id": "source_net_1",
       "layer": "bottom",
       "center": {
@@ -11021,20 +11052,6 @@
         "y": -47.65059236991182
       },
       "message": "Copper pour for GND has an isolated island on bottom near (-89.78 mm, -47.65 mm) with no physical connection to a same-net pad or via",
-      "subcircuit_id": "subcircuit_source_group_0"
-    },
-    {
-      "type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_isolated_warning_id": "pcb_copper_pour_isolated_warning_pcb_copper_pour_458",
-      "warning_type": "pcb_copper_pour_isolated_warning",
-      "pcb_copper_pour_id": "pcb_copper_pour_458",
-      "source_net_id": "source_net_1",
-      "layer": "bottom",
-      "center": {
-        "x": -49.97475101190107,
-        "y": -40.4216473157807
-      },
-      "message": "Copper pour for GND has an isolated island on bottom near (-49.97 mm, -40.42 mm) with no physical connection to a same-net pad or via",
       "subcircuit_id": "subcircuit_source_group_0"
     },
     {
@@ -19970,8 +19987,8 @@
   "counts": {
     "routing": {
       "pcb_port_not_connected_error": 80,
-      "pcb_trace_style_warning": 157,
-      "pcb_copper_pour_isolated_warning": 1009
+      "pcb_trace_style_warning": 158,
+      "pcb_copper_pour_isolated_warning": 1008
     },
     "placement": {
       "pcb_component_missing_courtyard_warning": 1
